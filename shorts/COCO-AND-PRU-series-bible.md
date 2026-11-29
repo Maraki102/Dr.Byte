@@ -1,0 +1,84 @@
+# 💎🪙 COCO & PRU: «Rich Friend, Broke Friend»
+*Νέα σειρά στο σύμπαν του Dr. Byte. Δύο κολλητές, δύο πορτοφόλια, μία φιλία.*
+
+---
+
+## 👯 Οι χαρακτήρες
+
+### 💎 COCO MONETA, η τρελούτσικη πλούσια
+- **Όνομα:** «Moneta» είναι το «νόμισμα» στα ιταλικά. Το «Coco» είναι λαμπερό και τρελό.
+- **Ηλικία:** αρχές 30.
+- **Εμφάνιση:** ροζ-ξανθά (bubblegum pink) κυματιστά μαλλιά, τεράστια στρογγυλά γυαλιά ηλίου με πέτρες, γούνινο παλτό σε **φούξια** (ψεύτικη γούνα), χρυσά κοσμήματα, ένα μικρό λευκό σκυλάκι με ροζ φιογκάκι στην αγκαλιά. Πάντα λαμπερή, πάντα σε κίνηση.
+- **Χρώματα:** φούξια, χρυσό, λευκό.
+- **Χαρακτήρας:** παρορμητική, γενναιόδωρη, αφελής με τα λεφτά. Λύνει κάθε πρόβλημα αγοράζοντάς το. Αγαπάει την Pru πιο πολύ από όλα της τα διαμάντια.
+- **Ατάκα-υπογραφή:** **«Just BUY it!»** · «Is that expensive? I don't know numbers.»
+- **Σκυλάκι:** **Diamond** (έχει δικό του Instagram, με περισσότερους followers από τη Pru).
+
+### 🪙 PRUDENCE «PRU» PINCH, η σοβαρή που δεν έχει φράγκο
+- **Όνομα:** «Prudence» σημαίνει σύνεση. Το «Pinch» έρχεται από το «pinch pennies» (σφίγγω τα λεφτά).
+- **Ηλικία:** αρχές 30.
+- **Εμφάνιση:** καστανά μαλλιά σε αυστηρό κότσο με ένα μολύβι μέσα, χοντρά τετράγωνα γυαλιά, **γκρι-πράσινη** πλεκτή ζακέτα με μπάλωμα στον αγκώνα, πάντα ένα **μικρό σημειωματάριο-προϋπολογισμό** και ένα κομπιουτεράκι. Πάνινη τσάντα από σούπερ μάρκετ.
+- **Χρώματα:** χακί, γκρι, μουσταρδί.
+- **Χαρακτήρας:** λογική, ξερή, τα υπολογίζει όλα στο λεπτό. Κρυφά γλυκιά. Λέει πάντα την αλήθεια στη Coco.
+- **Ατάκα-υπογραφή:** **«That's three months of my rent.»** · «I did the math.»
+
+### 🩺 Dr. Byte
+Πετάγεται για **μία φράση** στο τέλος (≤12 λέξεις). Είναι ο «θεραπευτής» της φιλίας τους.
+
+---
+
+## 🎨 ΒΗΜΑ 0: Εικόνες-αναφορά (μία φορά, για όλη τη σειρά)
+Στο Flow → **Bild** (εικόνα) → 9:16. Φτιάξε τη μία φορά κάθε χαρακτήρα και **αποθήκευσέ τον ως Bildelement**. Από εκεί και πέρα τις βάζεις στο κουτί σε κάθε επεισόδιο, ώστε να είναι πάντα ίδιες.
+
+**COCO:**
+```
+Stylized 3D animated cartoon character, full body, front view, plain soft studio background. A glamorous, playful woman in her early 30s named Coco: wavy bubblegum-pink blonde hair, huge round rhinestone sunglasses pushed up on her head, a fluffy fuchsia faux-fur coat over a white dress, gold jewelry, big bright smile, holding a tiny white fluffy dog with a pink bow. Expressive, energetic, warm lighting, high detail. No text.
+```
+
+**PRU:**
+```
+Stylized 3D animated cartoon character, full body, front view, plain soft studio background. A serious, practical woman in her early 30s named Pru: brown hair in a strict bun with a pencil stuck in it, thick square glasses, a grey-green knitted cardigan with an elbow patch, mustard scarf, holding a small budget notebook and a pocket calculator, a cloth grocery tote bag on her shoulder. Dry, skeptical expression with a slightly raised eyebrow, warm lighting, high detail. No text.
+```
+
+---
+
+## 📺 10 επεισόδια (πρωτότυπες ανατροπές)
+Κανόνες: **18–26 sec · οπτικό αστείο · 1η εικόνα = η πιο αστεία · η ανατροπή γυρίζει πάντα την κατάσταση ανάποδα · στο τέλος πάντα ζεστή στιγμή φιλίας.**
+
+1. **💸 «Splitting the bill»:** η Pru υπολογίζει το μερίδιό της στο λεπτό (€7,40). Η Coco: «Just buy it!», αγοράζει **ολόκληρο το εστιατόριο** για να μην πληρώσει καμία. **Ανατροπή:** ο σερβιτόρος φέρνει στη Coco… τον λογαριασμό για τους μισθούς όλου του προσωπικού. Η Coco τον δίνει στην Pru: «You're good with numbers.»
+2. **🛍️ «Black Friday»:** η Coco γεμίζει ένα φορτηγό με κούτες. Η Pru παίρνει μία κάλτσα με -90%. **Ανατροπή:** η Coco τα επιστρέφει όλα σε 5 λεπτά («I just liked the shopping»). Η κάλτσα της Pru: «FINAL SALE – NO RETURNS».
+3. **🏨 «Hotel»:** η Pru κρύβει τα μικρά σαμπουάν στην τσάντα. Η Coco βγαίνει από το δωμάτιο κουβαλώντας **τον πολυέλαιο**. **Ανατροπή:** η ρεσεψιόν χρεώνει την Pru για τα σαμπουάν. Η Coco ήταν… ιδιοκτήτρια του ξενοδοχείου.
+4. **🔋 «1% battery»:** η Pru σώζει το 1% με λειτουργία εξοικονόμησης και φωτεινότητα στο μηδέν. Η Coco, μόλις πέσει στο 20%, **αγοράζει καινούργιο κινητό**. **Ανατροπή:** η Coco χάνει όλες τις επαφές της. Η μόνη που θυμάται απ' έξω είναι το νούμερο της Pru.
+5. **✈️ «Luggage fee»:** η Pru φοράει 7 στρώσεις ρούχα για να μην πληρώσει βαλίτσα. Η Coco έχει κλείσει **ξεχωριστή θέση για το σκυλάκι**. **Ανατροπή:** η Pru σκάει από τη ζέστη, και το σκυλάκι Diamond της δίνει το first class.
+6. **🎄 «Christmas gifts»:** η Pru πλέκει ένα κασκόλ για 3 μήνες. Η Coco της κάνει δώρο **ένα νησί**. **Ανατροπή:** η Coco κλαίει με το κασκόλ («No one ever MADE me something!») και το φοράει στο νησί στους 40°C.
+7. **💳 «Card declined»:** για πρώτη φορά η κάρτα της Coco απορρίπτεται. Πανικός. Η Pru πληρώνει με κέρματα από το βάζο της. **Ανατροπή:** τηλέφωνο από την τράπεζα: «Madam, you bought our bank this morning. You can't lend money to yourself.»
+8. **🥗 «Diet»:** η Pru τρώει ρύζι και φασόλια γιατί είναι φθηνά. Η Coco πίνει ένα «detox juice» των €400. **Ανατροπή:** στις εξετάσεις η Pru βγαίνει η πιο υγιής του κόσμου, και η Coco… πράσινη.
+9. **💼 «Job interview»:** η Coco πάει μαζί με την Pru στη συνέντευξη «για ηθική υποστήριξη», με μια μπάντα πνευστών. **Ανατροπή:** προσλαμβάνουν… τη Coco. Εκείνη αρνείται: «I'll only work if Pru is my boss.»
+10. **🏠 «Rent day»:** η Pru μετράει τα τελευταία της κέρματα για το ενοίκιο. Η Coco θέλει να βοηθήσει, αλλά η Pru δεν δέχεται ποτέ λεφτά. **Ανατροπή:** η Coco νοικιάζει το διπλανό διαμέρισμα και γκρεμίζει τον τοίχο: «Now it's OUR apartment. Your half is free.»
+
+---
+
+## 🎬 ΕΠΕΙΣΟΔΙΟ 1: «SPLITTING THE BILL» (3 πλάνα, ~26 sec, ~26 credits)
+**Bildelemente: Coco + Pru σε όλα τα πλάνα. Dr. Byte μόνο στο 3.**
+
+### ▶️ 1 · 8 Sek. · Coco + Pru
+```
+Stylized 3D animated cartoon scene, vertical 9:16, an elegant restaurant with candles and gold decor. Opening shot: a long paper receipt unrolls across the table and falls onto the floor. Pru, in her grey-green cardigan and square glasses, types furiously on her pocket calculator, then announces with a dry, serious voice: "My part is seven euros forty. I didn't eat the bread." Coco, in her fuchsia faux-fur coat, sunglasses on her head, her tiny white dog on her lap, gasps dramatically. Only Pru speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 2 · 8 Sek. · Verlängern · Coco + Pru
+```
+Continue seamlessly from the previous clip, same restaurant, same characters. Coco jumps up on her chair, throws her arms wide and shouts happily: "Splitting is SO boring! I'll just BUY the restaurant!" She snaps her fingers, and the waiters immediately start hanging a big golden sign above the door with a crown on it. Pru slowly lowers her calculator, completely speechless. The tiny dog wears a mini crown. Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 3 · 10 Sek. · Verlängern · Coco + Pru + Dr. Byte
+```
+Continue seamlessly from the previous clip, same restaurant. A waiter places a giant stack of papers in front of Coco, taller than her head. Coco blinks, confused, then smiles and slides the whole stack over to Pru: "You're good with numbers!" Pru stares at the papers. Then the small glowing blue hologram of Dr. Byte pops out of the bread basket and says fast with a grin: "Diagnosis: rich friend, broke friend. Best combo ever!" Only Coco and Dr. Byte speak. Stylized 3D animated cartoon look, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+**Μοντάζ:**
+- **0 sec:** κοντινό στα δύο πρόσωπα (Coco ενθουσιασμένη, Pru σοκαρισμένη) με «RICH FRIEND vs BROKE FRIEND»
+- **Ετικέτες:** «€7.40» πάνω από την Pru · «€2.400.000» πάνω από την Coco (καταμέτρηση τιμής) · στη στοίβα με τα χαρτιά: «STAFF SALARIES: €48,000/MONTH»
+- **Στο τέλος:** «WHICH ONE ARE YOU? 💎 or 🪙» και «TAG YOUR RICH FRIEND»
+- **Thumbnail:** τα δύο πρόσωπα σε κοντινό, ροζ εναντίον χακί, μόνο «€7.40 vs 💎» (ελάχιστο κείμενο)
+- **Σειρά:** «COCO & PRU · EP. 1»
