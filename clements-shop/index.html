@@ -1,0 +1,459 @@
+<title>Clement's Bar Shop</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Inter:wght@400;500;600;800&display=swap">
+<style>
+/* Layout: a dark bar at night. Video "window" beside the headline, paper-cream story card, tools grid lit in amber. Single committed dark look. */
+:root{
+  --night:#15130f; --oak:#1d1a15; --oak2:#26211a; --line:#342d22;
+  --foam:#f0e2c4; --dust:#b3a68c; --amber:#e39a3b; --copper:#b5651d; --teal:#2a9d8f; --cherry:#c0392b;
+  --paper:#f2e9d8; --ink:#2b241c; --ink2:#5a4e3e;
+  --display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--foam);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--night)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0}
+h1{font-style:italic;font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:1.04}
+h2{font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.1}
+.kicker{color:var(--amber);font-weight:800;letter-spacing:.32em;font-size:.72rem;text-transform:uppercase;margin-bottom:14px}
+.muted{color:var(--dust)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1a140c;border:0;padding:15px 28px;border-radius:99px;font-weight:800;font-size:.95rem;box-shadow:0 10px 30px #e39a3b40;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--foam);border:1.5px solid #f0e2c455;box-shadow:none}
+.btn.small{padding:10px 16px;font-size:.82rem}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#15130fe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.7rem;line-height:1}
+.brand small{display:block;font-weight:800;font-size:.6rem;letter-spacing:.42em;color:var(--dust);margin-top:3px}
+.pulse{width:64px;height:22px}
+.pulse path{stroke-dasharray:140;stroke-dashoffset:140;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{0%{stroke-dashoffset:140}45%{stroke-dashoffset:0}70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+nav{display:flex;gap:28px;font-weight:600;font-size:.92rem;color:#d9cbb0}
+nav a{text-decoration:none}nav a:hover{color:var(--amber)}
+.hbtns{display:flex;gap:10px;align-items:center}
+.cartbtn{background:transparent;border:1.5px solid var(--amber);color:var(--amber);border-radius:99px;padding:8px 16px;font-weight:800;font-size:.85rem}
+.adminbtn{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:8px 14px;font-weight:600;font-size:.82rem}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-block:56px 80px}
+.wash{position:absolute;border-radius:50%;filter:blur(80px);opacity:.25;pointer-events:none}
+.lead{font-size:1.12rem;color:var(--dust);max-width:34em;margin:22px 0 30px}
+.herobtns{display:flex;gap:12px;flex-wrap:wrap}
+.window{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:9/14;max-width:100%;box-shadow:0 40px 80px #000a,0 0 0 1px var(--line),0 0 90px #e39a3b22}
+.window video,.window img{width:100%;height:100%;object-fit:cover;display:block}
+.window::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#15130fcc)}
+.window figcaption{position:absolute;left:0;right:0;bottom:16px;text-align:center;z-index:2;font-family:var(--display);font-style:italic;color:var(--foam);font-size:1.05rem}
+.herologo{width:min(340px,80%);display:block;margin-bottom:18px;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%)}
+/* usp */
+.usp{border-block:1px solid var(--line);background:var(--oak)}
+.usp .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-block:22px;font-weight:600;font-size:.9rem;color:#d9cbb0}
+.usp span::before{content:"✦ ";color:var(--amber)}
+section{padding-block:96px}
+.center{text-align:center}
+.sub{color:var(--dust);font-size:1.05rem;margin:12px auto 0;max-width:36em}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;background:var(--paper);color:var(--ink);border-radius:36px;padding:72px clamp(24px,5vw,72px)}
+.story h2{color:var(--ink)}
+.story p{color:var(--ink2);font-size:1.06rem;line-height:1.85;margin:16px 0 0;white-space:pre-line}
+.story .kicker{color:var(--copper)}
+.sig{font-family:var(--display);font-style:italic;font-size:1.9rem;color:var(--copper);margin-top:22px}
+.story .photo{height:min(520px,80vw);border-radius:28px;transform:rotate(-2deg);box-shadow:20px 24px 50px #0005}
+.photo{position:relative;background:var(--oak2);border:1.5px dashed #4a4134;color:#7d7262;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .photo{background:#e6dbc6;border-color:#c9b99c;color:#9a8b70}
+/* values */
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
+.val{background:var(--oak);border:1px solid var(--line);border-radius:24px;padding:30px}
+.val svg{width:42px;height:42px;color:var(--amber)}
+.val h3{font-size:1.6rem;font-style:italic;margin:14px 0 8px}
+.val p{color:var(--dust);margin:0}
+/* catalog */
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.chip{background:var(--oak);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:9px 18px;font-weight:600;font-size:.88rem}
+.chip[aria-pressed="true"]{background:var(--amber);color:#1a140c;border-color:var(--amber)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:40px}
+.cat{background:var(--oak);border:1px solid var(--line);border-radius:24px;overflow:hidden;text-align:left;padding:0;color:inherit;transition:transform .25s,border-color .25s}
+.cat:hover{transform:translateY(-4px);border-color:var(--amber)}
+.cat .photo{height:200px;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.cat .t{padding:18px 22px 22px}
+.cat b{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.55rem;display:block}
+.cat em{color:var(--dust);font-size:.92rem}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:36px}
+.prod{background:var(--oak);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.prod .photo{height:240px;border:0;border-bottom:1px solid var(--line);border-radius:0;cursor:pointer}
+.badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--amber);color:#1a140c;font-weight:800;font-size:.7rem;letter-spacing:.08em;padding:5px 10px;border-radius:99px;text-transform:uppercase}
+.prod .t{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pn{font-weight:800;font-size:1.02rem;background:none;border:0;color:var(--foam);text-align:left;padding:0}
+.pd{color:var(--dust);font-size:.9rem;margin:0;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.price{color:var(--amber);font-weight:800;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.add{background:var(--foam);color:#1a140c;border:0;border-radius:99px;padding:9px 15px;font-weight:800;font-size:.8rem}
+.empty{border:1.5px dashed var(--line);border-radius:22px;padding:40px;text-align:center;color:var(--dust);margin-top:36px}
+/* ritual */
+.ritual{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;background:linear-gradient(135deg,#231a10,var(--night) 65%);border:1px solid #3a2c1a;border-radius:36px;padding:64px clamp(24px,5vw,64px)}
+.ritual .photo{height:min(460px,90vw);border-radius:200px 200px 26px 26px}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px;color:#d9cbb0;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--display);font-style:italic;color:var(--amber);font-size:1.6rem;line-height:1.1}
+.steps b{color:var(--foam)}
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
+.q{background:var(--oak);border:1px solid var(--line);border-radius:22px;padding:28px}
+.q p{font-family:var(--display);font-style:italic;font-size:1.2rem;line-height:1.5;margin:0}
+.q span{display:block;margin-top:14px;color:var(--dust);font-size:.85rem}
+.tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px dashed #e39a3b88;border-radius:6px;padding:2px 7px;margin-left:6px}
+/* newsletter */
+.news{background:radial-gradient(ellipse at center,#3a2814 0%,var(--night) 65%)}
+.newsform{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+input,select,textarea{font-family:inherit;font-size:.95rem;background:var(--oak);color:var(--foam);border:1.5px solid #4a4134;border-radius:12px;padding:12px 14px;width:100%}
+.newsform input{width:min(360px,100%);border-radius:99px;padding:14px 20px}
+.note{color:var(--amber);font-weight:600;margin-top:14px;min-height:1.4em}
+footer{border-top:1px solid var(--line);color:var(--dust);font-size:.9rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-block:56px 36px}
+footer h4{color:var(--foam);margin:0 0 8px;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
+/* drawers & modals */
+.scrim{position:fixed;inset:0;background:#000a;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--oak);border-left:1px solid var(--line);z-index:80;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 18px) max(18px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 18px) 18px}
+.drawer.on{transform:none}
+.drawer.wide{width:min(720px,100%)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dh h3{font-size:1.6rem;font-style:italic}
+.x{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;width:38px;height:38px;font-size:1.1rem}
+.dbody{overflow-y:auto;flex:1;min-height:0}
+.line{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.thumb{width:56px;height:56px;border-radius:12px;background:var(--oak2);overflow:hidden;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:28px;height:28px;border-radius:99px;border:1px solid var(--line);background:var(--oak2);color:var(--foam)}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:1.1rem;padding:16px 0}
+.field{display:grid;gap:6px;margin-bottom:12px}
+.field label{font-size:.8rem;font-weight:600;color:var(--dust)}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.tabs button{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:8px 16px;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--amber);color:#1a140c;border-color:var(--amber)}
+.alist{display:grid;gap:8px}
+.aitem{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--oak2);border:1px solid var(--line);border-radius:14px;padding:8px 10px}
+.aitem .thumb{width:48px;height:48px}
+.aitem small{color:var(--dust);display:block}
+.abtns{display:flex;gap:6px}
+.abtns button{background:transparent;border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:6px 11px;font-size:.78rem;font-weight:600}
+.abtns .danger{border-color:#c0392b88;color:#ff8a7a}
+.formcard{background:var(--night);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.status{font-size:.85rem;color:var(--dust);margin:8px 0;min-height:1.3em}
+.modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;pointer-events:none;opacity:0;transition:opacity .25s}
+.modal.on{opacity:1;pointer-events:auto}
+.mcard{background:var(--oak);border:1px solid var(--line);border-radius:28px;max-width:860px;width:100%;max-height:88vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.mcard .photo{min-height:360px;border:0;border-radius:0}
+.mcard .t{padding:30px;display:flex;flex-direction:column;gap:12px;position:relative}
+.mcard .x{position:absolute;top:14px;right:14px}
+.mcard p{white-space:pre-line;color:#d9cbb0;margin:0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%) translateY(30px);opacity:0;background:var(--foam);color:#1a140c;font-weight:800;padding:12px 20px;border-radius:99px;z-index:95;transition:.3s}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media (max-width:900px){
+  nav{display:none}
+  .hero .wrap,.story,.ritual,.mcard{grid-template-columns:1fr}
+  .hero .wrap{padding-block:28px 56px;gap:34px}
+  .window{max-width:420px;margin:0 auto;width:100%}
+  .values,.quotes{grid-template-columns:1fr}
+  .usp .wrap{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  section{padding-block:64px}
+  .story,.ritual{padding:44px 22px;gap:34px}
+  .grid2{grid-template-columns:1fr}
+  .pulse{display:none}
+}
+@media (max-width:520px){.prods,.cats{grid-template-columns:1fr 1fr;gap:12px}.prod .photo,.cat .photo{height:150px}.pd{display:none}.cat em{display:none}.cat b{font-size:1.15rem}.row{flex-direction:column;align-items:stretch}.add{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Clement's Bar Shop">
+      <span><b>Clement's</b><small>BAR SHOP</small></span>
+      <svg class="pulse" viewBox="0 0 64 22" aria-hidden="true"><defs><linearGradient id="pg"><stop offset="0" stop-color="#2a9d8f"/><stop offset=".5" stop-color="#e39a3b"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs><path d="M0 11 L18 11 L23 3 L28 19 L33 11 L42 11 L45 7 L48 15 L51 11 L64 11" fill="none" stroke="url(#pg)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </a>
+    <nav aria-label="Hauptnavigation"><a href="#shop">Shop</a><a href="#kategorien">Kategorien</a><a href="#geschichte">Unsere Geschichte</a><a href="#ritual">Inspiration</a><a href="#kontakt">Kontakt</a></nav>
+    <div class="hbtns">
+      <button class="adminbtn" id="adminBtn" hidden>⚙ Verwalten</button>
+      <button class="cartbtn" id="cartBtn" aria-label="Warenkorb öffnen">Warenkorb <span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wash" style="width:460px;height:460px;background:var(--amber);left:-140px;top:20px"></div>
+    <div class="wash" style="width:380px;height:380px;background:var(--teal);right:6%;top:140px"></div>
+    <div class="wrap">
+      <div>
+        <img class="herologo" src="logo.jpg" alt="Clement's Bar Shop Logo">
+        <div class="kicker" id="t_kicker">Shaken with soul</div>
+        <h1 id="t_title">Jede grosse Bar beginnt mit einem Herzschlag.</h1>
+        <p class="lead" id="t_lead">Wir glauben, dass gute Drinks Geschichten erzählen. Deshalb wählen wir jedes Werkzeug von Hand aus – für Profis hinter dem Tresen und für alle, die zu Hause mit Leidenschaft mixen.</p>
+        <div class="herobtns"><a class="btn" href="#shop">Zum Shop</a><a class="btn ghost" href="#geschichte">Unsere Geschichte</a></div>
+      </div>
+      <figure class="window" style="margin:0">
+        <video src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline aria-label="Shaker, Rührglas und Gläser an der Bar"></video>
+        <figcaption>Werkzeuge mit Herzschlag</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="usp"><div class="wrap"><span>Gratis Versand ab CHF 80</span><span>Von Bartendern getestet</span><span>30 Tage Rückgabe</span><span>TWINT · Karte · Rechnung</span></div></div>
+
+  <section id="geschichte"><div class="wrap">
+    <div class="story">
+      <div>
+        <div class="kicker">Über uns</div>
+        <h2 id="t_storyTitle">Hinter jedem Drink steht ein Mensch.</h2>
+        <p id="t_storyText">Clement's ist aus einer einfachen Idee entstanden: Wer jahrelang hinter der Bar gestanden hat, weiss, wie viel ein gutes Werkzeug ausmacht. Ein Shaker, der dicht hält. Ein Jigger, der genau misst. Ein Löffel, der wie von selbst durch das Eis gleitet.
+
+Wir testen jedes Produkt selbst – in echten Nächten, mit echten Gästen. Was uns nicht überzeugt, kommt nicht in den Shop.</p>
+        <div class="sig" id="t_sig">— Das Clement's Team</div>
+      </div>
+      <div class="photo" id="storyPhoto"><span>Foto</span></div>
+    </div>
+  </div></section>
+
+  <section class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker">Wofür wir stehen</div>
+    <h2>Mehr als Equipment.</h2>
+    <div class="values">
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16l-8 9z M12 13v7 M8 20h8"/></svg><h3>Handverlesen</h3><p>Jedes Werkzeug wird von uns ausprobiert, bevor es zu dir kommt. Qualität, die man in der Hand spürt.</p></div>
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h5l2-4 3 9 2-5h8"/></svg><h3>Mit Herz gemacht</h3><p>Wir lieben Bars, Gastfreundschaft und die kleinen Rituale, die einen Abend besonders machen.</p></div>
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c1.2-4 4-6 7.5-6s6.3 2 7.5 6"/></svg><h3>Für Profis & Zuhause</h3><p>Ob Hotelbar, Restaurant oder Wohnzimmer – wir beraten dich persönlich und ehrlich.</p></div>
+    </div>
+  </div></section>
+
+  <section id="kategorien" class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker">Kategorien</div>
+    <h2>Finde dein Werkzeug.</h2>
+    <div class="cats" id="cats"></div>
+  </div></section>
+
+  <section id="shop" class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker">Shop</div>
+    <h2>Lieblinge hinter dem Tresen.</h2>
+    <div class="chips" id="chips" role="group" aria-label="Nach Kategorie filtern"></div>
+    <div class="prods" id="prods"></div>
+    <div class="empty" id="emptyShop" hidden></div>
+  </div></section>
+
+  <section id="ritual" style="padding-top:0"><div class="wrap">
+    <div class="ritual">
+      <div class="photo"><span>Foto</span></div>
+      <div>
+        <div class="kicker">Das Ritual des Monats</div>
+        <h2>Der Negroni.<br><i style="color:var(--amber)">Bitter. Ehrlich. Zeitlos.</i></h2>
+        <p class="muted" style="margin-top:14px">Du brauchst nur drei Werkzeuge. Den Rest erledigt das Eis.</p>
+        <ol class="steps">
+          <li><span>Mit dem <b>Jigger</b> drei Zutaten zu gleichen Teilen abmessen.</span></li>
+          <li><span>Im <b>Rührglas</b> auf viel Eis 30 Sekunden mit dem <b>Barlöffel</b> rühren.</span></li>
+          <li><span>Durch den <b>Strainer</b> auf einen grossen Eiswürfel giessen. Orangenzeste. Geniessen.</span></li>
+        </ol>
+        <p style="margin-top:26px"><a class="btn" href="#shop">Die Werkzeuge ansehen</a></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker">Stimmen</div>
+    <h2>Was Bartender sagen.</h2>
+    <div class="quotes">
+      <div class="q"><p>«Der Shaker liegt perfekt in der Hand – nach 300 Drinks pro Nacht immer noch dicht.»</p><span>Name, Bar in Zürich <i class="tag">Beispiel</i></span></div>
+      <div class="q"><p>«Endlich ein Shop, der versteht, was wir hinter der Bar wirklich brauchen.»</p><span>Name, Hotelbar <i class="tag">Beispiel</i></span></div>
+      <div class="q"><p>«Ich mixe nur zu Hause – aber jetzt fühlt es sich an wie in einer echten Bar.»</p><span>Name, Kundin <i class="tag">Beispiel</i></span></div>
+    </div>
+  </div></section>
+
+  <section class="news center"><div class="wrap">
+    <div class="kicker">Newsletter</div>
+    <h2>Shake things up.</h2>
+    <p class="sub">Neue Werkzeuge, Rezepte und Geschichten von der Bar – einmal im Monat.</p>
+    <form class="newsform" id="newsForm"><label for="newsMail" class="muted" style="position:absolute;left:-9999px">E-Mail</label><input id="newsMail" type="email" required placeholder="Deine E-Mail-Adresse"><button class="btn" type="submit">Anmelden</button></form>
+    <div class="note" id="newsNote" aria-live="polite"></div>
+  </div></section>
+</main>
+
+<footer id="kontakt"><div class="wrap">
+  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px">Shaken with soul. Bar-Equipment mit Herz – aus der Schweiz.</p><p id="t_contact">kontakt@clements-barshop.ch · +41 00 000 00 00</p></div>
+  <div><h4>Shop</h4><ul><li><a href="#shop">Alle Produkte</a></li><li><a href="#kategorien">Kategorien</a></li><li>Geschenke</li></ul></div>
+  <div><h4>Service</h4><ul><li>Versand & Lieferung</li><li>Rückgabe</li><li>FAQ</li></ul></div>
+  <div><h4>Rechtliches</h4><ul><li>AGB</li><li>Datenschutz</li><li>Impressum</li></ul></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cartDrawer" aria-label="Warenkorb" aria-hidden="true">
+  <div class="dh"><h3>Warenkorb</h3><button class="x" data-close aria-label="Schliessen">✕</button></div>
+  <div class="dbody" id="cartBody"></div>
+  <div id="cartFoot"></div>
+</aside>
+
+<aside class="drawer wide" id="adminDrawer" aria-label="Shop verwalten" aria-hidden="true">
+  <div class="dh"><h3>Shop verwalten</h3><button class="x" data-close aria-label="Schliessen">✕</button></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="p">Produkte</button>
+    <button role="tab" aria-selected="false" data-tab="c">Kategorien</button>
+    <button role="tab" aria-selected="false" data-tab="t">Texte</button>
+  </div>
+  <div class="dbody" id="adminBody"></div>
+</aside>
+
+<div class="modal" id="pModal" role="dialog" aria-modal="true" aria-label="Produktdetails"><div class="mcard" id="pCard"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chf=n=>"CHF "+(Number(n)||0).toFixed(2);
+const imgSrc=id=>id?("/_blob/"+encodeURIComponent(id)):"";
+let db=null, user=null, assets=null, canEdit=false;
+let cats=[], prods=[], texts={}, filter="all", loaded=false;
+const PH='<span>Foto</span>';
+function photoHTML(id,extra=""){return id?`<img src="${imgSrc(id)}" alt="">${extra}`:PH+extra}
+
+/* ---------- toast ---------- */
+let tt; function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>t.classList.remove("on"),2200)}
+
+/* ---------- cart (per-viewer, browser storage) ---------- */
+let cart={}; try{cart=JSON.parse(localStorage.getItem("clem_cart")||"{}")||{}}catch(e){cart={}}
+function saveCart(){try{localStorage.setItem("clem_cart",JSON.stringify(cart))}catch(e){}renderCartCount()}
+function renderCartCount(){$("#cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();const p=prods.find(x=>x.id===id);toast((p?p.name:"Produkt")+" im Warenkorb")}
+function renderCart(step){
+  const body=$("#cartBody"), foot=$("#cartFoot");
+  const items=Object.entries(cart).map(([id,q])=>({p:prods.find(x=>x.id===id),q,id})).filter(x=>x.p);
+  if(!items.length){body.innerHTML='<p class="muted" style="padding:20px 0">Dein Warenkorb ist leer. Stöbere im Shop und finde dein Lieblingswerkzeug.</p>';foot.innerHTML="";return}
+  const sum=items.reduce((a,x)=>a+x.p.price*x.q,0), ship=sum>=80?0:7.9;
+  if(step==="checkout"){
+    body.innerHTML=`<form id="coForm"><div class="field"><label for="coName">Name</label><input id="coName" required></div><div class="field"><label for="coMail">E-Mail</label><input id="coMail" type="email" required></div><div class="field"><label for="coAddr">Adresse</label><textarea id="coAddr" rows="3" required></textarea></div><div class="field"><label for="coPay">Zahlung</label><select id="coPay"><option>TWINT</option><option>Kreditkarte</option><option>Rechnung</option></select></div><div class="total"><span>Total</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">Bestellung prüfen</button><p class="status" id="coNote"></p></form>`;
+    foot.innerHTML='<button class="btn ghost small" id="backCart" style="width:100%;justify-content:center">Zurück zum Warenkorb</button>';
+    $("#backCart").onclick=()=>renderCart();
+    $("#coForm").onsubmit=e=>{e.preventDefault();$("#coNote").textContent="Vorschau: Die Online-Zahlung wird beim Live-Start verbunden. Es wurde keine Bestellung gesendet."};
+    return;
+  }
+  body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:""}</div><div><b>${esc(x.p.name)}</b><div class="muted" style="font-size:.85rem">${chf(x.p.price)}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="Weniger">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="Mehr">+</button></div></div>`).join("");
+  foot.innerHTML=`<div class="row muted" style="padding-top:12px"><span>Versand</span><span>${ship?chf(ship):"Gratis"}</span></div><div class="total"><span>Total</span><span>${chf(sum+ship)}</span></div><button class="btn" id="toCheckout" style="width:100%;justify-content:center">Zur Kasse</button>`;
+  $("#toCheckout").onclick=()=>renderCart("checkout");
+}
+$("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.target.dataset.dec;if(i){cart[i]++;}if(d){cart[d]--;if(cart[d]<=0)delete cart[d];}if(i||d){saveCart();renderCart()}});
+
+/* ---------- drawers ---------- */
+function openD(id){$("#scrim").classList.add("on");const d=$(id);d.classList.add("on");d.setAttribute("aria-hidden","false")}
+function closeAll(){$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on")}
+$("#scrim").onclick=closeAll; document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
+$("#cartBtn").onclick=()=>{renderCart();openD("#cartDrawer")};
+
+/* ---------- storefront ---------- */
+function applyTexts(){
+  const map={kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"};
+  for(const k in map){if(texts[k])$(map[k]).textContent=texts[k]}
+  const sp=$("#storyPhoto"); sp.innerHTML=photoHTML(texts.storyImg);
+}
+function renderStore(){
+  const sorted=[...cats].sort((a,b)=>(a.order??0)-(b.order??0));
+  $("#cats").innerHTML=sorted.map(c=>`<button class="cat" data-cat="${esc(c.id)}"><div class="photo">${photoHTML(c.img)}</div><div class="t"><b>${esc(c.name)}</b><em>${esc(c.tagline||"")}</em></div></button>`).join("")||'<div class="empty" style="grid-column:1/-1">Noch keine Kategorien. Lege sie unter «Verwalten» an.</div>';
+  $("#chips").innerHTML=`<button class="chip" data-f="all" aria-pressed="${filter==="all"}">Alle</button>`+sorted.map(c=>`<button class="chip" data-f="${esc(c.id)}" aria-pressed="${filter===c.id}">${esc(c.name)}</button>`).join("");
+  const list=prods.filter(p=>filter==="all"||p.cat===filter).sort((a,b)=>(a.order??0)-(b.order??0));
+  $("#prods").innerHTML=list.map(p=>`<article class="prod"><div class="photo" data-open="${esc(p.id)}">${photoHTML(p.img,p.badge?`<span class="badge">${esc(p.badge)}</span>`:"")}</div><div class="t"><button class="pn" data-open="${esc(p.id)}">${esc(p.name)}</button><p class="pd">${esc(p.short||"")}</p><div class="row"><span class="price">${chf(p.price)}</span><button class="add" data-add="${esc(p.id)}">+ Warenkorb</button></div></div></article>`).join("");
+  const em=$("#emptyShop");
+  if(!list.length){em.hidden=false;em.textContent=!loaded?"Produkte werden geladen …":(db?(prods.length?"In dieser Kategorie gibt es noch keine Produkte.":"Noch keine Produkte. Füge das erste unter «Verwalten» hinzu."):"Melde dich bei claude.ai an, um den Katalog zu sehen.")}else em.hidden=true;
+}
+$("#cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;filter=b.dataset.cat;renderStore();$("#shop").scrollIntoView({behavior:"smooth"})});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderStore()});
+$("#prods").addEventListener("click",e=>{const a=e.target.closest("[data-add]");if(a)return addToCart(a.dataset.add);const o=e.target.closest("[data-open]");if(o)openProduct(o.dataset.open)});
+function openProduct(id){
+  const p=prods.find(x=>x.id===id); if(!p)return; const c=cats.find(x=>x.id===p.cat);
+  $("#pCard").innerHTML=`<div class="photo">${photoHTML(p.img)}</div><div class="t"><button class="x" data-close aria-label="Schliessen">✕</button><div class="kicker" style="margin:0">${esc(c?c.name:"")}</div><h2 style="font-size:2rem">${esc(p.name)}</h2><div class="price" style="font-size:1.4rem">${chf(p.price)}</div><p>${esc(p.desc||p.short||"")}</p><button class="btn" data-add="${esc(p.id)}" style="align-self:flex-start">In den Warenkorb</button></div>`;
+  $("#pCard [data-close]").onclick=closeAll; $("#pCard [data-add]").onclick=()=>{addToCart(p.id);closeAll()};
+  $("#scrim").classList.add("on");$("#pModal").classList.add("on");
+}
+$("#pModal").addEventListener("click",e=>{if(e.target.id==="pModal")closeAll()});
+$("#newsForm").onsubmit=e=>{e.preventDefault();$("#newsNote").textContent="Danke! Die Newsletter-Anmeldung wird beim Live-Start aktiviert."};
+
+/* ---------- admin ---------- */
+let tab="p", editing=null, confirmDel=null;
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;editing=null;confirmDel=null;document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",x===b));renderAdmin()});
+$("#adminBtn").onclick=()=>{renderAdmin();openD("#adminDrawer")};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+async function upload(file,statusEl){
+  if(!assets){statusEl.textContent="Fotos hochladen ist hier nicht verfügbar.";return null}
+  try{statusEl.textContent="Foto wird hochgeladen …";const r=await assets.upload(file);statusEl.textContent="Foto hochgeladen.";return r.id}catch(e){statusEl.textContent="Upload fehlgeschlagen: "+(e&&e.message||"bitte erneut versuchen");return null}
+}
+function renderAdmin(){
+  const b=$("#adminBody");
+  if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
+  if(tab==="p"){
+    const e=editing&&editing.type==="p"?editing.data:null;
+    const catOpts=cats.map(c=>`<option value="${esc(c.id)}" ${e&&e.cat===c.id?"selected":""}>${esc(c.name)}</option>`).join("");
+    b.innerHTML=`<form class="formcard" id="pForm"><b>${e&&e.id?"Produkt bearbeiten":"Neues Produkt"}</b>
+      <div class="grid2" style="margin-top:12px"><div class="field"><label for="fName">Name</label><input id="fName" required value="${esc(e?.name||"")}"></div><div class="field"><label for="fPrice">Preis (CHF)</label><input id="fPrice" type="number" step="0.05" min="0" required value="${esc(e?.price??"")}"></div></div>
+      <div class="grid2"><div class="field"><label for="fCat">Kategorie</label><select id="fCat">${catOpts||'<option value="">Zuerst eine Kategorie anlegen</option>'}</select></div><div class="field"><label for="fBadge">Etikett (optional, z. B. Neu)</label><input id="fBadge" value="${esc(e?.badge||"")}"></div></div>
+      <div class="field"><label for="fShort">Kurzbeschreibung</label><input id="fShort" value="${esc(e?.short||"")}"></div>
+      <div class="field"><label for="fDesc">Ausführliche Beschreibung</label><textarea id="fDesc" rows="4">${esc(e?.desc||"")}</textarea></div>
+      <div class="field"><label for="fImg">Foto ${e?.img?"(ersetzen)":""}</label><input id="fImg" type="file" accept="image/*"></div>
+      <p class="status" id="pStatus"></p>
+      <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="pCancel">Abbrechen</button>':""}</div></form>
+      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
+    $("#pForm").onsubmit=async ev=>{ev.preventDefault();const st=$("#pStatus");const id=e?.id||uid();let img=e?.img||"";const f=$("#fImg").files[0];if(f){const r=await upload(f,st);if(r)img=r}
+      const data={name:$("#fName").value.trim(),price:Number($("#fPrice").value),cat:$("#fCat").value,badge:$("#fBadge").value.trim(),short:$("#fShort").value.trim(),desc:$("#fDesc").value.trim(),img,order:e?.order??Date.now()};
+      try{await db.doc("products/"+id).set(data);toast("Produkt gespeichert");editing=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    if(e)$("#pCancel").onclick=()=>{editing=null;renderAdmin()};
+  } else if(tab==="c"){
+    const e=editing&&editing.type==="c"?editing.data:null;
+    b.innerHTML=`<form class="formcard" id="cForm"><b>${e?"Kategorie bearbeiten":"Neue Kategorie"}</b>
+      <div class="grid2" style="margin-top:12px"><div class="field"><label for="cName">Name</label><input id="cName" required value="${esc(e?.name||"")}"></div><div class="field"><label for="cTag">Kurzer Satz</label><input id="cTag" value="${esc(e?.tagline||"")}"></div></div>
+      <div class="field"><label for="cImg">Foto ${e?.img?"(ersetzen)":""}</label><input id="cImg" type="file" accept="image/*"></div><p class="status" id="cStatus"></p>
+      <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="cCancel">Abbrechen</button>':""}</div></form>
+      <div class="alist">${[...cats].sort((a,b)=>(a.order??0)-(b.order??0)).map(c=>{const n=prods.filter(p=>p.cat===c.id).length;return `<div class="aitem"><div class="thumb">${c.img?`<img src="${imgSrc(c.img)}" alt="">`:""}</div><div><b>${esc(c.name)}</b><small>${n} Produkt${n===1?"":"e"}</small></div><div class="abtns">${confirmDel===c.id?(n?`<small style="color:#ff8a7a;align-self:center">Erst ${n} Produkt${n===1?"":"e"} verschieben</small><button data-nodel>OK</button>`:`<button class="danger" data-delc="${esc(c.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`):`<button data-editc="${esc(c.id)}">Bearbeiten</button><button class="danger" data-askc="${esc(c.id)}">Löschen</button>`}</div></div>`}).join("")||'<p class="muted">Noch keine Kategorien.</p>'}</div>`;
+    $("#cForm").onsubmit=async ev=>{ev.preventDefault();const st=$("#cStatus");const id=e?.id||uid();let img=e?.img||"";const f=$("#cImg").files[0];if(f){const r=await upload(f,st);if(r)img=r}
+      try{await db.doc("categories/"+id).set({name:$("#cName").value.trim(),tagline:$("#cTag").value.trim(),img,order:e?.order??Date.now()});toast("Kategorie gespeichert");editing=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    if(e)$("#cCancel").onclick=()=>{editing=null;renderAdmin()};
+  } else {
+    const f=[["kicker","Kleine Überschrift (Startseite)","input"],["title","Hauptüberschrift","input"],["lead","Einleitungstext","textarea"],["storyTitle","Über uns: Überschrift","input"],["storyText","Über uns: Text","textarea"],["sig","Über uns: Unterschrift","input"],["contact","Kontaktzeile (Fusszeile)","input"]];
+    const cur=k=>texts[k]??$({kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"}[k]).textContent;
+    b.innerHTML=`<form class="formcard" id="tForm">${f.map(([k,l,t])=>`<div class="field"><label for="tx_${k}">${l}</label>${t==="input"?`<input id="tx_${k}" value="${esc(cur(k))}">`:`<textarea id="tx_${k}" rows="${k==="storyText"?7:3}">${esc(cur(k))}</textarea>`}</div>`).join("")}<div class="field"><label for="tx_img">Über-uns-Foto ${texts.storyImg?"(ersetzen)":""}</label><input id="tx_img" type="file" accept="image/*"></div><p class="status" id="tStatus"></p><button class="btn small" type="submit">Texte speichern</button></form>`;
+    $("#tForm").onsubmit=async ev=>{ev.preventDefault();const st=$("#tStatus");const data={};f.forEach(([k])=>data[k]=$("#tx_"+k).value);data.storyImg=texts.storyImg||"";const fl=$("#tx_img").files[0];if(fl){const r=await upload(fl,st);if(r)data.storyImg=r}
+      try{await db.doc("content/site").set(data);toast("Texte gespeichert")}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+  }
+}
+$("#adminBody").addEventListener("click",async e=>{
+  const t=e.target.dataset;
+  if(t.editp){editing={type:"p",data:{id:t.editp,...prods.find(p=>p.id===t.editp)}};confirmDel=null;renderAdmin();$("#adminBody").scrollTop=0}
+  else if(t.editc){editing={type:"c",data:{id:t.editc,...cats.find(c=>c.id===t.editc)}};confirmDel=null;renderAdmin();$("#adminBody").scrollTop=0}
+  else if(t.askp||t.askc){confirmDel=t.askp||t.askc;renderAdmin()}
+  else if("nodel" in t){confirmDel=null;renderAdmin()}
+  else if(t.delp){try{await db.doc("products/"+t.delp).delete();toast("Produkt gelöscht")}catch(er){toast("Löschen fehlgeschlagen")}confirmDel=null;renderAdmin()}
+  else if(t.delc){try{await db.doc("categories/"+t.delc).delete();toast("Kategorie gelöscht")}catch(er){toast("Löschen fehlgeschlagen")}confirmDel=null;if(filter===t.delc)filter="all";renderAdmin()}
+});
+
+/* ---------- boot ---------- */
+renderCartCount(); renderStore();
+(async()=>{
+  if(!window.claude||!window.claude.use){loaded=true;renderStore();return}
+  const timer=setTimeout(()=>{loaded=true;renderStore()},10000);
+  try{db=await window.claude.use("db")}catch(e){db=null}
+  try{user=await window.claude.use("user")}catch(e){user=null}
+  try{canEdit=!!(user&&await user.canEdit())}catch(e){canEdit=false}
+  if(canEdit){try{assets=await window.claude.use("assets")}catch(e){assets=null}$("#adminBtn").hidden=false}
+  if(!db){clearTimeout(timer);loaded=true;renderStore();return}
+  const snap=(name,cb)=>db.collection(name).onSnapshot(s=>{cb(s.docs.map(d=>({id:d.id,...d.data()})));clearTimeout(timer);loaded=true;renderStore();if($("#adminDrawer").classList.contains("on")&&!editing)renderAdmin()},()=>{clearTimeout(timer);loaded=true;renderStore()});
+  snap("categories",x=>cats=x); snap("products",x=>prods=x);
+  db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyTexts()},()=>{});
+})();
+})();
+</script>
