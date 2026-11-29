@@ -82,3 +82,30 @@ Continue seamlessly from the previous clip, same restaurant, same two adult wome
 - **Στο τέλος:** «WHICH ONE ARE YOU? 💎 or 🪙» και «TAG YOUR RICH FRIEND»
 - **Thumbnail:** τα δύο πρόσωπα σε κοντινό, ροζ εναντίον χακί, μόνο «€7.40 vs 💎» (ελάχιστο κείμενο)
 - **Σειρά:** «COCO & PRU · EP. 1»
+
+---
+
+## 🎬 ΕΠΕΙΣΟΔΙΟ 2: «CARD DECLINED» (3 πλάνα, ~26 sec)
+**Bildelemente: Coco + Pru σε όλα. Dr. Byte μόνο στο 3.**
+
+### ▶️ 1 · 8 Sek.
+```
+Stylized 3D animated cartoon scene, vertical 9:16, a luxury boutique with gold shelves and chandeliers. Coco, an adult woman in her early 30s in her fuchsia faux-fur coat, tiny white dog on her arm, stands at the counter behind a mountain of shopping bags. The card machine flashes red with a sad beep. Coco freezes, gasps and says, shocked: "Declined? What does declined even MEAN?" Behind her, Pru, an adult woman in her early 30s in her grey-green cardigan, holds one single sock. Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 2 · 8 Sek. · Verlängern
+```
+Continue seamlessly from the previous clip, same boutique, same two adult women in their early 30s. Pru sighs, steps forward and pours a glass jar full of small coins onto the counter. She counts them seriously and says in a dry voice: "Relax. I have eleven euros... and a button." The elegant cashier stares at the coins in disbelief. Coco hugs Pru's arm with teary eyes. Only Pru speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 3 · 10 Sek. · Verlängern · + Dr. Byte
+```
+Continue seamlessly from the previous clip, same boutique, same two adult women in their early 30s. Coco's phone rings, she puts it on speaker, and a calm male voice says: "Madam, you bought our bank this morning. You can't pay yourself." Coco and Pru look at each other, jaws dropped. Then the small glowing blue hologram of Dr. Byte pops out of the coin jar and says fast with a grin: "Diagnosis: too rich to pay!" Only the phone voice and Dr. Byte speak. Stylized 3D animated cartoon look, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+**Μοντάζ:**
+- **0–1,2 sec:** κινούμενο thumbnail · «€0.00» πάνω από την Coco · «€11 + 🔘» πάνω από την Pru
+- **Ετικέτες:** «CARD DECLINED ❌» · «PRU'S SAVINGS: €11.00 + 1 BUTTON» · «NEW OWNER OF THE BANK: COCO»
+- **Send:** «TAG THE FRIEND WHO ALWAYS HAS CASH»
+- **Κάρτα:** «COCO OR PRU?» + «FOLLOW FOR EP. 3»
+- **Thumbnail:** Coco σοκαρισμένη με το μηχάνημα καρτών + Pru με το βάζο κέρματα · «DECLINED?!»
