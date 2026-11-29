@@ -63,17 +63,17 @@ Stylized 3D animated cartoon character, full body, front view, plain soft studio
 
 ### ▶️ 1 · 8 Sek. · Coco + Pru
 ```
-Stylized 3D animated cartoon scene, vertical 9:16, an elegant restaurant with candles and gold decor. Opening shot: a long paper receipt unrolls across the table and falls onto the floor. Pru, in her grey-green cardigan and square glasses, types furiously on her pocket calculator, then announces with a dry, serious voice: "My part is seven euros forty. I didn't eat the bread." Coco, in her fuchsia faux-fur coat, sunglasses on her head, her tiny white dog on her lap, gasps dramatically. Only Pru speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+Stylized 3D animated cartoon scene, vertical 9:16, an elegant restaurant with candles and gold decor. Opening shot: a long paper receipt unrolls across the table and falls onto the floor. Pru, an adult woman in her early 30s in her grey-green cardigan and square glasses, types furiously on her pocket calculator, then announces with a dry, serious voice: "My part is seven euros forty. I didn't eat the bread." Coco, an adult woman in her early 30s in her fuchsia faux-fur coat, sunglasses on her head, her tiny white dog on her lap, gasps dramatically. Only Pru speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
 ```
 
 ### ▶️ 2 · 8 Sek. · Verlängern · Coco + Pru
 ```
-Continue seamlessly from the previous clip, same restaurant, same characters. Coco jumps up on her chair, throws her arms wide and shouts happily: "Splitting is SO boring! I'll just BUY the restaurant!" She snaps her fingers, and the waiters immediately start hanging a big golden sign above the door with a crown on it. Pru slowly lowers her calculator, completely speechless. The tiny dog wears a mini crown. Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+Continue seamlessly from the previous clip, same restaurant, same two adult women in their early 30s. Coco jumps up on her chair, throws her arms wide and shouts happily: "Splitting is SO boring! I'll just BUY the restaurant!" She snaps her fingers, and the waiters immediately start hanging a big golden sign above the door with a crown on it. Pru slowly lowers her calculator, completely speechless. The tiny dog wears a mini crown. Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
 ```
 
 ### ▶️ 3 · 10 Sek. · Verlängern · Coco + Pru + Dr. Byte
 ```
-Continue seamlessly from the previous clip, same restaurant. A waiter places a giant stack of papers in front of Coco, taller than her head. Coco blinks, confused, then smiles and slides the whole stack over to Pru: "You're good with numbers!" Pru stares at the papers. Then the small glowing blue hologram of Dr. Byte pops out of the bread basket and says fast with a grin: "Diagnosis: rich friend, broke friend. Best combo ever!" Only Coco and Dr. Byte speak. Stylized 3D animated cartoon look, accurate lip-sync. No text, no subtitles, no logos.
+Continue seamlessly from the previous clip, same restaurant, same two adult women in their early 30s. A waiter places a giant stack of papers in front of Coco, taller than her head. Coco blinks, confused, then smiles and slides the whole stack over to Pru: "You're good with numbers!" Pru stares at the papers. Then the small glowing blue hologram of Dr. Byte pops out of the bread basket and says fast with a grin: "Diagnosis: rich friend, broke friend. Best combo ever!" Only Coco and Dr. Byte speak. Stylized 3D animated cartoon look, accurate lip-sync. No text, no subtitles, no logos.
 ```
 
 **Μοντάζ:**
