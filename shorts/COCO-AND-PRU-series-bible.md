@@ -109,3 +109,40 @@ Continue seamlessly from the previous clip, same boutique, same two adult women 
 - **Send:** «TAG THE FRIEND WHO ALWAYS HAS CASH»
 - **Κάρτα:** «COCO OR PRU?» + «FOLLOW FOR EP. 3»
 - **Thumbnail:** Coco σοκαρισμένη με το μηχάνημα καρτών + Pru με το βάζο κέρματα · «DECLINED?!»
+
+---
+
+## 🎬 ΕΠΕΙΣΟΔΙΟ 3: «NEW ME» (Breakup Haircut, 4 πλάνα, ~34 sec)
+**Ιδέα:** Η Coco βλέπει μια γυναίκα με κοντό μαλλί → κουρεύεται → χαρούμενη… μέχρι να δει μια κοπέλα με μακριά μαλλιά → μετανιώνει → η Pru σε βιντεοκλήση: «Πάλι;! Σε κάθε χωρισμό… κούρεμα!» → **ανατροπή:** μαθαίνουμε ότι χώρισε → Dr. Byte από το παγωτό.
+**Bildelemente:** 1–3 Coco · 4 Coco + Pru + Dr. Byte
+
+### ▶️ 1 · 8 Sek. · Coco
+```
+Stylized 3D animated cartoon scene, vertical 9:16, a sunny European city street with cafés. Opening shot: slow-motion close-up of Coco, an adult woman in her early 30s, walking with her very long wavy bubblegum-pink blonde hair flowing in the wind, fuchsia faux-fur coat, sunglasses on her head. A stylish woman with a chic short chin-length bob walks past her. Coco freezes, lowers her sunglasses, eyes sparkling, and says dramatically: "THAT. I need THAT. New me!" Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 2 · 8 Sek. · Verlängern · Coco
+```
+Continue from the previous clip, same Coco, adult woman in her early 30s with very long pink-blonde hair. A glamorous hair salon with mirrors and golden lights. Coco sits in the salon chair. A nervous hairdresser holds up her long hair with shaking hands and asks: "Ten years of hair... are you sure?" Coco throws her arms up: "Cut it! New me!" Quick cut: long pink hair lies on the floor, and Coco now has a short chin-length pink bob, smiling at the mirror. Only the hairdresser and Coco speak. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 3 · 8 Sek. · Verlängern · Coco
+```
+Continue from the previous clip, same Coco, now with a short chin-length pink bob and her fuchsia coat. She walks out of the salon onto the sunny street like a supermodel on a runway, confident and happy. Then a young woman with beautiful very long flowing hair walks past her in slow motion. Coco freezes, slowly touches her short hair, her smile collapses, and she whispers in horror: "...Old me was gorgeous." Only Coco speaks. Expressive comedic animation, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+### ▶️ 4 · 10 Sek. · Verlängern · Coco + Pru + Dr. Byte
+```
+Continue with the same characters. Evening at Coco's luxury apartment. Coco, with her short pink bob, sits on a pink sofa hugging a big tub of ice cream, holding her phone for a video call. On the phone screen we see Pru, an adult woman in her early 30s with her bun and square glasses, who gasps and says: "Again?! Every breakup... a haircut!" Coco sniffs: "...New me?" Then the small glowing blue hologram of Dr. Byte pops out of the ice cream tub and says with a grin: "Diagnosis: Breakup Haircut Syndrome. The hair grows back. He doesn't." Only Pru, Coco and Dr. Byte speak. Stylized 3D animated cartoon look, accurate lip-sync. No text, no subtitles, no logos.
+```
+
+**Μοντάζ:**
+- **0–1,2 sec κινούμενο thumbnail:** Coco πριν (μακριά) | μετά (καρέ) · «WHY DID SHE DO IT? ✂️»
+- **Μετρητής μαλλιών:** «HAIR: 80 cm» → «HAIR: 15 cm» (ψαλίδι ✂️ ήχος)
+- **Ετικέτα στο 3:** «REGRET LOADING… ███▒▒ 87%»
+- **Μετά το Dr. Byte (κείμενο):** Coco: «Can I just BUY my hair back?» · Diamond με ροζ περούκα 😂
+- **Send:** «TAG THE FRIEND WHO CUTS HER HAIR AFTER EVERY BREAKUP»
+- **Κάρτα:** «HAVE YOU DONE THIS? 🙋‍♀️» + «FOLLOW FOR EP. 4»
+- **Thumbnail:** πριν/μετά της Coco + Pru σοκαρισμένη · «AFTER EVERY BREAKUP… 😳»
+
+**Αν βγει Verstoß:** 2 → αφαίρεσε «with shaking hands» · 4 → «Every breakup... a haircut!» → «Not again! Another haircut?!»
