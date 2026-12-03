@@ -1,0 +1,555 @@
+<title>Clement's Bar Shop</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500;1,600&family=Inter:wght@400;500;600;800&display=swap">
+<style>
+/* Layout: a dark bar at night. Video "window" beside the headline, paper-cream story card, tools grid lit in amber. Single committed dark look. */
+:root{
+  --night:#15130f; --oak:#1d1a15; --oak2:#26211a; --line:#342d22;
+  --foam:#f0e2c4; --dust:#b3a68c; --amber:#e39a3b; --copper:#b5651d; --teal:#2a9d8f; --cherry:#c0392b;
+  --paper:#f2e9d8; --ink:#2b241c; --ink2:#5a4e3e;
+  --display:"Playfair Display", Georgia, "Times New Roman", serif;
+  --body:"Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--night);color:var(--foam);font-family:var(--body);font-size:16px;line-height:1.6;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:60;background:var(--night)}
+a{color:inherit}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0}
+h1{font-style:italic;font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:1.04}
+h2{font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.1}
+.kicker{color:var(--amber);font-weight:800;letter-spacing:.32em;font-size:.72rem;text-transform:uppercase;margin-bottom:14px}
+.muted{color:var(--dust)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--amber);color:#1a140c;border:0;padding:15px 28px;border-radius:99px;font-weight:800;font-size:.95rem;box-shadow:0 10px 30px #e39a3b40;text-decoration:none;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--foam);border:1.5px solid #f0e2c455;box-shadow:none}
+.btn.small{padding:10px 16px;font-size:.82rem}
+/* header */
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#15130fe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.7rem;line-height:1}
+.brand small{display:block;font-weight:800;font-size:.6rem;letter-spacing:.42em;color:var(--dust);margin-top:3px}
+.pulse{width:64px;height:22px}
+.pulse path{stroke-dasharray:140;stroke-dashoffset:140;animation:beat 2.4s ease-in-out infinite}
+@keyframes beat{0%{stroke-dashoffset:140}45%{stroke-dashoffset:0}70%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+nav{display:flex;gap:28px;font-weight:600;font-size:.92rem;color:#d9cbb0}
+nav a{text-decoration:none}nav a:hover{color:var(--amber)}
+.hbtns{display:flex;gap:10px;align-items:center}
+.cartbtn{background:transparent;border:1.5px solid var(--amber);color:var(--amber);border-radius:99px;padding:8px 16px;font-weight:800;font-size:.85rem}
+.adminbtn{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:8px 14px;font-weight:600;font-size:.82rem}
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-block:56px 80px}
+.wash{position:absolute;border-radius:50%;filter:blur(80px);opacity:.25;pointer-events:none}
+.lead{font-size:1.12rem;color:var(--dust);max-width:34em;margin:22px 0 30px}
+.herobtns{display:flex;gap:12px;flex-wrap:wrap}
+.window{position:relative;border-radius:200px 200px 28px 28px;overflow:hidden;aspect-ratio:9/14;max-width:100%;box-shadow:0 40px 80px #000a,0 0 0 1px var(--line),0 0 90px #e39a3b22}
+.window video,.window img{width:100%;height:100%;object-fit:cover;display:block}
+.window::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#15130fcc)}
+.window figcaption{position:absolute;left:0;right:0;bottom:16px;text-align:center;z-index:2;font-family:var(--display);font-style:italic;color:var(--foam);font-size:1.05rem}
+.herologo{width:min(340px,80%);display:block;margin-bottom:18px;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%)}
+/* usp */
+.usp{border-block:1px solid var(--line);background:var(--oak)}
+.usp .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-block:22px;font-weight:600;font-size:.9rem;color:#d9cbb0}
+.usp span::before{content:"✦ ";color:var(--amber)}
+section{padding-block:96px}
+.center{text-align:center}
+.sub{color:var(--dust);font-size:1.05rem;margin:12px auto 0;max-width:36em}
+/* story */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;background:var(--paper);color:var(--ink);border-radius:36px;padding:72px clamp(24px,5vw,72px)}
+.story h2{color:var(--ink)}
+.story p{color:var(--ink2);font-size:1.06rem;line-height:1.85;margin:16px 0 0;white-space:pre-line}
+.story .kicker{color:var(--copper)}
+.sig{font-family:var(--display);font-style:italic;font-size:1.9rem;color:var(--copper);margin-top:22px}
+.story .photo{height:min(520px,80vw);border-radius:28px;transform:rotate(-2deg);box-shadow:20px 24px 50px #0005}
+.photo{position:relative;background:var(--oak2);border:1.5px dashed #4a4134;color:#7d7262;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;overflow:hidden}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.story .photo{background:#e6dbc6;border-color:#c9b99c;color:#9a8b70}
+/* values */
+.values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
+.val{background:var(--oak);border:1px solid var(--line);border-radius:24px;padding:30px}
+.val svg{width:42px;height:42px;color:var(--amber)}
+.val h3{font-size:1.6rem;font-style:italic;margin:14px 0 8px}
+.val p{color:var(--dust);margin:0}
+/* catalog */
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:30px}
+.chip{background:var(--oak);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:9px 18px;font-weight:600;font-size:.88rem}
+.chip[aria-pressed="true"]{background:var(--amber);color:#1a140c;border-color:var(--amber)}
+.cats{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:40px}
+.cat{background:var(--oak);border:1px solid var(--line);border-radius:24px;overflow:hidden;text-align:left;padding:0;color:inherit;transition:transform .25s,border-color .25s}
+.cat:hover{transform:translateY(-4px);border-color:var(--amber)}
+.cat .photo{height:200px;border:0;border-bottom:1px solid var(--line);border-radius:0}
+.cat .t{padding:18px 22px 22px}
+.cat b{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.55rem;display:block}
+.cat em{color:var(--dust);font-size:.92rem}
+.prods{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:36px}
+.prod{background:var(--oak);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.prod .photo{height:240px;border:0;border-bottom:1px solid var(--line);border-radius:0;cursor:pointer}
+.badge{position:absolute;top:12px;left:12px;z-index:2;background:var(--amber);color:#1a140c;font-weight:800;font-size:.7rem;letter-spacing:.08em;padding:5px 10px;border-radius:99px;text-transform:uppercase}
+.prod .t{padding:18px 20px 20px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pn{font-weight:800;font-size:1.02rem;background:none;border:0;color:var(--foam);text-align:left;padding:0}
+.pd{color:var(--dust);font-size:.9rem;margin:0;flex:1}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.price{color:var(--amber);font-weight:800;font-size:1.1rem;font-variant-numeric:tabular-nums}
+.add{background:var(--foam);color:#1a140c;border:0;border-radius:99px;padding:9px 15px;font-weight:800;font-size:.8rem}
+.empty{border:1.5px dashed var(--line);border-radius:22px;padding:40px;text-align:center;color:var(--dust);margin-top:36px}
+/* ritual */
+.ritual{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center;background:linear-gradient(135deg,#231a10,var(--night) 65%);border:1px solid #3a2c1a;border-radius:36px;padding:64px clamp(24px,5vw,64px)}
+.ritual .photo{height:min(460px,90vw);border-radius:200px 200px 26px 26px}
+.steps{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:34px 1fr;gap:10px;color:#d9cbb0;counter-increment:s}
+.steps li::before{content:counter(s);font-family:var(--display);font-style:italic;color:var(--amber);font-size:1.6rem;line-height:1.1}
+.steps b{color:var(--foam)}
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px;text-align:left}
+.q{background:var(--oak);border:1px solid var(--line);border-radius:22px;padding:28px}
+.q p{font-family:var(--display);font-style:italic;font-size:1.2rem;line-height:1.5;margin:0}
+.q span{display:block;margin-top:14px;color:var(--dust);font-size:.85rem}
+.tag{display:inline-block;font-size:.68rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber);border:1px dashed #e39a3b88;border-radius:6px;padding:2px 7px;margin-left:6px}
+/* newsletter */
+.news{background:radial-gradient(ellipse at center,#3a2814 0%,var(--night) 65%)}
+.newsform{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+input,select,textarea{font-family:inherit;font-size:.95rem;background:var(--oak);color:var(--foam);border:1.5px solid #4a4134;border-radius:12px;padding:12px 14px;width:100%}
+.newsform input{width:min(360px,100%);border-radius:99px;padding:14px 20px}
+.note{color:var(--amber);font-weight:600;margin-top:14px;min-height:1.4em}
+footer{border-top:1px solid var(--line);color:var(--dust);font-size:.9rem}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-block:56px 36px}
+footer h4{color:var(--foam);margin:0 0 8px;font-size:.95rem}
+footer ul{list-style:none;margin:0;padding:0;line-height:2}
+/* drawers & modals */
+.scrim{position:fixed;inset:0;background:#000a;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s}
+.scrim.on{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--oak);border-left:1px solid var(--line);z-index:80;transform:translateX(105%);transition:transform .3s;display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 18px) max(18px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 18px) 18px}
+.drawer.on{transform:none}
+.drawer.wide{width:min(720px,100%)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dh h3{font-size:1.6rem;font-style:italic}
+.x{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;width:38px;height:38px;font-size:1.1rem}
+.dbody{overflow-y:auto;flex:1;min-height:0}
+.line{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.thumb{width:56px;height:56px;border-radius:12px;background:var(--oak2);overflow:hidden;position:relative}
+.thumb img{width:100%;height:100%;object-fit:cover}
+.qty{display:flex;align-items:center;gap:6px}
+.qty button{width:28px;height:28px;border-radius:99px;border:1px solid var(--line);background:var(--oak2);color:var(--foam)}
+.total{display:flex;justify-content:space-between;font-weight:800;font-size:1.1rem;padding:16px 0}
+.field{display:grid;gap:6px;margin-bottom:12px}
+.field label{font-size:.8rem;font-weight:600;color:var(--dust)}
+.tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.tabs button{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:8px 16px;font-weight:600}
+.tabs button[aria-selected="true"]{background:var(--amber);color:#1a140c;border-color:var(--amber)}
+.alist{display:grid;gap:8px}
+.aitem{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:center;background:var(--oak2);border:1px solid var(--line);border-radius:14px;padding:8px 10px}
+.aitem .thumb{width:48px;height:48px}
+.aitem small{color:var(--dust);display:block}
+.abtns{display:flex;gap:6px}
+.abtns button{background:transparent;border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:6px 11px;font-size:.78rem;font-weight:600}
+.abtns .danger{border-color:#c0392b88;color:#ff8a7a}
+.formcard{background:var(--night);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.status{font-size:.85rem;color:var(--dust);margin:8px 0;min-height:1.3em}
+.modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;pointer-events:none;opacity:0;transition:opacity .25s}
+.modal.on{opacity:1;pointer-events:auto}
+.mcard{background:var(--oak);border:1px solid var(--line);border-radius:28px;max-width:860px;width:100%;max-height:88vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr}
+.mcard .photo{min-height:360px;border:0;border-radius:0}
+.mcard .t{padding:30px;display:flex;flex-direction:column;gap:12px;position:relative}
+.mcard .x{position:absolute;top:14px;right:14px}
+.mcard p{white-space:pre-line;color:#d9cbb0;margin:0}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%) translateY(30px);opacity:0;background:var(--foam);color:#1a140c;font-weight:800;padding:12px 20px;border-radius:99px;z-index:95;transition:.3s}
+.toast.on{opacity:1;transform:translateX(-50%)}
+@media (max-width:900px){
+  nav{display:none}
+  .hero .wrap,.story,.ritual,.mcard{grid-template-columns:1fr}
+  .hero .wrap{padding-block:28px 56px;gap:34px}
+  .window{max-width:420px;margin:0 auto;width:100%}
+  .values,.quotes{grid-template-columns:1fr}
+  .usp .wrap{grid-template-columns:1fr 1fr}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  section{padding-block:64px}
+  .story,.ritual{padding:44px 22px;gap:34px}
+  .grid2{grid-template-columns:1fr}
+  .pulse{display:none}
+}
+@media (max-width:520px){.prods,.cats{grid-template-columns:1fr 1fr;gap:12px}.prod .photo,.cat .photo{height:150px}.pd{display:none}.cat em{display:none}.cat b{font-size:1.15rem}.row{flex-direction:column;align-items:stretch}.add{width:100%}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.lang{display:flex;gap:2px;background:var(--oak2);border:1px solid var(--line);border-radius:99px;padding:3px}
+.lang button{background:transparent;border:0;color:var(--dust);font-weight:800;font-size:.72rem;letter-spacing:.06em;padding:6px 9px;border-radius:99px}
+.lang button[aria-pressed="true"]{background:var(--amber);color:#1a140c}
+.ltabs{display:flex;gap:6px;margin:10px 0 12px;flex-wrap:wrap;align-items:center}
+.ltabs span{font-size:.78rem;color:var(--dust);margin-right:4px}
+.ltabs button{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:5px 11px;font-weight:800;font-size:.75rem}
+.ltabs button[aria-pressed="true"]{background:var(--teal);border-color:var(--teal)}
+@media (max-width:520px){.lang button{padding:5px 7px}.cartbtn{padding:8px 12px}.brand b{font-size:1.4rem}}
+</style>
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Clement's Bar Shop">
+      <span><b>Clement's</b><small>BAR SHOP</small></span>
+      <svg class="pulse" viewBox="0 0 64 22" aria-hidden="true"><defs><linearGradient id="pg"><stop offset="0" stop-color="#2a9d8f"/><stop offset=".5" stop-color="#e39a3b"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs><path d="M0 11 L18 11 L23 3 L28 19 L33 11 L42 11 L45 7 L48 15 L51 11 L64 11" fill="none" stroke="url(#pg)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
+    </a>
+    <nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#geschichte" data-i18n="nav_story"></a><a href="#ritual" data-i18n="nav_insp"></a><a href="#kontakt" data-i18n="nav_contact"></a></nav>
+    <div class="hbtns">
+      <div class="lang" role="group" aria-label="Language" id="langSw">
+        <button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button>
+      </div>
+      <button class="adminbtn" id="adminBtn" hidden>⚙ Verwalten</button>
+      <button class="cartbtn" id="cartBtn"><span data-i18n="cart"></span> <span id="cartCount">0</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wash" style="width:460px;height:460px;background:var(--amber);left:-140px;top:20px"></div>
+    <div class="wash" style="width:380px;height:380px;background:var(--teal);right:6%;top:140px"></div>
+    <div class="wrap">
+      <div>
+        <img class="herologo" src="logo.jpg" alt="Clement's Bar Shop">
+        <div class="kicker" id="t_kicker"></div>
+        <h1 id="t_title"></h1>
+        <p class="lead" id="t_lead"></p>
+        <div class="herobtns"><a class="btn" href="#shop" data-i18n="to_shop"></a><a class="btn ghost" href="#geschichte" data-i18n="nav_story"></a></div>
+      </div>
+      <figure class="window" style="margin:0">
+        <video src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
+        <figcaption data-i18n="fig"></figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="usp"><div class="wrap"><span data-i18n="usp1"></span><span data-i18n="usp2"></span><span data-i18n="usp3"></span><span>TWINT · Visa · Mastercard</span></div></div>
+
+  <section id="geschichte"><div class="wrap">
+    <div class="story">
+      <div>
+        <div class="kicker" data-i18n="about"></div>
+        <h2 id="t_storyTitle"></h2>
+        <p id="t_storyText"></p>
+        <div class="sig" id="t_sig"></div>
+      </div>
+      <div class="photo" id="storyPhoto"><span>Foto</span></div>
+    </div>
+  </div></section>
+
+  <section class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker" data-i18n="v_k"></div>
+    <h2 data-i18n="v_h"></h2>
+    <div class="values">
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16l-8 9z M12 13v7 M8 20h8"/></svg><h3 data-i18n="v1t"></h3><p data-i18n="v1d"></p></div>
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h5l2-4 3 9 2-5h8"/></svg><h3 data-i18n="v2t"></h3><p data-i18n="v2d"></p></div>
+      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c1.2-4 4-6 7.5-6s6.3 2 7.5 6"/></svg><h3 data-i18n="v3t"></h3><p data-i18n="v3d"></p></div>
+    </div>
+  </div></section>
+
+  <section id="kategorien" class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker" data-i18n="nav_cats"></div>
+    <h2 data-i18n="c_h"></h2>
+    <div class="cats" id="cats"></div>
+  </div></section>
+
+  <section id="shop" class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker">Shop</div>
+    <h2 data-i18n="s_h"></h2>
+    <div class="chips" id="chips" role="group"></div>
+    <div class="prods" id="prods"></div>
+    <div class="empty" id="emptyShop" hidden></div>
+  </div></section>
+
+  <section id="ritual" style="padding-top:0"><div class="wrap">
+    <div class="ritual">
+      <div class="photo"><span>Foto</span></div>
+      <div>
+        <div class="kicker" data-i18n="r_k"></div>
+        <h2>Negroni.<br><i style="color:var(--amber)" data-i18n="r_h"></i></h2>
+        <p class="muted" style="margin-top:14px" data-i18n="r_p"></p>
+        <ol class="steps"><li><span data-i18n-html="r_s1"></span></li><li><span data-i18n-html="r_s2"></span></li><li><span data-i18n-html="r_s3"></span></li></ol>
+        <p style="margin-top:26px"><a class="btn" href="#shop" data-i18n="r_btn"></a></p>
+      </div>
+    </div>
+  </div></section>
+
+  <section class="center" style="padding-top:0"><div class="wrap">
+    <div class="kicker" data-i18n="q_k"></div>
+    <h2 data-i18n="q_h"></h2>
+    <div class="quotes">
+      <div class="q"><p data-i18n="q1"></p><span><span data-i18n="q1n"></span> <i class="tag" data-i18n="ex"></i></span></div>
+      <div class="q"><p data-i18n="q2"></p><span><span data-i18n="q2n"></span> <i class="tag" data-i18n="ex"></i></span></div>
+      <div class="q"><p data-i18n="q3"></p><span><span data-i18n="q3n"></span> <i class="tag" data-i18n="ex"></i></span></div>
+    </div>
+  </div></section>
+
+  <section class="news center"><div class="wrap">
+    <div class="kicker">Newsletter</div>
+    <h2>Shake things up.</h2>
+    <p class="sub" data-i18n="n_sub"></p>
+    <form class="newsform" id="newsForm"><label for="newsMail" style="position:absolute;left:-9999px">E-Mail</label><input id="newsMail" type="email" required data-i18n-ph="n_ph"><button class="btn" type="submit" data-i18n="n_btn"></button></form>
+    <div class="note" id="newsNote" aria-live="polite"></div>
+  </div></section>
+</main>
+
+<footer id="kontakt"><div class="wrap">
+  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
+  <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li data-i18n="f_gifts"></li></ul></div>
+  <div><h4>Service</h4><ul><li data-i18n="f_ship"></li><li data-i18n="f_ret"></li><li>FAQ</li></ul></div>
+  <div><h4 data-i18n="f_legal"></h4><ul><li data-i18n="f_agb"></li><li data-i18n="f_priv"></li><li data-i18n="f_imp"></li></ul></div>
+</div></footer>
+
+<div class="scrim" id="scrim"></div>
+
+<aside class="drawer" id="cartDrawer" aria-hidden="true">
+  <div class="dh"><h3 data-i18n="cart"></h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="dbody" id="cartBody"></div>
+  <div id="cartFoot"></div>
+</aside>
+
+<aside class="drawer wide" id="adminDrawer" aria-label="Shop verwalten" aria-hidden="true">
+  <div class="dh"><h3>Shop verwalten</h3><button class="x" data-close aria-label="Schliessen">✕</button></div>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="p">Produkte</button>
+    <button role="tab" aria-selected="false" data-tab="c">Kategorien</button>
+    <button role="tab" aria-selected="false" data-tab="t">Texte</button>
+  </div>
+  <div class="dbody" id="adminBody"></div>
+</aside>
+
+<div class="modal" id="pModal" role="dialog" aria-modal="true"><div class="mcard" id="pCard"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(function(){
+const LANGS=["de","en","it","fr"];
+const I={
+de:{nav_shop:"Shop",nav_cats:"Kategorien",nav_story:"Unsere Geschichte",nav_insp:"Inspiration",nav_contact:"Kontakt",cart:"Warenkorb",to_shop:"Zum Shop",fig:"Werkzeuge mit Herzschlag",
+usp1:"Gratis Versand ab CHF 80",usp2:"Von Bartendern getestet",usp3:"30 Tage Rückgabe",about:"Über uns",
+v_k:"Wofür wir stehen",v_h:"Mehr als Equipment.",v1t:"Handverlesen",v1d:"Jedes Werkzeug wird von uns ausprobiert, bevor es zu dir kommt. Qualität, die man in der Hand spürt.",v2t:"Mit Herz gemacht",v2d:"Wir lieben Bars, Gastfreundschaft und die kleinen Rituale, die einen Abend besonders machen.",v3t:"Für Profis & Zuhause",v3d:"Ob Hotelbar, Restaurant oder Wohnzimmer – wir beraten dich persönlich und ehrlich.",
+c_h:"Finde dein Werkzeug.",s_h:"Lieblinge hinter dem Tresen.",r_k:"Das Ritual des Monats",r_h:"Bitter. Ehrlich. Zeitlos.",r_p:"Du brauchst nur drei Werkzeuge. Den Rest erledigt das Eis.",
+r_s1:"Mit dem <b>Jigger</b> drei Zutaten zu gleichen Teilen abmessen.",r_s2:"Im <b>Rührglas</b> auf viel Eis 30 Sekunden mit dem <b>Barlöffel</b> rühren.",r_s3:"Durch den <b>Strainer</b> auf einen grossen Eiswürfel giessen. Orangenzeste. Geniessen.",r_btn:"Die Werkzeuge ansehen",
+q_k:"Stimmen",q_h:"Was Bartender sagen.",q1:"«Der Shaker liegt perfekt in der Hand – nach 300 Drinks pro Nacht immer noch dicht.»",q1n:"Name, Bar in Zürich",q2:"«Endlich ein Shop, der versteht, was wir hinter der Bar wirklich brauchen.»",q2n:"Name, Hotelbar",q3:"«Ich mixe nur zu Hause – aber jetzt fühlt es sich an wie in einer echten Bar.»",q3n:"Name, Kundin",ex:"Beispiel",
+n_sub:"Neue Werkzeuge, Rezepte und Geschichten von der Bar – einmal im Monat.",n_ph:"Deine E-Mail-Adresse",n_btn:"Anmelden",n_ok:"Danke! Die Newsletter-Anmeldung wird beim Live-Start aktiviert.",
+f_tag:"Shaken with soul. Bar-Equipment mit Herz – aus der Schweiz.",f_all:"Alle Produkte",f_gifts:"Geschenke",f_ship:"Versand & Lieferung",f_ret:"Rückgabe",f_legal:"Rechtliches",f_agb:"AGB",f_priv:"Datenschutz",f_imp:"Impressum",
+all:"Alle",add:"+ Warenkorb",addLong:"In den Warenkorb",inCart:"im Warenkorb",emptyCart:"Dein Warenkorb ist leer. Stöbere im Shop und finde dein Lieblingswerkzeug.",ship:"Versand",free:"Gratis",total:"Total",checkout:"Zur Kasse",
+name:"Name",mail:"E-Mail",addr:"Adresse",pay:"Zahlung",card:"Kreditkarte",invoice:"Rechnung",review:"Bestellung prüfen",back:"Zurück zum Warenkorb",coNote:"Vorschau: Die Online-Zahlung wird beim Live-Start verbunden. Es wurde keine Bestellung gesendet.",
+loading:"Produkte werden geladen …",noCat:"In dieser Kategorie gibt es noch keine Produkte.",noProd:"Bald findest du hier unsere Produkte.",signin:"Melde dich bei claude.ai an, um den Katalog zu sehen.",noCats:"Bald findest du hier unsere Kategorien.",
+kicker:"Shaken with soul",title:"Jede grosse Bar beginnt mit einem Herzschlag.",lead:"Wir glauben, dass gute Drinks Geschichten erzählen. Deshalb wählen wir jedes Werkzeug von Hand aus – für Profis hinter dem Tresen und für alle, die zu Hause mit Leidenschaft mixen.",
+storyTitle:"Hinter jedem Drink steht ein Mensch.",storyText:"Clement's ist aus einer einfachen Idee entstanden: Wer jahrelang hinter der Bar gestanden hat, weiss, wie viel ein gutes Werkzeug ausmacht. Ein Shaker, der dicht hält. Ein Jigger, der genau misst. Ein Löffel, der wie von selbst durch das Eis gleitet.\n\nWir testen jedes Produkt selbst – in echten Nächten, mit echten Gästen. Was uns nicht überzeugt, kommt nicht in den Shop.",sig:"— Das Clement's Team",contact:"kontakt@clements-barshop.ch · +41 00 000 00 00"},
+en:{nav_shop:"Shop",nav_cats:"Categories",nav_story:"Our Story",nav_insp:"Inspiration",nav_contact:"Contact",cart:"Cart",to_shop:"Shop now",fig:"Tools with a heartbeat",
+usp1:"Free shipping from CHF 80",usp2:"Tested by bartenders",usp3:"30-day returns",about:"About us",
+v_k:"What we stand for",v_h:"More than equipment.",v1t:"Hand-picked",v1d:"We try every tool ourselves before it reaches you. Quality you can feel in your hand.",v2t:"Made with heart",v2d:"We love bars, hospitality and the small rituals that make an evening special.",v3t:"For pros & home bars",v3d:"Hotel bar, restaurant or living room – we advise you personally and honestly.",
+c_h:"Find your tool.",s_h:"Favourites behind the bar.",r_k:"Ritual of the month",r_h:"Bitter. Honest. Timeless.",r_p:"You only need three tools. The ice does the rest.",
+r_s1:"Measure three ingredients in equal parts with the <b>jigger</b>.",r_s2:"Stir for 30 seconds on plenty of ice in the <b>mixing glass</b> with the <b>bar spoon</b>.",r_s3:"Pour through the <b>strainer</b> over one large ice cube. Orange zest. Enjoy.",r_btn:"See the tools",
+q_k:"Voices",q_h:"What bartenders say.",q1:"“The shaker sits perfectly in the hand – still tight after 300 drinks a night.”",q1n:"Name, bar in Zurich",q2:"“Finally a shop that understands what we really need behind the bar.”",q2n:"Name, hotel bar",q3:"“I only mix at home – but now it feels like a real bar.”",q3n:"Name, customer",ex:"Example",
+n_sub:"New tools, recipes and stories from the bar – once a month.",n_ph:"Your email address",n_btn:"Subscribe",n_ok:"Thank you! Newsletter sign-up will be activated at launch.",
+f_tag:"Shaken with soul. Bar equipment with heart – from Switzerland.",f_all:"All products",f_gifts:"Gifts",f_ship:"Shipping & delivery",f_ret:"Returns",f_legal:"Legal",f_agb:"Terms & conditions",f_priv:"Privacy",f_imp:"Imprint",
+all:"All",add:"+ Cart",addLong:"Add to cart",inCart:"added to cart",emptyCart:"Your cart is empty. Browse the shop and find your favourite tool.",ship:"Shipping",free:"Free",total:"Total",checkout:"Checkout",
+name:"Name",mail:"Email",addr:"Address",pay:"Payment",card:"Credit card",invoice:"Invoice",review:"Review order",back:"Back to cart",coNote:"Preview: online payment will be connected at launch. No order was sent.",
+loading:"Loading products …",noCat:"There are no products in this category yet.",noProd:"Our products will appear here soon.",signin:"Sign in to claude.ai to see the catalogue.",noCats:"Our categories will appear here soon.",
+kicker:"Shaken with soul",title:"Every great bar starts with a heartbeat.",lead:"We believe good drinks tell stories. That's why we hand-pick every tool – for professionals behind the bar and for everyone who mixes at home with passion.",
+storyTitle:"Behind every drink there's a person.",storyText:"Clement's started with a simple idea: anyone who has spent years behind a bar knows how much a good tool matters. A shaker that seals tight. A jigger that measures true. A spoon that glides through the ice on its own.\n\nWe test every product ourselves – on real nights, with real guests. If it doesn't convince us, it doesn't go in the shop.",sig:"— The Clement's team",contact:"kontakt@clements-barshop.ch · +41 00 000 00 00"},
+it:{nav_shop:"Shop",nav_cats:"Categorie",nav_story:"La nostra storia",nav_insp:"Ispirazione",nav_contact:"Contatti",cart:"Carrello",to_shop:"Vai allo shop",fig:"Strumenti con il battito",
+usp1:"Spedizione gratuita da CHF 80",usp2:"Testato dai bartender",usp3:"Reso entro 30 giorni",about:"Chi siamo",
+v_k:"I nostri valori",v_h:"Più che attrezzatura.",v1t:"Scelti a mano",v1d:"Proviamo ogni strumento prima che arrivi a te. Qualità che si sente in mano.",v2t:"Fatto con il cuore",v2d:"Amiamo i bar, l'ospitalità e i piccoli rituali che rendono speciale una serata.",v3t:"Per professionisti e a casa",v3d:"Hotel bar, ristorante o salotto: ti consigliamo in modo personale e sincero.",
+c_h:"Trova il tuo strumento.",s_h:"I preferiti dietro il bancone.",r_k:"Il rituale del mese",r_h:"Amaro. Sincero. Senza tempo.",r_p:"Servono solo tre strumenti. Il resto lo fa il ghiaccio.",
+r_s1:"Misura tre ingredienti in parti uguali con il <b>jigger</b>.",r_s2:"Mescola per 30 secondi con molto ghiaccio nel <b>mixing glass</b> con il <b>bar spoon</b>.",r_s3:"Versa attraverso lo <b>strainer</b> su un grande cubetto di ghiaccio. Scorza d'arancia. Buon gusto.",r_btn:"Scopri gli strumenti",
+q_k:"Voci",q_h:"Cosa dicono i bartender.",q1:"«Lo shaker sta perfettamente in mano – ancora ermetico dopo 300 drink a sera.»",q1n:"Nome, bar a Zurigo",q2:"«Finalmente uno shop che capisce cosa ci serve davvero dietro il bancone.»",q2n:"Nome, hotel bar",q3:"«Preparo cocktail solo a casa – ma ora sembra un vero bar.»",q3n:"Nome, cliente",ex:"Esempio",
+n_sub:"Nuovi strumenti, ricette e storie dal bar – una volta al mese.",n_ph:"Il tuo indirizzo e-mail",n_btn:"Iscriviti",n_ok:"Grazie! L'iscrizione alla newsletter sarà attivata al lancio.",
+f_tag:"Shaken with soul. Attrezzatura da bar con il cuore – dalla Svizzera.",f_all:"Tutti i prodotti",f_gifts:"Regali",f_ship:"Spedizione e consegna",f_ret:"Resi",f_legal:"Note legali",f_agb:"Condizioni generali",f_priv:"Privacy",f_imp:"Impressum",
+all:"Tutti",add:"+ Carrello",addLong:"Aggiungi al carrello",inCart:"aggiunto al carrello",emptyCart:"Il carrello è vuoto. Esplora lo shop e trova il tuo strumento preferito.",ship:"Spedizione",free:"Gratis",total:"Totale",checkout:"Alla cassa",
+name:"Nome",mail:"E-mail",addr:"Indirizzo",pay:"Pagamento",card:"Carta di credito",invoice:"Fattura",review:"Verifica ordine",back:"Torna al carrello",coNote:"Anteprima: il pagamento online sarà collegato al lancio. Nessun ordine è stato inviato.",
+loading:"Caricamento prodotti …",noCat:"Non ci sono ancora prodotti in questa categoria.",noProd:"Presto qui troverai i nostri prodotti.",signin:"Accedi a claude.ai per vedere il catalogo.",noCats:"Presto qui troverai le nostre categorie.",
+kicker:"Shaken with soul",title:"Ogni grande bar nasce da un battito.",lead:"Crediamo che i buoni drink raccontino storie. Per questo scegliamo a mano ogni strumento – per i professionisti dietro il bancone e per chi prepara cocktail a casa con passione.",
+storyTitle:"Dietro ogni drink c'è una persona.",storyText:"Clement's nasce da un'idea semplice: chi ha passato anni dietro il bancone sa quanto conta un buon strumento. Uno shaker che chiude bene. Un jigger che misura con precisione. Un cucchiaio che scivola da solo nel ghiaccio.\n\nTestiamo ogni prodotto di persona – in serate vere, con ospiti veri. Se non ci convince, non entra nello shop.",sig:"— Il team di Clement's",contact:"kontakt@clements-barshop.ch · +41 00 000 00 00"},
+fr:{nav_shop:"Boutique",nav_cats:"Catégories",nav_story:"Notre histoire",nav_insp:"Inspiration",nav_contact:"Contact",cart:"Panier",to_shop:"Découvrir la boutique",fig:"Des outils qui ont du cœur",
+usp1:"Livraison gratuite dès CHF 80",usp2:"Testé par des barmen",usp3:"Retour sous 30 jours",about:"À propos",
+v_k:"Nos valeurs",v_h:"Plus que de l'équipement.",v1t:"Sélectionné à la main",v1d:"Nous essayons chaque outil avant qu'il n'arrive chez vous. Une qualité qui se sent en main.",v2t:"Fait avec cœur",v2d:"Nous aimons les bars, l'hospitalité et les petits rituels qui rendent une soirée unique.",v3t:"Pour les pros & la maison",v3d:"Bar d'hôtel, restaurant ou salon : nous vous conseillons de façon personnelle et honnête.",
+c_h:"Trouvez votre outil.",s_h:"Les favoris derrière le comptoir.",r_k:"Le rituel du mois",r_h:"Amer. Sincère. Intemporel.",r_p:"Trois outils suffisent. La glace fait le reste.",
+r_s1:"Mesurez trois ingrédients à parts égales avec le <b>jigger</b>.",r_s2:"Remuez 30 secondes sur beaucoup de glace dans le <b>verre à mélange</b> avec la <b>cuillère de bar</b>.",r_s3:"Versez à travers la <b>passoire</b> sur un gros glaçon. Zeste d'orange. Savourez.",r_btn:"Voir les outils",
+q_k:"Témoignages",q_h:"Ce que disent les barmen.",q1:"« Le shaker tient parfaitement en main – toujours étanche après 300 drinks par soir. »",q1n:"Nom, bar à Zurich",q2:"« Enfin une boutique qui comprend ce dont nous avons vraiment besoin derrière le bar. »",q2n:"Nom, bar d'hôtel",q3:"« Je ne fais des cocktails qu'à la maison – mais maintenant on se croirait dans un vrai bar. »",q3n:"Nom, cliente",ex:"Exemple",
+n_sub:"Nouveaux outils, recettes et histoires du bar – une fois par mois.",n_ph:"Votre adresse e-mail",n_btn:"S'inscrire",n_ok:"Merci ! L'inscription à la newsletter sera activée au lancement.",
+f_tag:"Shaken with soul. De l'équipement de bar avec du cœur – depuis la Suisse.",f_all:"Tous les produits",f_gifts:"Cadeaux",f_ship:"Expédition & livraison",f_ret:"Retours",f_legal:"Mentions légales",f_agb:"CGV",f_priv:"Confidentialité",f_imp:"Impressum",
+all:"Tous",add:"+ Panier",addLong:"Ajouter au panier",inCart:"ajouté au panier",emptyCart:"Votre panier est vide. Parcourez la boutique et trouvez votre outil préféré.",ship:"Livraison",free:"Gratuite",total:"Total",checkout:"Passer commande",
+name:"Nom",mail:"E-mail",addr:"Adresse",pay:"Paiement",card:"Carte de crédit",invoice:"Facture",review:"Vérifier la commande",back:"Retour au panier",coNote:"Aperçu : le paiement en ligne sera connecté au lancement. Aucune commande n'a été envoyée.",
+loading:"Chargement des produits …",noCat:"Aucun produit dans cette catégorie pour le moment.",noProd:"Nos produits apparaîtront bientôt ici.",signin:"Connectez-vous à claude.ai pour voir le catalogue.",noCats:"Nos catégories apparaîtront bientôt ici.",
+kicker:"Shaken with soul",title:"Chaque grand bar commence par un battement de cœur.",lead:"Nous croyons que les bons cocktails racontent des histoires. C'est pourquoi nous choisissons chaque outil à la main – pour les pros derrière le comptoir et pour tous ceux qui préparent leurs cocktails à la maison avec passion.",
+storyTitle:"Derrière chaque cocktail, il y a une personne.",storyText:"Clement's est né d'une idée simple : quiconque a passé des années derrière un bar sait à quel point un bon outil compte. Un shaker bien étanche. Un jigger qui mesure juste. Une cuillère qui glisse toute seule dans la glace.\n\nNous testons chaque produit nous-mêmes – lors de vraies soirées, avec de vrais clients. Ce qui ne nous convainc pas n'entre pas dans la boutique.",sig:"— L'équipe Clement's",contact:"kontakt@clements-barshop.ch · +41 00 000 00 00"}
+};
+const TEXT_KEYS=["kicker","title","lead","storyTitle","storyText","sig","contact"];
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const chf=n=>"CHF "+(Number(n)||0).toFixed(2);
+const imgSrc=id=>id?("/_blob/"+encodeURIComponent(id)):"";
+let lang="de";
+try{const s=localStorage.getItem("clem_lang");if(LANGS.includes(s))lang=s;else{const n=(navigator.language||"de").slice(0,2);if(LANGS.includes(n))lang=n}}catch(e){}
+const t=k=>(I[lang]&&I[lang][k])??I.de[k]??k;
+const tr=(o,f)=>(o&&(o[f+"_"+lang]||o[f]))||"";
+let db=null,user=null,assets=null,canEdit=false;
+let cats=[],prods=[],texts={},filter="all",loaded=false;
+const PH='<span>Foto</span>';
+function photoHTML(id,extra=""){return id?`<img src="${imgSrc(id)}" alt="">${extra}`:PH+extra}
+let tt;function toast(m){const e=$("#toast");e.textContent=m;e.classList.add("on");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("on"),2200)}
+
+/* ---------- i18n ---------- */
+function textVal(k){return texts[k+"_"+lang]||(lang==="de"?texts[k]:"")||t(k)}
+function applyLang(){
+  document.documentElement.lang=lang;
+  document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
+  document.querySelectorAll("[data-i18n-html]").forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));
+  document.querySelectorAll("[data-i18n-ph]").forEach(e=>e.placeholder=t(e.dataset.i18nPh));
+  document.querySelectorAll("#langSw [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  const map={kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"};
+  for(const k in map)$(map[k]).textContent=textVal(k);
+  $("#storyPhoto").innerHTML=photoHTML(texts.storyImg);
+  renderStore();renderCartCount();
+  if($("#cartDrawer").classList.contains("on"))renderCart();
+}
+$("#langSw").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang()});
+
+/* ---------- cart ---------- */
+let cart={};try{cart=JSON.parse(localStorage.getItem("clem_cart")||"{}")||{}}catch(e){cart={}}
+function saveCart(){try{localStorage.setItem("clem_cart",JSON.stringify(cart))}catch(e){}renderCartCount()}
+function renderCartCount(){$("#cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
+function addToCart(id){cart[id]=(cart[id]||0)+1;saveCart();const p=prods.find(x=>x.id===id);toast((p?tr(p,"name"):"")+" "+t("inCart"))}
+function renderCart(step){
+  const body=$("#cartBody"),foot=$("#cartFoot");
+  const items=Object.entries(cart).map(([id,q])=>({p:prods.find(x=>x.id===id),q,id})).filter(x=>x.p);
+  if(!items.length){body.innerHTML=`<p class="muted" style="padding:20px 0">${esc(t("emptyCart"))}</p>`;foot.innerHTML="";return}
+  const sum=items.reduce((a,x)=>a+x.p.price*x.q,0),ship=sum>=80?0:7.9;
+  if(step==="checkout"){
+    body.innerHTML=`<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required></textarea></div><div class="field"><label for="coPay">${esc(t("pay"))}</label><select id="coPay"><option>TWINT</option><option>${esc(t("card"))}</option><option>${esc(t("invoice"))}</option></select></div><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(t("review"))}</button><p class="status" id="coNote"></p></form>`;
+    foot.innerHTML=`<button class="btn ghost small" id="backCart" style="width:100%;justify-content:center">${esc(t("back"))}</button>`;
+    $("#backCart").onclick=()=>renderCart();
+    $("#coForm").onsubmit=e=>{e.preventDefault();$("#coNote").textContent=t("coNote")};
+    return;
+  }
+  body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:""}</div><div><b>${esc(tr(x.p,"name"))}</b><div class="muted" style="font-size:.85rem">${chf(x.p.price)}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="−">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="+">+</button></div></div>`).join("");
+  foot.innerHTML=`<div class="row muted" style="padding-top:12px"><span>${esc(t("ship"))}</span><span>${ship?chf(ship):esc(t("free"))}</span></div><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" id="toCheckout" style="width:100%;justify-content:center">${esc(t("checkout"))}</button>`;
+  $("#toCheckout").onclick=()=>renderCart("checkout");
+}
+$("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.target.dataset.dec;if(i)cart[i]++;if(d){cart[d]--;if(cart[d]<=0)delete cart[d]}if(i||d){saveCart();renderCart()}});
+
+/* ---------- drawers ---------- */
+function openD(id){$("#scrim").classList.add("on");const d=$(id);d.classList.add("on");d.setAttribute("aria-hidden","false")}
+function closeAll(){$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on")}
+$("#scrim").onclick=closeAll;document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
+$("#cartBtn").onclick=()=>{renderCart();openD("#cartDrawer")};
+
+/* ---------- storefront ---------- */
+function renderStore(){
+  const sorted=[...cats].sort((a,b)=>(a.order??0)-(b.order??0));
+  $("#cats").innerHTML=sorted.map(c=>`<button class="cat" data-cat="${esc(c.id)}"><div class="photo">${photoHTML(c.img)}</div><div class="t"><b>${esc(tr(c,"name"))}</b><em>${esc(tr(c,"tagline"))}</em></div></button>`).join("")||`<div class="empty" style="grid-column:1/-1">${esc(loaded?t("noCats"):t("loading"))}</div>`;
+  $("#chips").innerHTML=`<button class="chip" data-f="all" aria-pressed="${filter==="all"}">${esc(t("all"))}</button>`+sorted.map(c=>`<button class="chip" data-f="${esc(c.id)}" aria-pressed="${filter===c.id}">${esc(tr(c,"name"))}</button>`).join("");
+  const list=prods.filter(p=>filter==="all"||p.cat===filter).sort((a,b)=>(a.order??0)-(b.order??0));
+  $("#prods").innerHTML=list.map(p=>`<article class="prod"><div class="photo" data-open="${esc(p.id)}">${photoHTML(p.img,tr(p,"badge")?`<span class="badge">${esc(tr(p,"badge"))}</span>`:"")}</div><div class="t"><button class="pn" data-open="${esc(p.id)}">${esc(tr(p,"name"))}</button><p class="pd">${esc(tr(p,"short"))}</p><div class="row"><span class="price">${chf(p.price)}</span><button class="add" data-add="${esc(p.id)}">${esc(t("add"))}</button></div></div></article>`).join("");
+  const em=$("#emptyShop");
+  if(!list.length){em.hidden=false;em.textContent=!loaded?t("loading"):(db?(prods.length?t("noCat"):t("noProd")):t("signin"))}else em.hidden=true;
+}
+$("#cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;filter=b.dataset.cat;renderStore();$("#shop").scrollIntoView({behavior:"smooth"})});
+$("#chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderStore()});
+$("#prods").addEventListener("click",e=>{const a=e.target.closest("[data-add]");if(a)return addToCart(a.dataset.add);const o=e.target.closest("[data-open]");if(o)openProduct(o.dataset.open)});
+function openProduct(id){
+  const p=prods.find(x=>x.id===id);if(!p)return;const c=cats.find(x=>x.id===p.cat);
+  $("#pCard").innerHTML=`<div class="photo">${photoHTML(p.img)}</div><div class="t"><button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">${esc(c?tr(c,"name"):"")}</div><h2 style="font-size:2rem">${esc(tr(p,"name"))}</h2><div class="price" style="font-size:1.4rem">${chf(p.price)}</div><p>${esc(tr(p,"desc")||tr(p,"short"))}</p><button class="btn" data-add="${esc(p.id)}" style="align-self:flex-start">${esc(t("addLong"))}</button></div>`;
+  $("#pCard [data-close]").onclick=closeAll;$("#pCard [data-add]").onclick=()=>{addToCart(p.id);closeAll()};
+  $("#scrim").classList.add("on");$("#pModal").classList.add("on");
+}
+$("#pModal").addEventListener("click",e=>{if(e.target.id==="pModal")closeAll()});
+$("#newsForm").onsubmit=e=>{e.preventDefault();$("#newsNote").textContent=t("n_ok")};
+
+/* ---------- admin (German UI, content in 4 languages) ---------- */
+let tab="p",editing=null,confirmDel=null,elang="de",work=null;
+const LN={de:"DE",en:"EN",it:"IT",fr:"FR"};
+document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;editing=null;confirmDel=null;work=null;document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",x===b));renderAdmin()});
+$("#adminBtn").onclick=()=>{work=null;renderAdmin();openD("#adminDrawer")};
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+const fk=(f,l)=>l==="de"?f:f+"_"+l;
+async function upload(file,st){
+  if(!assets){st.textContent="Fotos hochladen ist hier nicht verfügbar.";return null}
+  try{st.textContent="Foto wird hochgeladen …";const r=await assets.upload(file);st.textContent="Foto hochgeladen.";return r.id}catch(e){st.textContent="Upload fehlgeschlagen: "+(e&&e.message||"bitte erneut versuchen");return null}
+}
+function ltabsHTML(){return `<div class="ltabs"><span>Sprache der Texte:</span>${LANGS.map(l=>`<button type="button" data-elang="${l}" aria-pressed="${l===elang}">${LN[l]}</button>`).join("")}</div>`}
+function stash(fields){fields.forEach(f=>{const el=$("#lf_"+f);if(el)work[fk(f,elang)]=el.value})}
+function renderAdmin(){
+  const b=$("#adminBody");
+  if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
+  if(tab==="p"){
+    const e=editing&&editing.type==="p"?editing.data:null;
+    if(!work)work={...(e||{})};
+    const catOpts=cats.map(c=>`<option value="${esc(c.id)}" ${work.cat===c.id?"selected":""}>${esc(c.name)}</option>`).join("");
+    const v=f=>esc(work[fk(f,elang)]||"");
+    b.innerHTML=`<form class="formcard" id="pForm"><b>${e&&e.id?"Produkt bearbeiten":"Neues Produkt"}</b>
+      <div class="grid2" style="margin-top:12px"><div class="field"><label for="fPrice">Preis (CHF)</label><input id="fPrice" type="number" step="0.05" min="0" required value="${esc(work.price??"")}"></div><div class="field"><label for="fCat">Kategorie</label><select id="fCat">${catOpts||'<option value="">Zuerst eine Kategorie anlegen</option>'}</select></div></div>
+      ${ltabsHTML()}
+      <div class="grid2"><div class="field"><label for="lf_name">Name (${LN[elang]})</label><input id="lf_name" ${elang==="de"?"required":""} value="${v("name")}"></div><div class="field"><label for="lf_badge">Etikett (${LN[elang]}, optional)</label><input id="lf_badge" value="${v("badge")}"></div></div>
+      <div class="field"><label for="lf_short">Kurzbeschreibung (${LN[elang]})</label><input id="lf_short" value="${v("short")}"></div>
+      <div class="field"><label for="lf_desc">Ausführliche Beschreibung (${LN[elang]})</label><textarea id="lf_desc" rows="4">${v("desc")}</textarea></div>
+      <p class="muted" style="font-size:.8rem;margin:0 0 10px">Leere Sprachen zeigen automatisch den deutschen Text.</p>
+      <div class="field"><label for="fImg">Foto ${work.img?"(ersetzen)":""}</label><input id="fImg" type="file" accept="image/*"></div>
+      <p class="status" id="pStatus"></p>
+      <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="pCancel">Abbrechen</button>':""}</div></form>
+      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)} · ${LANGS.filter(l=>l==="de"?p.name:p["name_"+l]).map(l=>LN[l]).join(" ")}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
+    const F=["name","badge","short","desc"];
+    $("#pForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(F);work.price=$("#fPrice").value;work.cat=$("#fCat").value;elang=l;renderAdmin()});
+    $("#pForm").onsubmit=async ev=>{ev.preventDefault();stash(F);const st=$("#pStatus");if(!work.name){st.textContent="Bitte zuerst den deutschen Namen eingeben.";return}
+      const id=e?.id||uid();let img=work.img||"";const f=$("#fImg").files[0];if(f){const r=await upload(f,st);if(r)img=r}
+      const data={price:Number($("#fPrice").value),cat:$("#fCat").value,img,order:work.order??Date.now()};
+      LANGS.forEach(l=>F.forEach(fl=>{const k=fk(fl,l);data[k]=(work[k]||"").trim()}));
+      try{await db.doc("products/"+id).set(data);toast("Produkt gespeichert");editing=null;work=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    if(e)$("#pCancel").onclick=()=>{editing=null;work=null;renderAdmin()};
+  } else if(tab==="c"){
+    const e=editing&&editing.type==="c"?editing.data:null;
+    if(!work)work={...(e||{})};
+    const v=f=>esc(work[fk(f,elang)]||"");
+    b.innerHTML=`<form class="formcard" id="cForm"><b>${e?"Kategorie bearbeiten":"Neue Kategorie"}</b>${ltabsHTML()}
+      <div class="grid2"><div class="field"><label for="lf_name">Name (${LN[elang]})</label><input id="lf_name" value="${v("name")}"></div><div class="field"><label for="lf_tagline">Kurzer Satz (${LN[elang]})</label><input id="lf_tagline" value="${v("tagline")}"></div></div>
+      <div class="field"><label for="cImg">Foto ${work.img?"(ersetzen)":""}</label><input id="cImg" type="file" accept="image/*"></div><p class="status" id="cStatus"></p>
+      <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="cCancel">Abbrechen</button>':""}</div></form>
+      <div class="alist">${[...cats].sort((a,b)=>(a.order??0)-(b.order??0)).map(c=>{const n=prods.filter(p=>p.cat===c.id).length;return `<div class="aitem"><div class="thumb">${c.img?`<img src="${imgSrc(c.img)}" alt="">`:""}</div><div><b>${esc(c.name)}</b><small>${n} Produkt${n===1?"":"e"}</small></div><div class="abtns">${confirmDel===c.id?(n?`<small style="color:#ff8a7a;align-self:center">Erst ${n} Produkt${n===1?"":"e"} verschieben</small><button data-nodel>OK</button>`:`<button class="danger" data-delc="${esc(c.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`):`<button data-editc="${esc(c.id)}">Bearbeiten</button><button class="danger" data-askc="${esc(c.id)}">Löschen</button>`}</div></div>`}).join("")||'<p class="muted">Noch keine Kategorien.</p>'}</div>`;
+    const F=["name","tagline"];
+    $("#cForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(F);elang=l;renderAdmin()});
+    $("#cForm").onsubmit=async ev=>{ev.preventDefault();stash(F);const st=$("#cStatus");if(!work.name){st.textContent="Bitte zuerst den deutschen Namen eingeben.";return}
+      const id=e?.id||uid();let img=work.img||"";const f=$("#cImg").files[0];if(f){const r=await upload(f,st);if(r)img=r}
+      const data={img,order:work.order??Date.now()};LANGS.forEach(l=>F.forEach(fl=>{const k=fk(fl,l);data[k]=(work[k]||"").trim()}));
+      try{await db.doc("categories/"+id).set(data);toast("Kategorie gespeichert");editing=null;work=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    if(e)$("#cCancel").onclick=()=>{editing=null;work=null;renderAdmin()};
+  } else {
+    if(!work){work={...texts};LANGS.forEach(l=>TEXT_KEYS.forEach(k=>{const kk=fk(k,l);if(!work[kk])work[kk]=I[l][k]}))}
+    const labels={kicker:"Kleine Überschrift (Startseite)",title:"Hauptüberschrift",lead:"Einleitungstext",storyTitle:"Über uns: Überschrift",storyText:"Über uns: Text",sig:"Über uns: Unterschrift",contact:"Kontaktzeile (Fusszeile)"};
+    const big={lead:3,storyText:7};
+    b.innerHTML=`<form class="formcard" id="tForm">${ltabsHTML()}${TEXT_KEYS.map(k=>`<div class="field"><label for="lf_${k}">${labels[k]} (${LN[elang]})</label>${big[k]?`<textarea id="lf_${k}" rows="${big[k]}">${esc(work[fk(k,elang)]||"")}</textarea>`:`<input id="lf_${k}" value="${esc(work[fk(k,elang)]||"")}">`}</div>`).join("")}<div class="field"><label for="tx_img">Über-uns-Foto ${texts.storyImg?"(ersetzen)":""}</label><input id="tx_img" type="file" accept="image/*"></div><p class="status" id="tStatus"></p><button class="btn small" type="submit">Texte speichern</button></form>`;
+    $("#tForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(TEXT_KEYS);elang=l;renderAdmin()});
+    $("#tForm").onsubmit=async ev=>{ev.preventDefault();stash(TEXT_KEYS);const st=$("#tStatus");const data={storyImg:texts.storyImg||""};LANGS.forEach(l=>TEXT_KEYS.forEach(k=>{const kk=fk(k,l);data[kk]=work[kk]||""}));
+      const fl=$("#tx_img").files[0];if(fl){const r=await upload(fl,st);if(r)data.storyImg=r}
+      try{await db.doc("content/site").set(data);toast("Texte gespeichert");work=null}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+  }
+}
+$("#adminBody").addEventListener("click",async e=>{
+  const d=e.target.dataset;
+  if(d.editp){editing={type:"p",data:{id:d.editp,...prods.find(p=>p.id===d.editp)}};work=null;confirmDel=null;renderAdmin();$("#adminBody").scrollTop=0}
+  else if(d.editc){editing={type:"c",data:{id:d.editc,...cats.find(c=>c.id===d.editc)}};work=null;confirmDel=null;renderAdmin();$("#adminBody").scrollTop=0}
+  else if(d.askp||d.askc){confirmDel=d.askp||d.askc;renderAdmin()}
+  else if("nodel" in d){confirmDel=null;renderAdmin()}
+  else if(d.delp){try{await db.doc("products/"+d.delp).delete();toast("Produkt gelöscht")}catch(er){toast("Löschen fehlgeschlagen")}confirmDel=null;renderAdmin()}
+  else if(d.delc){try{await db.doc("categories/"+d.delc).delete();toast("Kategorie gelöscht")}catch(er){toast("Löschen fehlgeschlagen")}confirmDel=null;if(filter===d.delc)filter="all";renderAdmin()}
+});
+
+/* ---------- boot ---------- */
+applyLang();
+(async()=>{
+  if(!window.claude||!window.claude.use){loaded=true;renderStore();return}
+  const timer=setTimeout(()=>{loaded=true;renderStore()},10000);
+  try{db=await window.claude.use("db")}catch(e){db=null}
+  try{user=await window.claude.use("user")}catch(e){user=null}
+  try{canEdit=!!(user&&await user.canEdit())}catch(e){canEdit=false}
+  if(canEdit){try{assets=await window.claude.use("assets")}catch(e){assets=null}$("#adminBtn").hidden=false}
+  if(!db){clearTimeout(timer);loaded=true;renderStore();return}
+  const snap=(name,cb)=>db.collection(name).onSnapshot(s=>{cb(s.docs.map(x=>({id:x.id,...x.data()})));clearTimeout(timer);loaded=true;renderStore();if($("#adminDrawer").classList.contains("on")&&!editing&&!work)renderAdmin()},()=>{clearTimeout(timer);loaded=true;renderStore()});
+  snap("categories",x=>cats=x);snap("products",x=>prods=x);
+  db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyLang()},()=>{});
+})();
+})();
+</script>
