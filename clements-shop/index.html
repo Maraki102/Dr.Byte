@@ -32,6 +32,7 @@ h2{font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.1}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:#15130fe6;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand img{height:50px;width:auto;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(circle at center,#000 60%,transparent 72%);mask-image:radial-gradient(circle at center,#000 60%,transparent 72%);filter:drop-shadow(0 0 8px rgba(227,154,59,.25))}
 .brand b{font-family:var(--display);font-style:italic;font-weight:600;font-size:1.7rem;line-height:1}
 .brand small{display:block;font-weight:800;font-size:.6rem;letter-spacing:.42em;color:var(--dust);margin-top:3px}
 .pulse{width:64px;height:22px}
@@ -190,6 +191,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 <header>
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Clement's Bar Shop">
+      <img src="logo-mark.png" alt="">
       <span><b>Clement's</b><small>BAR SHOP</small></span>
       <svg class="pulse" viewBox="0 0 64 22" aria-hidden="true"><defs><linearGradient id="pg"><stop offset="0" stop-color="#2a9d8f"/><stop offset=".5" stop-color="#e39a3b"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs><path d="M0 11 L18 11 L23 3 L28 19 L33 11 L42 11 L45 7 L48 15 L51 11 L64 11" fill="none" stroke="url(#pg)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
     </a>
@@ -210,7 +212,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     <div class="wash" style="width:380px;height:380px;background:var(--teal);right:6%;top:140px"></div>
     <div class="wrap">
       <div>
-        <img class="herologo" src="logo.jpg" alt="Clement's Bar Shop">
+        <img class="herologo" src="logo-qr.jpg" alt="Clement's Bar Shop">
         <div class="kicker" id="t_kicker"></div>
         <h1 id="t_title"></h1>
         <p class="lead" id="t_lead"></p>
@@ -294,7 +296,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 </main>
 
 <footer id="kontakt"><div class="wrap">
-  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
+  <div><div class="brand"><img src="logo-mark.png" alt="" style="height:64px"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
   <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li data-i18n="f_gifts"></li></ul></div>
   <div><h4>Service</h4><ul><li data-i18n="f_ship"></li><li data-i18n="f_ret"></li><li>FAQ</li></ul></div>
   <div><h4 data-i18n="f_legal"></h4><ul><li data-i18n="f_agb"></li><li data-i18n="f_priv"></li><li data-i18n="f_imp"></li></ul></div>
