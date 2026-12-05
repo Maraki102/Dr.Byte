@@ -68,15 +68,15 @@ section{padding-block:96px}
 .center{text-align:center}
 .sub{color:var(--dust);font-size:1.05rem;margin:12px auto 0;max-width:36em}
 /* story */
-.story{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;background:var(--paper);color:var(--ink);border-radius:36px;padding:72px clamp(24px,5vw,72px)}
-.story h2{color:var(--ink)}
-.story p{color:var(--ink2);font-size:1.06rem;line-height:1.85;margin:16px 0 0;white-space:pre-line}
-.story .kicker{color:var(--copper)}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center;color:var(--foam)}
+.story h2{color:var(--foam)}.story h2::after{content:"";display:block;width:56px;height:2px;background:var(--amber);margin-top:20px}
+.story p{color:#d9cbb0;font-size:1.06rem;line-height:1.85;margin:16px 0 0;white-space:pre-line}
+.story .kicker{color:var(--amber)}
 .sig{font-family:var(--display);font-style:italic;font-size:1.9rem;color:var(--copper);margin-top:22px}
-.story .photo{height:min(520px,80vw);border-radius:28px;transform:rotate(-2deg);box-shadow:20px 24px 50px #0005}
+.story .photo{height:min(560px,95vw);border-radius:24px;border:0;box-shadow:0 40px 80px #000a}
 .photo{position:relative;background:var(--oak2);border:1.5px dashed #4a4134;color:#7d7262;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;font-size:.75rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;overflow:hidden}
 .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.story .photo{background:#e6dbc6;border-color:#c9b99c;color:#9a8b70}
+.story .photo{background:var(--oak)}
 /* values */
 .values{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px;text-align:left}
 .val{background:var(--oak);border:1px solid var(--line);border-radius:24px;padding:30px}
@@ -188,7 +188,7 @@ footer .lk{color:inherit;text-decoration:none}footer .lk:hover,footer a:hover{co
   .usp .wrap{grid-template-columns:1fr 1fr}
   footer .wrap{grid-template-columns:1fr 1fr}
   section{padding-block:64px}
-  .story,.ritual{padding:44px 22px;gap:34px}
+  .ritual{padding:44px 22px;gap:34px}.story{gap:34px}
   .grid2{grid-template-columns:1fr}
   .pulse{display:none}
 }
