@@ -158,6 +158,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 .abtns .danger{border-color:#c0392b88;color:#ff8a7a}
 .formcard{background:var(--night);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:16px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pms{border:0;padding:0;margin:6px 0 14px;display:grid;gap:8px}.pms legend{font-size:.8rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--dust);margin-bottom:8px}.pm{display:grid;grid-template-columns:auto 34px 1fr;gap:10px;align-items:center;background:var(--night);border:1px solid var(--line);border-radius:14px;padding:10px 12px;cursor:pointer}.pm:has(input:checked){border-color:var(--amber);box-shadow:0 0 0 1px var(--amber)}.pm input{accent-color:var(--amber)}.pm .pic{width:34px;height:34px;border-radius:9px;background:var(--oak2);display:grid;place-items:center;font-weight:800;color:var(--amber)}.pm small{display:block;color:var(--dust);font-size:.76rem}.pm small.soon{color:var(--copper)}.pm.off{opacity:.75}.secure{text-align:center;font-size:.75rem;color:var(--dust);margin:10px 0 0}.bk{display:grid;grid-template-columns:90px 1fr auto;gap:8px;align-items:center;padding:8px 0;border-bottom:1px solid var(--line);font-size:.88rem}.bk span{color:var(--dust)}.bk b{word-break:break-all}.cp{background:transparent;border:1px solid var(--line);color:var(--foam);border-radius:99px;padding:4px 10px;font-size:.75rem}
 .status{font-size:.85rem;color:var(--dust);margin:8px 0;min-height:1.3em}
 .modal{position:fixed;inset:0;z-index:90;display:grid;place-items:center;padding:20px;pointer-events:none;opacity:0;transition:opacity .25s}
 .modal.on{opacity:1;pointer-events:auto}
@@ -228,7 +229,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     </div>
   </div>
 
-  <div class="usp"><div class="wrap"><span data-i18n="usp1"></span><span data-i18n="usp2"></span><span data-i18n="usp3"></span><span>TWINT · Visa · Mastercard</span></div></div>
+  <div class="usp"><div class="wrap"><span data-i18n="usp1"></span><span data-i18n="usp2"></span><span data-i18n="usp3"></span><span>TWINT · Visa · Mastercard · PayPal · Apple Pay</span></div></div>
 
   <section id="geschichte"><div class="wrap">
     <div class="story">
@@ -289,6 +290,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     <button role="tab" aria-selected="true" data-tab="p">Produkte</button>
     <button role="tab" aria-selected="false" data-tab="c">Kategorien</button>
     <button role="tab" aria-selected="false" data-tab="t">Texte</button>
+    <button role="tab" aria-selected="false" data-tab="z">Zahlungen</button>
   </div>
   <div class="dbody" id="adminBody"></div>
 </aside>
@@ -387,6 +389,56 @@ function applyLang(){
 $("#langSw").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang()});
 
 /* ---------- cart ---------- */
+/* ---------- payments ---------- */
+const PUBLIC_PAY={};
+let pay={...PUBLIC_PAY};
+const PI={
+de:{m_twint:"TWINT",m_card:"Kredit- & Debitkarte",m_card_s:"Visa · Mastercard · Amex",m_wallet:"Apple Pay / Google Pay",m_paypal:"PayPal",m_bank:"Überweisung",m_bank_s:"Vorauskasse, Versand nach Zahlungseingang",soon:"in Kürze",choose:"Zahlungsart wählen",place:"Weiter zur Zahlung",ord:"Bestellung",step1:"1. Bestellung senden",step1d:"Damit wir deine Adresse und Artikel erhalten.",sendMail:"Bestellung per E-Mail senden",step2:"2. Bezahlen",payNow:"Jetzt bezahlen",amountHint:"Bitte diesen Betrag eingeben:",ref:"Referenz",iban:"IBAN",holder:"Empfänger",bank:"Bank",copy:"Kopieren",copied:"Kopiert",done:"Fertig",thanks:"Danke für deine Bestellung! Du erhältst eine Bestätigung per E-Mail.",preview:"Vorschau: Diese Zahlungsart wird beim Live-Start aktiviert.",secure:"Sichere Zahlung · Verschlüsselte Übertragung",mailSubj:"Bestellung",phone:"Telefon (optional)"},
+en:{m_twint:"TWINT",m_card:"Credit & debit card",m_card_s:"Visa · Mastercard · Amex",m_wallet:"Apple Pay / Google Pay",m_paypal:"PayPal",m_bank:"Bank transfer",m_bank_s:"Prepayment, shipped once payment arrives",soon:"coming soon",choose:"Choose payment method",place:"Continue to payment",ord:"Order",step1:"1. Send your order",step1d:"So we receive your address and items.",sendMail:"Send order by email",step2:"2. Pay",payNow:"Pay now",amountHint:"Please enter this amount:",ref:"Reference",iban:"IBAN",holder:"Beneficiary",bank:"Bank",copy:"Copy",copied:"Copied",done:"Done",thanks:"Thank you for your order! You'll receive a confirmation by email.",preview:"Preview: this payment method will be activated at launch.",secure:"Secure payment · Encrypted connection",mailSubj:"Order",phone:"Phone (optional)"},
+it:{m_twint:"TWINT",m_card:"Carta di credito e debito",m_card_s:"Visa · Mastercard · Amex",m_wallet:"Apple Pay / Google Pay",m_paypal:"PayPal",m_bank:"Bonifico",m_bank_s:"Pagamento anticipato, spedizione alla ricezione",soon:"a breve",choose:"Scegli il pagamento",place:"Continua al pagamento",ord:"Ordine",step1:"1. Invia l'ordine",step1d:"Così riceviamo indirizzo e articoli.",sendMail:"Invia ordine via e-mail",step2:"2. Paga",payNow:"Paga ora",amountHint:"Inserisci questo importo:",ref:"Riferimento",iban:"IBAN",holder:"Beneficiario",bank:"Banca",copy:"Copia",copied:"Copiato",done:"Fatto",thanks:"Grazie per il tuo ordine! Riceverai una conferma via e-mail.",preview:"Anteprima: questo metodo sarà attivato al lancio.",secure:"Pagamento sicuro · Connessione criptata",mailSubj:"Ordine",phone:"Telefono (facoltativo)"},
+fr:{m_twint:"TWINT",m_card:"Carte de crédit et de débit",m_card_s:"Visa · Mastercard · Amex",m_wallet:"Apple Pay / Google Pay",m_paypal:"PayPal",m_bank:"Virement bancaire",m_bank_s:"Prépaiement, expédition à réception",soon:"bientôt",choose:"Choisir le paiement",place:"Continuer vers le paiement",ord:"Commande",step1:"1. Envoyer la commande",step1d:"Pour recevoir votre adresse et vos articles.",sendMail:"Envoyer la commande par e-mail",step2:"2. Payer",payNow:"Payer maintenant",amountHint:"Veuillez saisir ce montant :",ref:"Référence",iban:"IBAN",holder:"Bénéficiaire",bank:"Banque",copy:"Copier",copied:"Copié",done:"Terminé",thanks:"Merci pour votre commande ! Vous recevrez une confirmation par e-mail.",preview:"Aperçu : ce mode de paiement sera activé au lancement.",secure:"Paiement sécurisé · Connexion chiffrée",mailSubj:"Commande",phone:"Téléphone (facultatif)"}};
+const pt=k=>(PI[lang]&&PI[lang][k])||PI.de[k]||k;
+const okUrl=u=>typeof u==="string"&&/^https:\/\/[^\s"'<>]+$/.test(u.trim());
+const METHODS=[
+ {id:"twint",ic:"T",ok:()=>okUrl(pay.twintLink)||okUrl(pay.stripeLink)},
+ {id:"card",ic:"▭",sub:"m_card_s",ok:()=>okUrl(pay.stripeLink)},
+ {id:"wallet",ic:"◉",ok:()=>okUrl(pay.stripeLink)},
+ {id:"paypal",ic:"P",ok:()=>!!(pay.paypalMe||"").trim()},
+ {id:"bank",ic:"⇄",sub:"m_bank_s",ok:()=>!!(pay.iban||"").trim()}];
+let order=null;
+function orderNo(){const d=new Date(),p=n=>String(n).padStart(2,"0");return "CB-"+String(d.getFullYear()).slice(2)+p(d.getMonth()+1)+p(d.getDate())+"-"+Math.random().toString(36).slice(2,6).toUpperCase()}
+function payUrl(m,o){
+  const amt=o.total.toFixed(2);
+  if(m==="paypal"){const u=(pay.paypalMe||"").trim().replace(/^https?:\/\/(www\.)?paypal\.me\//i,"").replace(/[^A-Za-z0-9_.-]/g,"");return u?`https://paypal.me/${u}/${amt}CHF`:""}
+  const base=(m==="twint"&&okUrl(pay.twintLink))?pay.twintLink.trim():(okUrl(pay.stripeLink)?pay.stripeLink.trim():"");
+  if(!base)return "";
+  if(/stripe\.com/.test(base)){const sep=base.includes("?")?"&":"?";return base+sep+"prefilled_email="+encodeURIComponent(o.mail)+"&client_reference_id="+encodeURIComponent(o.no)}
+  return base;
+}
+function orderText(o){
+  const L=o.items.map(x=>`${x.q} × ${tr(x.p,"name")} — ${chf(x.p.price*x.q)}`).join("\n");
+  return `${pt("ord")} ${o.no}\n\n${L}\n${t("ship")}: ${o.ship?chf(o.ship):t("free")}\n${t("total")}: ${chf(o.total)}\n\n${t("pay")}: ${pt("m_"+o.method)}\n\n${o.name}\n${o.addr}\n${o.mail}${o.phone?"\n"+o.phone:""}`;
+}
+function checkoutForm(items,sum,ship){
+  const opts=METHODS.map((m,i)=>`<label class="pm${m.ok()?"":" off"}"><input type="radio" name="pm" value="${m.id}" ${i===0?"checked":""}><span class="pic">${m.ic}</span><span><b>${esc(pt("m_"+m.id))}</b>${m.sub?`<small>${esc(pt(m.sub))}</small>`:""}${m.ok()?"":`<small class="soon">${esc(pt("soon"))}</small>`}</span></label>`).join("");
+  return `<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required autocomplete="name"></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required autocomplete="email"></div><div class="field"><label for="coPhone">${esc(pt("phone"))}</label><input id="coPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required autocomplete="street-address"></textarea></div><fieldset class="pms"><legend>${esc(pt("choose"))}</legend>${opts}</fieldset><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(pt("place"))}</button><p class="secure">🔒 ${esc(pt("secure"))}</p></form>`;
+}
+function payStep(){
+  const o=order,m=METHODS.find(x=>x.id===o.method),url=payUrl(o.method,o),mail=(pay.orderMail||"").trim();
+  const mailto=mail?`mailto:${encodeURIComponent(mail)}?subject=${encodeURIComponent(pt("mailSubj")+" "+o.no)}&body=${encodeURIComponent(orderText(o))}`:"";
+  let p2="";
+  if(o.method==="bank"&&m.ok()){
+    const row=(k,v)=>`<div class="bk"><span>${esc(k)}</span><b>${esc(v)}</b><button type="button" class="cp" data-copy="${esc(v)}">${esc(pt("copy"))}</button></div>`;
+    p2=row(pt("holder"),pay.holder||"")+row(pt("iban"),pay.iban||"")+(pay.bank?row(pt("bank"),pay.bank):"")+row("CHF",o.total.toFixed(2))+row(pt("ref"),o.no);
+  }else if(url){
+    p2=`${(o.method!=="paypal"&&/stripe\.com/.test(url)&&pay.stripeOpenAmount)?`<p class="muted">${esc(pt("amountHint"))} <b>${chf(o.total)}</b></p>`:""}<a class="btn" href="${esc(url)}" target="_blank" rel="noopener" style="width:100%;justify-content:center">${esc(pt("payNow"))} · ${chf(o.total)}</a>`;
+  }else p2=`<p class="muted">${esc(pt("preview"))}</p>`;
+  return `<div class="ostep"><div class="kicker" style="margin:0 0 4px">${esc(pt("ord"))} ${esc(o.no)}</div>
+  <div class="formcard"><b>${esc(pt("step1"))}</b><p class="muted" style="margin:4px 0 12px;font-size:.88rem">${esc(pt("step1d"))}</p>${mailto?`<a class="btn ghost" href="${esc(mailto)}" style="width:100%;justify-content:center">✉ ${esc(pt("sendMail"))}</a>`:`<p class="muted">${esc(pt("preview"))}</p>`}</div>
+  <div class="formcard"><b>${esc(pt("step2"))} · ${esc(pt("m_"+o.method))}</b><div style="margin-top:12px">${p2}</div></div>
+  <button class="btn ghost small" id="coDone" style="width:100%;justify-content:center">${esc(pt("done"))}</button><p class="status" id="coNote"></p></div>`;
+}
+
 let cart={};try{cart=JSON.parse(localStorage.getItem("clem_cart")||"{}")||{}}catch(e){cart={}}
 function saveCart(){try{localStorage.setItem("clem_cart",JSON.stringify(cart))}catch(e){}renderCartCount()}
 function renderCartCount(){$("#cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0)}
@@ -396,11 +448,15 @@ function renderCart(step){
   const items=Object.entries(cart).map(([id,q])=>({p:prods.find(x=>x.id===id),q,id})).filter(x=>x.p);
   if(!items.length){body.innerHTML=`<p class="muted" style="padding:20px 0">${esc(t("emptyCart"))}</p>`;foot.innerHTML="";return}
   const sum=items.reduce((a,x)=>a+x.p.price*x.q,0),ship=sum>=80?0:7.9;
+  if(step==="pay"&&order){body.innerHTML=payStep();foot.innerHTML="";
+    $("#coDone").onclick=()=>{cart={};saveCart();order=null;body.innerHTML=`<p style="padding:20px 0">${esc(pt("thanks"))}</p>`};
+    body.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=pt("copied")}catch(e){}});
+    return}
   if(step==="checkout"){
-    body.innerHTML=`<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required></textarea></div><div class="field"><label for="coPay">${esc(t("pay"))}</label><select id="coPay"><option>TWINT</option><option>${esc(t("card"))}</option><option>${esc(t("invoice"))}</option></select></div><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(t("review"))}</button><p class="status" id="coNote"></p></form>`;
+    body.innerHTML=checkoutForm(items,sum,ship);
     foot.innerHTML=`<button class="btn ghost small" id="backCart" style="width:100%;justify-content:center">${esc(t("back"))}</button>`;
     $("#backCart").onclick=()=>renderCart();
-    $("#coForm").onsubmit=e=>{e.preventDefault();$("#coNote").textContent=t("coNote")};
+    $("#coForm").onsubmit=e=>{e.preventDefault();order={no:orderNo(),items,ship,total:sum+ship,method:(document.querySelector('input[name="pm"]:checked')||{}).value||"twint",name:$("#coName").value.trim(),mail:$("#coMail").value.trim(),phone:$("#coPhone").value.trim(),addr:$("#coAddr").value.trim()};renderCart("pay")};
     return;
   }
   body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:(CATIMG[x.p.cat]?`<img src="${CATIMG[x.p.cat]}" alt="">`:"")}</div><div><b>${esc(tr(x.p,"name"))}</b><div class="muted" style="font-size:.85rem">${chf(x.p.price)}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="−">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="+">+</button></div></div>`).join("");
@@ -454,6 +510,14 @@ function stash(fields){fields.forEach(f=>{const el=$("#lf_"+f);if(el)work[fk(f,e
 function renderAdmin(){
   const b=$("#adminBody");
   if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
+  if(tab==="z"){
+    const F=[["orderMail","E-Mail für Bestellungen","Hier kommen die Bestellungen der Kunden an.","email"],["stripeLink","Stripe Payment Link","Für Karten, Apple Pay, Google Pay und TWINT. In Stripe: Payment Links → Neuer Link → «Kunden wählen den Betrag». Link hier einfügen (https://buy.stripe.com/…).","url"],["twintLink","TWINT-Link (optional)","Nur falls du TWINT separat (nicht über Stripe) anbietest.","url"],["paypalMe","PayPal.me Name","Nur der Name aus paypal.me/NAME.","text"],["holder","Kontoinhaber (Überweisung)","","text"],["iban","IBAN","","text"],["bank","Bank","","text"]];
+    b.innerHTML=`<form class="formcard" id="zForm"><b>Zahlungsarten</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Jede Zahlungsart erscheint im Shop als aktiv, sobald ihr Feld ausgefüllt ist. Leere Felder = «in Kürze».</p>${F.map(([k,l,h,ty])=>`<div class="field"><label for="z_${k}">${l}</label><input id="z_${k}" type="${ty}" value="${esc(pay[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<label style="display:flex;gap:8px;align-items:center;font-size:.88rem;margin:6px 0 12px"><input type="checkbox" id="z_open" ${pay.stripeOpenAmount?"checked":""}> Stripe-Link mit freiem Betrag (Kunde tippt den Betrag ein)</label><button class="btn" type="submit">Speichern</button><p class="status" id="zStatus"></p></form>`;
+    $("#zForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#z_"+k).value.trim());data.stripeOpenAmount=$("#z_open").checked;
+      for(const k of ["stripeLink","twintLink"])if(data[k]&&!okUrl(data[k])){$("#zStatus").textContent="Der Link muss mit https:// beginnen.";return}
+      try{await db.doc("content/pay").set(data);toast("Zahlungen gespeichert")}catch(er){$("#zStatus").textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    return;
+  }
   if(tab==="p"){
     const e=editing&&editing.type==="p"?editing.data:null;
     if(!work)work={...(e||{})};
@@ -529,6 +593,7 @@ applyLang();
   if(!db){clearTimeout(timer);loaded=true;renderStore();return}
   const snap=(name,cb)=>db.collection(name).onSnapshot(s=>{cb(s.docs.map(x=>({id:x.id,...x.data()})));clearTimeout(timer);loaded=true;renderStore();if($("#adminDrawer").classList.contains("on")&&!editing&&!work)renderAdmin()},()=>{clearTimeout(timer);loaded=true;renderStore()});
   snap("categories",x=>cats=x);snap("products",x=>prods=x);
+  db.doc("content/pay").onSnapshot(d=>{pay={...PUBLIC_PAY,...((d&&d.exists&&d.data())||{})}},()=>{});
   db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyLang()},()=>{});
 })();
 })();
