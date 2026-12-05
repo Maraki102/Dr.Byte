@@ -128,6 +128,16 @@ footer{border-top:1px solid var(--line);color:var(--dust);font-size:.9rem}
 footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px;padding-block:56px 36px}
 footer h4{color:var(--foam);margin:0 0 8px;font-size:.95rem}
 footer ul{list-style:none;margin:0;padding:0;line-height:2}
+.lmodal .lcard{background:var(--oak);border:1px solid var(--line);border-radius:28px;max-width:780px;width:100%;max-height:88vh;overflow:auto;padding:clamp(24px,4vw,44px);position:relative}
+.lcard .x{position:absolute;top:14px;right:14px}.lcard h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:6px 0 10px}
+.legal{color:#d9cbb0;font-size:.93rem;line-height:1.65}.legal h3{color:var(--foam);font-size:1rem;margin:22px 0 6px}.legal p{margin:0 0 10px}.legal ul,.legal ol{margin:0 0 10px;padding-left:20px}.legal li{margin-bottom:6px}.legal a{color:var(--amber)}
+.ph{color:var(--copper);border-bottom:1px dashed var(--copper)}
+.lk{background:none;border:0;padding:0;color:var(--amber);font:inherit;text-decoration:underline;cursor:pointer}
+footer .lk{color:inherit;text-decoration:none}footer .lk:hover,footer a:hover{color:var(--foam)}
+.bind{background:var(--night);border:1px solid var(--line);border-radius:12px;padding:10px 14px;font-size:.85rem;color:var(--dust)}
+.stand{color:var(--dust);font-size:.8rem;margin-top:22px}
+.legalbar{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:18px 28px;font-size:.78rem;color:var(--dust)}
+.accept{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:.82rem;color:var(--dust);margin:4px 0 12px}.accept input{width:auto;margin-top:3px;accent-color:var(--amber)}
 /* drawers & modals */
 .scrim{position:fixed;inset:0;background:#000a;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s}
 .scrim.on{opacity:1;pointer-events:auto}
@@ -167,7 +177,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 .mcard .t{padding:30px;display:flex;flex-direction:column;gap:12px;position:relative}
 .mcard .x{position:absolute;top:14px;right:14px}
 .mcard p{white-space:pre-line;color:#d9cbb0;margin:0}
-.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%) translateY(30px);opacity:0;background:var(--foam);color:#1a140c;font-weight:800;padding:12px 20px;border-radius:99px;z-index:95;transition:.3s}
+.toast{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 22px);transform:translateX(-50%) translateY(30px);opacity:0;background:var(--foam);color:#1a140c;font-weight:800;padding:12px 20px;border-radius:99px;z-index:95;transition:.3s;pointer-events:none}
 .toast.on{opacity:1;transform:translateX(-50%)}
 @media (max-width:900px){
   nav{display:none}
@@ -270,11 +280,11 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 </main>
 
 <footer id="kontakt"><div class="wrap">
-  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
-  <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li data-i18n="f_gifts"></li></ul></div>
-  <div><h4>Service</h4><ul><li data-i18n="f_ship"></li><li data-i18n="f_ret"></li><li>FAQ</li></ul></div>
-  <div><h4 data-i18n="f_legal"></h4><ul><li data-i18n="f_agb"></li><li data-i18n="f_priv"></li><li data-i18n="f_imp"></li></ul></div>
-</div></footer>
+  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p><p id="coFoot" style="line-height:1.6"></p></div>
+  <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li><a href="#shop" data-i18n="f_gifts"></a></li></ul></div>
+  <div><h4>Service</h4><ul><li><button class="lk" data-legal="ship" data-i18n="f_ship"></button></li><li><button class="lk" data-legal="ret" data-i18n="f_ret"></button></li><li><a href="#kontakt" data-i18n="nav_contact"></a></li></ul></div>
+  <div><h4 data-i18n="f_legal"></h4><ul><li><button class="lk" data-legal="agb" data-i18n="f_agb"></button></li><li><button class="lk" data-legal="priv" data-i18n="f_priv"></button></li><li><button class="lk" data-legal="imp" data-i18n="f_imp"></button></li></ul></div>
+</div><div class="wrap legalbar" id="legalBar"></div></footer>
 
 <div class="scrim" id="scrim"></div>
 
@@ -291,11 +301,13 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     <button role="tab" aria-selected="false" data-tab="c">Kategorien</button>
     <button role="tab" aria-selected="false" data-tab="t">Texte</button>
     <button role="tab" aria-selected="false" data-tab="z">Zahlungen</button>
+    <button role="tab" aria-selected="false" data-tab="f">Firma &amp; Recht</button>
   </div>
   <div class="dbody" id="adminBody"></div>
 </aside>
 
 <div class="modal" id="pModal" role="dialog" aria-modal="true"><div class="mcard" id="pCard"></div></div>
+<div class="modal lmodal" id="lModal" role="dialog" aria-modal="true" aria-labelledby="lTitle"><div class="lcard" id="lCard"></div></div>
 <div class="toast" id="toast" role="status"></div>
 
 <script>
@@ -383,10 +395,150 @@ function applyLang(){
   const map={kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"};
   for(const k in map){const el=$(map[k]);if(el)el.textContent=textVal(k);}
   $("#storyPhoto").innerHTML=texts.storyImg?photoHTML(texts.storyImg):'<img src="img/story.jpg" alt="">';
-  renderStore();renderCartCount();
+  renderStore();renderCartCount();renderLegalFoot();renderCoFoot();
   if($("#cartDrawer").classList.contains("on"))renderCart();
 }
 $("#langSw").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang()});
+
+/* ---------- company & legal ---------- */
+const PUBLIC_CO={firma:"Clement's Bar Shop",inhaber:"",strasse:"",plzort:"",land:"Schweiz",email:"kontakt@clements-barshop.ch",tel:"",uid:"",hr:"",stand:"Dezember 2026"};
+let co={...PUBLIC_CO};
+const LT={
+de:{imp:"Impressum",priv:"Datenschutzerklärung",agb:"Allgemeine Geschäftsbedingungen",ship:"Versand & Lieferung",ret:"Rückgabe & Umtausch",bind:"",accept1:"Ich habe die ",accept2:"AGB",accept3:" gelesen und akzeptiere sie. Hinweise zum Datenschutz: ",accept4:"Datenschutzerklärung",accept5:".",prices:"Alle Preise in CHF, Endpreise inkl. allfälliger MWST, zzgl. Versand.",uid:"UID-Nr."},
+en:{imp:"Imprint",priv:"Privacy Policy",agb:"Terms & Conditions",ship:"Shipping & Delivery",ret:"Returns & Exchanges",bind:"This text is provided in German. Only the German version is legally binding.",accept1:"I have read and accept the ",accept2:"Terms & Conditions",accept3:". Privacy information: ",accept4:"Privacy Policy",accept5:".",prices:"All prices in CHF, final prices incl. any applicable VAT, plus shipping.",uid:"VAT/UID no."},
+it:{imp:"Impressum",priv:"Informativa sulla privacy",agb:"Condizioni generali di vendita",ship:"Spedizione e consegna",ret:"Resi e cambi",bind:"Il testo è disponibile in tedesco. Fa fede unicamente la versione tedesca.",accept1:"Ho letto e accetto le ",accept2:"Condizioni generali",accept3:". Informazioni sulla privacy: ",accept4:"Informativa sulla privacy",accept5:".",prices:"Tutti i prezzi in CHF, prezzi finali IVA inclusa se applicabile, spedizione esclusa.",uid:"N. IDI"},
+fr:{imp:"Mentions légales",priv:"Politique de confidentialité",agb:"Conditions générales de vente",ship:"Expédition et livraison",ret:"Retours et échanges",bind:"Ce texte est disponible en allemand. Seule la version allemande fait foi.",accept1:"J'ai lu et j'accepte les ",accept2:"CGV",accept3:". Protection des données : ",accept4:"Politique de confidentialité",accept5:".",prices:"Tous les prix en CHF, prix finaux TVA incluse le cas échéant, frais d'envoi en sus.",uid:"N° IDE"}};
+const lt=k=>(LT[lang]&&LT[lang][k]!==undefined?LT[lang][k]:LT.de[k]);
+function coVal(k,ph){const v=(co[k]||"").trim();return v?esc(v):`<span class="ph">${esc(ph)}</span>`}
+function coAddr(){return `${esc(co.firma||"Clement's Bar Shop")}<br>${co.inhaber?`Inhaber/in: ${esc(co.inhaber)}<br>`:""}${coVal("strasse","Strasse / Nr.")}<br>${coVal("plzort","PLZ Ort")}<br>${esc(co.land||"Schweiz")}`}
+function coMailLink(){const m=(co.email||"").trim();return m?`<a href="mailto:${esc(m)}">${esc(m)}</a>`:'<span class="ph">E-Mail</span>'}
+function uidVal(){return (co.uid||"").trim()?esc(co.uid):'<span class="ph">CHE-___.___.___</span>'}
+const LEGAL={
+imp:()=>`
+<h3>Kontaktadresse</h3><p>${coAddr()}</p>
+<p>E-Mail: ${coMailLink()}${co.tel?`<br>Telefon: ${esc(co.tel)}`:""}</p>
+<h3>Unternehmensangaben</h3>
+<p>Rechtsform: Einzelunternehmen${co.inhaber?` (Inhaber/in: ${esc(co.inhaber)})`:""}<br>
+UID-Nummer: ${uidVal()}<br>
+${co.hr?`Handelsregister: ${esc(co.hr)}<br>`:""}
+Mehrwertsteuer: ${(co.uid||"").trim()?`MWST-Nr. ${esc(co.uid)} MWST`:"Angaben folgen"}</p>
+<h3>Verantwortlich für den Inhalt</h3><p>${esc(co.inhaber||co.firma||"Clement's Bar Shop")}, Adresse wie oben.</p>
+<h3>Haftungsausschluss</h3>
+<p>Wir prüfen die Inhalte dieser Website mit grösster Sorgfalt. Für die Richtigkeit, Vollständigkeit und Aktualität der Informationen übernehmen wir jedoch keine Gewähr. Haftungsansprüche wegen Schäden materieller oder immaterieller Art, die aus dem Zugriff auf, der Nutzung oder Nichtnutzung der veröffentlichten Informationen, durch Missbrauch der Verbindung oder durch technische Störungen entstanden sind, werden – soweit gesetzlich zulässig – ausgeschlossen. Wir behalten uns vor, Teile der Website oder das gesamte Angebot ohne Ankündigung zu verändern, zu ergänzen, zu löschen oder zeitweise einzustellen.</p>
+<h3>Haftung für Links</h3>
+<p>Verweise und Links auf Websites Dritter (z. B. Zahlungsanbieter) liegen ausserhalb unseres Verantwortungsbereichs. Der Zugriff und die Nutzung solcher Websites erfolgen auf eigene Gefahr. Für deren Inhalte sind ausschliesslich die jeweiligen Anbieter verantwortlich.</p>
+<h3>Urheberrechte</h3>
+<p>Die Urheber- und alle anderen Rechte an Inhalten, Bildern, Videos, Logos und anderen Dateien auf dieser Website gehören ausschliesslich Clement's Bar Shop oder den speziell genannten Rechteinhabern. Für die Reproduktion jeglicher Elemente ist die vorgängige schriftliche Zustimmung der Rechteinhaber einzuholen.</p>
+<h3>Datenschutz</h3><p>Informationen zur Bearbeitung von Personendaten finden Sie in unserer <button class="lk" data-legal="priv">Datenschutzerklärung</button>.</p>`,
+
+priv:()=>`
+<p>Mit dieser Datenschutzerklärung informieren wir darüber, welche Personendaten wir im Zusammenhang mit unserer Website und unserem Online-Shop bearbeiten, zu welchen Zwecken und auf welcher Grundlage. Sie richtet sich nach dem schweizerischen Bundesgesetz über den Datenschutz (DSG) sowie – soweit anwendbar – nach der Datenschutz-Grundverordnung der EU (DSGVO).</p>
+<h3>1. Verantwortlicher</h3>
+<p>${coAddr()}<br>E-Mail: ${coMailLink()}</p>
+<p>Anfragen zum Datenschutz richten Sie bitte an die obige E-Mail-Adresse.</p>
+<h3>2. Welche Daten wir bearbeiten</h3>
+<ul>
+<li><b>Bestell- und Kontaktdaten:</b> Name, Liefer- und Rechnungsadresse, E-Mail-Adresse, optional Telefonnummer, bestellte Artikel, Beträge, Bestellnummer, gewählte Zahlungsart sowie Ihre Korrespondenz mit uns.</li>
+<li><b>Zahlungsdaten:</b> Karten-, TWINT-, PayPal- oder Wallet-Daten geben Sie ausschliesslich direkt beim jeweiligen Zahlungsanbieter ein. Wir erhalten davon nur die Bestätigung der Zahlung und die für die Zuordnung nötigen Angaben (z. B. Betrag, Referenz, Name, E-Mail). Bei Überweisung erhalten wir die Angaben Ihrer Bank zur Zahlung (Name, IBAN, Betrag, Referenz).</li>
+<li><b>Technische Daten:</b> Beim Aufruf der Website verarbeiten der Hosting-Anbieter und eingebundene Dienste automatisch technische Angaben wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Diese Daten sind zur Auslieferung und Sicherheit der Website erforderlich.</li>
+<li><b>Lokale Speicherung im Browser:</b> Ihr Warenkorb und Ihre Sprachwahl werden ausschliesslich lokal in Ihrem Browser (Local Storage) gespeichert und nicht an uns übertragen. Sie können diese Daten jederzeit über die Einstellungen Ihres Browsers löschen.</li>
+</ul>
+<p>Wir setzen <b>keine</b> Analyse-, Tracking- oder Werbe-Cookies ein und erstellen keine Nutzerprofile.</p>
+<h3>3. Zwecke und Rechtsgrundlagen</h3>
+<ul>
+<li>Abwicklung von Bestellungen, Lieferung, Zahlung, Rückgaben und Gewährleistung (Vertragserfüllung; Art. 6 Abs. 1 lit. b DSGVO);</li>
+<li>Beantwortung Ihrer Anfragen und Kundenservice (Vertragserfüllung bzw. berechtigtes Interesse; Art. 6 Abs. 1 lit. b/f DSGVO);</li>
+<li>Erfüllung gesetzlicher Pflichten, insbesondere handels- und steuerrechtlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO);</li>
+<li>Betrieb, Sicherheit und Missbrauchsverhinderung der Website (berechtigtes Interesse; Art. 6 Abs. 1 lit. f DSGVO).</li>
+</ul>
+<p>Nach schweizerischem Recht bearbeiten wir Personendaten gestützt auf die Grundsätze des DSG, insbesondere zur Erfüllung des Vertrags und aufgrund unseres überwiegenden Interesses.</p>
+<h3>4. Empfänger und Dienstleister</h3>
+<p>Wir geben Personendaten nur weiter, soweit dies für die genannten Zwecke erforderlich ist, insbesondere an:</p>
+<ul>
+<li><b>Zahlungsanbieter</b> – je nach gewählter Zahlungsart: Stripe (Stripe Payments Europe, Ltd., Irland, mit Konzerngesellschaften in den USA) für Kredit- und Debitkarten, Apple Pay, Google Pay und TWINT; TWINT AG, Schweiz; PayPal (Europe) S.à r.l. et Cie, S.C.A., Luxemburg; sowie unsere Bank bei Überweisungen. Es gelten zusätzlich die Datenschutzbestimmungen dieser Anbieter.</li>
+<li><b>Versanddienstleister</b> (z. B. Die Schweizerische Post AG) – Name und Lieferadresse zur Zustellung.</li>
+<li><b>Hosting-Anbieter</b> – die Website wird derzeit über die Plattform claude.ai von Anthropic, PBC, USA, bereitgestellt.</li>
+<li><b>Schriftarten</b> – zur Darstellung laden wir Schriftarten von Google Fonts (Google LLC, USA bzw. Google Ireland Ltd.). Dabei wird Ihre IP-Adresse an Google übermittelt.</li>
+<li><b>E-Mail-Anbieter</b> – Bestellungen und Anfragen, die Sie uns per E-Mail senden, werden bei unserem E-Mail-Dienstleister gespeichert.</li>
+<li><b>Behörden</b>, soweit wir gesetzlich dazu verpflichtet sind.</li>
+</ul>
+<h3>5. Bekanntgabe ins Ausland</h3>
+<p>Einzelne Empfänger haben ihren Sitz oder Server ausserhalb der Schweiz, namentlich in der EU/im EWR und in den USA. In Staaten ohne angemessenes Datenschutzniveau stellen wir den Schutz durch anerkannte Garantien sicher, insbesondere durch die Zertifizierung des Empfängers unter dem Swiss-U.S. bzw. EU-U.S. Data Privacy Framework oder durch Standardvertragsklauseln der Europäischen Kommission in der vom EDÖB anerkannten Fassung.</p>
+<h3>6. Aufbewahrungsdauer</h3>
+<p>Wir bewahren Personendaten nur so lange auf, wie es für die Zwecke erforderlich ist. Buchungsrelevante Bestell- und Zahlungsdaten bewahren wir während der gesetzlichen Frist von zehn Jahren auf (Art. 958f OR). Anfragen ohne Bestellung löschen wir in der Regel spätestens zwei Jahre nach Abschluss.</p>
+<h3>7. Newsletter</h3>
+<p>Der Newsletter befindet sich im Aufbau. Derzeit werden im Anmeldefeld eingegebene E-Mail-Adressen weder gespeichert noch übermittelt. Vor dem Start informieren wir an dieser Stelle über den Versanddienst; die Anmeldung erfolgt dann nur mit Ihrer Einwilligung und kann jederzeit widerrufen werden.</p>
+<h3>8. Datensicherheit</h3>
+<p>Wir treffen angemessene technische und organisatorische Massnahmen zum Schutz Ihrer Daten. Die Website wird verschlüsselt (HTTPS/TLS) übertragen. Zahlungsdaten werden ausschliesslich von zertifizierten Zahlungsanbietern verarbeitet. Bitte beachten Sie, dass die Übermittlung per unverschlüsselter E-Mail Sicherheitsrisiken birgt.</p>
+<h3>9. Ihre Rechte</h3>
+<p>Sie haben im Rahmen des anwendbaren Rechts das Recht auf Auskunft über Ihre Personendaten, auf Berichtigung, Löschung oder Einschränkung der Bearbeitung, auf Widerspruch gegen die Bearbeitung, auf Herausgabe bzw. Übertragung Ihrer Daten sowie auf Widerruf einer Einwilligung mit Wirkung für die Zukunft. Gesetzliche Aufbewahrungspflichten bleiben vorbehalten. Zur Ausübung Ihrer Rechte genügt eine E-Mail an uns; wir können einen Identitätsnachweis verlangen.</p>
+<p>Sie haben zudem das Recht, sich bei der zuständigen Aufsichtsbehörde zu beschweren – in der Schweiz beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB, www.edoeb.admin.ch), im EWR bei der Aufsichtsbehörde Ihres Wohnsitzstaates.</p>
+<h3>10. Automatisierte Entscheidungen</h3>
+<p>Wir treffen keine automatisierten Einzelentscheidungen und führen kein Profiling durch.</p>
+<h3>11. Änderungen</h3>
+<p>Wir können diese Datenschutzerklärung jederzeit anpassen. Es gilt die jeweils auf dieser Website veröffentlichte Fassung.</p>`,
+
+agb:()=>`
+<h3>1. Geltungsbereich</h3>
+<p>Diese Allgemeinen Geschäftsbedingungen (AGB) gelten für alle Bestellungen über den Online-Shop von ${esc(co.firma||"Clement's Bar Shop")}, ${coVal("strasse","Strasse / Nr.")}, ${coVal("plzort","PLZ Ort")} (nachfolgend «wir»). Massgebend ist die zum Zeitpunkt der Bestellung gültige Fassung. Abweichende Bedingungen des Kunden gelten nur, wenn wir ihnen ausdrücklich schriftlich zustimmen.</p>
+<h3>2. Angebot</h3>
+<p>Wir verkaufen Bar-Equipment und Zubehör; wir verkaufen keine alkoholischen Getränke. Die Darstellung der Produkte im Shop stellt kein verbindliches Angebot dar. Abbildungen können vom Produkt geringfügig abweichen (z. B. Farbe, Oberfläche). Alle Angebote gelten, solange der Vorrat reicht.</p>
+<h3>3. Vertragsschluss</h3>
+<p>Mit dem Absenden der Bestellung geben Sie ein verbindliches Angebot zum Kauf der gewählten Artikel ab. Der Vertrag kommt zustande, sobald wir die Bestellung per E-Mail bestätigen oder die Ware versenden. Wir können Bestellungen ohne Angabe von Gründen ablehnen, z. B. bei fehlender Verfügbarkeit; bereits geleistete Zahlungen erstatten wir in diesem Fall umgehend.</p>
+<h3>4. Preise</h3>
+<p>Alle Preise verstehen sich in Schweizer Franken (CHF) als Endpreise inklusive allfälliger Mehrwertsteuer. Hinzu kommen Versandkosten gemäss Ziffer 6. Massgebend ist der Preis zum Zeitpunkt der Bestellung. Offensichtliche Preis- oder Schreibfehler bleiben vorbehalten.</p>
+<h3>5. Zahlung</h3>
+<p>Wir akzeptieren – sofern im Bestellprozess als verfügbar angezeigt – TWINT, Kredit- und Debitkarten (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal sowie Vorauskasse per Banküberweisung. Kartenzahlungen, Wallets und TWINT werden über den Zahlungsdienstleister Stripe abgewickelt, PayPal über PayPal; es gelten ergänzend deren Bedingungen. Die Zahlung ist mit der Bestellung fällig. Bei Banküberweisung ist der Betrag unter Angabe der Bestellnummer innert 10 Tagen zu überweisen; andernfalls können wir vom Vertrag zurücktreten. Die Ware wird nach Zahlungseingang versandt.</p>
+<h3>6. Lieferung und Versandkosten</h3>
+<p>Wir liefern an Adressen in der Schweiz und im Fürstentum Liechtenstein. Die Versandkosten betragen CHF 7.90 pro Bestellung; ab einem Warenwert von CHF 80.00 liefern wir versandkostenfrei. Lieferbare Artikel werden in der Regel innert 2–5 Werktagen nach Zahlungseingang versandt. Lieferfristen sind unverbindliche Richtwerte. Bei Verzögerungen informieren wir Sie umgehend; Sie können in diesem Fall kostenlos vom Kauf zurücktreten. Nutzen und Gefahr gehen mit der Übergabe der Ware an Sie über.</p>
+<h3>7. Rückgaberecht (30 Tage)</h3>
+<p>Ein gesetzliches Widerrufsrecht für Online-Käufe besteht in der Schweiz nicht. Wir gewähren Ihnen freiwillig ein Rückgaberecht von 30 Tagen ab Erhalt der Ware. Voraussetzungen: Die Ware ist unbenutzt, unbeschädigt, vollständig und in der Originalverpackung; die Rückgabe wird uns vorgängig per E-Mail unter Angabe der Bestellnummer angemeldet. Die Kosten der Rücksendung trägt der Kunde, ausser bei mangelhafter oder falsch gelieferter Ware. Nach Eingang und Prüfung erstatten wir den Kaufpreis innert 14 Tagen über die ursprüngliche Zahlungsart bzw. per Überweisung. Die ursprünglichen Versandkosten werden nur bei vollständiger Rückgabe der Bestellung erstattet.</p>
+<h3>8. Gewährleistung</h3>
+<p>Wir gewährleisten, dass die Ware bei Übergabe frei von Mängeln ist. Bitte prüfen Sie die Ware nach Erhalt und melden Sie offensichtliche Mängel oder Transportschäden möglichst innert 7 Tagen, versteckte Mängel sofort nach Entdeckung per E-Mail mit Foto. Die Gewährleistungsfrist beträgt zwei Jahre ab Übergabe. Bei berechtigten Mängeln leisten wir nach unserer Wahl Reparatur oder Ersatz; ist dies nicht möglich, können Sie eine Preisminderung oder die Rückabwicklung des Kaufs verlangen. Ausgeschlossen sind normale Abnützung sowie Schäden durch unsachgemässe Verwendung, Pflege oder Reinigung (z. B. Missachtung der Hinweise zur Spülmaschinentauglichkeit). Zwingende gesetzliche Ansprüche bleiben vorbehalten.</p>
+<h3>9. Haftung</h3>
+<p>Wir haften für Schäden nur bei Vorsatz oder grober Fahrlässigkeit. Die Haftung für leichte Fahrlässigkeit, für indirekte Schäden und Folgeschäden sowie für entgangenen Gewinn ist – soweit gesetzlich zulässig – ausgeschlossen. Zwingende Haftung, insbesondere nach dem Produktehaftpflichtgesetz und für Personenschäden, bleibt vorbehalten. Barwerkzeuge (z. B. Messer, Reiben, Glas) sind sachgemäss zu verwenden und ausser Reichweite von Kindern aufzubewahren.</p>
+<h3>10. Datenschutz</h3>
+<p>Für die Bearbeitung Ihrer Personendaten gilt unsere <button class="lk" data-legal="priv">Datenschutzerklärung</button>.</p>
+<h3>11. Anwendbares Recht und Gerichtsstand</h3>
+<p>Es gilt ausschliesslich schweizerisches Recht unter Ausschluss des Übereinkommens der Vereinten Nationen über Verträge über den internationalen Warenkauf (CISG). Gerichtsstand ist der Sitz von ${esc(co.firma||"Clement's Bar Shop")}. Für Konsumentinnen und Konsumenten gelten die zwingenden Gerichtsstände gemäss Art. 32 ZPO, insbesondere der Gerichtsstand an ihrem Wohnsitz.</p>
+<h3>12. Schlussbestimmungen</h3>
+<p>Sollte eine Bestimmung dieser AGB unwirksam sein, bleibt die Wirksamkeit der übrigen Bestimmungen unberührt. Wir können diese AGB jederzeit anpassen; für eine Bestellung gilt die bei deren Abschluss veröffentlichte Fassung.</p>`,
+
+ship:()=>`
+<h3>Liefergebiet</h3><p>Schweiz und Fürstentum Liechtenstein.</p>
+<h3>Versandkosten</h3><p>CHF 7.90 pro Bestellung. Ab einem Bestellwert von CHF 80.00 ist der Versand kostenlos.</p>
+<h3>Lieferzeit</h3><p>Lieferbare Artikel versenden wir in der Regel innert 2–5 Werktagen nach Zahlungseingang mit der Schweizerischen Post. Bei Vorauskasse per Überweisung beginnt die Frist mit dem Zahlungseingang auf unserem Konto.</p>
+<h3>Verpackung</h3><p>Glas und empfindliche Werkzeuge werden bruchsicher verpackt. Transportschäden melden Sie bitte möglichst innert 7 Tagen mit Foto an ${coMailLink()}.</p>
+<p class="muted">Massgebend sind unsere <button class="lk" data-legal="agb">AGB</button>.</p>`,
+
+ret:()=>`
+<h3>30 Tage Rückgabe</h3><p>Nicht zufrieden? Unbenutzte Artikel in Originalverpackung können Sie innert 30 Tagen ab Erhalt zurückgeben. Dieses Rückgaberecht gewähren wir freiwillig.</p>
+<h3>So funktioniert es</h3>
+<ol><li>Senden Sie uns eine E-Mail an ${coMailLink()} mit Ihrer Bestellnummer und den Artikeln, die Sie zurückgeben möchten.</li>
+<li>Wir bestätigen die Rückgabe und senden Ihnen die Rücksendeadresse.</li>
+<li>Senden Sie die Ware gut verpackt zurück. Die Kosten der Rücksendung trägt der Kunde (ausser bei Mängeln oder Falschlieferung).</li>
+<li>Nach Prüfung erstatten wir den Betrag innert 14 Tagen über Ihre ursprüngliche Zahlungsart oder per Überweisung.</li></ol>
+<h3>Mängel und Gewährleistung</h3><p>Defekte oder falsch gelieferte Artikel ersetzen oder erstatten wir selbstverständlich kostenlos. Es gilt die gesetzliche Gewährleistung von zwei Jahren.</p>
+<p class="muted">Einzelheiten regeln unsere <button class="lk" data-legal="agb">AGB</button> (Ziffern 7 und 8).</p>`
+};
+const LSLUG={imp:"impressum",priv:"datenschutz",agb:"agb",ship:"versand",ret:"rueckgabe"};
+function openLegal(k){
+  if(!LEGAL[k])return;
+  const bind=lt("bind");
+  $("#lCard").innerHTML=`<button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">Clement's Bar Shop</div><h2 id="lTitle">${esc(lt(k))}</h2>${bind?`<p class="bind">${esc(bind)}</p>`:""}<div class="legal" lang="de">${LEGAL[k]()}</div><p class="stand">Stand: ${esc(co.stand||PUBLIC_CO.stand)}</p>`;
+  $("#lCard [data-close]").onclick=closeAll;
+  closeAll();$("#scrim").classList.add("on");$("#lModal").classList.add("on");$("#lCard").scrollTop=0;
+  try{history.replaceState(null,"","#"+LSLUG[k])}catch(e){}
+}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-legal]");if(!b)return;e.preventDefault();openLegal(b.dataset.legal)});
+$("#lModal").addEventListener("click",e=>{if(e.target.id==="lModal")closeAll()});
+function renderCoFoot(){const el=$("#coFoot");if(el)el.innerHTML=`${coVal("strasse","Strasse / Nr.")}<br>${coVal("plzort","PLZ Ort")}, ${esc(co.land||"Schweiz")}${co.tel?`<br>${esc(co.tel)}`:""}`}
+{const h=(location.hash||"").slice(1);const k=Object.keys(LSLUG).find(x=>LSLUG[x]===h);if(k)setTimeout(()=>openLegal(k),60)}
+function renderLegalFoot(){
+  const el=$("#legalBar");if(!el)return;
+  const parts=[esc(co.firma||"Clement's Bar Shop"),co.inhaber?esc(co.inhaber):"",`${coVal("strasse","Strasse / Nr.")}, ${coVal("plzort","PLZ Ort")}, ${esc(co.land||"Schweiz")}`,`${esc(lt("uid"))}: ${(co.uid||"").trim()?esc(co.uid):"—"}`].filter(Boolean);
+  el.innerHTML=`<span>© ${new Date().getFullYear()} ${parts.join(" · ")}</span><span>${esc(lt("prices"))}</span>`;
+}
 
 /* ---------- cart ---------- */
 /* ---------- payments ---------- */
@@ -421,7 +573,7 @@ function orderText(o){
 }
 function checkoutForm(items,sum,ship){
   const opts=METHODS.map((m,i)=>`<label class="pm${m.ok()?"":" off"}"><input type="radio" name="pm" value="${m.id}" ${i===0?"checked":""}><span class="pic">${m.ic}</span><span><b>${esc(pt("m_"+m.id))}</b>${m.sub?`<small>${esc(pt(m.sub))}</small>`:""}${m.ok()?"":`<small class="soon">${esc(pt("soon"))}</small>`}</span></label>`).join("");
-  return `<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required autocomplete="name"></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required autocomplete="email"></div><div class="field"><label for="coPhone">${esc(pt("phone"))}</label><input id="coPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required autocomplete="street-address"></textarea></div><fieldset class="pms"><legend>${esc(pt("choose"))}</legend>${opts}</fieldset><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(pt("place"))}</button><p class="secure">🔒 ${esc(pt("secure"))}</p></form>`;
+  return `<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required autocomplete="name"></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required autocomplete="email"></div><div class="field"><label for="coPhone">${esc(pt("phone"))}</label><input id="coPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required autocomplete="street-address"></textarea></div><fieldset class="pms"><legend>${esc(pt("choose"))}</legend>${opts}</fieldset><label class="accept"><input type="checkbox" id="coAgb" required><span>${esc(lt("accept1"))}<button type="button" class="lk" data-legal="agb">${esc(lt("accept2"))}</button>${esc(lt("accept3"))}<button type="button" class="lk" data-legal="priv">${esc(lt("accept4"))}</button>${esc(lt("accept5"))}</span></label><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(pt("place"))}</button><p class="secure">🔒 ${esc(pt("secure"))}</p></form>`;
 }
 function payStep(){
   const o=order,m=METHODS.find(x=>x.id===o.method),url=payUrl(o.method,o),mail=(pay.orderMail||"").trim();
@@ -467,7 +619,7 @@ $("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.tar
 
 /* ---------- drawers ---------- */
 function openD(id){$("#scrim").classList.add("on");const d=$(id);d.classList.add("on");d.setAttribute("aria-hidden","false")}
-function closeAll(){$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on")}
+function closeAll(){$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on");if($("#lModal").classList.contains("on")){$("#lModal").classList.remove("on");try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
 $("#scrim").onclick=closeAll;document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
 $("#cartBtn").onclick=()=>{renderCart();openD("#cartDrawer")};
@@ -510,6 +662,13 @@ function stash(fields){fields.forEach(f=>{const el=$("#lf_"+f);if(el)work[fk(f,e
 function renderAdmin(){
   const b=$("#adminBody");
   if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
+  if(tab==="f"){
+    const F=[["firma","Firmenname",""],["inhaber","Inhaber/in (Vor- und Nachname)","Erscheint im Impressum. Bei einer GmbH/AG hier den Firmennamen mit Rechtsform eintragen."],["strasse","Strasse und Nr.",""],["plzort","PLZ und Ort",""],["land","Land",""],["email","E-Mail (Impressum & Datenschutz)",""],["tel","Telefon (optional)",""],["uid","UID-Nummer (optional)","Format CHE-123.456.789. Leer lassen, solange keine vorhanden ist."],["hr","Handelsregister (optional)","z. B. «Handelsregister des Kantons Zürich». Nur ausfüllen, wenn eingetragen."],["stand","Stand der Rechtstexte","z. B. Dezember 2026"]];
+    b.innerHTML=`<form class="formcard" id="fForm"><b>Firmenangaben</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Diese Angaben erscheinen in Impressum, Datenschutzerklärung, AGB und in der Fusszeile.</p>${F.map(([k,l,h])=>`<div class="field"><label for="f_${k}">${l}</label><input id="f_${k}" value="${esc(co[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<button class="btn" type="submit">Speichern</button><p class="status" id="fStatus"></p></form>`;
+    $("#fForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#f_"+k).value.trim());
+      try{await db.doc("content/company").set(data);toast("Firmenangaben gespeichert")}catch(er){$("#fStatus").textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+    return;
+  }
   if(tab==="z"){
     const F=[["orderMail","E-Mail für Bestellungen","Hier kommen die Bestellungen der Kunden an.","email"],["stripeLink","Stripe Payment Link","Für Karten, Apple Pay, Google Pay und TWINT. In Stripe: Payment Links → Neuer Link → «Kunden wählen den Betrag». Link hier einfügen (https://buy.stripe.com/…).","url"],["twintLink","TWINT-Link (optional)","Nur falls du TWINT separat (nicht über Stripe) anbietest.","url"],["paypalMe","PayPal.me Name","Nur der Name aus paypal.me/NAME.","text"],["holder","Kontoinhaber (Überweisung)","","text"],["iban","IBAN","","text"],["bank","Bank","","text"]];
     b.innerHTML=`<form class="formcard" id="zForm"><b>Zahlungsarten</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Jede Zahlungsart erscheint im Shop als aktiv, sobald ihr Feld ausgefüllt ist. Leere Felder = «in Kürze».</p>${F.map(([k,l,h,ty])=>`<div class="field"><label for="z_${k}">${l}</label><input id="z_${k}" type="${ty}" value="${esc(pay[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<label style="display:flex;gap:8px;align-items:center;font-size:.88rem;margin:6px 0 12px"><input type="checkbox" id="z_open" ${pay.stripeOpenAmount?"checked":""}> Stripe-Link mit freiem Betrag (Kunde tippt den Betrag ein)</label><button class="btn" type="submit">Speichern</button><p class="status" id="zStatus"></p></form>`;
@@ -593,6 +752,7 @@ applyLang();
   if(!db){clearTimeout(timer);loaded=true;renderStore();return}
   const snap=(name,cb)=>db.collection(name).onSnapshot(s=>{cb(s.docs.map(x=>({id:x.id,...x.data()})));clearTimeout(timer);loaded=true;renderStore();if($("#adminDrawer").classList.contains("on")&&!editing&&!work)renderAdmin()},()=>{clearTimeout(timer);loaded=true;renderStore()});
   snap("categories",x=>cats=x);snap("products",x=>prods=x);
+  db.doc("content/company").onSnapshot(d=>{co={...PUBLIC_CO,...((d&&d.exists&&d.data())||{})};renderLegalFoot();renderCoFoot()},()=>{});
   db.doc("content/pay").onSnapshot(d=>{pay={...PUBLIC_PAY,...((d&&d.exists&&d.data())||{})}},()=>{});
   db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyLang()},()=>{});
 })();
