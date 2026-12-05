@@ -69,7 +69,7 @@ section{padding-block:96px}
 .sub{color:var(--dust);font-size:1.05rem;margin:12px auto 0;max-width:36em}
 /* story */
 .story{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,6vw,96px);align-items:center;color:var(--foam)}
-.story h2{color:var(--foam)}.story .kicker::after{content:"";display:block;width:56px;height:2px;background:var(--amber);margin-top:16px}
+.story h2{color:var(--foam)}.story h2::after{content:"";display:block;width:56px;height:2px;background:var(--amber);margin-top:20px}
 .story p{color:#d9cbb0;font-size:1.06rem;line-height:1.85;margin:16px 0 0;white-space:pre-line}
 .story .kicker{color:var(--amber)}
 .sig{font-family:var(--display);font-style:italic;font-size:1.9rem;color:var(--copper);margin-top:22px}
@@ -138,6 +138,7 @@ footer .lk{color:inherit;text-decoration:none}footer .lk:hover,footer a:hover{co
 .stand{color:var(--dust);font-size:.8rem;margin-top:22px}
 .legalbar{border-top:1px solid var(--line);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding-block:18px 28px;font-size:.78rem;color:var(--dust)}
 .accept{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;font-size:.82rem;color:var(--dust);margin:4px 0 12px}.accept input{width:auto;margin-top:3px;accent-color:var(--amber)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 /* drawers & modals */
 .scrim{position:fixed;inset:0;background:#000a;z-index:70;opacity:0;pointer-events:none;transition:opacity .25s}
 .scrim.on{opacity:1;pointer-events:auto}
@@ -230,7 +231,7 @@ footer .lk{color:inherit;text-decoration:none}footer .lk:hover,footer a:hover{co
     <div class="wrap">
       <div>
         <img class="herologo" src="logo.jpg" alt="Clement's Bar Shop">
-        <h1 id="t_title"></h1>
+        <h1 id="t_title" class="sr-only"></h1>
         <div class="herobtns"><a class="btn" href="#shop" data-i18n="to_shop"></a><a class="btn ghost" href="#geschichte" data-i18n="nav_story"></a></div>
       </div>
       <figure class="window" style="margin:0">
@@ -245,6 +246,7 @@ footer .lk{color:inherit;text-decoration:none}footer .lk:hover,footer a:hover{co
     <div class="story">
       <div>
         <div class="kicker" data-i18n="about"></div>
+        <h2 id="t_storyTitle"></h2>
         <p id="t_storyText"></p>
         <div class="sig" id="t_sig"></div>
       </div>
