@@ -414,6 +414,11 @@ function coVal(k,ph){const v=(co[k]||"").trim();return v?esc(v):`<span class="ph
 function coAddr(){return `${esc(co.firma||"Clement's Bar Shop")}<br>${co.inhaber?`Inhaber/in: ${esc(co.inhaber)}<br>`:""}${coVal("strasse","Strasse / Nr.")}<br>${coVal("plzort","PLZ Ort")}<br>${esc(co.land||"Schweiz")}`}
 function coMailLink(){const m=(co.email||"").trim();return m?`<a href="mailto:${esc(m)}">${esc(m)}</a>`:'<span class="ph">E-Mail</span>'}
 function uidVal(){return (co.uid||"").trim()?esc(co.uid):'<span class="ph">CHE-___.___.___</span>'}
+function hostText(){const h=location.hostname||"";
+  if(/netlify/.test(h))return "die Website wird bei Netlify, Inc., USA, gehostet.";
+  if(/github\.io$/.test(h))return "die Website wird über GitHub Pages (GitHub, Inc., USA) bereitgestellt.";
+  if(/claude/.test(h)||!h)return "die Website wird derzeit über die Plattform claude.ai von Anthropic, PBC, USA, bereitgestellt.";
+  return "die Website wird bei unserem Hosting-Anbieter betrieben, der die Daten in unserem Auftrag bearbeitet.";}
 const LEGAL={
 imp:()=>`
 <h3>Kontaktadresse</h3><p>${coAddr()}</p>
@@ -458,7 +463,7 @@ priv:()=>`
 <ul>
 <li><b>Zahlungsanbieter</b> – je nach gewählter Zahlungsart: Stripe (Stripe Payments Europe, Ltd., Irland, mit Konzerngesellschaften in den USA) für Kredit- und Debitkarten, Apple Pay, Google Pay und TWINT; TWINT AG, Schweiz; PayPal (Europe) S.à r.l. et Cie, S.C.A., Luxemburg; sowie unsere Bank bei Überweisungen. Es gelten zusätzlich die Datenschutzbestimmungen dieser Anbieter.</li>
 <li><b>Versanddienstleister</b> (z. B. Die Schweizerische Post AG) – Name und Lieferadresse zur Zustellung.</li>
-<li><b>Hosting-Anbieter</b> – die Website wird derzeit über die Plattform claude.ai von Anthropic, PBC, USA, bereitgestellt.</li>
+<li><b>Hosting-Anbieter</b> – ${hostText()}</li>
 <li><b>Schriftarten</b> – zur Darstellung laden wir Schriftarten von Google Fonts (Google LLC, USA bzw. Google Ireland Ltd.). Dabei wird Ihre IP-Adresse an Google übermittelt.</li>
 <li><b>E-Mail-Anbieter</b> – Bestellungen und Anfragen, die Sie uns per E-Mail senden, werden bei unserem E-Mail-Dienstleister gespeichert.</li>
 <li><b>Behörden</b>, soweit wir gesetzlich dazu verpflichtet sind.</li>
