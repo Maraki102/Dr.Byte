@@ -20,7 +20,7 @@ button{font-family:inherit;cursor:pointer}
 :focus-visible{outline:2px solid var(--amber);outline-offset:3px;border-radius:6px}
 .wrap{padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));max-width:1320px;margin:0 auto}
 h1,h2,h3{font-family:var(--display);font-weight:600;text-wrap:balance;margin:0}
-h1{font-style:italic;font-size:clamp(2.6rem,5.6vw,4.8rem);line-height:1.04}
+h1{font-style:italic;font-size:clamp(2rem,3.6vw,3.2rem);line-height:1.1;margin-bottom:26px}
 h2{font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.1}
 .kicker{color:var(--amber);font-weight:800;letter-spacing:.32em;font-size:.72rem;text-transform:uppercase;margin-bottom:14px}
 .muted{color:var(--dust)}
@@ -53,7 +53,7 @@ nav a{text-decoration:none}nav a:hover{color:var(--amber)}
 .window video,.window img{width:100%;height:100%;object-fit:cover;display:block}
 .window::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 60%,#15130fcc)}
 .window figcaption{position:absolute;left:0;right:0;bottom:16px;text-align:center;z-index:2;font-family:var(--display);font-style:italic;color:var(--foam);font-size:1.05rem}
-.herologo{width:min(340px,80%);display:block;margin-bottom:18px;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%);mask-image:radial-gradient(ellipse at center,#000 55%,transparent 74%)}
+.herologo{width:min(520px,100%);display:block;margin:0 0 22px -10px;mix-blend-mode:lighten;-webkit-mask-image:radial-gradient(ellipse at center,#000 62%,transparent 80%);mask-image:radial-gradient(ellipse at center,#000 62%,transparent 80%)}
 /* usp */
 .usp{border-block:1px solid var(--line);background:var(--oak)}
 .usp .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-block:22px;font-weight:600;font-size:.9rem;color:#d9cbb0}
@@ -195,7 +195,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
       <span><b>Clement's</b><small>BAR SHOP</small></span>
       <svg class="pulse" viewBox="0 0 64 22" aria-hidden="true"><defs><linearGradient id="pg"><stop offset="0" stop-color="#2a9d8f"/><stop offset=".5" stop-color="#e39a3b"/><stop offset="1" stop-color="#c0392b"/></linearGradient></defs><path d="M0 11 L18 11 L23 3 L28 19 L33 11 L42 11 L45 7 L48 15 L51 11 L64 11" fill="none" stroke="url(#pg)" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/></svg>
     </a>
-    <nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#geschichte" data-i18n="nav_story"></a><a href="#ritual" data-i18n="nav_insp"></a><a href="#kontakt" data-i18n="nav_contact"></a></nav>
+    <nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#geschichte" data-i18n="nav_story"></a><a href="#kontakt" data-i18n="nav_contact"></a></nav>
     <div class="hbtns">
       <div class="lang" role="group" aria-label="Language" id="langSw">
         <button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button>
@@ -212,16 +212,13 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     <div class="wash" style="width:380px;height:380px;background:var(--teal);right:6%;top:140px"></div>
     <div class="wrap">
       <div>
-        <img class="herologo" src="logo-qr.jpg" alt="Clement's Bar Shop">
-        <div class="kicker" id="t_kicker"></div>
+        <img class="herologo" src="logo.jpg" alt="Clement's Bar Shop">
         <h1 id="t_title"></h1>
-        <p class="lead" id="t_lead"></p>
         <div class="herobtns"><a class="btn" href="#shop" data-i18n="to_shop"></a><a class="btn ghost" href="#geschichte" data-i18n="nav_story"></a></div>
       </div>
       <figure class="window" style="margin:0">
         <video src="hero.mp4" poster="hero.jpg" autoplay muted loop playsinline aria-hidden="true"></video>
-        <figcaption data-i18n="fig"></figcaption>
-      </figure>
+              </figure>
     </div>
   </div>
 
@@ -239,15 +236,6 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     </div>
   </div></section>
 
-  <section class="center" style="padding-top:0"><div class="wrap">
-    <div class="kicker" data-i18n="v_k"></div>
-    <h2 data-i18n="v_h"></h2>
-    <div class="values">
-      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16l-8 9z M12 13v7 M8 20h8"/></svg><h3 data-i18n="v1t"></h3><p data-i18n="v1d"></p></div>
-      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 12h5l2-4 3 9 2-5h8"/></svg><h3 data-i18n="v2t"></h3><p data-i18n="v2d"></p></div>
-      <div class="val"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 20c1.2-4 4-6 7.5-6s6.3 2 7.5 6"/></svg><h3 data-i18n="v3t"></h3><p data-i18n="v3d"></p></div>
-    </div>
-  </div></section>
 
   <section id="kategorien" class="center" style="padding-top:0"><div class="wrap">
     <div class="kicker" data-i18n="nav_cats"></div>
@@ -263,28 +251,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
     <div class="empty" id="emptyShop" hidden></div>
   </div></section>
 
-  <section id="ritual" style="padding-top:0"><div class="wrap">
-    <div class="ritual">
-      <div class="photo"><span>Foto</span></div>
-      <div>
-        <div class="kicker" data-i18n="r_k"></div>
-        <h2>Negroni.<br><i style="color:var(--amber)" data-i18n="r_h"></i></h2>
-        <p class="muted" style="margin-top:14px" data-i18n="r_p"></p>
-        <ol class="steps"><li><span data-i18n-html="r_s1"></span></li><li><span data-i18n-html="r_s2"></span></li><li><span data-i18n-html="r_s3"></span></li></ol>
-        <p style="margin-top:26px"><a class="btn" href="#shop" data-i18n="r_btn"></a></p>
-      </div>
-    </div>
-  </div></section>
 
-  <section class="center" style="padding-top:0"><div class="wrap">
-    <div class="kicker" data-i18n="q_k"></div>
-    <h2 data-i18n="q_h"></h2>
-    <div class="quotes">
-      <div class="q"><p data-i18n="q1"></p><span><span data-i18n="q1n"></span> <i class="tag" data-i18n="ex"></i></span></div>
-      <div class="q"><p data-i18n="q2"></p><span><span data-i18n="q2n"></span> <i class="tag" data-i18n="ex"></i></span></div>
-      <div class="q"><p data-i18n="q3"></p><span><span data-i18n="q3n"></span> <i class="tag" data-i18n="ex"></i></span></div>
-    </div>
-  </div></section>
 
   <section class="news center"><div class="wrap">
     <div class="kicker">Newsletter</div>
@@ -296,7 +263,7 @@ footer ul{list-style:none;margin:0;padding:0;line-height:2}
 </main>
 
 <footer id="kontakt"><div class="wrap">
-  <div><div class="brand"><img src="logo-mark.png" alt="" style="height:64px"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
+  <div><div class="brand"><span><b>Clement's</b><small>BAR SHOP</small></span></div><p style="margin-top:14px" data-i18n="f_tag"></p><p id="t_contact"></p></div>
   <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li data-i18n="f_gifts"></li></ul></div>
   <div><h4>Service</h4><ul><li data-i18n="f_ship"></li><li data-i18n="f_ret"></li><li>FAQ</li></ul></div>
   <div><h4 data-i18n="f_legal"></h4><ul><li data-i18n="f_agb"></li><li data-i18n="f_priv"></li><li data-i18n="f_imp"></li></ul></div>
@@ -403,7 +370,7 @@ function applyLang(){
   document.querySelectorAll("[data-i18n-ph]").forEach(e=>e.placeholder=t(e.dataset.i18nPh));
   document.querySelectorAll("#langSw [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
   const map={kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"};
-  for(const k in map)$(map[k]).textContent=textVal(k);
+  for(const k in map){const el=$(map[k]);if(el)el.textContent=textVal(k);}
   $("#storyPhoto").innerHTML=photoHTML(texts.storyImg);
   renderStore();renderCartCount();
   if($("#cartDrawer").classList.contains("on"))renderCart();
