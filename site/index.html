@@ -58,6 +58,32 @@ nav a:hover{color:var(--foam)}nav a:hover::after{transform:none}
 .brand.logo img{display:block;height:140px;width:auto;transition:height .35s ease;filter:drop-shadow(0 6px 22px #d4af6a22)}
 header.small .brand.logo img{height:74px}
 .bar{padding-block:8px!important}
+.hleft{display:flex;align-items:center;gap:26px}
+.burger{width:44px;height:44px;flex:0 0 auto;display:inline-flex;flex-direction:column;justify-content:center;align-items:center;gap:6px;background:transparent;border:1px solid var(--line2);border-radius:2px;padding:0;transition:border-color .2s}
+.burger span{display:block;width:20px;height:1.5px;background:var(--amber);transition:width .3s}
+.burger span:nth-child(2){width:14px;align-self:center}
+.burger:hover{border-color:var(--amber)}.burger:hover span:nth-child(2){width:20px}
+.acctbtn.in{border-color:#d4af6a88}
+.drawer.left{left:0;right:auto;border-left:0;border-right:1px solid var(--line);transform:translateX(-105%);padding:calc(env(safe-area-inset-top,0px) + 18px) 18px calc(env(safe-area-inset-bottom,0px) + 18px) max(18px,env(safe-area-inset-left,0px))}
+.drawer.left.on{transform:none}
+.mlabel{color:var(--amber);font-size:.62rem;font-weight:800;letter-spacing:.3em;text-transform:uppercase;margin:22px 0 10px}
+.mlabel:first-child{margin-top:4px}
+.mcats{display:grid;gap:2px}
+.mcat{display:grid;grid-template-columns:34px 1fr auto;align-items:center;gap:12px;background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--foam);padding:12px 4px;text-align:left;font-family:var(--display);font-size:1.3rem}
+.mcat svg{width:26px;height:26px;color:var(--amber)}
+.mcat::after{content:"→";color:var(--dust);font-family:var(--body);font-size:.9rem;transition:transform .25s}
+.mcat:hover{color:var(--amber)}.mcat:hover::after{transform:translateX(4px);color:var(--amber)}
+.mnav{display:grid}
+.mnav a{text-decoration:none;padding:10px 4px;border-bottom:1px solid var(--line);font-size:.78rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#cfc4ae}
+.mnav a:hover{color:var(--foam)}
+.mlang{display:inline-flex}
+.perks{list-style:none;padding:0;margin:4px 0 18px;display:grid;gap:8px}
+.perks li{display:grid;grid-template-columns:22px 1fr;gap:8px;color:#cfc4ae;font-size:.88rem}
+.perks li::before{content:"✦";color:var(--amber);font-size:.7rem;padding-top:3px}
+.alink{background:none;border:0;padding:0;color:var(--amber);font:inherit;font-size:.86rem;text-decoration:underline;cursor:pointer}
+.aswitch{text-align:center;margin-top:16px;font-size:.86rem;color:var(--dust)}
+.anote{background:#d4af6a14;border:1px solid #d4af6a44;border-radius:2px;padding:12px 14px;color:#e8dcc4;font-size:.86rem;margin:0 0 14px}
+.olist{display:grid;gap:8px}.oitem{background:var(--night);border:1px solid var(--line);padding:10px 12px;font-size:.85rem;display:flex;justify-content:space-between;gap:10px}
 .hbtns{display:flex;gap:10px;align-items:center;justify-content:flex-end}
 .cartbtn{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;background:transparent;border:1px solid var(--line2);color:var(--foam);border-radius:2px;padding:9px 14px;font-weight:700;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;transition:border-color .2s}
 .cartbtn:hover{border-color:var(--amber)}
@@ -282,7 +308,7 @@ footer .legalbar{display:flex}
   nav{display:none}
   .bar{grid-template-columns:1fr auto 1fr;gap:8px}
   .brand{align-items:flex-start}.brand.logo{align-items:center;grid-column:2;grid-row:1}.brand.logo img{height:100px}header.small .brand.logo img{height:62px}
-  .hbtns{display:contents}.lang{grid-column:1;grid-row:1;justify-self:start}.adminbtn{position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;box-shadow:0 8px 24px #000a}.cartbtn{grid-column:3;grid-row:1;justify-self:end}
+  .hleft{grid-column:1;grid-row:1}.hbtns{grid-column:3;grid-row:1;gap:6px}.hbtns>.lang{display:none}.adminbtn{position:fixed;left:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;box-shadow:0 8px 24px #000a}
   .brand b{font-size:2.1rem}.brand small{padding-left:0;font-size:.5rem}.brand small::before{display:none}
   .story,.mcard,.gastro .wrap{grid-template-columns:1fr}
   .cats{grid-template-columns:1fr 1fr}
@@ -311,7 +337,7 @@ footer .legalbar{display:flex}
   .price{font-size:1.2rem}
   .cat .t{padding:16px}.cat em{display:none}.cat b{font-size:1.3rem}
   .cat::before{inset:8px}
-  .lang button{padding:5px 4px;font-size:.6rem}.brand.logo img{height:86px}.cartbtn{padding:8px 10px}.cartbtn .ct{display:none}
+  .lang button{padding:5px 4px;font-size:.6rem}.brand.logo img{height:86px}.cartbtn{padding:8px 10px}.cartbtn .ct{display:none}.burger{width:40px;height:40px}
   .adminbtn{padding:8px}
   .newsform{flex-direction:column;border:0;gap:10px}.newsform input{border:1px solid var(--line2)}
   .shead{flex-direction:column;align-items:flex-start}
@@ -324,13 +350,14 @@ footer .legalbar{display:flex}
 
 <header>
   <div class="wrap bar">
-    <nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav>
+    <div class="hleft"><button class="burger" id="menuBtn" aria-label="Menü" aria-controls="menuDrawer"><span></span><span></span><span></span></button><nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav></div>
     <a class="brand logo" href="#top" aria-label="Clement's Bar Shop"><img src="logo-qr-header.webp" alt="Clement's Bar Shop – Scan me" width="440" height="422"></a>
     <div class="hbtns">
       <div class="lang" role="group" aria-label="Language" id="langSw">
         <button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button>
       </div>
       <button class="adminbtn" id="adminBtn" hidden>⚙<span class="sr-only"> Verwalten</span></button>
+      <button class="cartbtn acctbtn" id="acctBtn" aria-label="Konto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.2-4 4.3-6 8-6s6.8 2 8 6"/></svg><span class="ct" id="acctLbl"></span></button>
       <button class="cartbtn" id="cartBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="ct" data-i18n="cart"></span><span id="cartCount">0</span></button>
     </div>
   </div>
@@ -433,6 +460,25 @@ footer .legalbar{display:flex}
 </div><div class="wrap legalbar" id="legalBar"></div></footer>
 
 <div class="scrim" id="scrim"></div>
+
+<aside class="drawer left" id="menuDrawer" aria-hidden="true" aria-label="Menü">
+  <div class="dh"><h3 data-i18n="menu"></h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="dbody">
+    <div class="mlabel" data-i18n="nav_cats"></div>
+    <div class="mcats" id="menuCats"></div>
+    <div class="mlabel">Clement's</div>
+    <nav class="mnav"><a href="#shop" data-i18n="f_all" data-mclose></a><a href="#kategorien" data-i18n="nav_cats" data-mclose></a><a href="#gastro" data-i18n="nav_gastro" data-mclose></a><a href="#geschichte" data-i18n="nav_story" data-mclose></a><a href="#kontakt" data-i18n="nav_contact" data-mclose></a></nav>
+    <div class="mlabel" data-i18n="acct"></div>
+    <div id="menuAcct"></div>
+    <div class="mlabel" data-i18n="lang"></div>
+    <div class="lang mlang" role="group" aria-label="Language" id="langSw2"><button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button></div>
+  </div>
+</aside>
+
+<aside class="drawer" id="acctDrawer" aria-hidden="true">
+  <div class="dh"><h3 id="acctTitle"></h3><button class="x" data-close aria-label="Close">✕</button></div>
+  <div class="dbody" id="acctBody"></div>
+</aside>
 
 <aside class="drawer" id="cartDrawer" aria-hidden="true">
   <div class="dh"><h3 data-i18n="cart"></h3><button class="x" data-close aria-label="Close">✕</button></div>
@@ -575,7 +621,7 @@ function applyLang(){
   document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
   document.querySelectorAll("[data-i18n-html]").forEach(e=>e.innerHTML=t(e.dataset.i18nHtml));
   document.querySelectorAll("[data-i18n-ph]").forEach(e=>e.placeholder=t(e.dataset.i18nPh));
-  document.querySelectorAll("#langSw [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));
+  document.querySelectorAll(".lang [data-lang]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lang===lang));if(typeof renderAcctBtn==="function")try{renderAcctBtn()}catch(e){}
   const map={kicker:"#t_kicker",title:"#t_title",lead:"#t_lead",storyTitle:"#t_storyTitle",storyText:"#t_storyText",sig:"#t_sig",contact:"#t_contact"};
   for(const k in map){const el=$(map[k]);if(el)el.textContent=textVal(k);}
   $("#storyPhoto").innerHTML=texts.storyImg?photoHTML(texts.storyImg):'<img src="img/story.jpg" alt="">';
@@ -632,7 +678,8 @@ priv:()=>`
 <li><b>Bestell- und Kontaktdaten:</b> Name, Liefer- und Rechnungsadresse, E-Mail-Adresse, optional Telefonnummer, bestellte Artikel, Beträge, Bestellnummer, gewählte Zahlungsart sowie Ihre Korrespondenz mit uns.</li>
 <li><b>Zahlungsdaten:</b> Karten-, TWINT-, PayPal- oder Wallet-Daten geben Sie ausschliesslich direkt beim jeweiligen Zahlungsanbieter ein. Wir erhalten davon nur die Bestätigung der Zahlung und die für die Zuordnung nötigen Angaben (z. B. Betrag, Referenz, Name, E-Mail). Bei Überweisung erhalten wir die Angaben Ihrer Bank zur Zahlung (Name, IBAN, Betrag, Referenz).</li>
 <li><b>Technische Daten:</b> Beim Aufruf der Website verarbeiten der Hosting-Anbieter und eingebundene Dienste automatisch technische Angaben wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Diese Daten sind zur Auslieferung und Sicherheit der Website erforderlich.</li>
-<li><b>Lokale Speicherung im Browser:</b> Ihr Warenkorb und Ihre Sprachwahl werden ausschliesslich lokal in Ihrem Browser (Local Storage) gespeichert und nicht an uns übertragen. Sie können diese Daten jederzeit über die Einstellungen Ihres Browsers löschen.</li>
+<li><b>Kundenkonto:</b> Wenn Sie ein Kundenkonto eröffnen, speichern wir Vorname, Nachname, E-Mail-Adresse, Adresse, optional Firma und Telefonnummer, Ihre Spracheinstellung, den Zeitpunkt der Registrierung, Ihre Bestellungen sowie – falls erteilt – Ihre Einwilligung in E-Mail-Angebote mit Datum. Ihr Passwort wird ausschliesslich verschlüsselt (gehasht) gespeichert; wir können es nicht einsehen.</li>
+<li><b>Lokale Speicherung im Browser:</b> Ihr Warenkorb, Ihre Sprachwahl und – wenn Sie angemeldet sind – Ihre Anmeldesitzung werden lokal in Ihrem Browser (Local Storage) gespeichert. Warenkorb und Sprachwahl werden nicht an uns übertragen. Sie können diese Daten jederzeit über die Einstellungen Ihres Browsers löschen.</li>
 </ul>
 <p>Wir setzen <b>keine</b> Analyse-, Tracking- oder Werbe-Cookies ein und erstellen keine Nutzerprofile.</p>
 <h3>3. Zwecke und Rechtsgrundlagen</h3>
@@ -640,6 +687,8 @@ priv:()=>`
 <li>Abwicklung von Bestellungen, Lieferung, Zahlung, Rückgaben und Gewährleistung (Vertragserfüllung; Art. 6 Abs. 1 lit. b DSGVO);</li>
 <li>Beantwortung Ihrer Anfragen und Kundenservice (Vertragserfüllung bzw. berechtigtes Interesse; Art. 6 Abs. 1 lit. b/f DSGVO);</li>
 <li>Erfüllung gesetzlicher Pflichten, insbesondere handels- und steuerrechtlicher Aufbewahrungspflichten (Art. 6 Abs. 1 lit. c DSGVO);</li>
+<li>Führung Ihres Kundenkontos (Vertragserfüllung; Art. 6 Abs. 1 lit. b DSGVO);</li>
+<li>Zusendung von Angeboten und Neuheiten per E-Mail – nur mit Ihrer ausdrücklichen Einwilligung (Art. 6 Abs. 1 lit. a DSGVO; Art. 3 Abs. 1 lit. o UWG). Sie können die Einwilligung jederzeit unter «Mein Konto» oder per E-Mail an uns widerrufen;</li>
 <li>Betrieb, Sicherheit und Missbrauchsverhinderung der Website (berechtigtes Interesse; Art. 6 Abs. 1 lit. f DSGVO).</li>
 </ul>
 <p>Nach schweizerischem Recht bearbeiten wir Personendaten gestützt auf die Grundsätze des DSG, insbesondere zur Erfüllung des Vertrags und aufgrund unseres überwiegenden Interesses.</p>
@@ -651,12 +700,13 @@ priv:()=>`
 <li><b>Hosting-Anbieter</b> – ${hostText()}</li>
 <li><b>Schriftarten</b> – zur Darstellung laden wir Schriftarten von Google Fonts (Google LLC, USA bzw. Google Ireland Ltd.). Dabei wird Ihre IP-Adresse an Google übermittelt.</li>
 <li><b>E-Mail-Anbieter</b> – Bestellungen und Anfragen, die Sie uns per E-Mail senden, werden bei unserem E-Mail-Dienstleister gespeichert.</li>
+<li><b>Kundenkonten und Datenbank</b> – Supabase, Inc., USA. Die Daten werden auf Servern in der EU (Frankfurt, Deutschland) gespeichert.</li>
 <li><b>Behörden</b>, soweit wir gesetzlich dazu verpflichtet sind.</li>
 </ul>
 <h3>5. Bekanntgabe ins Ausland</h3>
 <p>Einzelne Empfänger haben ihren Sitz oder Server ausserhalb der Schweiz, namentlich in der EU/im EWR und in den USA. In Staaten ohne angemessenes Datenschutzniveau stellen wir den Schutz durch anerkannte Garantien sicher, insbesondere durch die Zertifizierung des Empfängers unter dem Swiss-U.S. bzw. EU-U.S. Data Privacy Framework oder durch Standardvertragsklauseln der Europäischen Kommission in der vom EDÖB anerkannten Fassung.</p>
 <h3>6. Aufbewahrungsdauer</h3>
-<p>Wir bewahren Personendaten nur so lange auf, wie es für die Zwecke erforderlich ist. Buchungsrelevante Bestell- und Zahlungsdaten bewahren wir während der gesetzlichen Frist von zehn Jahren auf (Art. 958f OR). Anfragen ohne Bestellung löschen wir in der Regel spätestens zwei Jahre nach Abschluss.</p>
+<p>Wir bewahren Personendaten nur so lange auf, wie es für die Zwecke erforderlich ist. Buchungsrelevante Bestell- und Zahlungsdaten bewahren wir während der gesetzlichen Frist von zehn Jahren auf (Art. 958f OR). Anfragen ohne Bestellung löschen wir in der Regel spätestens zwei Jahre nach Abschluss. Die Daten Ihres Kundenkontos speichern wir, bis Sie das Konto löschen lassen; eine Einwilligung in E-Mail-Angebote endet mit Ihrem Widerruf.</p>
 <h3>7. Newsletter</h3>
 <p>Der Newsletter befindet sich im Aufbau. Derzeit werden im Anmeldefeld eingegebene E-Mail-Adressen weder gespeichert noch übermittelt. Vor dem Start informieren wir an dieser Stelle über den Versanddienst; die Anmeldung erfolgt dann nur mit Ihrer Einwilligung und kann jederzeit widerrufen werden.</p>
 <h3>8. Datensicherheit</h3>
@@ -799,12 +849,13 @@ function renderCart(step){
     body.innerHTML=checkoutForm(items,sum,ship);
     foot.innerHTML=`<button class="btn ghost small" id="backCart" style="width:100%;justify-content:center">${esc(t("back"))}</button>`;
     $("#backCart").onclick=()=>renderCart();
-    $("#coForm").onsubmit=e=>{e.preventDefault();order={no:orderNo(),items,ship,total:sum+ship,method:(document.querySelector('input[name="pm"]:checked')||{}).value||"twint",name:$("#coName").value.trim(),mail:$("#coMail").value.trim(),phone:$("#coPhone").value.trim(),addr:$("#coAddr").value.trim()};renderCart("pay")};
+    if(sbUser){const p=profile||{};$("#coName").value=[p.first_name,p.last_name].filter(Boolean).join(" ");$("#coMail").value=sbUser.email||"";$("#coPhone").value=p.phone||"";$("#coAddr").value=profileAddr()}
+    $("#coForm").onsubmit=e=>{e.preventDefault();order={no:orderNo(),items,ship,total:sum+ship,method:(document.querySelector('input[name="pm"]:checked')||{}).value||"twint",name:$("#coName").value.trim(),mail:$("#coMail").value.trim(),phone:$("#coPhone").value.trim(),addr:$("#coAddr").value.trim()};if(sb&&sbUser){try{sb.from("orders").insert({user_id:sbUser.id,no:order.no,items:items.map(x=>({id:x.id,name:tr(x.p,"name"),q:x.q,price:x.p.price})),total:order.total,method:order.method}).then(()=>{},()=>{})}catch(er){}}renderCart("pay")};
     return;
   }
   body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:(CATIMG[x.p.cat]?`<img src="${CATIMG[x.p.cat]}" alt="">`:"")}</div><div><b>${esc(tr(x.p,"name"))}</b><div class="muted" style="font-size:.85rem">${chf(x.p.price)}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="−">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="+">+</button></div></div>`).join("");
   foot.innerHTML=`<div class="row muted" style="padding-top:12px"><span>${esc(t("ship"))}</span><span>${ship?chf(ship):esc(t("free"))}</span></div><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" id="toCheckout" style="width:100%;justify-content:center">${esc(t("checkout"))}</button>`;
-  $("#toCheckout").onclick=()=>renderCart("checkout");
+  $("#toCheckout").onclick=()=>{if(sb&&!sbUser){afterLogin=()=>{renderCart("checkout");openD("#cartDrawer")};acctView="login";openAcct(t("loginToBuy"));return}renderCart("checkout")};
 }
 $("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.target.dataset.dec;if(i)cart[i]++;if(d){cart[d]--;if(cart[d]<=0)delete cart[d]}if(i||d){saveCart();renderCart()}});
 
@@ -936,6 +987,183 @@ $("#adminBody").addEventListener("click",async e=>{
   else if(d.delc){try{await db.doc("categories/"+d.delc).delete();toast("Kategorie gelöscht")}catch(er){toast("Löschen fehlgeschlagen")}confirmDel=null;if(filter===d.delc)filter="all";renderAdmin()}
 });
 
+/* ---------- customer accounts (Supabase Auth) ---------- */
+/* Project URL + publishable/anon key of the Supabase project. Both are public by design (protected by Row Level Security). NEVER put the service_role key here. */
+const SB_CFG={url:"",key:""};
+const I3={
+de:{menu:"Menü",acct:"Konto",lang:"Sprache",login:"Anmelden",register:"Registrieren",logout:"Abmelden",myacct:"Mein Konto",email:"E-Mail",pw:"Passwort",pwHint:"Mindestens 8 Zeichen",forgot:"Passwort vergessen?",
+fn:"Vorname",ln:"Nachname",company:"Firma (optional)",phoneOpt:"Telefon (optional)",street:"Strasse und Nr.",zip:"PLZ",city:"Ort",country:"Land",countryDef:"Schweiz",
+mk:"Ja, ich möchte Angebote, Neuheiten und Aktionen von Clement's per E-Mail erhalten. Abmeldung jederzeit möglich.",
+doLogin:"Anmelden",doReg:"Konto erstellen",noAcct:"Noch kein Konto?",haveAcct:"Schon registriert?",
+checkMail:"Fast geschafft! Wir haben dir eine E-Mail geschickt. Bitte bestätige deine Adresse über den Link darin und melde dich danach an.",
+resetSent:"Falls ein Konto mit dieser Adresse existiert, haben wir dir einen Link zum Zurücksetzen geschickt.",resetIntro:"Gib deine E-Mail-Adresse ein. Wir schicken dir einen Link, um ein neues Passwort festzulegen.",sendReset:"Link senden",
+newPw:"Neues Passwort",savePw:"Passwort speichern",pwSaved:"Dein neues Passwort ist gespeichert.",save:"Speichern",saved:"Gespeichert",
+myData:"Meine Daten",myOrders:"Meine Bestellungen",noOrders:"Noch keine Bestellungen.",offers:"Angebote per E-Mail",delAcct:"Konto löschen",delSubj:"Bitte mein Kundenkonto löschen",
+loginToBuy:"Bitte melde dich an oder registriere dich, um zu bestellen.",acctSoon:"Vorschau: Die Kundenkonten werden beim Live-Start aktiviert. Es wurden keine Daten gespeichert.",
+perk1:"Schneller bestellen – deine Adresse ist gespeichert",perk2:"Alle Bestellungen auf einen Blick",perk3:"Exklusive Angebote für Kunden (wenn du möchtest)",
+e_exists:"Mit dieser E-Mail-Adresse gibt es bereits ein Konto. Bitte melde dich an.",e_cred:"E-Mail oder Passwort ist nicht korrekt.",e_confirm:"Bitte bestätige zuerst deine E-Mail-Adresse über den Link in unserer E-Mail.",e_generic:"Das hat leider nicht geklappt. Bitte versuche es erneut.",e_pw:"Das Passwort muss mindestens 8 Zeichen haben.",
+hello:"Hallo",toLogin:"Zur Anmeldung",wait:"Bitte warten …"},
+en:{menu:"Menu",acct:"Account",lang:"Language",login:"Sign in",register:"Register",logout:"Sign out",myacct:"My account",email:"Email",pw:"Password",pwHint:"At least 8 characters",forgot:"Forgot password?",
+fn:"First name",ln:"Last name",company:"Company (optional)",phoneOpt:"Phone (optional)",street:"Street and no.",zip:"Postcode",city:"City",country:"Country",countryDef:"Switzerland",
+mk:"Yes, I'd like to receive offers, new arrivals and promotions from Clement's by email. I can unsubscribe at any time.",
+doLogin:"Sign in",doReg:"Create account",noAcct:"No account yet?",haveAcct:"Already registered?",
+checkMail:"Almost done! We've sent you an email. Please confirm your address via the link and then sign in.",
+resetSent:"If an account exists for this address, we've sent you a reset link.",resetIntro:"Enter your email address. We'll send you a link to set a new password.",sendReset:"Send link",
+newPw:"New password",savePw:"Save password",pwSaved:"Your new password has been saved.",save:"Save",saved:"Saved",
+myData:"My details",myOrders:"My orders",noOrders:"No orders yet.",offers:"Offers by email",delAcct:"Delete account",delSubj:"Please delete my customer account",
+loginToBuy:"Please sign in or register to place an order.",acctSoon:"Preview: customer accounts will be activated at launch. No data was saved.",
+perk1:"Faster checkout – your address is saved",perk2:"All your orders at a glance",perk3:"Exclusive customer offers (if you wish)",
+e_exists:"An account with this email already exists. Please sign in.",e_cred:"Email or password is incorrect.",e_confirm:"Please confirm your email address first via the link in our email.",e_generic:"Something went wrong. Please try again.",e_pw:"The password must be at least 8 characters.",
+hello:"Hello",toLogin:"Back to sign in",wait:"Please wait …"},
+it:{menu:"Menu",acct:"Account",lang:"Lingua",login:"Accedi",register:"Registrati",logout:"Esci",myacct:"Il mio account",email:"E-mail",pw:"Password",pwHint:"Almeno 8 caratteri",forgot:"Password dimenticata?",
+fn:"Nome",ln:"Cognome",company:"Azienda (facoltativo)",phoneOpt:"Telefono (facoltativo)",street:"Via e numero",zip:"NPA",city:"Località",country:"Paese",countryDef:"Svizzera",
+mk:"Sì, desidero ricevere offerte, novità e promozioni di Clement's via e-mail. Posso disiscrivermi in qualsiasi momento.",
+doLogin:"Accedi",doReg:"Crea account",noAcct:"Non hai ancora un account?",haveAcct:"Sei già registrato?",
+checkMail:"Quasi fatto! Ti abbiamo inviato un'e-mail. Conferma il tuo indirizzo tramite il link e poi accedi.",
+resetSent:"Se esiste un account con questo indirizzo, ti abbiamo inviato un link per reimpostare la password.",resetIntro:"Inserisci il tuo indirizzo e-mail. Ti invieremo un link per impostare una nuova password.",sendReset:"Invia link",
+newPw:"Nuova password",savePw:"Salva password",pwSaved:"La nuova password è stata salvata.",save:"Salva",saved:"Salvato",
+myData:"I miei dati",myOrders:"I miei ordini",noOrders:"Nessun ordine finora.",offers:"Offerte via e-mail",delAcct:"Elimina account",delSubj:"Vi prego di eliminare il mio account cliente",
+loginToBuy:"Accedi o registrati per effettuare un ordine.",acctSoon:"Anteprima: gli account clienti saranno attivati al lancio. Nessun dato è stato salvato.",
+perk1:"Ordini più veloci – il tuo indirizzo è salvato",perk2:"Tutti i tuoi ordini a colpo d'occhio",perk3:"Offerte esclusive per i clienti (se lo desideri)",
+e_exists:"Esiste già un account con questa e-mail. Accedi.",e_cred:"E-mail o password non corrette.",e_confirm:"Conferma prima il tuo indirizzo e-mail tramite il link nella nostra e-mail.",e_generic:"Qualcosa è andato storto. Riprova.",e_pw:"La password deve avere almeno 8 caratteri.",
+hello:"Ciao",toLogin:"Torna all'accesso",wait:"Attendere …"},
+fr:{menu:"Menu",acct:"Compte",lang:"Langue",login:"Se connecter",register:"S'inscrire",logout:"Se déconnecter",myacct:"Mon compte",email:"E-mail",pw:"Mot de passe",pwHint:"Au moins 8 caractères",forgot:"Mot de passe oublié ?",
+fn:"Prénom",ln:"Nom",company:"Entreprise (facultatif)",phoneOpt:"Téléphone (facultatif)",street:"Rue et n°",zip:"NPA",city:"Localité",country:"Pays",countryDef:"Suisse",
+mk:"Oui, je souhaite recevoir les offres, nouveautés et promotions de Clement's par e-mail. Désinscription possible à tout moment.",
+doLogin:"Se connecter",doReg:"Créer un compte",noAcct:"Pas encore de compte ?",haveAcct:"Déjà inscrit ?",
+checkMail:"Presque terminé ! Nous vous avons envoyé un e-mail. Veuillez confirmer votre adresse via le lien, puis vous connecter.",
+resetSent:"Si un compte existe pour cette adresse, nous vous avons envoyé un lien de réinitialisation.",resetIntro:"Saisissez votre adresse e-mail. Nous vous enverrons un lien pour définir un nouveau mot de passe.",sendReset:"Envoyer le lien",
+newPw:"Nouveau mot de passe",savePw:"Enregistrer le mot de passe",pwSaved:"Votre nouveau mot de passe est enregistré.",save:"Enregistrer",saved:"Enregistré",
+myData:"Mes données",myOrders:"Mes commandes",noOrders:"Aucune commande pour le moment.",offers:"Offres par e-mail",delAcct:"Supprimer le compte",delSubj:"Veuillez supprimer mon compte client",
+loginToBuy:"Veuillez vous connecter ou vous inscrire pour commander.",acctSoon:"Aperçu : les comptes clients seront activés au lancement. Aucune donnée n'a été enregistrée.",
+perk1:"Commande plus rapide – votre adresse est enregistrée",perk2:"Toutes vos commandes en un coup d'œil",perk3:"Offres exclusives pour les clients (si vous le souhaitez)",
+e_exists:"Un compte existe déjà avec cet e-mail. Veuillez vous connecter.",e_cred:"E-mail ou mot de passe incorrect.",e_confirm:"Veuillez d'abord confirmer votre adresse e-mail via le lien de notre e-mail.",e_generic:"Une erreur s'est produite. Veuillez réessayer.",e_pw:"Le mot de passe doit comporter au moins 8 caractères.",
+hello:"Bonjour",toLogin:"Retour à la connexion",wait:"Veuillez patienter …"}
+};
+for(const l of LANGS)Object.assign(I[l],I3[l]);
+
+let sb=null,sbUser=null,profile=null,afterLogin=null,acctView="login",acctMsg="";
+async function sbInit(){
+  if(!SB_CFG.url||!SB_CFG.key)return;
+  try{
+    if(!window.supabase)await new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js";s.onload=ok;s.onerror=no;document.head.appendChild(s)});
+    sb=window.supabase.createClient(SB_CFG.url,SB_CFG.key,{auth:{persistSession:true,autoRefreshToken:true,detectSessionInUrl:true}});
+    sb.auth.onAuthStateChange((ev,session)=>{setTimeout(async()=>{
+      sbUser=session?session.user:null;
+      if(sbUser)await loadProfile();else profile=null;
+      renderAcctBtn();
+      if(ev==="PASSWORD_RECOVERY"){acctView="newpw";acctMsg="";openAcct();return}
+      if(ev==="SIGNED_IN"&&afterLogin){const f=afterLogin;afterLogin=null;closeAll();f();return}
+      if($("#acctDrawer").classList.contains("on"))renderAcct();
+    },0)});
+  }catch(e){sb=null}
+}
+async function loadProfile(){try{const {data}=await sb.from("profiles").select("*").eq("id",sbUser.id).maybeSingle();profile=data||null}catch(e){profile=null}}
+function sbErr(er){const m=String((er&&er.message)||"").toLowerCase();
+  if(m.includes("already registered")||m.includes("already exists"))return t("e_exists");
+  if(m.includes("invalid login"))return t("e_cred");
+  if(m.includes("not confirmed"))return t("e_confirm");
+  if(m.includes("password"))return t("e_pw");
+  return t("e_generic")}
+function renderAcctBtn(){
+  const b=$("#acctBtn");if(!b)return;
+  const nm=profile&&profile.first_name?profile.first_name:"";
+  $("#acctLbl").textContent=sbUser?(nm||t("myacct")):t("login");
+  b.classList.toggle("in",!!sbUser);b.setAttribute("aria-label",sbUser?t("myacct"):t("login"));
+  const ma=$("#menuAcct");
+  if(ma)ma.innerHTML=sbUser?`<nav class="mnav"><a href="#" data-acct="account">${esc(t("myacct"))}</a><a href="#" data-acct="logout">${esc(t("logout"))}</a></nav>`:`<nav class="mnav"><a href="#" data-acct="login">${esc(t("login"))}</a><a href="#" data-acct="register">${esc(t("register"))}</a></nav>`;
+}
+function openAcct(msg){if(msg!==undefined)acctMsg=msg;closeAll();renderAcct();openD("#acctDrawer")}
+const fld=(id,label,type="text",req=true,ac="",val="")=>`<div class="field"><label for="${id}">${esc(label)}</label><input id="${id}" type="${type}" ${req?"required":""} ${ac?`autocomplete="${ac}"`:""} value="${esc(val)}"></div>`;
+function renderAcct(){
+  const B=$("#acctBody"),T=$("#acctTitle");
+  if(sbUser&&!["newpw"].includes(acctView))acctView="account";
+  const note=acctMsg?`<p class="anote">${esc(acctMsg)}</p>`:"";
+  const st='<p class="status" id="aStatus" aria-live="polite"></p>';
+  if(acctView==="login"){
+    T.textContent=t("login");
+    B.innerHTML=`${note}<ul class="perks"><li>${esc(t("perk1"))}</li><li>${esc(t("perk2"))}</li><li>${esc(t("perk3"))}</li></ul>
+    <form class="formcard" id="aForm">${fld("aMail",t("email"),"email",true,"email")}${fld("aPw",t("pw"),"password",true,"current-password")}
+    <button class="btn" style="width:100%">${esc(t("doLogin"))}</button>${st}<button type="button" class="alink" data-av="forgot">${esc(t("forgot"))}</button></form>
+    <p class="aswitch">${esc(t("noAcct"))} <button type="button" class="alink" data-av="register">${esc(t("register"))}</button></p>`;
+    $("#aForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus");if(!sb){s.textContent=t("acctSoon");return}
+      s.textContent=t("wait");const {error}=await sb.auth.signInWithPassword({email:$("#aMail").value.trim(),password:$("#aPw").value});
+      if(error)s.textContent=sbErr(error);else{acctMsg="";s.textContent=""}};
+  }else if(acctView==="register"){
+    T.textContent=t("register");
+    B.innerHTML=`${note}<form class="formcard" id="rForm">
+      <div class="grid2">${fld("rFn",t("fn"),"text",true,"given-name")}${fld("rLn",t("ln"),"text",true,"family-name")}</div>
+      ${fld("rMail",t("email"),"email",true,"email")}
+      <div class="field"><label for="rPw">${esc(t("pw"))} <span class="muted">(${esc(t("pwHint"))})</span></label><input id="rPw" type="password" required minlength="8" autocomplete="new-password"></div>
+      ${fld("rCo",t("company"),"text",false,"organization")}${fld("rPh",t("phoneOpt"),"tel",false,"tel")}
+      ${fld("rSt",t("street"),"text",true,"street-address")}
+      <div class="grid2">${fld("rZip",t("zip"),"text",true,"postal-code")}${fld("rCity",t("city"),"text",true,"address-level2")}</div>
+      ${fld("rCtry",t("country"),"text",true,"country-name",t("countryDef"))}
+      <label class="accept"><input type="checkbox" id="rMk"><span>${esc(t("mk"))}</span></label>
+      <label class="accept"><input type="checkbox" id="rAgb" required><span>${esc(lt("accept1"))}<button type="button" class="lk" data-legal="agb">${esc(lt("accept2"))}</button>${esc(lt("accept3"))}<button type="button" class="lk" data-legal="priv">${esc(lt("accept4"))}</button>${esc(lt("accept5"))}</span></label>
+      <button class="btn" style="width:100%">${esc(t("doReg"))}</button>${st}</form>
+      <p class="aswitch">${esc(t("haveAcct"))} <button type="button" class="alink" data-av="login">${esc(t("login"))}</button></p>`;
+    $("#rForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus");
+      if($("#rPw").value.length<8){s.textContent=t("e_pw");return}
+      if(!sb){s.textContent=t("acctSoon");return}
+      const v=id=>$("#"+id).value.trim();
+      const meta={first_name:v("rFn"),last_name:v("rLn"),company:v("rCo"),phone:v("rPh"),street:v("rSt"),zip:v("rZip"),city:v("rCity"),country:v("rCtry"),marketing_opt_in:$("#rMk").checked,lang};
+      s.textContent=t("wait");
+      const {data,error}=await sb.auth.signUp({email:v("rMail"),password:$("#rPw").value,options:{data:meta,emailRedirectTo:location.origin+location.pathname}});
+      if(error){s.textContent=sbErr(error);return}
+      if(data&&data.user&&Array.isArray(data.user.identities)&&!data.user.identities.length){s.textContent=t("e_exists");return}
+      if(!data.session){acctView="login";acctMsg=t("checkMail");renderAcct()}};
+  }else if(acctView==="forgot"){
+    T.textContent=t("forgot");
+    B.innerHTML=`<form class="formcard" id="fgForm"><p class="muted" style="margin:0 0 12px;font-size:.9rem">${esc(t("resetIntro"))}</p>${fld("fgMail",t("email"),"email",true,"email")}<button class="btn" style="width:100%">${esc(t("sendReset"))}</button>${st}</form><p class="aswitch"><button type="button" class="alink" data-av="login">${esc(t("toLogin"))}</button></p>`;
+    $("#fgForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus");if(!sb){s.textContent=t("acctSoon");return}
+      s.textContent=t("wait");await sb.auth.resetPasswordForEmail($("#fgMail").value.trim(),{redirectTo:location.origin+location.pathname});s.textContent=t("resetSent")};
+  }else if(acctView==="newpw"){
+    T.textContent=t("newPw");
+    B.innerHTML=`<form class="formcard" id="npForm"><div class="field"><label for="npPw">${esc(t("newPw"))} <span class="muted">(${esc(t("pwHint"))})</span></label><input id="npPw" type="password" required minlength="8" autocomplete="new-password"></div><button class="btn" style="width:100%">${esc(t("savePw"))}</button>${st}</form>`;
+    $("#npForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus");if($("#npPw").value.length<8){s.textContent=t("e_pw");return}
+      const {error}=await sb.auth.updateUser({password:$("#npPw").value});if(error){s.textContent=sbErr(error);return}acctView="account";acctMsg=t("pwSaved");renderAcct()};
+  }else{
+    const p=profile||{};T.textContent=t("myacct");
+    B.innerHTML=`${note}<p style="margin:0 0 14px">${esc(t("hello"))} <b>${esc(p.first_name||"")}</b> · <span class="muted">${esc(sbUser?sbUser.email:"")}</span></p>
+    <form class="formcard" id="pfForm"><b>${esc(t("myData"))}</b><div style="margin-top:12px"></div>
+      <div class="grid2">${fld("pFn",t("fn"),"text",true,"given-name",p.first_name||"")}${fld("pLn",t("ln"),"text",true,"family-name",p.last_name||"")}</div>
+      ${fld("pCo",t("company"),"text",false,"organization",p.company||"")}${fld("pPh",t("phoneOpt"),"tel",false,"tel",p.phone||"")}
+      ${fld("pSt",t("street"),"text",true,"street-address",p.street||"")}
+      <div class="grid2">${fld("pZip",t("zip"),"text",true,"postal-code",p.zip||"")}${fld("pCity",t("city"),"text",true,"address-level2",p.city||"")}</div>
+      ${fld("pCtry",t("country"),"text",true,"country-name",p.country||t("countryDef"))}
+      <label class="accept"><input type="checkbox" id="pMk" ${p.marketing_opt_in?"checked":""}><span><b>${esc(t("offers"))}</b> – ${esc(t("mk"))}</span></label>
+      <button class="btn small" style="width:100%">${esc(t("save"))}</button>${st}</form>
+    <div class="formcard"><b>${esc(t("myOrders"))}</b><div class="olist" id="oList" style="margin-top:10px"><span class="muted">${esc(t("wait"))}</span></div></div>
+    <button class="btn ghost small" id="aOut" style="width:100%">${esc(t("logout"))}</button>
+    <p class="aswitch"><a class="alink" href="mailto:${esc((co.email||"").trim())}?subject=${encodeURIComponent(t("delSubj"))}">${esc(t("delAcct"))}</a></p>`;
+    $("#pfForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus"),v=id=>$("#"+id).value.trim();
+      const mk=$("#pMk").checked;
+      const upd={first_name:v("pFn"),last_name:v("pLn"),company:v("pCo"),phone:v("pPh"),street:v("pSt"),zip:v("pZip"),city:v("pCity"),country:v("pCtry"),marketing_opt_in:mk,lang};
+      if(mk!==!!p.marketing_opt_in)upd.marketing_opt_in_at=new Date().toISOString();
+      const {error}=await sb.from("profiles").update(upd).eq("id",sbUser.id);
+      if(error){s.textContent=t("e_generic");return}await loadProfile();renderAcctBtn();s.textContent=t("saved")};
+    $("#aOut").onclick=async()=>{await sb.auth.signOut();acctView="login";acctMsg="";closeAll()};
+    (async()=>{const L=$("#oList");try{const {data}=await sb.from("orders").select("no,total,created_at").order("created_at",{ascending:false}).limit(20);
+      L.innerHTML=(data&&data.length)?data.map(o=>`<div class="oitem"><span>${esc(o.no)} · ${esc(new Date(o.created_at).toLocaleDateString(lang))}</span><b>${chf(o.total)}</b></div>`).join(""):`<span class="muted">${esc(t("noOrders"))}</span>`}
+      catch(er){L.innerHTML=`<span class="muted">${esc(t("noOrders"))}</span>`}})();
+  }
+  acctMsg=acctView==="login"?acctMsg:"";
+  B.querySelectorAll("[data-av]").forEach(b=>b.onclick=()=>{acctView=b.dataset.av;acctMsg="";renderAcct()});
+}
+$("#acctBtn").onclick=()=>{acctView=sbUser?"account":"login";openAcct("")};
+$("#menuBtn").onclick=()=>{
+  const sorted=[...cats].sort((a,b)=>(a.order??0)-(b.order??0));
+  $("#menuCats").innerHTML=`<button class="mcat" data-mcat="all">${icon("_")}<span>${esc(t("f_all"))}</span></button>`+sorted.map(c=>`<button class="mcat" data-mcat="${esc(c.id)}">${icon(c.id)}<span>${esc(tr(c,"name"))}</span></button>`).join("");
+  renderAcctBtn();closeAll();openD("#menuDrawer")};
+$("#menuDrawer").addEventListener("click",e=>{
+  const c=e.target.closest("[data-mcat]");if(c){filter=c.dataset.mcat;renderStore();closeAll();$("#shop").scrollIntoView({behavior:"smooth"});return}
+  const a=e.target.closest("[data-acct]");if(a){e.preventDefault();const k=a.dataset.acct;if(k==="logout"){if(sb)sb.auth.signOut();closeAll();return}acctView=k;openAcct("");return}
+  if(e.target.closest("[data-mclose]"))closeAll();
+});
+$("#langSw2").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang();renderAcctBtn();$("#menuBtn").click()});
+function profileAddr(){const p=profile||{};return [p.company,p.street,[p.zip,p.city].filter(Boolean).join(" "),p.country].filter(Boolean).join("\n")}
+
 /* ---------- boot ---------- */
 applyLang();
 /* hero carousel */
@@ -959,6 +1187,7 @@ applyLang();
 (function(){const els=document.querySelectorAll(".rv");if(!("IntersectionObserver" in window)){els.forEach(e=>e.classList.add("in"));return}
   const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12,rootMargin:"0px 0px -40px 0px"});
   els.forEach(e=>io.observe(e));setTimeout(()=>els.forEach(e=>e.classList.add("in")),4000)})();
+sbInit();renderAcctBtn();
 (async()=>{
   cats=PUBLIC.cats;prods=PUBLIC.prods;
   if(!window.claude||!window.claude.use){loaded=true;renderStore();return}
