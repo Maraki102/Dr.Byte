@@ -304,6 +304,17 @@ footer .legalbar{display:flex}
 .ltabs button[aria-pressed="true"]{background:var(--amber);color:#14100a;border-color:var(--amber)}
 
 
+.ubar{background:#000;border-bottom:1px solid var(--line)}
+.ubin{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:38px}
+.utabs{display:flex;align-self:stretch}
+.utabs button{background:transparent;border:0;border-bottom:2px solid transparent;color:var(--dust);font-weight:800;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;padding:0 16px;cursor:pointer;transition:color .2s,border-color .2s}
+.utabs button:first-child{padding-left:0}
+.utabs button:hover{color:var(--foam)}
+.utabs button[aria-pressed="true"]{color:var(--amber);border-bottom-color:var(--amber)}
+.utabs button:disabled{opacity:.35;cursor:not-allowed}
+.uinfo{display:flex;align-items:center;gap:18px;font-size:.7rem;letter-spacing:.06em;color:var(--dust)}
+.uwa{display:inline-flex;align-items:center;gap:6px;color:#25D366;font-weight:700;text-decoration:none}.uwa svg{width:15px;height:15px}.uwa[hidden]{display:none}
+@media (max-width:600px){.ubin{padding-inline:0}.utabs{flex:1}.utabs button{flex:1;padding:0 6px;font-size:.6rem;letter-spacing:.1em}.utabs button:first-child{padding-left:6px}.uinfo{display:none}}
 /* B2B + social */
 .modesw button{min-width:50px}.modesw button:disabled{opacity:.35;cursor:not-allowed}
 .shopbar{display:none;margin:4px 0 18px}.shopbar .modesw{display:inline-flex}
@@ -339,7 +350,6 @@ footer .legalbar{display:flex}
 @keyframes wapulse{0%{box-shadow:0 12px 30px #000a,0 0 0 0 #25d36699}70%{box-shadow:0 12px 30px #000a,0 0 0 16px #25d36600}100%{box-shadow:0 12px 30px #000a,0 0 0 0 #25d36600}}
 .trow{display:flex;justify-content:space-between;gap:12px;padding-top:9px;font-size:.88rem;color:var(--dust)}.trow span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
 .row:has(.pwrap){flex-wrap:wrap}.pwrap .price{font-size:1.3rem}.mprice .pwrap .price{font-size:1.8rem}
-@media (max-width:1279px){.hbtns>.modesw{display:none}.shopbar{display:block}}
 @media (max-width:980px){.watip{display:none}.wafab{width:58px;height:58px}}
 @media (max-width:1100px){nav{gap:18px}}
 @media (max-width:980px){
@@ -387,11 +397,14 @@ footer .legalbar{display:flex}
 </style>
 
 <header>
+  <div class="ubar"><div class="wrap ubin">
+    <div class="utabs modesw" role="group" aria-label="Privat / Firma" id="modeSw"><button data-mode="privat" data-lbl="uPriv" aria-pressed="true">Privatkunden</button><button data-mode="firma" data-lbl="uFirm" aria-pressed="false">Geschäftskunden</button></div>
+    <div class="uinfo"><span id="uVat"></span><a id="uWa" class="uwa" href="#" target="_blank" rel="noopener" hidden></a></div>
+  </div></div>
   <div class="wrap bar">
     <div class="hleft"><button class="burger" id="menuBtn" aria-label="Menü" aria-controls="menuDrawer"><span></span><span></span><span></span></button><nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav></div>
     <a class="brand logo" href="#top" aria-label="Clement's Bar Shop"><img src="logo-qr-header.webp" alt="Clement's Bar Shop – Scan me" width="440" height="422"></a>
     <div class="hbtns">
-      <div class="lang modesw" role="group" aria-label="Privat / Firma" id="modeSw"><button data-mode="privat" aria-pressed="true">Privat</button><button data-mode="firma" aria-pressed="false">Firma</button></div>
       <div class="lang" role="group" aria-label="Language" id="langSw">
         <button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button>
       </div>
@@ -452,7 +465,6 @@ footer .legalbar{display:flex}
 
   <section id="shop" style="padding-top:0"><div class="wrap">
     <div class="shead rv"><div><div class="kicker">Shop</div><h2 data-i18n="s_h"></h2></div><div class="chips" id="chips" role="group"></div></div>
-    <div class="shopbar"><div class="lang modesw" role="group" aria-label="Privat / Firma"><button data-mode="privat" aria-pressed="true">Privat</button><button data-mode="firma" aria-pressed="false">Firma</button></div></div>
     <div class="bnote" id="bNote" hidden></div>
     <div class="prods" id="prods"></div>
     <div class="empty" id="emptyShop" hidden></div>
@@ -1224,25 +1236,25 @@ function profileAddr(){const p=profile||{};return [p.company,p.street,[p.zip,p.c
 
 /* ---------- business customers (Privat/Firma, prices excl. VAT, B2B discount) + social links ---------- */
 const I4={
-de:{privat:"Privat",firma:"Firma",custType:"Ich bestelle als",asPriv:"Privatperson",asFirm:"Firma",coName:"Firmenname",uidNo:"UID-Nummer (optional)",uidHint:"z. B. CHE-123.456.789 – hilft uns, Ihr Firmenkonto schneller freizugeben.",
+de:{uPriv:"Privatkunden",uFirm:"Geschäftskunden",uInVat:"Alle Preise inkl. MWST",uExVat:"Alle Preise exkl. MWST",privat:"Privat",firma:"Firma",custType:"Ich bestelle als",asPriv:"Privatperson",asFirm:"Firma",coName:"Firmenname",uidNo:"UID-Nummer (optional)",uidHint:"z. B. CHE-123.456.789 – hilft uns, Ihr Firmenkonto schneller freizugeben.",
 exVat:"exkl. MWST",firmPrice:"Firmenpreis",sub:"Zwischensumme",vatL:"MWST",totalIn:"Total inkl. MWST",
 bNoteGuest:"Firmenansicht: alle Preise exkl. MWST. Registrieren Sie sich als Firma und erhalten Sie nach der Freigabe unsere Firmenkonditionen.",bReg:"Als Firma registrieren",
 bNotePending:"Ihr Firmenkonto wird geprüft. Bis zur Freigabe sehen Sie Preise exkl. MWST ohne Firmenrabatt.",bNoteActive:"Firmenkonditionen aktiv – Preise exkl. MWST",bNoteAdmin:"Vorschau Firmenpreise – nur für dich als Verwalter sichtbar",
 stFirmOk:"Firmenkonto · Firmenkonditionen aktiv",stFirmWait:"Firmenkonto · wird geprüft",stPriv:"Privatkonto",
 waAsk:"Fragen? Schreib uns auf WhatsApp",waProd:"Frage zu diesem Produkt? WhatsApp",waHello:"Hallo Clement's, ich habe eine Frage:",waAbout:"Hallo Clement's, ich habe eine Frage zu:",follow:"Folge uns",socSet:"Social-Links in ⚙ Firmenangaben eintragen",e_co:"Bitte den Firmennamen angeben."},
-en:{privat:"Private",firma:"Business",custType:"I'm ordering as",asPriv:"Private customer",asFirm:"Business",coName:"Company name",uidNo:"VAT/UID number (optional)",uidHint:"e.g. CHE-123.456.789 – helps us approve your business account faster.",
+en:{uPriv:"Private customers",uFirm:"Business customers",uInVat:"All prices incl. VAT",uExVat:"All prices excl. VAT",privat:"Private",firma:"Business",custType:"I'm ordering as",asPriv:"Private customer",asFirm:"Business",coName:"Company name",uidNo:"VAT/UID number (optional)",uidHint:"e.g. CHE-123.456.789 – helps us approve your business account faster.",
 exVat:"excl. VAT",firmPrice:"Business price",sub:"Subtotal",vatL:"VAT",totalIn:"Total incl. VAT",
 bNoteGuest:"Business view: all prices excl. VAT. Register as a business to receive our business terms once approved.",bReg:"Register as a business",
 bNotePending:"Your business account is being reviewed. Until it is approved you see prices excl. VAT without the business discount.",bNoteActive:"Business terms active – prices excl. VAT",bNoteAdmin:"Business price preview – visible to you as admin only",
 stFirmOk:"Business account · business terms active",stFirmWait:"Business account · under review",stPriv:"Private account",
 waAsk:"Questions? Message us on WhatsApp",waProd:"Question about this product? WhatsApp",waHello:"Hello Clement's, I have a question:",waAbout:"Hello Clement's, I have a question about:",follow:"Follow us",socSet:"Add social links in ⚙ company details",e_co:"Please enter the company name."},
-it:{privat:"Privato",firma:"Azienda",custType:"Ordino come",asPriv:"Privato",asFirm:"Azienda",coName:"Nome dell'azienda",uidNo:"Numero IDI (facoltativo)",uidHint:"es. CHE-123.456.789 – ci aiuta ad approvare più rapidamente il tuo account aziendale.",
+it:{uPriv:"Clienti privati",uFirm:"Clienti aziendali",uInVat:"Tutti i prezzi IVA inclusa",uExVat:"Tutti i prezzi IVA esclusa",privat:"Privato",firma:"Azienda",custType:"Ordino come",asPriv:"Privato",asFirm:"Azienda",coName:"Nome dell'azienda",uidNo:"Numero IDI (facoltativo)",uidHint:"es. CHE-123.456.789 – ci aiuta ad approvare più rapidamente il tuo account aziendale.",
 exVat:"IVA esclusa",firmPrice:"Prezzo aziendale",sub:"Subtotale",vatL:"IVA",totalIn:"Totale IVA inclusa",
 bNoteGuest:"Vista aziende: tutti i prezzi IVA esclusa. Registrati come azienda e, dopo l'approvazione, riceverai le nostre condizioni aziendali.",bReg:"Registrati come azienda",
 bNotePending:"Il tuo account aziendale è in verifica. Fino all'approvazione vedi i prezzi IVA esclusa senza sconto aziendale.",bNoteActive:"Condizioni aziendali attive – prezzi IVA esclusa",bNoteAdmin:"Anteprima prezzi aziendali – visibile solo a te come amministratore",
 stFirmOk:"Account aziendale · condizioni aziendali attive",stFirmWait:"Account aziendale · in verifica",stPriv:"Account privato",
 waAsk:"Domande? Scrivici su WhatsApp",waProd:"Domande su questo prodotto? WhatsApp",waHello:"Ciao Clement's, ho una domanda:",waAbout:"Ciao Clement's, ho una domanda su:",follow:"Seguici",socSet:"Inserisci i link social in ⚙ Dati aziendali",e_co:"Inserisci il nome dell'azienda."},
-fr:{privat:"Particulier",firma:"Entreprise",custType:"Je commande en tant que",asPriv:"Particulier",asFirm:"Entreprise",coName:"Nom de l'entreprise",uidNo:"Numéro IDE (facultatif)",uidHint:"p. ex. CHE-123.456.789 – nous aide à valider plus vite votre compte entreprise.",
+fr:{uPriv:"Particuliers",uFirm:"Entreprises",uInVat:"Tous les prix TVA incluse",uExVat:"Tous les prix hors TVA",privat:"Particulier",firma:"Entreprise",custType:"Je commande en tant que",asPriv:"Particulier",asFirm:"Entreprise",coName:"Nom de l'entreprise",uidNo:"Numéro IDE (facultatif)",uidHint:"p. ex. CHE-123.456.789 – nous aide à valider plus vite votre compte entreprise.",
 exVat:"hors TVA",firmPrice:"Prix entreprise",sub:"Sous-total",vatL:"TVA",totalIn:"Total TVA incluse",
 bNoteGuest:"Vue entreprise : tous les prix hors TVA. Inscrivez-vous en tant qu'entreprise pour bénéficier de nos conditions professionnelles après validation.",bReg:"S'inscrire en tant qu'entreprise",
 bNotePending:"Votre compte entreprise est en cours de vérification. Jusqu'à sa validation, vous voyez les prix hors TVA sans remise entreprise.",bNoteActive:"Conditions entreprise actives – prix hors TVA",bNoteAdmin:"Aperçu des prix entreprise – visible uniquement par vous (administration)",
@@ -1292,7 +1304,9 @@ function setMode(m){if(isFirm())m="firma";custMode=m==="firma"?"firma":"privat";
 function refreshPrices(){renderMode();renderStore();if($("#cartDrawer").classList.contains("on"))renderCart();const pm=$("#pModal");if(pm.classList.contains("on")&&pm.dataset.pid)openProduct(pm.dataset.pid)}
 function renderMode(){
   const cur=netMode()?"firma":"privat";
-  document.querySelectorAll(".modesw [data-mode]").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.mode===cur));b.disabled=isFirm()&&b.dataset.mode==="privat";b.textContent=t(b.dataset.mode)});
+  document.querySelectorAll(".modesw [data-mode]").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.mode===cur));b.disabled=isFirm()&&b.dataset.mode==="privat";b.textContent=t(b.dataset.lbl||b.dataset.mode)});
+  const uv=$("#uVat");if(uv)uv.textContent=netMode()?(vr()>0?t("uExVat"):t("firmPrice")):t("uInVat");
+  const uw=$("#uWa");if(uw){const u=waUrl();uw.hidden=!u;if(u){uw.href=u;uw.innerHTML=SVG_WA+"<span>WhatsApp</span>"}}
   const n=$("#bNote");if(!n)return;
   if(!netMode()){n.hidden=true;n.innerHTML="";return}
   let msg,btn="";
@@ -1321,6 +1335,7 @@ function renderSocial(){
     +(canEdit&&L.length<3?`<button type="button" class="sset" data-socset>${esc(t("socSet"))}</button>`:"");
   document.querySelectorAll(".socials").forEach(el=>{el.innerHTML=html;el.hidden=!html});
   document.querySelectorAll("[data-soclabel]").forEach(el=>el.hidden=!html);
+  const uw=$("#uWa");if(uw){const u=waUrl();uw.hidden=!u;if(u){uw.href=u;uw.innerHTML=SVG_WA+"<span>WhatsApp</span>"}}
   const f=$("#waFab");if(f){const u=waUrl();f.hidden=!u&&!canEdit;f.classList.toggle("unset",!u);f.href=u||"#";f.setAttribute("aria-label",t("waAsk"))}
 }
 document.addEventListener("click",e=>{
