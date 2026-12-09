@@ -303,6 +303,44 @@ footer .legalbar{display:flex}
 .ltabs button{background:var(--oak2);border:1px solid var(--line);color:var(--foam);border-radius:2px;padding:5px 11px;font-weight:800;font-size:.75rem}
 .ltabs button[aria-pressed="true"]{background:var(--amber);color:#14100a;border-color:var(--amber)}
 
+
+/* B2B + social */
+.modesw button{min-width:50px}.modesw button:disabled{opacity:.35;cursor:not-allowed}
+.shopbar{display:none;margin:4px 0 18px}.shopbar .modesw{display:inline-flex}
+.bnote{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#d4af6a12;border:1px solid #d4af6a44;border-left:3px solid var(--amber);padding:12px 16px;margin:0 0 24px;font-size:.88rem;color:#e8dcc4}
+.bnote[hidden]{display:none}
+.pwrap{display:inline-flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}.pwrap .price,.price{white-space:nowrap}
+.pold{color:var(--dust);font-size:.82rem;text-decoration-thickness:1px}
+.vatn{font-size:.58rem;letter-spacing:.14em;text-transform:uppercase;color:var(--dust);font-weight:800}
+.mprice .price{font-size:1.8rem}
+.rtype{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:2px 0 16px}
+.rtype label{position:relative;border:1px solid var(--line2);padding:12px 8px;text-align:center;cursor:pointer;font-weight:700;font-size:.86rem;color:#cfc4ae;border-radius:2px;transition:.2s}
+.rtype input{position:absolute;left:8px;top:8px;width:1px;height:1px;margin:0;opacity:0;pointer-events:none}
+.rtype label:has(input:checked){border-color:var(--amber);background:#d4af6a1a;color:var(--foam)}
+.rtype label:has(input:focus-visible){outline:2px solid var(--amber);outline-offset:2px}
+#rFirm[hidden]{display:none}
+.astat{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--line2);color:var(--dust);padding:6px 10px;margin:0 0 14px}
+.astat.ok{border-color:#3f8f5a;color:#7fd39a}.astat.wait{border-color:#d4af6a66;color:var(--amber)}
+.socials{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-top:16px}.socials[hidden]{display:none}
+.socials a{width:44px;height:44px;border:1px solid var(--line2);border-radius:50%;display:grid;place-items:center;color:var(--amber);transition:.2s}
+.socials a svg{width:21px;height:21px}
+.socials a:hover{border-color:var(--amber);background:#d4af6a1a;transform:translateY(-2px)}
+.socials a.wa{color:#25D366;border-color:#25d36655}.socials a.wa:hover{background:#25d3661a;border-color:#25D366}
+.sset{background:transparent;border:1px dashed var(--line2);color:var(--dust);font-size:.74rem;padding:8px 12px;border-radius:2px}
+.walink{display:inline-flex;gap:8px;align-items:center;color:#25D366;font-weight:700;font-size:.86rem;margin-top:14px;text-decoration:none}
+.walink svg{width:20px;height:20px}.walink:hover span{text-decoration:underline}
+.wafab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 18px);z-index:65;width:62px;height:62px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 12px 30px #000a;animation:wapulse 2.8s ease-out infinite;transition:transform .2s}
+.wafab[hidden]{display:none}
+.wafab svg{width:34px;height:34px}
+.wafab:hover{transform:scale(1.07)}
+.wafab.unset{background:#0f0e0d;color:#25D366;border:2px dashed #25D366;animation:none;opacity:.85}
+.watip{position:absolute;right:76px;top:50%;white-space:nowrap;background:#fff;color:#111;font-weight:700;font-size:.8rem;padding:9px 14px;border-radius:20px;opacity:0;transform:translate(8px,-50%);transition:.25s;pointer-events:none;box-shadow:0 8px 24px #0006}
+.wafab:hover .watip,.wafab:focus-visible .watip{opacity:1;transform:translate(0,-50%)}
+@keyframes wapulse{0%{box-shadow:0 12px 30px #000a,0 0 0 0 #25d36699}70%{box-shadow:0 12px 30px #000a,0 0 0 16px #25d36600}100%{box-shadow:0 12px 30px #000a,0 0 0 0 #25d36600}}
+.trow{display:flex;justify-content:space-between;gap:12px;padding-top:9px;font-size:.88rem;color:var(--dust)}.trow span:last-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.row:has(.pwrap){flex-wrap:wrap}.pwrap .price{font-size:1.3rem}.mprice .pwrap .price{font-size:1.8rem}
+@media (max-width:1279px){.hbtns>.modesw{display:none}.shopbar{display:block}}
+@media (max-width:980px){.watip{display:none}.wafab{width:58px;height:58px}}
 @media (max-width:1100px){nav{gap:18px}}
 @media (max-width:980px){
   nav{display:none}
@@ -353,6 +391,7 @@ footer .legalbar{display:flex}
     <div class="hleft"><button class="burger" id="menuBtn" aria-label="Menü" aria-controls="menuDrawer"><span></span><span></span><span></span></button><nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav></div>
     <a class="brand logo" href="#top" aria-label="Clement's Bar Shop"><img src="logo-qr-header.webp" alt="Clement's Bar Shop – Scan me" width="440" height="422"></a>
     <div class="hbtns">
+      <div class="lang modesw" role="group" aria-label="Privat / Firma" id="modeSw"><button data-mode="privat" aria-pressed="true">Privat</button><button data-mode="firma" aria-pressed="false">Firma</button></div>
       <div class="lang" role="group" aria-label="Language" id="langSw">
         <button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button>
       </div>
@@ -413,6 +452,8 @@ footer .legalbar{display:flex}
 
   <section id="shop" style="padding-top:0"><div class="wrap">
     <div class="shead rv"><div><div class="kicker">Shop</div><h2 data-i18n="s_h"></h2></div><div class="chips" id="chips" role="group"></div></div>
+    <div class="shopbar"><div class="lang modesw" role="group" aria-label="Privat / Firma"><button data-mode="privat" aria-pressed="true">Privat</button><button data-mode="firma" aria-pressed="false">Firma</button></div></div>
+    <div class="bnote" id="bNote" hidden></div>
     <div class="prods" id="prods"></div>
     <div class="empty" id="emptyShop" hidden></div>
   </div></section>
@@ -453,12 +494,13 @@ footer .legalbar{display:flex}
 </main>
 
 <footer id="kontakt"><div class="wrap">
-  <div><div class="brand"><b>Clement's</b><small>BAR SHOP</small></div><p style="margin-top:18px" data-i18n="f_tag"></p><p id="t_contact"></p><p id="coFoot" style="line-height:1.6"></p></div>
+  <div><div class="brand"><b>Clement's</b><small>BAR SHOP</small></div><p style="margin-top:18px" data-i18n="f_tag"></p><p id="t_contact"></p><p id="coFoot" style="line-height:1.6"></p><div class="socials" id="socFoot"></div></div>
   <div><h4>Shop</h4><ul><li><a href="#shop" data-i18n="f_all"></a></li><li><a href="#kategorien" data-i18n="nav_cats"></a></li><li><a href="#shop" data-gocat="sets" data-i18n="f_gifts"></a></li><li><a href="#gastro" data-i18n="nav_gastro"></a></li></ul></div>
   <div><h4>Service</h4><ul><li><button class="lk" data-legal="ship" data-i18n="f_ship"></button></li><li><button class="lk" data-legal="ret" data-i18n="f_ret"></button></li><li><a href="#kontakt" data-i18n="nav_contact"></a></li></ul></div>
   <div><h4 data-i18n="f_legal"></h4><ul><li><button class="lk" data-legal="agb" data-i18n="f_agb"></button></li><li><button class="lk" data-legal="priv" data-i18n="f_priv"></button></li><li><button class="lk" data-legal="imp" data-i18n="f_imp"></button></li></ul></div>
 </div><div class="wrap legalbar" id="legalBar"></div></footer>
 
+<a class="wafab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 1.8a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Z"/><path d="M8.9 7.3c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5Z"/></svg><span class="watip" data-i18n="waAsk"></span></a>
 <div class="scrim" id="scrim"></div>
 
 <aside class="drawer left" id="menuDrawer" aria-hidden="true" aria-label="Menü">
@@ -470,6 +512,10 @@ footer .legalbar{display:flex}
     <nav class="mnav"><a href="#shop" data-i18n="f_all" data-mclose></a><a href="#kategorien" data-i18n="nav_cats" data-mclose></a><a href="#gastro" data-i18n="nav_gastro" data-mclose></a><a href="#geschichte" data-i18n="nav_story" data-mclose></a><a href="#kontakt" data-i18n="nav_contact" data-mclose></a></nav>
     <div class="mlabel" data-i18n="acct"></div>
     <div id="menuAcct"></div>
+    <div class="mlabel" data-i18n="custType"></div>
+    <div class="lang mlang modesw" role="group" aria-label="Privat / Firma"><button data-mode="privat" aria-pressed="true">Privat</button><button data-mode="firma" aria-pressed="false">Firma</button></div>
+    <div class="mlabel" data-i18n="follow" data-soclabel></div>
+    <div class="socials" id="socMenu"></div>
     <div class="mlabel" data-i18n="lang"></div>
     <div class="lang mlang" role="group" aria-label="Language" id="langSw2"><button data-lang="de" aria-pressed="false">DE</button><button data-lang="en" aria-pressed="false">EN</button><button data-lang="it" aria-pressed="false">IT</button><button data-lang="fr" aria-pressed="false">FR</button></div>
   </div>
@@ -633,7 +679,7 @@ function applyLang(){
 $("#langSw").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang()});
 
 /* ---------- company & legal ---------- */
-const PUBLIC_CO={firma:"Clement's Bar Shop",inhaber:"",strasse:"",plzort:"",land:"Schweiz",email:"kontakt@clements-barshop.ch",tel:"",uid:"",hr:"",stand:"Dezember 2026"};
+const PUBLIC_CO={instagram:"",facebook:"",whatsapp:"",waText:"",firma:"Clement's Bar Shop",inhaber:"",strasse:"",plzort:"",land:"Schweiz",email:"kontakt@clements-barshop.ch",tel:"",uid:"",hr:"",stand:"Dezember 2026"};
 let co={...PUBLIC_CO};
 const LT={
 de:{imp:"Impressum",priv:"Datenschutzerklärung",agb:"Allgemeine Geschäftsbedingungen",ship:"Versand & Lieferung",ret:"Rückgabe & Umtausch",bind:"",accept1:"Ich habe die ",accept2:"AGB",accept3:" gelesen und akzeptiere sie. Hinweise zum Datenschutz: ",accept4:"Datenschutzerklärung",accept5:".",prices:"Alle Preise in CHF, Endpreise inkl. allfälliger MWST, zzgl. Versand.",uid:"UID-Nr."},
@@ -678,8 +724,9 @@ priv:()=>`
 <li><b>Bestell- und Kontaktdaten:</b> Name, Liefer- und Rechnungsadresse, E-Mail-Adresse, optional Telefonnummer, bestellte Artikel, Beträge, Bestellnummer, gewählte Zahlungsart sowie Ihre Korrespondenz mit uns.</li>
 <li><b>Zahlungsdaten:</b> Karten-, TWINT-, PayPal- oder Wallet-Daten geben Sie ausschliesslich direkt beim jeweiligen Zahlungsanbieter ein. Wir erhalten davon nur die Bestätigung der Zahlung und die für die Zuordnung nötigen Angaben (z. B. Betrag, Referenz, Name, E-Mail). Bei Überweisung erhalten wir die Angaben Ihrer Bank zur Zahlung (Name, IBAN, Betrag, Referenz).</li>
 <li><b>Technische Daten:</b> Beim Aufruf der Website verarbeiten der Hosting-Anbieter und eingebundene Dienste automatisch technische Angaben wie IP-Adresse, Datum und Uhrzeit, aufgerufene Seite, Browser und Betriebssystem. Diese Daten sind zur Auslieferung und Sicherheit der Website erforderlich.</li>
-<li><b>Kundenkonto:</b> Wenn Sie ein Kundenkonto eröffnen, speichern wir Vorname, Nachname, E-Mail-Adresse, Adresse, optional Firma und Telefonnummer, Ihre Spracheinstellung, den Zeitpunkt der Registrierung, Ihre Bestellungen sowie – falls erteilt – Ihre Einwilligung in E-Mail-Angebote mit Datum. Ihr Passwort wird ausschliesslich verschlüsselt (gehasht) gespeichert; wir können es nicht einsehen.</li>
-<li><b>Lokale Speicherung im Browser:</b> Ihr Warenkorb, Ihre Sprachwahl und – wenn Sie angemeldet sind – Ihre Anmeldesitzung werden lokal in Ihrem Browser (Local Storage) gespeichert. Warenkorb und Sprachwahl werden nicht an uns übertragen. Sie können diese Daten jederzeit über die Einstellungen Ihres Browsers löschen.</li>
+<li><b>Kundenkonto:</b> Wenn Sie ein Kundenkonto eröffnen, speichern wir Vorname, Nachname, E-Mail-Adresse, Adresse, optional Firma und Telefonnummer, bei Firmenkonten Firmenname und – falls angegeben – UID-Nummer sowie den Freigabestatus, Ihre Spracheinstellung, den Zeitpunkt der Registrierung, Ihre Bestellungen sowie – falls erteilt – Ihre Einwilligung in E-Mail-Angebote mit Datum. Ihr Passwort wird ausschliesslich verschlüsselt (gehasht) gespeichert; wir können es nicht einsehen.</li>
+<li><b>Kontakt über WhatsApp und Social Media:</b> Unsere Website enthält einfache Links zu WhatsApp, Instagram und Facebook. Es werden keine Plugins eingebunden; Daten werden erst übertragen, wenn Sie einen Link anklicken. Schreiben Sie uns über WhatsApp, verarbeiten wir Ihre Telefonnummer, Ihren Profilnamen und den Inhalt Ihrer Nachricht, um Ihre Anfrage zu beantworten.</li>
+<li><b>Lokale Speicherung im Browser:</b> Ihr Warenkorb, Ihre Sprachwahl, die Ansicht «Privat/Firma» und – wenn Sie angemeldet sind – Ihre Anmeldesitzung werden lokal in Ihrem Browser (Local Storage) gespeichert. Warenkorb und Sprachwahl werden nicht an uns übertragen. Sie können diese Daten jederzeit über die Einstellungen Ihres Browsers löschen.</li>
 </ul>
 <p>Wir setzen <b>keine</b> Analyse-, Tracking- oder Werbe-Cookies ein und erstellen keine Nutzerprofile.</p>
 <h3>3. Zwecke und Rechtsgrundlagen</h3>
@@ -700,6 +747,7 @@ priv:()=>`
 <li><b>Hosting-Anbieter</b> – ${hostText()}</li>
 <li><b>Schriftarten</b> – zur Darstellung laden wir Schriftarten von Google Fonts (Google LLC, USA bzw. Google Ireland Ltd.). Dabei wird Ihre IP-Adresse an Google übermittelt.</li>
 <li><b>E-Mail-Anbieter</b> – Bestellungen und Anfragen, die Sie uns per E-Mail senden, werden bei unserem E-Mail-Dienstleister gespeichert.</li>
+<li><b>WhatsApp, Instagram und Facebook</b> – Meta Platforms Ireland Ltd., Irland (mit Konzerngesellschaften in den USA), wenn Sie uns über diese Dienste kontaktieren oder die Links nutzen; es gelten zusätzlich deren Datenschutzbestimmungen.</li>
 <li><b>Kundenkonten und Datenbank</b> – Supabase, Inc., USA. Die Daten werden auf Servern in der EU (Frankfurt, Deutschland) gespeichert.</li>
 <li><b>Behörden</b>, soweit wir gesetzlich dazu verpflichtet sind.</li>
 </ul>
@@ -728,6 +776,7 @@ agb:()=>`
 <p>Mit dem Absenden der Bestellung geben Sie ein verbindliches Angebot zum Kauf der gewählten Artikel ab. Der Vertrag kommt zustande, sobald wir die Bestellung per E-Mail bestätigen oder die Ware versenden. Wir können Bestellungen ohne Angabe von Gründen ablehnen, z. B. bei fehlender Verfügbarkeit; bereits geleistete Zahlungen erstatten wir in diesem Fall umgehend.</p>
 <h3>4. Preise</h3>
 <p>Alle Preise verstehen sich in Schweizer Franken (CHF) als Endpreise inklusive allfälliger Mehrwertsteuer. Hinzu kommen Versandkosten gemäss Ziffer 6. Massgebend ist der Preis zum Zeitpunkt der Bestellung. Offensichtliche Preis- oder Schreibfehler bleiben vorbehalten.</p>
+<p>In der Ansicht «Firma» und für registrierte Firmenkunden werden die Preise exklusive Mehrwertsteuer angezeigt; die Mehrwertsteuer wird im Warenkorb und auf der Rechnung separat ausgewiesen. Firmenrabatte und Firmenpreise gelten nur für freigegebene Firmenkonten und für Bestellungen im Namen des jeweiligen Unternehmens.</p>
 <h3>5. Zahlung</h3>
 <p>Wir akzeptieren – sofern im Bestellprozess als verfügbar angezeigt – TWINT, Kredit- und Debitkarten (Visa, Mastercard, American Express), Apple Pay, Google Pay, PayPal sowie Vorauskasse per Banküberweisung. Kartenzahlungen, Wallets und TWINT werden über den Zahlungsdienstleister Stripe abgewickelt, PayPal über PayPal; es gelten ergänzend deren Bedingungen. Die Zahlung ist mit der Bestellung fällig. Bei Banküberweisung ist der Betrag unter Angabe der Bestellnummer innert 10 Tagen zu überweisen; andernfalls können wir vom Vertrag zurücktreten. Die Ware wird nach Zahlungseingang versandt.</p>
 <h3>6. Lieferung und Versandkosten</h3>
@@ -773,7 +822,7 @@ function openLegal(k){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-legal]");if(!b)return;e.preventDefault();openLegal(b.dataset.legal)});
 $("#lModal").addEventListener("click",e=>{if(e.target.id==="lModal")closeAll()});
-function renderCoFoot(){const el=$("#coFoot");if(el)el.innerHTML=`${coVal("strasse","Strasse / Nr.")}<br>${coVal("plzort","PLZ Ort")}, ${esc(co.land||"Schweiz")}${co.tel?`<br>${esc(co.tel)}`:""}`}
+function renderCoFoot(){renderSocial();const el=$("#coFoot");if(el)el.innerHTML=`${coVal("strasse","Strasse / Nr.")}<br>${coVal("plzort","PLZ Ort")}, ${esc(co.land||"Schweiz")}${co.tel?`<br>${esc(co.tel)}`:""}`}
 {const h=(location.hash||"").slice(1);const k=Object.keys(LSLUG).find(x=>LSLUG[x]===h);if(k)setTimeout(()=>openLegal(k),60)}
 function renderLegalFoot(){
   const el=$("#legalBar");if(!el)return;
@@ -809,12 +858,13 @@ function payUrl(m,o){
   return base;
 }
 function orderText(o){
-  const L=o.items.map(x=>`${x.q} × ${tr(x.p,"name")} — ${chf(x.p.price*x.q)}`).join("\n");
-  return `${pt("ord")} ${o.no}\n\n${L}\n${t("ship")}: ${o.ship?chf(o.ship):t("free")}\n${t("total")}: ${chf(o.total)}\n\n${t("pay")}: ${pt("m_"+o.method)}\n\n${o.name}\n${o.addr}\n${o.mail}${o.phone?"\n"+o.phone:""}`;
+  const L=o.items.map(x=>`${x.q} × ${tr(x.p,"name")} — ${chf(unit(x.p)*x.q)}${o.firm?" ("+vatLbl()+")":""}`).join("\n");
+  const pr=profile||{};
+  return `${pt("ord")} ${o.no}\n${o.firm?t("firma")+(pr.company?": "+pr.company:"")+(pr.uid?" · "+pr.uid:"")+(isFirm()?(firmOk()?" ✓":" (?)"):""):t("privat")}\n\n${L}\n${totalsText(o.T)}\n\n${t("pay")}: ${pt("m_"+o.method)}\n\n${o.name}\n${o.addr}\n${o.mail}${o.phone?"\n"+o.phone:""}`;
 }
-function checkoutForm(items,sum,ship){
+function checkoutForm(items,T){
   const opts=METHODS.map((m,i)=>`<label class="pm${m.ok()?"":" off"}"><input type="radio" name="pm" value="${m.id}" ${i===0?"checked":""}><span class="pic">${m.ic}</span><span><b>${esc(pt("m_"+m.id))}</b>${m.sub?`<small>${esc(pt(m.sub))}</small>`:""}${m.ok()?"":`<small class="soon">${esc(pt("soon"))}</small>`}</span></label>`).join("");
-  return `<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required autocomplete="name"></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required autocomplete="email"></div><div class="field"><label for="coPhone">${esc(pt("phone"))}</label><input id="coPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required autocomplete="street-address"></textarea></div><fieldset class="pms"><legend>${esc(pt("choose"))}</legend>${opts}</fieldset><label class="accept"><input type="checkbox" id="coAgb" required><span>${esc(lt("accept1"))}<button type="button" class="lk" data-legal="agb">${esc(lt("accept2"))}</button>${esc(lt("accept3"))}<button type="button" class="lk" data-legal="priv">${esc(lt("accept4"))}</button>${esc(lt("accept5"))}</span></label><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" type="submit" style="width:100%;justify-content:center">${esc(pt("place"))}</button><p class="secure">🔒 ${esc(pt("secure"))}</p></form>`;
+  return `<form id="coForm"><div class="field"><label for="coName">${esc(t("name"))}</label><input id="coName" required autocomplete="name"></div><div class="field"><label for="coMail">${esc(t("mail"))}</label><input id="coMail" type="email" required autocomplete="email"></div><div class="field"><label for="coPhone">${esc(pt("phone"))}</label><input id="coPhone" type="tel" autocomplete="tel"></div><div class="field"><label for="coAddr">${esc(t("addr"))}</label><textarea id="coAddr" rows="3" required autocomplete="street-address"></textarea></div><fieldset class="pms"><legend>${esc(pt("choose"))}</legend>${opts}</fieldset><label class="accept"><input type="checkbox" id="coAgb" required><span>${esc(lt("accept1"))}<button type="button" class="lk" data-legal="agb">${esc(lt("accept2"))}</button>${esc(lt("accept3"))}<button type="button" class="lk" data-legal="priv">${esc(lt("accept4"))}</button>${esc(lt("accept5"))}</span></label>${totalsHTML(T)}<button class="btn" type="submit" style="width:100%;justify-content:center">${esc(pt("place"))}</button><p class="secure">🔒 ${esc(pt("secure"))}</p></form>`;
 }
 function payStep(){
   const o=order,m=METHODS.find(x=>x.id===o.method),url=payUrl(o.method,o),mail=(pay.orderMail||"").trim();
@@ -840,21 +890,21 @@ function renderCart(step){
   const body=$("#cartBody"),foot=$("#cartFoot");
   const items=Object.entries(cart).map(([id,q])=>({p:prods.find(x=>x.id===id),q,id})).filter(x=>x.p);
   if(!items.length){body.innerHTML=`<p class="muted" style="padding:20px 0">${esc(t("emptyCart"))}</p>`;foot.innerHTML="";return}
-  const sum=items.reduce((a,x)=>a+x.p.price*x.q,0),ship=sum>=80?0:7.9;
+  const T=totals(items),sum=T.sub,ship=T.ship;
   if(step==="pay"&&order){body.innerHTML=payStep();foot.innerHTML="";
     $("#coDone").onclick=()=>{cart={};saveCart();order=null;body.innerHTML=`<p style="padding:20px 0">${esc(pt("thanks"))}</p>`};
     body.querySelectorAll("[data-copy]").forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent=pt("copied")}catch(e){}});
     return}
   if(step==="checkout"){
-    body.innerHTML=checkoutForm(items,sum,ship);
+    body.innerHTML=checkoutForm(items,T);
     foot.innerHTML=`<button class="btn ghost small" id="backCart" style="width:100%;justify-content:center">${esc(t("back"))}</button>`;
     $("#backCart").onclick=()=>renderCart();
     if(sbUser){const p=profile||{};$("#coName").value=[p.first_name,p.last_name].filter(Boolean).join(" ");$("#coMail").value=sbUser.email||"";$("#coPhone").value=p.phone||"";$("#coAddr").value=profileAddr()}
-    $("#coForm").onsubmit=e=>{e.preventDefault();order={no:orderNo(),items,ship,total:sum+ship,method:(document.querySelector('input[name="pm"]:checked')||{}).value||"twint",name:$("#coName").value.trim(),mail:$("#coMail").value.trim(),phone:$("#coPhone").value.trim(),addr:$("#coAddr").value.trim()};if(sb&&sbUser){try{sb.from("orders").insert({user_id:sbUser.id,no:order.no,items:items.map(x=>({id:x.id,name:tr(x.p,"name"),q:x.q,price:x.p.price})),total:order.total,method:order.method}).then(()=>{},()=>{})}catch(er){}}renderCart("pay")};
+    $("#coForm").onsubmit=e=>{e.preventDefault();order={no:orderNo(),items,ship,T,firm:netMode(),total:T.total,method:(document.querySelector('input[name="pm"]:checked')||{}).value||"twint",name:$("#coName").value.trim(),mail:$("#coMail").value.trim(),phone:$("#coPhone").value.trim(),addr:$("#coAddr").value.trim()};if(sb&&sbUser){try{sb.from("orders").insert({user_id:sbUser.id,no:order.no,items:items.map(x=>({id:x.id,name:tr(x.p,"name"),q:x.q,price:unit(x.p)})),total:order.total,vat:T.vat,customer_type:netMode()?"firma":"privat",method:order.method}).then(()=>{},()=>{})}catch(er){}}renderCart("pay")};
     return;
   }
-  body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:(CATIMG[x.p.cat]?`<img src="${CATIMG[x.p.cat]}" alt="">`:"")}</div><div><b>${esc(tr(x.p,"name"))}</b><div class="muted" style="font-size:.85rem">${chf(x.p.price)}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="−">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="+">+</button></div></div>`).join("");
-  foot.innerHTML=`<div class="row muted" style="padding-top:12px"><span>${esc(t("ship"))}</span><span>${ship?chf(ship):esc(t("free"))}</span></div><div class="total"><span>${esc(t("total"))}</span><span>${chf(sum+ship)}</span></div><button class="btn" id="toCheckout" style="width:100%;justify-content:center">${esc(t("checkout"))}</button>`;
+  body.innerHTML=items.map(x=>`<div class="line"><div class="thumb">${x.p.img?`<img src="${imgSrc(x.p.img)}" alt="">`:(CATIMG[x.p.cat]?`<img src="${CATIMG[x.p.cat]}" alt="">`:"")}</div><div><b>${esc(tr(x.p,"name"))}</b><div class="muted" style="font-size:.85rem">${chf(unit(x.p))}${netMode()?" "+esc(vatLbl()):""}</div></div><div class="qty"><button data-dec="${esc(x.id)}" aria-label="−">−</button><span>${x.q}</span><button data-inc="${esc(x.id)}" aria-label="+">+</button></div></div>`).join("");
+  foot.innerHTML=`<div style="padding-top:4px"></div>${totalsHTML(T)}<button class="btn" id="toCheckout" style="width:100%;justify-content:center">${esc(t("checkout"))}</button>`;
   $("#toCheckout").onclick=()=>{if(sb&&!sbUser){afterLogin=()=>{renderCart("checkout");openD("#cartDrawer")};acctView="login";openAcct(t("loginToBuy"));return}renderCart("checkout")};
 }
 $("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.target.dataset.dec;if(i)cart[i]++;if(d){cart[d]--;if(cart[d]<=0)delete cart[d]}if(i||d){saveCart();renderCart()}});
@@ -867,13 +917,13 @@ document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
 $("#cartBtn").onclick=()=>{renderCart();openD("#cartDrawer")};
 
 /* ---------- storefront ---------- */
-function renderStore(){
+function renderStore(){renderMode();
   const sorted=[...cats].sort((a,b)=>(a.order??0)-(b.order??0));
   $("#iconbar").innerHTML=`<button class="ib" data-cat="all" aria-pressed="${filter==="all"}">${icon("_").replace(ICONS._,'<rect x="4" y="4" width="6.5" height="6.5"/><rect x="13.5" y="4" width="6.5" height="6.5"/><rect x="4" y="13.5" width="6.5" height="6.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5"/>')}<span>${esc(t("all"))}</span></button>`+sorted.map(c=>`<button class="ib" data-cat="${esc(c.id)}" aria-pressed="${filter===c.id}">${icon(c.id)}<span>${esc(tr(c,"name"))}</span></button>`).join("");
   $("#cats").innerHTML=sorted.map(c=>`<button class="cat" data-cat="${esc(c.id)}"><div class="photo">${photoHTML(c.img,"",c.id)}</div><div class="t"><b>${esc(tr(c,"name"))}</b><em>${esc(tr(c,"tagline"))}</em><span class="go">${esc(t("nav_shop"))}</span></div></button>`).join("")||`<div class="empty" style="grid-column:1/-1">${esc(loaded?t("noCats"):t("loading"))}</div>`;
   $("#chips").innerHTML=`<button class="chip" data-f="all" aria-pressed="${filter==="all"}">${esc(t("all"))}</button>`+sorted.map(c=>`<button class="chip" data-f="${esc(c.id)}" aria-pressed="${filter===c.id}">${esc(tr(c,"name"))}</button>`).join("");
   const list=prods.filter(p=>filter==="all"||p.cat===filter).sort((a,b)=>(a.order??0)-(b.order??0));
-  $("#prods").innerHTML=list.map(p=>`<article class="prod"><div class="photo${(p.imgs||[]).length?" has2":""}" data-open="${esc(p.id)}">${photoHTML(p.img,((p.imgs||[]).length?`<img class="alt" src="${esc(imgSrc(p.imgs[0]))}" alt="" loading="lazy">`:"")+(tr(p,"badge")?`<span class="badge">${esc(tr(p,"badge"))}</span>`:""),p.cat)}</div><div class="t"><button class="pn" data-open="${esc(p.id)}">${esc(tr(p,"name"))}</button><p class="pd">${esc(tr(p,"short"))}</p><div class="row"><span class="price">${chf(p.price)}</span><button class="add" data-add="${esc(p.id)}">${esc(t("add"))}</button></div></div></article>`).join("");
+  $("#prods").innerHTML=list.map(p=>`<article class="prod"><div class="photo${(p.imgs||[]).length?" has2":""}" data-open="${esc(p.id)}">${photoHTML(p.img,((p.imgs||[]).length?`<img class="alt" src="${esc(imgSrc(p.imgs[0]))}" alt="" loading="lazy">`:"")+(tr(p,"badge")?`<span class="badge">${esc(tr(p,"badge"))}</span>`:""),p.cat)}</div><div class="t"><button class="pn" data-open="${esc(p.id)}">${esc(tr(p,"name"))}</button><p class="pd">${esc(tr(p,"short"))}</p><div class="row">${priceHTML(p)}<button class="add" data-add="${esc(p.id)}">${esc(t("add"))}</button></div></div></article>`).join("");
   const em=$("#emptyShop");
   if(!list.length){em.hidden=false;em.textContent=!loaded?t("loading"):(db?(prods.length?t("noCat"):t("noProd")):t("signin"))}else em.hidden=true;
 }
@@ -883,9 +933,9 @@ document.addEventListener("click",e=>{const g=e.target.closest("[data-gocat]");i
 $("#chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;filter=b.dataset.f;renderStore()});
 $("#prods").addEventListener("click",e=>{const a=e.target.closest("[data-add]");if(a)return addToCart(a.dataset.add);const o=e.target.closest("[data-open]");if(o)openProduct(o.dataset.open)});
 function openProduct(id){
-  const p=prods.find(x=>x.id===id);if(!p)return;const c=cats.find(x=>x.id===p.cat);
+  const p=prods.find(x=>x.id===id);if(!p)return;const c=cats.find(x=>x.id===p.cat);$("#pModal").dataset.pid=id;
   const gal=[p.img,...(p.imgs||[])].filter(Boolean);
-  $("#pCard").innerHTML=`<div class="photo gal" data-i="0">${gal.length>1?gal.map((g,i)=>`<img src="${esc(imgSrc(g))}" alt="" class="${i?"":"on"}">`).join("")+`<button class="gnav gp" aria-label="‹">‹</button><button class="gnav gn" aria-label="›">›</button><div class="gthumbs">${gal.map((g,i)=>`<button data-gi="${i}" aria-current="${!i}"><img src="${esc(imgSrc(g))}" alt=""></button>`).join("")}</div>`:photoHTML(p.img,"",p.cat)}</div><div class="t"><button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">${esc(c?tr(c,"name"):"")}</div><h2 style="font-size:2rem">${esc(tr(p,"name"))}</h2><div class="price" style="font-size:1.4rem">${chf(p.price)}</div><p>${esc(tr(p,"desc")||tr(p,"short"))}</p><button class="btn" data-add="${esc(p.id)}" style="align-self:flex-start">${esc(t("addLong"))}</button></div>`;
+  $("#pCard").innerHTML=`<div class="photo gal" data-i="0">${gal.length>1?gal.map((g,i)=>`<img src="${esc(imgSrc(g))}" alt="" class="${i?"":"on"}">`).join("")+`<button class="gnav gp" aria-label="‹">‹</button><button class="gnav gn" aria-label="›">›</button><div class="gthumbs">${gal.map((g,i)=>`<button data-gi="${i}" aria-current="${!i}"><img src="${esc(imgSrc(g))}" alt=""></button>`).join("")}</div>`:photoHTML(p.img,"",p.cat)}</div><div class="t"><button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">${esc(c?tr(c,"name"):"")}</div><h2 style="font-size:2rem">${esc(tr(p,"name"))}</h2><div class="mprice">${priceHTML(p)}</div><p>${esc(tr(p,"desc")||tr(p,"short"))}</p><button class="btn" data-add="${esc(p.id)}" style="align-self:flex-start">${esc(t("addLong"))}</button>${waUrl()?`<a class="walink" href="${esc(waUrl(t("waAbout")+" "+tr(p,"name")))}" target="_blank" rel="noopener">${SVG_WA}<span>${esc(t("waProd"))}</span></a>`:""}</div>`;
   {const G=$("#pCard .gal");if(G&&gal.length>1){const ims=[...G.querySelectorAll(":scope>img")],th=[...G.querySelectorAll("[data-gi]")];let gi=0;const show=n=>{gi=(n+ims.length)%ims.length;ims.forEach((m,i)=>m.classList.toggle("on",i===gi));th.forEach((b,i)=>b.setAttribute("aria-current",i===gi))};
     G.querySelector(".gp").onclick=()=>show(gi-1);G.querySelector(".gn").onclick=()=>show(gi+1);th.forEach((b,i)=>b.onclick=()=>show(i));
     let sx=null;G.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});G.addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(gi+(dx<0?1:-1));sx=null})}}
@@ -912,18 +962,21 @@ function renderAdmin(){
   const b=$("#adminBody");
   if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
   if(tab==="f"){
-    const F=[["firma","Firmenname",""],["inhaber","Inhaber/in (Vor- und Nachname)","Erscheint im Impressum. Bei einer GmbH/AG hier den Firmennamen mit Rechtsform eintragen."],["strasse","Strasse und Nr.",""],["plzort","PLZ und Ort",""],["land","Land",""],["email","E-Mail (Impressum & Datenschutz)",""],["tel","Telefon (optional)",""],["uid","UID-Nummer (optional)","Format CHE-123.456.789. Leer lassen, solange keine vorhanden ist."],["hr","Handelsregister (optional)","z. B. «Handelsregister des Kantons Zürich». Nur ausfüllen, wenn eingetragen."],["stand","Stand der Rechtstexte","z. B. Dezember 2026"]];
-    b.innerHTML=`<form class="formcard" id="fForm"><b>Firmenangaben</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Diese Angaben erscheinen in Impressum, Datenschutzerklärung, AGB und in der Fusszeile.</p>${F.map(([k,l,h])=>`<div class="field"><label for="f_${k}">${l}</label><input id="f_${k}" value="${esc(co[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<button class="btn" type="submit">Speichern</button><p class="status" id="fStatus"></p></form>`;
+    const F=[["firma","Firmenname",""],["inhaber","Inhaber/in (Vor- und Nachname)","Erscheint im Impressum. Bei einer GmbH/AG hier den Firmennamen mit Rechtsform eintragen."],["strasse","Strasse und Nr.",""],["plzort","PLZ und Ort",""],["land","Land",""],["email","E-Mail (Impressum & Datenschutz)",""],["tel","Telefon (optional)",""],["uid","UID-Nummer (optional)","Format CHE-123.456.789. Leer lassen, solange keine vorhanden ist."],["hr","Handelsregister (optional)","z. B. «Handelsregister des Kantons Zürich». Nur ausfüllen, wenn eingetragen."],["stand","Stand der Rechtstexte","z. B. Dezember 2026"],["instagram","Instagram","Link zu eurem Profil (https://www.instagram.com/…) oder einfach @name."],["facebook","Facebook","Link zur Facebook-Seite (https://www.facebook.com/…)."],["whatsapp","WhatsApp-Nummer","Mit Ländervorwahl, z. B. +41 79 123 45 67. Der grüne WhatsApp-Knopf erscheint auf der Seite, sobald hier eine Nummer steht."],["waText","WhatsApp-Begrüssungstext (optional)","Vorausgefüllte Nachricht, z. B. «Hallo Clement's, ich habe eine Frage:». Leer = Standardtext in der Sprache des Kunden."]];
+    b.innerHTML=`<form class="formcard" id="fForm"><b>Firmenangaben</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Diese Angaben erscheinen in Impressum, Datenschutzerklärung, AGB und in der Fusszeile.</p>${F.map(([k,l,h])=>`${k==="instagram"?'<b style="display:block;margin:20px 0 4px">Social Media & WhatsApp</b><p class="muted" style="font-size:.85rem;margin:0 0 12px">Leere Felder werden auf der Seite nicht angezeigt.</p>':""}<div class="field"><label for="f_${k}">${l}</label><input id="f_${k}" value="${esc(co[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<button class="btn" type="submit">Speichern</button><p class="status" id="fStatus"></p></form>`;
     $("#fForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#f_"+k).value.trim());
+      if(data.instagram&&!/^(@?[A-Za-z0-9_.]+|https?:\/\/(www\.)?instagram\.com\/.+)$/i.test(data.instagram)){$("#fStatus").textContent="Instagram: bitte einen Link (https://www.instagram.com/…) oder @name eintragen.";return}
+      if(data.facebook&&!/^(@?[A-Za-z0-9_.\-]+|https?:\/\/(www\.|m\.|web\.)?(facebook|fb)\.com\/.+)$/i.test(data.facebook)){$("#fStatus").textContent="Facebook: bitte den Link zur Seite (https://www.facebook.com/…) eintragen.";return}
+      if(data.whatsapp&&!/^[+0][\d\s\-\/().]{8,}$/.test(data.whatsapp)){$("#fStatus").textContent="WhatsApp: bitte die Nummer mit Ländervorwahl eintragen, z. B. +41 79 123 45 67.";return}
       try{await db.doc("content/company").set(data);toast("Firmenangaben gespeichert")}catch(er){$("#fStatus").textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
     return;
   }
   if(tab==="z"){
     const F=[["orderMail","E-Mail für Bestellungen","Hier kommen die Bestellungen der Kunden an.","email"],["stripeLink","Stripe Payment Link","Für Karten, Apple Pay, Google Pay und TWINT. In Stripe: Payment Links → Neuer Link → «Kunden wählen den Betrag». Link hier einfügen (https://buy.stripe.com/…).","url"],["twintLink","TWINT-Link (optional)","Nur falls du TWINT separat (nicht über Stripe) anbietest.","url"],["paypalMe","PayPal.me Name","Nur der Name aus paypal.me/NAME.","text"],["holder","Kontoinhaber (Überweisung)","","text"],["iban","IBAN","","text"],["bank","Bank","","text"]];
-    b.innerHTML=`<form class="formcard" id="zForm"><b>Zahlungsarten</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Jede Zahlungsart erscheint im Shop als aktiv, sobald ihr Feld ausgefüllt ist. Leere Felder = «in Kürze».</p>${F.map(([k,l,h,ty])=>`<div class="field"><label for="z_${k}">${l}</label><input id="z_${k}" type="${ty}" value="${esc(pay[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<label style="display:flex;gap:8px;align-items:center;font-size:.88rem;margin:6px 0 12px"><input type="checkbox" id="z_open" ${pay.stripeOpenAmount?"checked":""}> Stripe-Link mit freiem Betrag (Kunde tippt den Betrag ein)</label><button class="btn" type="submit">Speichern</button><p class="status" id="zStatus"></p></form>`;
-    $("#zForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#z_"+k).value.trim());data.stripeOpenAmount=$("#z_open").checked;
+    b.innerHTML=`<form class="formcard" id="zForm"><b>Zahlungsarten</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Jede Zahlungsart erscheint im Shop als aktiv, sobald ihr Feld ausgefüllt ist. Leere Felder = «in Kürze».</p>${F.map(([k,l,h,ty])=>`<div class="field"><label for="z_${k}">${l}</label><input id="z_${k}" type="${ty}" value="${esc(pay[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<label style="display:flex;gap:8px;align-items:center;font-size:.88rem;margin:6px 0 12px"><input type="checkbox" id="z_open" ${pay.stripeOpenAmount?"checked":""}> Stripe-Link mit freiem Betrag (Kunde tippt den Betrag ein)</label><b style="display:block;margin:20px 0 4px">Firmenkunden</b><p class="muted" style="font-size:.85rem;margin:0 0 12px">Firmenkunden sehen alle Preise exkl. MWST. Freigegebene Firmenkonten erhalten den Firmenrabatt bzw. den eigenen Firmenpreis eines Produkts.</p><div class="grid2"><div class="field"><label for="z_vat">MWST-Satz (%)</label><input id="z_vat" type="number" step="0.1" min="0" max="30" value="${esc(pay.vat??8.1)}"><small class="muted" style="font-size:.78rem">8.1 = Normalsatz Schweiz. 0 eintragen, solange ihr nicht MWST-pflichtig seid.</small></div><div class="field"><label for="z_disc">Firmenrabatt (%)</label><input id="z_disc" type="number" step="0.5" min="0" max="90" value="${esc(pay.b2bDisc??0)}"><small class="muted" style="font-size:.78rem">Gilt für alle Produkte ohne eigenen Firmenpreis.</small></div></div><label style="display:flex;gap:8px;align-items:center;font-size:.88rem;margin:6px 0 12px"><input type="checkbox" id="z_appr" ${pay.b2bApprove===false?"":"checked"}> Firmenrabatt erst nach Freigabe des Firmenkontos (empfohlen)</label><button class="btn" type="submit">Speichern</button><p class="status" id="zStatus"></p></form>`;
+    $("#zForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#z_"+k).value.trim());data.stripeOpenAmount=$("#z_open").checked;data.vat=$("#z_vat").value===""?8.1:Math.min(30,Math.max(0,Number($("#z_vat").value)||0));data.b2bDisc=Math.min(90,Math.max(0,Number($("#z_disc").value)||0));data.b2bApprove=$("#z_appr").checked;
       for(const k of ["stripeLink","twintLink"])if(data[k]&&!okUrl(data[k])){$("#zStatus").textContent="Der Link muss mit https:// beginnen.";return}
-      try{await db.doc("content/pay").set(data);toast("Zahlungen gespeichert")}catch(er){$("#zStatus").textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+      try{await db.doc("content/pay").set(data);toast("Gespeichert")}catch(er){$("#zStatus").textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
     return;
   }
   if(tab==="p"){
@@ -932,7 +985,7 @@ function renderAdmin(){
     const catOpts=cats.map(c=>`<option value="${esc(c.id)}" ${work.cat===c.id?"selected":""}>${esc(c.name)}</option>`).join("");
     const v=f=>esc(work[fk(f,elang)]||"");
     b.innerHTML=`<form class="formcard" id="pForm"><b>${e&&e.id?"Produkt bearbeiten":"Neues Produkt"}</b>
-      <div class="grid2" style="margin-top:12px"><div class="field"><label for="fPrice">Preis (CHF)</label><input id="fPrice" type="number" step="0.05" min="0" required value="${esc(work.price??"")}"></div><div class="field"><label for="fCat">Kategorie</label><select id="fCat">${catOpts||'<option value="">Zuerst eine Kategorie anlegen</option>'}</select></div></div>
+      <div class="grid2" style="margin-top:12px"><div class="field"><label for="fPrice">Preis (CHF)</label><input id="fPrice" type="number" step="0.05" min="0" required value="${esc(work.price??"")}"></div><div class="field"><label for="fCat">Kategorie</label><select id="fCat">${catOpts||'<option value="">Zuerst eine Kategorie anlegen</option>'}</select></div></div><div class="field" style="margin-top:4px"><label for="fPriceB">Firmenpreis exkl. MWST (optional)</label><input id="fPriceB" type="number" step="0.05" min="0" value="${esc(work.price_b2b??"")}"><small class="muted" style="font-size:.78rem">Leer lassen = Preis ohne MWST minus Firmenrabatt (⚙ Zahlungen → Firmenkunden).</small></div>
       ${ltabsHTML()}
       <div class="grid2"><div class="field"><label for="lf_name">Name (${LN[elang]})</label><input id="lf_name" ${elang==="de"?"required":""} value="${v("name")}"></div><div class="field"><label for="lf_badge">Etikett (${LN[elang]}, optional)</label><input id="lf_badge" value="${v("badge")}"></div></div>
       <div class="field"><label for="lf_short">Kurzbeschreibung (${LN[elang]})</label><input id="lf_short" value="${v("short")}"></div>
@@ -941,12 +994,12 @@ function renderAdmin(){
       <div class="field"><label for="fImg">Foto ${work.img?"(ersetzen)":""}</label><input id="fImg" type="file" accept="image/*"></div>
       <p class="status" id="pStatus"></p>
       <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="pCancel">Abbrechen</button>':""}</div></form>
-      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)} · ${LANGS.filter(l=>l==="de"?p.name:p["name_"+l]).map(l=>LN[l]).join(" ")}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
+      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)}${hasB2b(p)?" · Firma "+chf(p.price_b2b):""} · ${LANGS.filter(l=>l==="de"?p.name:p["name_"+l]).map(l=>LN[l]).join(" ")}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
     const F=["name","badge","short","desc"];
-    $("#pForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(F);work.price=$("#fPrice").value;work.cat=$("#fCat").value;elang=l;renderAdmin()});
+    $("#pForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(F);work.price=$("#fPrice").value;work.price_b2b=$("#fPriceB").value;work.cat=$("#fCat").value;elang=l;renderAdmin()});
     $("#pForm").onsubmit=async ev=>{ev.preventDefault();stash(F);const st=$("#pStatus");if(!work.name){st.textContent="Bitte zuerst den deutschen Namen eingeben.";return}
       const id=e?.id||uid();let img=work.img||"";const f=$("#fImg").files[0];if(f){const r=await upload(f,st);if(r)img=r}
-      const data={price:Number($("#fPrice").value),cat:$("#fCat").value,img,order:work.order??Date.now()};if(Array.isArray(work.imgs))data.imgs=work.imgs;
+      const data={price:Number($("#fPrice").value),price_b2b:$("#fPriceB").value===""?"":Number($("#fPriceB").value),cat:$("#fCat").value,img,order:work.order??Date.now()};if(Array.isArray(work.imgs))data.imgs=work.imgs;
       LANGS.forEach(l=>F.forEach(fl=>{const k=fk(fl,l);data[k]=(work[k]||"").trim()}));
       try{await db.doc("products/"+id).set(data);toast("Produkt gespeichert");editing=null;work=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
     if(e)$("#pCancel").onclick=()=>{editing=null;work=null;renderAdmin()};
@@ -1042,7 +1095,7 @@ hello:"Bonjour",toLogin:"Retour à la connexion",wait:"Veuillez patienter …"}
 };
 for(const l of LANGS)Object.assign(I[l],I3[l]);
 
-let sb=null,sbUser=null,profile=null,afterLogin=null,acctView="login",acctMsg="";
+let sb=null,sbUser=null,profile=null,afterLogin=null,acctView="login",acctMsg="",regType="privat";
 async function sbInit(){
   if(!SB_CFG.url||!SB_CFG.key)return;
   try{
@@ -1051,7 +1104,7 @@ async function sbInit(){
     sb.auth.onAuthStateChange((ev,session)=>{setTimeout(async()=>{
       sbUser=session?session.user:null;
       if(sbUser)await loadProfile();else profile=null;
-      renderAcctBtn();
+      renderAcctBtn();onProfile();
       if(ev==="PASSWORD_RECOVERY"){acctView="newpw";acctMsg="";openAcct();return}
       if(ev==="SIGNED_IN"&&afterLogin){const f=afterLogin;afterLogin=null;closeAll();f();return}
       if($("#acctDrawer").classList.contains("on"))renderAcct();
@@ -1092,10 +1145,12 @@ function renderAcct(){
   }else if(acctView==="register"){
     T.textContent=t("register");
     B.innerHTML=`${note}<form class="formcard" id="rForm">
+      <div class="rtype" role="radiogroup" aria-label="${esc(t("custType"))}"><span class="mlabel" style="grid-column:1/-1;margin:0">${esc(t("custType"))}</span><label><input type="radio" name="rType" value="privat" ${regType==="firma"?"":"checked"}><span>${esc(t("asPriv"))}</span></label><label><input type="radio" name="rType" value="firma" ${regType==="firma"?"checked":""}><span>${esc(t("asFirm"))}</span></label></div>
       <div class="grid2">${fld("rFn",t("fn"),"text",true,"given-name")}${fld("rLn",t("ln"),"text",true,"family-name")}</div>
       ${fld("rMail",t("email"),"email",true,"email")}
       <div class="field"><label for="rPw">${esc(t("pw"))} <span class="muted">(${esc(t("pwHint"))})</span></label><input id="rPw" type="password" required minlength="8" autocomplete="new-password"></div>
-      ${fld("rCo",t("company"),"text",false,"organization")}${fld("rPh",t("phoneOpt"),"tel",false,"tel")}
+      <div id="rFirm" ${regType==="firma"?"":"hidden"}>${fld("rCo",t("coName"),"text",regType==="firma","organization")}<div class="field"><label for="rUid">${esc(t("uidNo"))}</label><input id="rUid" autocomplete="off" placeholder="CHE-123.456.789"><small class="muted" style="font-size:.78rem">${esc(t("uidHint"))}</small></div></div>
+      ${fld("rPh",t("phoneOpt"),"tel",false,"tel")}
       ${fld("rSt",t("street"),"text",true,"street-address")}
       <div class="grid2">${fld("rZip",t("zip"),"text",true,"postal-code")}${fld("rCity",t("city"),"text",true,"address-level2")}</div>
       ${fld("rCtry",t("country"),"text",true,"country-name",t("countryDef"))}
@@ -1103,11 +1158,14 @@ function renderAcct(){
       <label class="accept"><input type="checkbox" id="rAgb" required><span>${esc(lt("accept1"))}<button type="button" class="lk" data-legal="agb">${esc(lt("accept2"))}</button>${esc(lt("accept3"))}<button type="button" class="lk" data-legal="priv">${esc(lt("accept4"))}</button>${esc(lt("accept5"))}</span></label>
       <button class="btn" style="width:100%">${esc(t("doReg"))}</button>${st}</form>
       <p class="aswitch">${esc(t("haveAcct"))} <button type="button" class="alink" data-av="login">${esc(t("login"))}</button></p>`;
+    B.querySelectorAll('input[name="rType"]').forEach(r=>r.onchange=()=>{regType=r.value;const f=regType==="firma";$("#rFirm").hidden=!f;$("#rCo").required=f;setMode(f?"firma":custMode)});
     $("#rForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus");
       if($("#rPw").value.length<8){s.textContent=t("e_pw");return}
+      if(regType==="firma"&&!$("#rCo").value.trim()){s.textContent=t("e_co");return}
       if(!sb){s.textContent=t("acctSoon");return}
       const v=id=>$("#"+id).value.trim();
-      const meta={first_name:v("rFn"),last_name:v("rLn"),company:v("rCo"),phone:v("rPh"),street:v("rSt"),zip:v("rZip"),city:v("rCity"),country:v("rCtry"),marketing_opt_in:$("#rMk").checked,lang};
+      const firmR=regType==="firma";
+      const meta={customer_type:firmR?"firma":"privat",uid:firmR?v("rUid"):"",first_name:v("rFn"),last_name:v("rLn"),company:firmR?v("rCo"):"",phone:v("rPh"),street:v("rSt"),zip:v("rZip"),city:v("rCity"),country:v("rCtry"),marketing_opt_in:$("#rMk").checked,lang};
       s.textContent=t("wait");
       const {data,error}=await sb.auth.signUp({email:v("rMail"),password:$("#rPw").value,options:{data:meta,emailRedirectTo:location.origin+location.pathname}});
       if(error){s.textContent=sbErr(error);return}
@@ -1125,10 +1183,10 @@ function renderAcct(){
       const {error}=await sb.auth.updateUser({password:$("#npPw").value});if(error){s.textContent=sbErr(error);return}acctView="account";acctMsg=t("pwSaved");renderAcct()};
   }else{
     const p=profile||{};T.textContent=t("myacct");
-    B.innerHTML=`${note}<p style="margin:0 0 14px">${esc(t("hello"))} <b>${esc(p.first_name||"")}</b> · <span class="muted">${esc(sbUser?sbUser.email:"")}</span></p>
+    B.innerHTML=`${note}<p style="margin:0 0 10px">${esc(t("hello"))} <b>${esc(p.first_name||"")}</b> · <span class="muted">${esc(sbUser?sbUser.email:"")}</span></p><p class="astat${isFirm()?(firmOk()?" ok":" wait"):""}">${esc(isFirm()?(firmOk()?t("stFirmOk"):t("stFirmWait")):t("stPriv"))}</p>
     <form class="formcard" id="pfForm"><b>${esc(t("myData"))}</b><div style="margin-top:12px"></div>
       <div class="grid2">${fld("pFn",t("fn"),"text",true,"given-name",p.first_name||"")}${fld("pLn",t("ln"),"text",true,"family-name",p.last_name||"")}</div>
-      ${fld("pCo",t("company"),"text",false,"organization",p.company||"")}${fld("pPh",t("phoneOpt"),"tel",false,"tel",p.phone||"")}
+      ${isFirm()?fld("pCo",t("coName"),"text",true,"organization",p.company||"")+fld("pUid",t("uidNo"),"text",false,"off",p.uid||""):fld("pCo",t("company"),"text",false,"organization",p.company||"")}${fld("pPh",t("phoneOpt"),"tel",false,"tel",p.phone||"")}
       ${fld("pSt",t("street"),"text",true,"street-address",p.street||"")}
       <div class="grid2">${fld("pZip",t("zip"),"text",true,"postal-code",p.zip||"")}${fld("pCity",t("city"),"text",true,"address-level2",p.city||"")}</div>
       ${fld("pCtry",t("country"),"text",true,"country-name",p.country||t("countryDef"))}
@@ -1139,7 +1197,7 @@ function renderAcct(){
     <p class="aswitch"><a class="alink" href="mailto:${esc((co.email||"").trim())}?subject=${encodeURIComponent(t("delSubj"))}">${esc(t("delAcct"))}</a></p>`;
     $("#pfForm").onsubmit=async e=>{e.preventDefault();const s=$("#aStatus"),v=id=>$("#"+id).value.trim();
       const mk=$("#pMk").checked;
-      const upd={first_name:v("pFn"),last_name:v("pLn"),company:v("pCo"),phone:v("pPh"),street:v("pSt"),zip:v("pZip"),city:v("pCity"),country:v("pCtry"),marketing_opt_in:mk,lang};
+      const upd={first_name:v("pFn"),last_name:v("pLn"),company:v("pCo"),...($("#pUid")?{uid:v("pUid")}:{}),phone:v("pPh"),street:v("pSt"),zip:v("pZip"),city:v("pCity"),country:v("pCtry"),marketing_opt_in:mk,lang};
       if(mk!==!!p.marketing_opt_in)upd.marketing_opt_in_at=new Date().toISOString();
       const {error}=await sb.from("profiles").update(upd).eq("id",sbUser.id);
       if(error){s.textContent=t("e_generic");return}await loadProfile();renderAcctBtn();s.textContent=t("saved")};
@@ -1155,7 +1213,7 @@ $("#acctBtn").onclick=()=>{acctView=sbUser?"account":"login";openAcct("")};
 $("#menuBtn").onclick=()=>{
   const sorted=[...cats].sort((a,b)=>(a.order??0)-(b.order??0));
   $("#menuCats").innerHTML=`<button class="mcat" data-mcat="all">${icon("_")}<span>${esc(t("f_all"))}</span></button>`+sorted.map(c=>`<button class="mcat" data-mcat="${esc(c.id)}">${icon(c.id)}<span>${esc(tr(c,"name"))}</span></button>`).join("");
-  renderAcctBtn();closeAll();openD("#menuDrawer")};
+  renderAcctBtn();renderMode();renderSocial();closeAll();openD("#menuDrawer")};
 $("#menuDrawer").addEventListener("click",e=>{
   const c=e.target.closest("[data-mcat]");if(c){filter=c.dataset.mcat;renderStore();closeAll();$("#shop").scrollIntoView({behavior:"smooth"});return}
   const a=e.target.closest("[data-acct]");if(a){e.preventDefault();const k=a.dataset.acct;if(k==="logout"){if(sb)sb.auth.signOut();closeAll();return}acctView=k;openAcct("");return}
@@ -1163,6 +1221,111 @@ $("#menuDrawer").addEventListener("click",e=>{
 });
 $("#langSw2").addEventListener("click",e=>{const b=e.target.closest("[data-lang]");if(!b)return;lang=b.dataset.lang;try{localStorage.setItem("clem_lang",lang)}catch(er){}applyLang();renderAcctBtn();$("#menuBtn").click()});
 function profileAddr(){const p=profile||{};return [p.company,p.street,[p.zip,p.city].filter(Boolean).join(" "),p.country].filter(Boolean).join("\n")}
+
+/* ---------- business customers (Privat/Firma, prices excl. VAT, B2B discount) + social links ---------- */
+const I4={
+de:{privat:"Privat",firma:"Firma",custType:"Ich bestelle als",asPriv:"Privatperson",asFirm:"Firma",coName:"Firmenname",uidNo:"UID-Nummer (optional)",uidHint:"z. B. CHE-123.456.789 – hilft uns, Ihr Firmenkonto schneller freizugeben.",
+exVat:"exkl. MWST",firmPrice:"Firmenpreis",sub:"Zwischensumme",vatL:"MWST",totalIn:"Total inkl. MWST",
+bNoteGuest:"Firmenansicht: alle Preise exkl. MWST. Registrieren Sie sich als Firma und erhalten Sie nach der Freigabe unsere Firmenkonditionen.",bReg:"Als Firma registrieren",
+bNotePending:"Ihr Firmenkonto wird geprüft. Bis zur Freigabe sehen Sie Preise exkl. MWST ohne Firmenrabatt.",bNoteActive:"Firmenkonditionen aktiv – Preise exkl. MWST",bNoteAdmin:"Vorschau Firmenpreise – nur für dich als Verwalter sichtbar",
+stFirmOk:"Firmenkonto · Firmenkonditionen aktiv",stFirmWait:"Firmenkonto · wird geprüft",stPriv:"Privatkonto",
+waAsk:"Fragen? Schreib uns auf WhatsApp",waProd:"Frage zu diesem Produkt? WhatsApp",waHello:"Hallo Clement's, ich habe eine Frage:",waAbout:"Hallo Clement's, ich habe eine Frage zu:",follow:"Folge uns",socSet:"Social-Links in ⚙ Firmenangaben eintragen",e_co:"Bitte den Firmennamen angeben."},
+en:{privat:"Private",firma:"Business",custType:"I'm ordering as",asPriv:"Private customer",asFirm:"Business",coName:"Company name",uidNo:"VAT/UID number (optional)",uidHint:"e.g. CHE-123.456.789 – helps us approve your business account faster.",
+exVat:"excl. VAT",firmPrice:"Business price",sub:"Subtotal",vatL:"VAT",totalIn:"Total incl. VAT",
+bNoteGuest:"Business view: all prices excl. VAT. Register as a business to receive our business terms once approved.",bReg:"Register as a business",
+bNotePending:"Your business account is being reviewed. Until it is approved you see prices excl. VAT without the business discount.",bNoteActive:"Business terms active – prices excl. VAT",bNoteAdmin:"Business price preview – visible to you as admin only",
+stFirmOk:"Business account · business terms active",stFirmWait:"Business account · under review",stPriv:"Private account",
+waAsk:"Questions? Message us on WhatsApp",waProd:"Question about this product? WhatsApp",waHello:"Hello Clement's, I have a question:",waAbout:"Hello Clement's, I have a question about:",follow:"Follow us",socSet:"Add social links in ⚙ company details",e_co:"Please enter the company name."},
+it:{privat:"Privato",firma:"Azienda",custType:"Ordino come",asPriv:"Privato",asFirm:"Azienda",coName:"Nome dell'azienda",uidNo:"Numero IDI (facoltativo)",uidHint:"es. CHE-123.456.789 – ci aiuta ad approvare più rapidamente il tuo account aziendale.",
+exVat:"IVA esclusa",firmPrice:"Prezzo aziendale",sub:"Subtotale",vatL:"IVA",totalIn:"Totale IVA inclusa",
+bNoteGuest:"Vista aziende: tutti i prezzi IVA esclusa. Registrati come azienda e, dopo l'approvazione, riceverai le nostre condizioni aziendali.",bReg:"Registrati come azienda",
+bNotePending:"Il tuo account aziendale è in verifica. Fino all'approvazione vedi i prezzi IVA esclusa senza sconto aziendale.",bNoteActive:"Condizioni aziendali attive – prezzi IVA esclusa",bNoteAdmin:"Anteprima prezzi aziendali – visibile solo a te come amministratore",
+stFirmOk:"Account aziendale · condizioni aziendali attive",stFirmWait:"Account aziendale · in verifica",stPriv:"Account privato",
+waAsk:"Domande? Scrivici su WhatsApp",waProd:"Domande su questo prodotto? WhatsApp",waHello:"Ciao Clement's, ho una domanda:",waAbout:"Ciao Clement's, ho una domanda su:",follow:"Seguici",socSet:"Inserisci i link social in ⚙ Dati aziendali",e_co:"Inserisci il nome dell'azienda."},
+fr:{privat:"Particulier",firma:"Entreprise",custType:"Je commande en tant que",asPriv:"Particulier",asFirm:"Entreprise",coName:"Nom de l'entreprise",uidNo:"Numéro IDE (facultatif)",uidHint:"p. ex. CHE-123.456.789 – nous aide à valider plus vite votre compte entreprise.",
+exVat:"hors TVA",firmPrice:"Prix entreprise",sub:"Sous-total",vatL:"TVA",totalIn:"Total TVA incluse",
+bNoteGuest:"Vue entreprise : tous les prix hors TVA. Inscrivez-vous en tant qu'entreprise pour bénéficier de nos conditions professionnelles après validation.",bReg:"S'inscrire en tant qu'entreprise",
+bNotePending:"Votre compte entreprise est en cours de vérification. Jusqu'à sa validation, vous voyez les prix hors TVA sans remise entreprise.",bNoteActive:"Conditions entreprise actives – prix hors TVA",bNoteAdmin:"Aperçu des prix entreprise – visible uniquement par vous (administration)",
+stFirmOk:"Compte entreprise · conditions entreprise actives",stFirmWait:"Compte entreprise · en vérification",stPriv:"Compte particulier",
+waAsk:"Des questions ? Écrivez-nous sur WhatsApp",waProd:"Une question sur ce produit ? WhatsApp",waHello:"Bonjour Clement's, j'ai une question :",waAbout:"Bonjour Clement's, j'ai une question sur :",follow:"Suivez-nous",socSet:"Ajouter les liens sociaux dans ⚙ Coordonnées",e_co:"Veuillez indiquer le nom de l'entreprise."}
+};
+for(const l of LANGS)Object.assign(I[l],I4[l]);
+
+let custMode="privat";try{if(localStorage.getItem("clem_mode")==="firma")custMode="firma"}catch(e){}
+const r2=n=>Math.round((Number(n)||0)*100)/100,r05=n=>Math.round((Number(n)||0)*20)/20;
+function vr(){const v=pay&&pay.vat,n=Number(v);return (v===undefined||v===null||v===""||!isFinite(n))?0.081:Math.min(30,Math.max(0,n))/100}
+function bdisc(){const n=Number(pay&&pay.b2bDisc);return isFinite(n)?Math.min(90,Math.max(0,n)):0}
+const isFirm=()=>!!(profile&&profile.customer_type==="firma");
+const firmOk=()=>isFirm()&&(!!profile.b2b_approved||pay.b2bApprove===false);
+const netMode=()=>custMode==="firma"||isFirm();
+const b2bOn=()=>netMode()&&(firmOk()||canEdit);
+function hasB2b(p){const v=p&&p.price_b2b;return v!==undefined&&v!==null&&v!==""&&Number(v)>0}
+function listNet(p){return r2((Number(p.price)||0)/(1+vr()))}
+function unit(p){
+  if(!netMode())return Number(p.price)||0;
+  if(b2bOn())return hasB2b(p)?r2(p.price_b2b):r2(listNet(p)*(1-bdisc()/100));
+  return listNet(p)}
+const vatLbl=()=>vr()>0?t("exVat"):t("firmPrice");
+function priceHTML(p){
+  const u=unit(p);
+  if(!netMode())return `<span class="price">${chf(u)}</span>`;
+  const old=listNet(p),off=b2bOn()&&old>0&&u<old-0.004;
+  return `<span class="pwrap">${off?`<s class="pold">${chf(old)}</s>`:""}<span class="price">${chf(u)}</span><small class="vatn">${esc(vatLbl())}</small></span>`}
+function totals(items){
+  const sub=items.reduce((a,x)=>a+unit(x.p)*x.q,0);
+  if(!netMode()){const ship=sub>=80?0:7.9;return {net:false,sub,ship,vat:0,total:r2(sub+ship)}}
+  const r=vr(),ship=sub*(1+r)>=80?0:r2(7.9/(1+r)),vat=r2((sub+ship)*r);
+  return {net:true,sub:r2(sub),ship,vat,total:r05(sub+ship+vat)}}
+const vatPct=()=>String(Math.round(vr()*1000)/10);
+function totalsHTML(T){
+  const row=(k,v)=>`<div class="trow"><span>${esc(k)}</span><span>${v}</span></div>`;
+  if(!T.net)return row(t("ship"),T.ship?chf(T.ship):esc(t("free")))+`<div class="total"><span>${esc(t("total"))}</span><span>${chf(T.total)}</span></div>`;
+  const v=vr()>0;
+  return row(t("sub")+(v?" "+t("exVat"):""),chf(T.sub))+row(t("ship"),T.ship?chf(T.ship):esc(t("free")))+(v?row(`${t("vatL")} ${vatPct()} %`,chf(T.vat)):"")+`<div class="total"><span>${esc(v?t("totalIn"):t("total"))}</span><span>${chf(T.total)}</span></div>`}
+function totalsText(T){
+  if(!T.net)return `${t("ship")}: ${T.ship?chf(T.ship):t("free")}\n${t("total")}: ${chf(T.total)}`;
+  const v=vr()>0;
+  return `${t("sub")}${v?" "+t("exVat"):""}: ${chf(T.sub)}\n${t("ship")}: ${T.ship?chf(T.ship):t("free")}${v?`\n${t("vatL")} ${vatPct()} %: ${chf(T.vat)}`:""}\n${v?t("totalIn"):t("total")}: ${chf(T.total)}`}
+
+/* Privat / Firma switch */
+function setMode(m){if(isFirm())m="firma";custMode=m==="firma"?"firma":"privat";try{localStorage.setItem("clem_mode",custMode)}catch(e){}refreshPrices()}
+function refreshPrices(){renderMode();renderStore();if($("#cartDrawer").classList.contains("on"))renderCart();const pm=$("#pModal");if(pm.classList.contains("on")&&pm.dataset.pid)openProduct(pm.dataset.pid)}
+function renderMode(){
+  const cur=netMode()?"firma":"privat";
+  document.querySelectorAll(".modesw [data-mode]").forEach(b=>{b.setAttribute("aria-pressed",String(b.dataset.mode===cur));b.disabled=isFirm()&&b.dataset.mode==="privat";b.textContent=t(b.dataset.mode)});
+  const n=$("#bNote");if(!n)return;
+  if(!netMode()){n.hidden=true;n.innerHTML="";return}
+  let msg,btn="";
+  if(firmOk())msg=t("bNoteActive")+(bdisc()?` · −${bdisc()} %`:"");
+  else if(canEdit)msg=t("bNoteAdmin")+(bdisc()?` · −${bdisc()} %`:"");
+  else if(isFirm())msg=t("bNotePending");
+  else{msg=t("bNoteGuest");if(!sbUser)btn=`<button class="btn small" type="button" data-breg>${esc(t("bReg"))}</button>`}
+  n.hidden=false;n.innerHTML=`<span>${esc(msg)}</span>${btn}`}
+function onProfile(){if(isFirm())custMode="firma";refreshPrices()}
+document.addEventListener("click",e=>{
+  const b=e.target.closest(".modesw [data-mode]");if(b){setMode(b.dataset.mode);return}
+  if(e.target.closest("[data-breg]")){regType="firma";acctView=sbUser?"account":"register";openAcct("")}});
+
+/* Social links + WhatsApp */
+const SVG_IG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>';
+const SVG_FB='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.6 21v-7.6h2.6l.4-3h-3V8.5c0-.9.3-1.5 1.5-1.5h1.6V4.3c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3.1Z"/></svg>';
+const SVG_WA='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 1.8a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Z"/><path d="M8.9 7.3c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5Z"/></svg>';
+function igUrl(){let v=String(co.instagram||"").trim();if(!v)return "";v=v.replace(/^@/,"").replace(/^https?:\/\/(www\.)?instagram\.com\//i,"").split(/[/?#]/)[0].replace(/[^A-Za-z0-9_.]/g,"");return v?"https://www.instagram.com/"+v+"/":""}
+function fbUrl(){let v=String(co.facebook||"").trim();if(!v)return "";v=v.replace(/^@/,"").replace(/^https?:\/\/(www\.|m\.|web\.)?(facebook|fb)\.com\//i,"");if(/^profile\.php\?id=\d+/.test(v))return "https://www.facebook.com/"+v.match(/^profile\.php\?id=\d+/)[0];v=v.split(/[/?#]/)[0].replace(/[^A-Za-z0-9_.\-]/g,"");return v?"https://www.facebook.com/"+v:""}
+function waNum(){let d=String(co.whatsapp||"").replace(/[^\d+]/g,"");if(!d)return "";if(d.startsWith("+"))d=d.slice(1);else if(d.startsWith("00"))d=d.slice(2);else if(d.startsWith("0"))d="41"+d.slice(1);d=d.replace(/\D/g,"");return d.length>=9&&d.length<=15?d:""}
+function waUrl(txt){const n=waNum();return n?`https://wa.me/${n}?text=${encodeURIComponent(txt||String(co.waText||"").trim()||t("waHello"))}`:""}
+function openAdminTab(k){tab=k;editing=null;confirmDel=null;work=null;document.querySelectorAll("[data-tab]").forEach(x=>x.setAttribute("aria-selected",String(x.dataset.tab===k)));closeAll();renderAdmin();openD("#adminDrawer")}
+function renderSocial(){
+  const L=[[igUrl(),"Instagram",SVG_IG,"ig"],[fbUrl(),"Facebook",SVG_FB,"fb"],[waUrl(),"WhatsApp",SVG_WA,"wa"]].filter(x=>x[0]);
+  const html=L.map(([u,n,s,c])=>`<a class="${c}" href="${esc(u)}" target="_blank" rel="noopener" aria-label="${n}" title="${n}">${s}</a>`).join("")
+    +(canEdit&&L.length<3?`<button type="button" class="sset" data-socset>${esc(t("socSet"))}</button>`:"");
+  document.querySelectorAll(".socials").forEach(el=>{el.innerHTML=html;el.hidden=!html});
+  document.querySelectorAll("[data-soclabel]").forEach(el=>el.hidden=!html);
+  const f=$("#waFab");if(f){const u=waUrl();f.hidden=!u&&!canEdit;f.classList.toggle("unset",!u);f.href=u||"#";f.setAttribute("aria-label",t("waAsk"))}
+}
+document.addEventListener("click",e=>{
+  if(e.target.closest("[data-socset]")){e.preventDefault();openAdminTab("f");return}
+  const f=e.target.closest("#waFab");if(f&&f.classList.contains("unset")){e.preventDefault();if(canEdit)openAdminTab("f")}});
 
 /* ---------- boot ---------- */
 applyLang();
@@ -1196,12 +1359,12 @@ sbInit();renderAcctBtn();
   try{db=await window.claude.use("db")}catch(e){db=null}
   try{user=await window.claude.use("user")}catch(e){user=null}
   try{canEdit=!!(user&&await user.canEdit())}catch(e){canEdit=false}
-  if(canEdit){try{assets=await window.claude.use("assets")}catch(e){assets=null}$("#adminBtn").hidden=false}
+  if(canEdit){try{assets=await window.claude.use("assets")}catch(e){assets=null}$("#adminBtn").hidden=false;renderSocial();refreshPrices()}
   if(!db){clearTimeout(timer);loaded=true;renderStore();return}
   const snap=(name,cb)=>db.collection(name).onSnapshot(s=>{cb(s.docs.map(x=>({id:x.id,...x.data()})));clearTimeout(timer);loaded=true;renderStore();if($("#adminDrawer").classList.contains("on")&&!editing&&!work)renderAdmin()},()=>{clearTimeout(timer);loaded=true;renderStore()});
   snap("categories",x=>cats=x);snap("products",x=>prods=x);
   db.doc("content/company").onSnapshot(d=>{co={...PUBLIC_CO,...((d&&d.exists&&d.data())||{})};renderLegalFoot();renderCoFoot()},()=>{});
-  db.doc("content/pay").onSnapshot(d=>{pay={...PUBLIC_PAY,...((d&&d.exists&&d.data())||{})}},()=>{});
+  db.doc("content/pay").onSnapshot(d=>{pay={...PUBLIC_PAY,...((d&&d.exists&&d.data())||{})};refreshPrices()},()=>{});
   db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyLang()},()=>{});
 })();
 })();
