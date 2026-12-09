@@ -1315,9 +1315,10 @@ function renderMode(){
   else if(isFirm())msg=t("bNotePending");
   else{msg=t("bNoteGuest");if(!sbUser)btn=`<button class="btn small" type="button" data-breg>${esc(t("bReg"))}</button>`}
   n.hidden=false;n.innerHTML=`<span>${esc(msg)}</span>${btn}`}
+function goProds(){const n=$("#bNote"),el=(n&&!n.hidden)?n:$("#prods");if(!el)return;const go=()=>{const h=(document.querySelector("header")||{}).offsetHeight||0;window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+window.scrollY-h-14),behavior:"smooth"})};go();setTimeout(go,650)}
 function onProfile(){if(isFirm())custMode="firma";refreshPrices()}
 document.addEventListener("click",e=>{
-  const b=e.target.closest(".modesw [data-mode]");if(b){setMode(b.dataset.mode);return}
+  const b=e.target.closest(".modesw [data-mode]");if(b){setMode(b.dataset.mode);if(b.closest("#menuDrawer"))closeAll();filter="all";renderStore();goProds();return}
   if(e.target.closest("[data-breg]")){regType="firma";acctView=sbUser?"account":"register";openAcct("")}});
 
 /* Social links + WhatsApp */
