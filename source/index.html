@@ -394,6 +394,44 @@ footer .legalbar{display:flex}
   .iconbar .wrap{justify-content:flex-start}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* search, share, reviews, bar photos */
+.sbtn{display:none;width:44px;height:44px;flex:0 0 auto;align-items:center;justify-content:center;background:transparent;border:1px solid var(--line2);border-radius:2px;color:var(--foam);padding:0}
+.sbtn svg{width:20px;height:20px}
+.sbox{position:relative;display:flex;align-items:center;max-width:460px;margin:-6px 0 26px}
+.sbox>svg{position:absolute;left:14px;width:18px;height:18px;color:var(--dust);pointer-events:none}
+.sbox input{padding-left:42px;padding-right:44px;min-height:48px}
+.sbox input::-webkit-search-cancel-button{display:none}
+.sbox button{position:absolute;right:6px;width:36px;height:36px;border:0;background:transparent;color:var(--dust);font-size:.95rem}
+.sbox button[hidden]{display:none}
+.msearch{display:flex;gap:0;margin:0 0 6px}.msearch input{min-height:46px;border-right:0}
+.msearch button{width:50px;flex:0 0 50px;border:1px solid var(--line2);background:var(--oak2);color:var(--foam);display:grid;place-items:center;border-radius:0 2px 2px 0}.msearch button svg{width:19px;height:19px}
+.mbtns{display:flex;flex-wrap:wrap;gap:10px}
+.mshare{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:2px;font-size:.8rem}
+.mshare button,.mshare a{background:none;border:0;padding:6px 0;color:var(--dust);text-decoration:underline;text-underline-offset:3px;font-size:inherit}
+.mshare button:hover,.mshare a:hover{color:var(--foam)}
+.cpout{margin-top:8px;grid-column:1/-1;font-size:.8rem;padding:8px 10px}
+.proof[hidden]{display:none}
+.proof .shead{margin-bottom:34px;align-items:flex-end}
+.rvsum{display:flex;align-items:center;gap:10px;color:var(--dust);font-size:.85rem}.rvsum b{font-family:var(--display);font-size:2rem;color:var(--foam);font-weight:500}
+.stars{color:var(--amber);letter-spacing:.12em;font-size:.95rem}.stars i{font-style:normal;color:var(--line2)}
+.rvgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.rvc{margin:0;background:linear-gradient(180deg,#121110,#0b0a09);border:1px solid var(--line);border-radius:2px;padding:24px;display:flex;flex-direction:column;gap:12px}
+.rvc blockquote{margin:0;font-family:var(--display);font-style:italic;font-size:1.25rem;line-height:1.4;color:var(--foam);flex:1}
+.rvc blockquote::before{content:"«"}.rvc blockquote::after{content:"»"}
+.rvc figcaption{font-size:.82rem;color:var(--dust)}.rvc figcaption b{color:var(--foam)}
+.rvp{display:block;background:none;border:0;padding:6px 0 0;color:var(--amber);font-size:.78rem;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.rvcta{margin-top:26px;text-align:center}
+.bargrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.bimg{position:relative;display:block;aspect-ratio:4/5;padding:0;border:1px solid var(--line);border-radius:2px;overflow:hidden;background:#000}
+.bimg img{width:100%;height:100%;object-fit:cover;transition:transform .6s}.bimg:hover img{transform:scale(1.04)}
+.bimg span{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;background:linear-gradient(transparent,#000c);color:var(--foam);font-size:.8rem;text-align:left}
+.lbox{position:fixed;inset:0;z-index:90;background:#000e;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;gap:12px}
+.lbox[hidden]{display:none}.lbox img{max-width:100%;max-height:82vh;object-fit:contain}.lbox p{color:var(--dust);margin:0;text-align:center}
+.lbox .x{position:absolute;top:calc(env(safe-area-inset-top,0px) + 14px);right:14px}
+@media (max-width:980px){.sbtn{display:inline-flex}.hleft{gap:10px}}
+@media (max-width:600px){.sbox{max-width:none;margin:-4px 0 20px}.rvgrid{grid-template-columns:1fr}.bargrid{grid-template-columns:1fr 1fr;gap:8px}.mbtns .btn{flex:1 1 100%}}
+
 </style>
 
 <header>
@@ -402,7 +440,7 @@ footer .legalbar{display:flex}
     <div class="uinfo"><span id="uVat"></span><a id="uWa" class="uwa" href="#" target="_blank" rel="noopener" hidden></a></div>
   </div></div>
   <div class="wrap bar">
-    <div class="hleft"><button class="burger" id="menuBtn" aria-label="Menü" aria-controls="menuDrawer"><span></span><span></span><span></span></button><nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav></div>
+    <div class="hleft"><button class="burger" id="menuBtn" aria-label="Menü" aria-controls="menuDrawer"><span></span><span></span><span></span></button><button class="sbtn" id="searchBtn" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button><nav aria-label="Navigation"><a href="#shop" data-i18n="nav_shop"></a><a href="#kategorien" data-i18n="nav_cats"></a><a href="#gastro" data-i18n="nav_gastro"></a><a href="#geschichte" data-i18n="nav_story"></a></nav></div>
     <a class="brand logo" href="#top" aria-label="Clement's Bar Shop"><img src="logo-qr-header.webp" alt="Clement's Bar Shop – Scan me" width="440" height="422"></a>
     <div class="hbtns">
       <div class="lang" role="group" aria-label="Language" id="langSw">
@@ -465,6 +503,7 @@ footer .legalbar{display:flex}
 
   <section id="shop" style="padding-top:0"><div class="wrap">
     <div class="shead rv"><div><div class="kicker">Shop</div><h2 data-i18n="s_h"></h2></div><div class="chips" id="chips" role="group"></div></div>
+    <div class="sbox"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><input id="shopQ" type="search" autocomplete="off" enterkeyhint="search" aria-label="Suche"><button type="button" id="shopQx" aria-label="✕" hidden>✕</button></div>
     <div class="bnote" id="bNote" hidden></div>
     <div class="prods" id="prods"></div>
     <div class="empty" id="emptyShop" hidden></div>
@@ -482,6 +521,17 @@ footer .legalbar{display:flex}
       <li><span class="n">II</span><div><b data-i18n="g2t"></b><span data-i18n="g2d"></span></div></li>
       <li><span class="n">III</span><div><b data-i18n="g3t"></b><span data-i18n="g3d"></span></div></li>
     </ul>
+  </div></section>
+
+  <section id="bewertungen" class="proof" hidden><div class="wrap">
+    <div class="shead"><div><div class="kicker" data-i18n="rvK"></div><h2 data-i18n="rvH"></h2></div><div class="rvsum" id="rvSum"></div></div>
+    <div class="rvgrid" id="rvGrid"></div>
+    <div class="rvcta"><a class="btn ghost small" id="rvWrite" href="#" rel="noopener"><span data-i18n="rvWrite"></span><span class="arrow">→</span></a></div>
+  </div></section>
+
+  <section id="bar" class="proof" hidden><div class="wrap">
+    <div class="shead"><div><div class="kicker" data-i18n="gaK"></div><h2 data-i18n="gaH"></h2></div></div>
+    <div class="bargrid" id="barGrid"></div>
   </div></section>
 
   <section id="geschichte"><div class="wrap">
@@ -513,11 +563,13 @@ footer .legalbar{display:flex}
 </div><div class="wrap legalbar" id="legalBar"></div></footer>
 
 <a class="wafab" id="waFab" href="#" target="_blank" rel="noopener" aria-label="WhatsApp" hidden><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.2A9.8 9.8 0 0 0 3.6 17l-1.4 4.8 4.9-1.3A9.8 9.8 0 1 0 12 2.2Zm0 1.8a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Z"/><path d="M8.9 7.3c-.2 0-.5 0-.7.3-.3.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.8 2.8 4.4 3.8 2.2.9 2.6.7 3.1.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.3 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5Z"/></svg><span class="watip" data-i18n="waAsk"></span></a>
+<div class="lbox" id="lbox" hidden role="dialog" aria-modal="true"><button class="x" aria-label="Close">✕</button><img alt=""><p></p></div>
 <div class="scrim" id="scrim"></div>
 
 <aside class="drawer left" id="menuDrawer" aria-hidden="true" aria-label="Menü">
   <div class="dh"><h3 data-i18n="menu"></h3><button class="x" data-close aria-label="Close">✕</button></div>
   <div class="dbody">
+    <form class="msearch" id="menuQf" role="search"><input id="menuQ" type="search" autocomplete="off" enterkeyhint="search" aria-label="Suche"><button type="submit" aria-label="Suche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button></form>
     <div class="mlabel" data-i18n="nav_cats"></div>
     <div class="mcats" id="menuCats"></div>
     <div class="mlabel">Clement's</div>
@@ -552,6 +604,7 @@ footer .legalbar{display:flex}
     <button role="tab" aria-selected="false" data-tab="t">Texte</button>
     <button role="tab" aria-selected="false" data-tab="z">Zahlungen</button>
     <button role="tab" aria-selected="false" data-tab="f">Firma &amp; Recht</button>
+    <button role="tab" aria-selected="false" data-tab="r">Bewertungen &amp; Fotos</button>
   </div>
   <div class="dbody" id="adminBody"></div>
 </aside>
@@ -923,7 +976,7 @@ $("#cartBody").addEventListener("click",e=>{const i=e.target.dataset.inc,d=e.tar
 
 /* ---------- drawers ---------- */
 function openD(id){$("#scrim").classList.add("on");const d=$(id);d.classList.add("on");d.setAttribute("aria-hidden","false")}
-function closeAll(){$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on");if($("#lModal").classList.contains("on")){$("#lModal").classList.remove("on");try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
+function closeAll(){if(/^#(produkt|kaufen)\//.test(location.hash))setHash("");$("#scrim").classList.remove("on");document.querySelectorAll(".drawer").forEach(d=>{d.classList.remove("on");d.setAttribute("aria-hidden","true")});$("#pModal").classList.remove("on");if($("#lModal").classList.contains("on")){$("#lModal").classList.remove("on");try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}}}
 $("#scrim").onclick=closeAll;document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
 document.querySelectorAll("[data-close]").forEach(b=>b.onclick=closeAll);
 $("#cartBtn").onclick=()=>{renderCart();openD("#cartDrawer")};
@@ -934,10 +987,12 @@ function renderStore(){renderMode();
   $("#iconbar").innerHTML=`<button class="ib" data-cat="all" aria-pressed="${filter==="all"}">${icon("_").replace(ICONS._,'<rect x="4" y="4" width="6.5" height="6.5"/><rect x="13.5" y="4" width="6.5" height="6.5"/><rect x="4" y="13.5" width="6.5" height="6.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5"/>')}<span>${esc(t("all"))}</span></button>`+sorted.map(c=>`<button class="ib" data-cat="${esc(c.id)}" aria-pressed="${filter===c.id}">${icon(c.id)}<span>${esc(tr(c,"name"))}</span></button>`).join("");
   $("#cats").innerHTML=sorted.map(c=>`<button class="cat" data-cat="${esc(c.id)}"><div class="photo">${photoHTML(c.img,"",c.id)}</div><div class="t"><b>${esc(tr(c,"name"))}</b><em>${esc(tr(c,"tagline"))}</em><span class="go">${esc(t("nav_shop"))}</span></div></button>`).join("")||`<div class="empty" style="grid-column:1/-1">${esc(loaded?t("noCats"):t("loading"))}</div>`;
   $("#chips").innerHTML=`<button class="chip" data-f="all" aria-pressed="${filter==="all"}">${esc(t("all"))}</button>`+sorted.map(c=>`<button class="chip" data-f="${esc(c.id)}" aria-pressed="${filter===c.id}">${esc(tr(c,"name"))}</button>`).join("");
-  const list=prods.filter(p=>filter==="all"||p.cat===filter).sort((a,b)=>(a.order??0)-(b.order??0));
+  const list=prods.filter(p=>(filter==="all"||p.cat===filter)&&matchQ(p)).sort((a,b)=>(a.order??0)-(b.order??0));
   $("#prods").innerHTML=list.map(p=>`<article class="prod"><div class="photo${(p.imgs||[]).length?" has2":""}" data-open="${esc(p.id)}">${photoHTML(p.img,((p.imgs||[]).length?`<img class="alt" src="${esc(imgSrc(p.imgs[0]))}" alt="" loading="lazy">`:"")+(tr(p,"badge")?`<span class="badge">${esc(tr(p,"badge"))}</span>`:""),p.cat)}</div><div class="t"><button class="pn" data-open="${esc(p.id)}">${esc(tr(p,"name"))}</button><p class="pd">${esc(tr(p,"short"))}</p><div class="row">${priceHTML(p)}<button class="add" data-add="${esc(p.id)}">${esc(t("add"))}</button></div></div></article>`).join("");
   const em=$("#emptyShop");
-  if(!list.length){em.hidden=false;em.textContent=!loaded?t("loading"):(db?(prods.length?t("noCat"):t("noProd")):t("signin"))}else em.hidden=true;
+  if(!list.length&&q.trim()&&prods.length){em.hidden=false;em.innerHTML=emptySearchHTML()}else if(!list.length){em.hidden=false;em.textContent=!loaded?t("loading"):(db?(prods.length?t("noCat"):t("noProd")):t("signin"))}else em.hidden=true;
+  {const a=$("#shopQ"),b=$("#menuQ");if(a)a.placeholder=t("searchPh");if(b)b.placeholder=t("searchPh");const sb=$("#searchBtn");if(sb)sb.setAttribute("aria-label",t("search"))}
+  renderProof();checkHash();
 }
 $("#iconbar").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;filter=b.dataset.cat;renderStore();$("#shop").scrollIntoView({behavior:"smooth"})});
 $("#cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;filter=b.dataset.cat;renderStore();$("#shop").scrollIntoView({behavior:"smooth"})});
@@ -947,11 +1002,11 @@ $("#prods").addEventListener("click",e=>{const a=e.target.closest("[data-add]");
 function openProduct(id){
   const p=prods.find(x=>x.id===id);if(!p)return;const c=cats.find(x=>x.id===p.cat);$("#pModal").dataset.pid=id;
   const gal=[p.img,...(p.imgs||[])].filter(Boolean);
-  $("#pCard").innerHTML=`<div class="photo gal" data-i="0">${gal.length>1?gal.map((g,i)=>`<img src="${esc(imgSrc(g))}" alt="" class="${i?"":"on"}">`).join("")+`<button class="gnav gp" aria-label="‹">‹</button><button class="gnav gn" aria-label="›">›</button><div class="gthumbs">${gal.map((g,i)=>`<button data-gi="${i}" aria-current="${!i}"><img src="${esc(imgSrc(g))}" alt=""></button>`).join("")}</div>`:photoHTML(p.img,"",p.cat)}</div><div class="t"><button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">${esc(c?tr(c,"name"):"")}</div><h2 style="font-size:2rem">${esc(tr(p,"name"))}</h2><div class="mprice">${priceHTML(p)}</div><p>${esc(tr(p,"desc")||tr(p,"short"))}</p><button class="btn" data-add="${esc(p.id)}" style="align-self:flex-start">${esc(t("addLong"))}</button>${waUrl()?`<a class="walink" href="${esc(waUrl(t("waAbout")+" "+tr(p,"name")))}" target="_blank" rel="noopener">${SVG_WA}<span>${esc(t("waProd"))}</span></a>`:""}</div>`;
+  $("#pCard").innerHTML=`<div class="photo gal" data-i="0">${gal.length>1?gal.map((g,i)=>`<img src="${esc(imgSrc(g))}" alt="" class="${i?"":"on"}">`).join("")+`<button class="gnav gp" aria-label="‹">‹</button><button class="gnav gn" aria-label="›">›</button><div class="gthumbs">${gal.map((g,i)=>`<button data-gi="${i}" aria-current="${!i}"><img src="${esc(imgSrc(g))}" alt=""></button>`).join("")}</div>`:photoHTML(p.img,"",p.cat)}</div><div class="t"><button class="x" data-close aria-label="Close">✕</button><div class="kicker" style="margin:0">${esc(c?tr(c,"name"):"")}</div><h2 style="font-size:2rem">${esc(tr(p,"name"))}</h2><div class="mprice">${priceHTML(p)}</div><p>${esc(tr(p,"desc")||tr(p,"short"))}</p><div class="mbtns"><button class="btn" data-add="${esc(p.id)}">${esc(t("addLong"))}</button><button class="btn ghost" data-buynow="${esc(p.id)}">${esc(t("buyNow"))}</button></div>${waUrl()?`<a class="walink" href="${esc(waUrl(t("waAbout")+" "+tr(p,"name")))}" target="_blank" rel="noopener">${SVG_WA}<span>${esc(t("waProd"))}</span></a>`:""}<div class="mshare"><button type="button" data-share>${esc(t("share"))}</button><a href="https://wa.me/?text=${esc(encodeURIComponent(t("shareTxt")+" "+tr(p,"name")+" "+prodUrl(p)))}" target="_blank" rel="noopener">${esc(t("shareWa"))}</a></div></div>`;
   {const G=$("#pCard .gal");if(G&&gal.length>1){const ims=[...G.querySelectorAll(":scope>img")],th=[...G.querySelectorAll("[data-gi]")];let gi=0;const show=n=>{gi=(n+ims.length)%ims.length;ims.forEach((m,i)=>m.classList.toggle("on",i===gi));th.forEach((b,i)=>b.setAttribute("aria-current",i===gi))};
     G.querySelector(".gp").onclick=()=>show(gi-1);G.querySelector(".gn").onclick=()=>show(gi+1);th.forEach((b,i)=>b.onclick=()=>show(i));
     let sx=null;G.addEventListener("touchstart",e=>{sx=e.touches[0].clientX},{passive:true});G.addEventListener("touchend",e=>{if(sx==null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(gi+(dx<0?1:-1));sx=null})}}
-  $("#pCard [data-close]").onclick=closeAll;$("#pCard [data-add]").onclick=()=>{addToCart(p.id);closeAll()};
+  $("#pCard [data-close]").onclick=closeAll;$("#pCard [data-add]").onclick=()=>{addToCart(p.id);closeAll()};$("#pCard [data-buynow]").onclick=()=>buyNow(p.id);$("#pCard [data-share]").onclick=ev=>shareProd(p,ev.target.closest(".mshare"));setHash("#produkt/"+slug(p));
   $("#scrim").classList.add("on");$("#pModal").classList.add("on");
 }
 $("#pModal").addEventListener("click",e=>{if(e.target.id==="pModal")closeAll()});
@@ -974,9 +1029,10 @@ function renderAdmin(){
   const b=$("#adminBody");
   if(!db){b.innerHTML='<p class="muted">Die Verwaltung ist nur verfügbar, wenn du bei claude.ai angemeldet bist.</p>';return}
   if(tab==="f"){
-    const F=[["firma","Firmenname",""],["inhaber","Inhaber/in (Vor- und Nachname)","Erscheint im Impressum. Bei einer GmbH/AG hier den Firmennamen mit Rechtsform eintragen."],["strasse","Strasse und Nr.",""],["plzort","PLZ und Ort",""],["land","Land",""],["email","E-Mail (Impressum & Datenschutz)",""],["tel","Telefon (optional)",""],["uid","UID-Nummer (optional)","Format CHE-123.456.789. Leer lassen, solange keine vorhanden ist."],["hr","Handelsregister (optional)","z. B. «Handelsregister des Kantons Zürich». Nur ausfüllen, wenn eingetragen."],["stand","Stand der Rechtstexte","z. B. Dezember 2026"],["instagram","Instagram","Link zu eurem Profil (https://www.instagram.com/…) oder einfach @name."],["facebook","Facebook","Link zur Facebook-Seite (https://www.facebook.com/…)."],["whatsapp","WhatsApp-Nummer","Mit Ländervorwahl, z. B. +41 79 123 45 67. Der grüne WhatsApp-Knopf erscheint auf der Seite, sobald hier eine Nummer steht."],["waText","WhatsApp-Begrüssungstext (optional)","Vorausgefüllte Nachricht, z. B. «Hallo Clement's, ich habe eine Frage:». Leer = Standardtext in der Sprache des Kunden."]];
-    b.innerHTML=`<form class="formcard" id="fForm"><b>Firmenangaben</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Diese Angaben erscheinen in Impressum, Datenschutzerklärung, AGB und in der Fusszeile.</p>${F.map(([k,l,h])=>`${k==="instagram"?'<b style="display:block;margin:20px 0 4px">Social Media & WhatsApp</b><p class="muted" style="font-size:.85rem;margin:0 0 12px">Leere Felder werden auf der Seite nicht angezeigt.</p>':""}<div class="field"><label for="f_${k}">${l}</label><input id="f_${k}" value="${esc(co[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<button class="btn" type="submit">Speichern</button><p class="status" id="fStatus"></p></form>`;
+    const F=[["firma","Firmenname",""],["inhaber","Inhaber/in (Vor- und Nachname)","Erscheint im Impressum. Bei einer GmbH/AG hier den Firmennamen mit Rechtsform eintragen."],["strasse","Strasse und Nr.",""],["plzort","PLZ und Ort",""],["land","Land",""],["email","E-Mail (Impressum & Datenschutz)",""],["tel","Telefon (optional)",""],["uid","UID-Nummer (optional)","Format CHE-123.456.789. Leer lassen, solange keine vorhanden ist."],["hr","Handelsregister (optional)","z. B. «Handelsregister des Kantons Zürich». Nur ausfüllen, wenn eingetragen."],["stand","Stand der Rechtstexte","z. B. Dezember 2026"],["site","Website-Adresse","Die Adresse eures Shops, z. B. https://clements-barshop.ch. Wird für Produkt- und Kauf-Links verwendet, die ihr auf Instagram und WhatsApp teilt."],["instagram","Instagram","Link zu eurem Profil (https://www.instagram.com/…) oder einfach @name."],["facebook","Facebook","Link zur Facebook-Seite (https://www.facebook.com/…)."],["whatsapp","WhatsApp-Nummer","Mit Ländervorwahl, z. B. +41 79 123 45 67. Der grüne WhatsApp-Knopf erscheint auf der Seite, sobald hier eine Nummer steht."],["waText","WhatsApp-Begrüssungstext (optional)","Vorausgefüllte Nachricht, z. B. «Hallo Clement's, ich habe eine Frage:». Leer = Standardtext in der Sprache des Kunden."]];
+    b.innerHTML=`<form class="formcard" id="fForm"><b>Firmenangaben</b><p class="muted" style="font-size:.85rem;margin:4px 0 14px">Diese Angaben erscheinen in Impressum, Datenschutzerklärung, AGB und in der Fusszeile.</p>${F.map(([k,l,h])=>`${k==="site"?'<b style="display:block;margin:20px 0 4px">Website, Social Media & WhatsApp</b><p class="muted" style="font-size:.85rem;margin:0 0 12px">Leere Felder werden auf der Seite nicht angezeigt.</p>':""}<div class="field"><label for="f_${k}">${l}</label><input id="f_${k}" value="${esc(co[k]||"")}">${h?`<small class="muted" style="font-size:.78rem">${h}</small>`:""}</div>`).join("")}<button class="btn" type="submit">Speichern</button><p class="status" id="fStatus"></p></form>`;
     $("#fForm").onsubmit=async ev=>{ev.preventDefault();const data={};F.forEach(([k])=>data[k]=$("#f_"+k).value.trim());
+      if(data.site&&!/^https:\/\/[^\s]+$/i.test(data.site)){$("#fStatus").textContent="Website-Adresse: bitte vollständig mit https:// eintragen.";return}
       if(data.instagram&&!/^(@?[A-Za-z0-9_.]+|https?:\/\/(www\.)?instagram\.com\/.+)$/i.test(data.instagram)){$("#fStatus").textContent="Instagram: bitte einen Link (https://www.instagram.com/…) oder @name eintragen.";return}
       if(data.facebook&&!/^(@?[A-Za-z0-9_.\-]+|https?:\/\/(www\.|m\.|web\.)?(facebook|fb)\.com\/.+)$/i.test(data.facebook)){$("#fStatus").textContent="Facebook: bitte den Link zur Seite (https://www.facebook.com/…) eintragen.";return}
       if(data.whatsapp&&!/^[+0][\d\s\-\/().]{8,}$/.test(data.whatsapp)){$("#fStatus").textContent="WhatsApp: bitte die Nummer mit Ländervorwahl eintragen, z. B. +41 79 123 45 67.";return}
@@ -1006,7 +1062,8 @@ function renderAdmin(){
       <div class="field"><label for="fImg">Foto ${work.img?"(ersetzen)":""}</label><input id="fImg" type="file" accept="image/*"></div>
       <p class="status" id="pStatus"></p>
       <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="pCancel">Abbrechen</button>':""}</div></form>
-      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)}${hasB2b(p)?" · Firma "+chf(p.price_b2b):""} · ${LANGS.filter(l=>l==="de"?p.name:p["name_"+l]).map(l=>LN[l]).join(" ")}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
+      <p class="muted" style="font-size:.8rem;margin:18px 0 0">«Link» öffnet das Produkt, «Kauf-Link» legt es direkt in den Warenkorb – ideal für Instagram-Bio, Story-Links und WhatsApp.${/^https:\/\//i.test(String(co.site||""))?"":" <b style=\"color:var(--amber)\">Zuerst unter «Firma & Recht» die Website-Adresse eintragen.</b>"}</p>
+      <div class="alist">${[...prods].sort((a,b)=>(a.order??0)-(b.order??0)).map(p=>`<div class="aitem"><div class="thumb">${p.img?`<img src="${imgSrc(p.img)}" alt="">`:""}</div><div><b>${esc(p.name)}</b><small>${esc((cats.find(c=>c.id===p.cat)||{}).name||"Ohne Kategorie")} · ${chf(p.price)}${hasB2b(p)?" · Firma "+chf(p.price_b2b):""} · ${LANGS.filter(l=>l==="de"?p.name:p["name_"+l]).map(l=>LN[l]).join(" ")}</small></div><div class="abtns">${confirmDel===p.id?`<button class="danger" data-delp="${esc(p.id)}">Wirklich löschen</button><button data-nodel>Nein</button>`:`<button data-cplink="${esc(p.id)}" title="Produkt-Link kopieren">Link</button><button data-cpbuy="${esc(p.id)}" title="Link, der das Produkt direkt in den Warenkorb legt">Kauf-Link</button><button data-editp="${esc(p.id)}">Bearbeiten</button><button class="danger" data-askp="${esc(p.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Produkte.</p>'}</div>`;
     const F=["name","badge","short","desc"];
     $("#pForm").addEventListener("click",ev=>{const l=ev.target.dataset.elang;if(!l)return;stash(F);work.price=$("#fPrice").value;work.price_b2b=$("#fPriceB").value;work.cat=$("#fCat").value;elang=l;renderAdmin()});
     $("#pForm").onsubmit=async ev=>{ev.preventDefault();stash(F);const st=$("#pStatus");if(!work.name){st.textContent="Bitte zuerst den deutschen Namen eingeben.";return}
@@ -1015,6 +1072,7 @@ function renderAdmin(){
       LANGS.forEach(l=>F.forEach(fl=>{const k=fk(fl,l);data[k]=(work[k]||"").trim()}));
       try{await db.doc("products/"+id).set(data);toast("Produkt gespeichert");editing=null;work=null;renderAdmin()}catch(er){st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
     if(e)$("#pCancel").onclick=()=>{editing=null;work=null;renderAdmin()};
+  } else if(tab==="r"){renderAdminR(b);return
   } else if(tab==="c"){
     const e=editing&&editing.type==="c"?editing.data:null;
     if(!work)work={...(e||{})};
@@ -1343,6 +1401,130 @@ document.addEventListener("click",e=>{
   if(e.target.closest("[data-socset]")){e.preventDefault();openAdminTab("f");return}
   const f=e.target.closest("#waFab");if(f&&f.classList.contains("unset")){e.preventDefault();if(canEdit)openAdminTab("f")}});
 
+/* ---------- search, product links, reviews & bar photos ---------- */
+const I5={
+de:{searchPh:"Produkt suchen …",noHits:"Keine Treffer für «{q}».",noHitsWa:"Frag uns per WhatsApp",noHitsAll:"Alle Produkte zeigen",buyNow:"Jetzt kaufen",share:"Link teilen",shareWa:"Per WhatsApp senden",linkCopied:"Link kopiert",shareTxt:"Schau mal bei Clement's Bar Shop:",
+rvK:"Kundenstimmen",rvH:"Was unsere Kunden sagen.",rvWrite:"Bewertung schreiben",rvCount:"{n} Bewertungen",rvSubj:"Meine Bewertung für Clement's Bar Shop",rvTpl:"Hallo Clement's, hier meine Bewertung:\n\nProdukt:\nSterne (1–5):\nText:\nName / Ort (wie veröffentlichen?):\n\nIch bin einverstanden, dass ihr meine Bewertung auf eurer Website veröffentlicht.",
+gaK:"Aus unserer Bar",gaH:"Im Einsatz hinter dem Tresen.",search:"Suche"},
+en:{searchPh:"Search products …",noHits:"No results for “{q}”.",noHitsWa:"Ask us on WhatsApp",noHitsAll:"Show all products",buyNow:"Buy now",share:"Share link",shareWa:"Send via WhatsApp",linkCopied:"Link copied",shareTxt:"Have a look at Clement's Bar Shop:",
+rvK:"Reviews",rvH:"What our customers say.",rvWrite:"Write a review",rvCount:"{n} reviews",rvSubj:"My review for Clement's Bar Shop",rvTpl:"Hello Clement's, here is my review:\n\nProduct:\nStars (1–5):\nText:\nName / town (how should it appear?):\n\nI agree that you may publish my review on your website.",
+gaK:"From our bar",gaH:"In action behind the bar.",search:"Search"},
+it:{searchPh:"Cerca prodotti …",noHits:"Nessun risultato per «{q}».",noHitsWa:"Chiedici su WhatsApp",noHitsAll:"Mostra tutti i prodotti",buyNow:"Acquista ora",share:"Condividi link",shareWa:"Invia con WhatsApp",linkCopied:"Link copiato",shareTxt:"Guarda da Clement's Bar Shop:",
+rvK:"Recensioni",rvH:"Cosa dicono i nostri clienti.",rvWrite:"Scrivi una recensione",rvCount:"{n} recensioni",rvSubj:"La mia recensione per Clement's Bar Shop",rvTpl:"Ciao Clement's, ecco la mia recensione:\n\nProdotto:\nStelle (1–5):\nTesto:\nNome / località (come pubblicarla?):\n\nAcconsento alla pubblicazione della mia recensione sul vostro sito.",
+gaK:"Dal nostro bar",gaH:"All'opera dietro il bancone.",search:"Cerca"},
+fr:{searchPh:"Rechercher un produit …",noHits:"Aucun résultat pour « {q} ».",noHitsWa:"Demandez-nous sur WhatsApp",noHitsAll:"Voir tous les produits",buyNow:"Acheter maintenant",share:"Partager le lien",shareWa:"Envoyer par WhatsApp",linkCopied:"Lien copié",shareTxt:"Regarde chez Clement's Bar Shop :",
+rvK:"Avis clients",rvH:"Ce que disent nos clients.",rvWrite:"Laisser un avis",rvCount:"{n} avis",rvSubj:"Mon avis pour Clement's Bar Shop",rvTpl:"Bonjour Clement's, voici mon avis :\n\nProduit :\nÉtoiles (1–5) :\nTexte :\nNom / localité (comment le publier ?) :\n\nJ'accepte que vous publiiez mon avis sur votre site.",
+gaK:"Dans notre bar",gaH:"En action derrière le comptoir.",search:"Recherche"}
+};
+for(const l of LANGS)Object.assign(I[l],I5[l]);
+
+/* search */
+let q="";
+const norm=s=>String(s||"").toLowerCase().replace(/ß/g,"ss").normalize("NFD").replace(/[̀-ͯ]/g,"");
+function matchQ(p){
+  const w=norm(q).split(/\s+/).filter(Boolean);if(!w.length)return true;
+  const c=cats.find(x=>x.id===p.cat);
+  const hay=norm([tr(p,"name"),tr(p,"short"),tr(p,"desc"),tr(p,"badge"),p.name,p.short,c?tr(c,"name"):"",c?c.name:""].join(" "));
+  return w.every(x=>hay.includes(x));
+}
+function setQ(v){q=v||"";if(q.trim())filter="all";["#shopQ","#menuQ"].forEach(s=>{const el=$(s);if(el&&el.value!==q)el.value=q});const x=$("#shopQx");if(x)x.hidden=!q;renderStore()}
+function emptySearchHTML(){
+  const wa=waUrl(t("waAbout")+" "+q);
+  return `<p style="margin:0 0 16px">${esc(t("noHits").replace("{q}",q))}</p><div class="row" style="justify-content:center;border:0;margin:0;padding:0;flex-wrap:wrap"><button class="btn ghost small" type="button" data-qclear>${esc(t("noHitsAll"))}</button>${wa?`<a class="btn small" href="${esc(wa)}" target="_blank" rel="noopener">${esc(t("noHitsWa"))}</a>`:""}</div>`;
+}
+$("#shopQ").addEventListener("input",e=>setQ(e.target.value));
+$("#shopQ").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();e.target.blur();goProds()}});
+$("#shopQx").onclick=()=>{setQ("");$("#shopQ").focus()};
+$("#menuQf").onsubmit=e=>{e.preventDefault();setQ($("#menuQ").value);closeAll();goProds()};
+$("#searchBtn").onclick=()=>{const el=$("#shopQ");const h=(document.querySelector("header")||{}).offsetHeight||0;window.scrollTo({top:Math.max(0,el.getBoundingClientRect().top+window.scrollY-h-20),behavior:"smooth"});setTimeout(()=>el.focus({preventScroll:true}),450)};
+document.addEventListener("click",e=>{if(e.target.closest("[data-qclear]")){setQ("");goProds()}});
+
+/* product links: #produkt/<slug> opens the product, #kaufen/<slug> puts it in the cart */
+const slug=p=>norm(p.name||p.id).replace(/[^a-z0-9]+/g,"-").replace(/^-+|-+$/g,"")||String(p.id);
+const findSlug=s=>prods.find(p=>slug(p)===s)||prods.find(p=>String(p.id)===s);
+function baseUrl(){const s=String(co.site||"").trim();if(/^https:\/\/[^\s]+$/i.test(s))return s.replace(/[#?].*$/,"").replace(/\/?$/,"/");return location.href.split("#")[0]}
+const prodUrl=(p,buy)=>baseUrl()+"#"+(buy?"kaufen/":"produkt/")+slug(p);
+function setHash(h){try{history.replaceState(null,"",location.pathname+location.search+(h||""))}catch(e){}}
+let pendHash=/^#(produkt|kaufen)\//.test(location.hash);
+function handleHash(){
+  const m=location.hash.match(/^#(produkt|kaufen)\/(.+)$/);if(!m)return true;
+  let s=m[2];try{s=decodeURIComponent(s)}catch(e){}
+  const p=findSlug(s);if(!p)return false;
+  if(m[1]==="kaufen"){setHash("");closeAll();if(!cart[p.id])addToCart(p.id);renderCart();openD("#cartDrawer")}
+  else openProduct(p.id);
+  return true;
+}
+function checkHash(){if(pendHash&&prods.length){const ok=handleHash();if(ok||loaded)pendHash=false}}
+window.addEventListener("hashchange",()=>{if(/^#(produkt|kaufen)\//.test(location.hash)){pendHash=true;checkHash()}});
+async function copyText(s,near){
+  try{await navigator.clipboard.writeText(s);toast(t("linkCopied"));return}catch(e){}
+  if(near){let o=near.querySelector(".cpout");if(!o){o=document.createElement("input");o.className="cpout";o.readOnly=true;near.appendChild(o)}o.value=s;o.focus();o.select();toast("Link markieren und kopieren")}
+}
+function buyNow(id){addToCart(id);closeAll();renderCart();openD("#cartDrawer");const b=$("#toCheckout");if(b)b.click()}
+async function shareProd(p,near){
+  const url=prodUrl(p),title=tr(p,"name");
+  if(navigator.share){try{await navigator.share({title,text:t("shareTxt")+" "+title,url});return}catch(e){if(e&&e.name==="AbortError")return}}
+  copyText(url,near);
+}
+
+/* reviews & bar photos (content/reviews, content/gallery) */
+const PUBLIC_REVIEWS=[],PUBLIC_GALLERY=[];
+let reviews=PUBLIC_REVIEWS.slice(),gallery=PUBLIC_GALLERY.slice(),rvEdit=null,gaDel=null,rvDel=null;
+const stars=n=>{n=Math.max(1,Math.min(5,Math.round(Number(n)||5)));return `<span class="stars" aria-label="${n}/5">${"★".repeat(n)}<i>${"★".repeat(5-n)}</i></span>`};
+function rvWriteUrl(){const w=waUrl(t("rvTpl"));if(w)return w;const m=String(co.email||PUBLIC_CO.email);return `mailto:${m}?subject=${encodeURIComponent(t("rvSubj"))}&body=${encodeURIComponent(t("rvTpl"))}`}
+function renderProof(){
+  const rs=$("#bewertungen"),gs=$("#bar");if(!rs||!gs)return;
+  const R=reviews.filter(r=>r&&r.text);
+  rs.hidden=!R.length&&!canEdit;
+  if(R.length){
+    $("#rvGrid").innerHTML=R.map(r=>{const p=r.prod?prods.find(x=>x.id===r.prod):null;return `<figure class="rvc">${stars(r.stars)}<blockquote>${esc(r.text)}</blockquote><figcaption><b>${esc(r.name||"")}</b>${r.place?` · ${esc(r.place)}`:""}${p?`<button class="rvp" data-open="${esc(p.id)}">${esc(tr(p,"name"))}</button>`:""}</figcaption></figure>`}).join("");
+    const avg=R.reduce((a,r)=>a+(Number(r.stars)||5),0)/R.length;
+    $("#rvSum").innerHTML=R.length>=3?`<b>${avg.toFixed(1).replace(".",lang==="en"?".":",")}</b>${stars(avg)}<span>${esc(t("rvCount").replace("{n}",R.length))}</span>`:"";
+  }else{$("#rvGrid").innerHTML=`<div class="empty" style="grid-column:1/-1;margin:0">Hier erscheinen echte Kundenbewertungen, sobald du welche einträgst. Nur für dich sichtbar.<br><button class="btn small" style="margin-top:14px" data-admintab="r">Bewertung hinzufügen</button></div>`;$("#rvSum").innerHTML=""}
+  const w=$("#rvWrite");w.href=rvWriteUrl();w.target=w.href.startsWith("mailto:")?"_self":"_blank";
+  const G=gallery.filter(g=>g&&g.img);
+  gs.hidden=!G.length&&!canEdit;
+  $("#barGrid").innerHTML=G.length?G.map((g,i)=>`<button class="bimg" data-lb="${i}" aria-label="${esc(g.cap||t("gaK"))}"><img src="${esc(imgSrc(g.img))}" alt="${esc(g.cap||"")}" loading="lazy">${g.cap?`<span>${esc(g.cap)}</span>`:""}</button>`).join("")
+    :`<div class="empty" style="grid-column:1/-1;margin:0">Hier erscheinen eure Fotos aus der Bar. Nur für dich sichtbar.<br><button class="btn small" style="margin-top:14px" data-admintab="r">Fotos hochladen</button></div>`;
+}
+$("#rvGrid").addEventListener("click",e=>{const o=e.target.closest("[data-open]");if(o)openProduct(o.dataset.open)});
+$("#barGrid").addEventListener("click",e=>{const b=e.target.closest("[data-lb]");if(!b)return;const g=gallery.filter(x=>x&&x.img)[+b.dataset.lb];if(!g)return;const L=$("#lbox");L.querySelector("img").src=imgSrc(g.img);L.querySelector("img").alt=g.cap||"";L.querySelector("p").textContent=g.cap||"";L.hidden=false});
+$("#lbox").addEventListener("click",()=>{$("#lbox").hidden=true});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")$("#lbox").hidden=true});
+document.addEventListener("click",e=>{const a=e.target.closest("[data-admintab]");if(a&&canEdit){e.preventDefault();openAdminTab(a.dataset.admintab)}});
+
+function renderAdminR(b){
+  const e=rvEdit;const r=e?reviews.find(x=>x.id===e)||{}:{};
+  const po=`<option value="">– kein Produkt –</option>`+[...prods].sort((a,c)=>(a.order??0)-(c.order??0)).map(p=>`<option value="${esc(p.id)}" ${r.prod===p.id?"selected":""}>${esc(p.name)}</option>`).join("");
+  b.innerHTML=`<form class="formcard" id="rForm"><b>${e?"Bewertung bearbeiten":"Neue Kundenbewertung"}</b>
+    <p class="muted" style="font-size:.85rem;margin:4px 0 14px">Nur echte Bewertungen von echten Kunden eintragen, mit deren Einverständnis. Erfundene oder gekaufte Bewertungen sind in der Schweiz unlauter (UWG) und können abgemahnt werden.</p>
+    <div class="grid2"><div class="field"><label for="r_name">Name (wie veröffentlicht) *</label><input id="r_name" required maxlength="60" value="${esc(r.name||"")}" placeholder="z. B. Marco R."></div><div class="field"><label for="r_place">Ort / Bar (optional)</label><input id="r_place" maxlength="60" value="${esc(r.place||"")}" placeholder="z. B. Bar Lux, St. Gallen"></div></div>
+    <div class="grid2"><div class="field"><label for="r_stars">Sterne</label><select id="r_stars">${[5,4,3,2,1].map(n=>`<option value="${n}" ${Number(r.stars||5)===n?"selected":""}>${"★".repeat(n)} (${n})</option>`).join("")}</select></div><div class="field"><label for="r_prod">Produkt (optional)</label><select id="r_prod">${po}</select></div></div>
+    <div class="field"><label for="r_text">Text der Bewertung *</label><textarea id="r_text" rows="4" required maxlength="600">${esc(r.text||"")}</textarea><small class="muted" style="font-size:.78rem">Wortwörtlich übernehmen, nur Tippfehler korrigieren.</small></div>
+    <label class="accept"><input type="checkbox" id="r_ok" ${e?"checked":""} required><span>Diese Bewertung stammt von einem echten Kunden, und er/sie ist mit der Veröffentlichung einverstanden.</span></label>
+    <p class="status" id="rStatus"></p>
+    <div class="row" style="justify-content:flex-start;gap:8px"><button class="btn small" type="submit">Speichern</button>${e?'<button class="btn ghost small" type="button" id="rCancel">Abbrechen</button>':""}</div></form>
+    <div class="alist">${reviews.map(x=>`<div class="aitem"><div class="thumb" style="display:grid;place-items:center;color:var(--amber);font-size:.8rem">${"★".repeat(Number(x.stars)||5)}</div><div><b>${esc(x.name)}</b><small>${esc(String(x.text||"").slice(0,90))}${String(x.text||"").length>90?" …":""}</small></div><div class="abtns">${rvDel===x.id?`<button class="danger" data-rdel="${esc(x.id)}">Wirklich löschen</button><button data-rno>Nein</button>`:`<button data-redit="${esc(x.id)}">Bearbeiten</button><button class="danger" data-rask="${esc(x.id)}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Bewertungen.</p>'}</div>
+    <form class="formcard" id="gForm" style="margin-top:28px"><b>Fotos aus der Bar</b>
+    <p class="muted" style="font-size:.85rem;margin:4px 0 14px">Fotos von euren Produkten im Einsatz – in eurer Bar oder bei Kunden. Nur eigene Fotos oder Fotos mit Erlaubnis verwenden; erkennbare Personen nur mit deren Einverständnis.</p>
+    <div class="field"><label for="g_file">Foto</label><input id="g_file" type="file" accept="image/*" required></div>
+    <div class="field"><label for="g_cap">Bildtext (optional)</label><input id="g_cap" maxlength="80" placeholder="z. B. Boston Shaker im Einsatz in der Bar Lux"></div>
+    <p class="status" id="gStatus"></p><button class="btn small" type="submit">Hochladen</button></form>
+    <div class="alist">${gallery.map((g,i)=>`<div class="aitem"><div class="thumb">${g.img?`<img src="${esc(imgSrc(g.img))}" alt="">`:""}</div><div><b>${esc(g.cap||"Ohne Bildtext")}</b><small>Foto ${i+1} von ${gallery.length}</small></div><div class="abtns">${i?`<button data-gup="${i}" aria-label="Nach vorne">↑</button>`:""}${gaDel===i?`<button class="danger" data-gdel="${i}">Wirklich löschen</button><button data-gno>Nein</button>`:`<button class="danger" data-gask="${i}">Löschen</button>`}</div></div>`).join("")||'<p class="muted">Noch keine Fotos.</p>'}</div>`;
+  const saveR=async(items,st)=>{try{await db.doc("content/reviews").set({items});reviews=items;rvEdit=null;rvDel=null;toast("Gespeichert");renderAdminR(b);renderProof()}catch(er){if(st)st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+  const saveG=async(items,st)=>{try{await db.doc("content/gallery").set({items});gallery=items;gaDel=null;toast("Gespeichert");renderAdminR(b);renderProof()}catch(er){if(st)st.textContent="Speichern fehlgeschlagen. Bitte erneut versuchen."}};
+  $("#rForm").onsubmit=ev=>{ev.preventDefault();const st=$("#rStatus");const d={id:e||uid(),name:$("#r_name").value.trim(),place:$("#r_place").value.trim(),stars:Number($("#r_stars").value)||5,prod:$("#r_prod").value,text:$("#r_text").value.trim(),date:r.date||new Date().toISOString().slice(0,10)};
+    if(!d.name||!d.text){st.textContent="Bitte Name und Text ausfüllen.";return}if(!$("#r_ok").checked){st.textContent="Bitte bestätigen, dass die Bewertung echt ist und veröffentlicht werden darf.";return}
+    saveR(e?reviews.map(x=>x.id===e?d:x):[d,...reviews],st)};
+  if(e)$("#rCancel").onclick=()=>{rvEdit=null;renderAdminR(b)};
+  $("#gForm").onsubmit=async ev=>{ev.preventDefault();const st=$("#gStatus");const f=$("#g_file").files[0];if(!f){st.textContent="Bitte ein Foto wählen.";return}const id=await upload(f,st);if(!id)return;saveG([...gallery,{img:id,cap:$("#g_cap").value.trim()}],st)};
+  b.querySelectorAll(".alist").forEach(L=>L.onclick=ev=>{const d=ev.target.dataset;
+    if(d.redit){rvEdit=d.redit;renderAdminR(b);b.scrollTop=0}else if(d.rask){rvDel=d.rask;renderAdminR(b)}else if("rno" in d){rvDel=null;renderAdminR(b)}else if(d.rdel){saveR(reviews.filter(x=>x.id!==d.rdel))}
+    else if(d.gask){gaDel=+d.gask;renderAdminR(b)}else if("gno" in d){gaDel=null;renderAdminR(b)}else if(d.gdel){saveG(gallery.filter((_,i)=>i!==+d.gdel))}
+    else if(d.gup){const i=+d.gup,a=[...gallery];[a[i-1],a[i]]=[a[i],a[i-1]];saveG(a)}});
+}
+
+document.addEventListener("click",e=>{const a=e.target.closest("[data-cplink],[data-cpbuy]");if(!a)return;const p=prods.find(x=>String(x.id)===(a.dataset.cplink||a.dataset.cpbuy));if(p)copyText(prodUrl(p,!!a.dataset.cpbuy),a.closest(".aitem"))});
 /* ---------- boot ---------- */
 applyLang();
 /* hero carousel */
@@ -1381,6 +1563,8 @@ sbInit();renderAcctBtn();
   snap("categories",x=>cats=x);snap("products",x=>prods=x);
   db.doc("content/company").onSnapshot(d=>{co={...PUBLIC_CO,...((d&&d.exists&&d.data())||{})};renderLegalFoot();renderCoFoot()},()=>{});
   db.doc("content/pay").onSnapshot(d=>{pay={...PUBLIC_PAY,...((d&&d.exists&&d.data())||{})};refreshPrices()},()=>{});
+  db.doc("content/reviews").onSnapshot(d=>{const x=d&&d.exists&&d.data();reviews=x&&Array.isArray(x.items)?x.items:PUBLIC_REVIEWS.slice();renderProof()},()=>{});
+  db.doc("content/gallery").onSnapshot(d=>{const x=d&&d.exists&&d.data();gallery=x&&Array.isArray(x.items)?x.items:PUBLIC_GALLERY.slice();renderProof()},()=>{});
   db.doc("content/site").onSnapshot(d=>{texts=(d&&d.exists&&d.data())||{};applyLang()},()=>{});
 })();
 })();
