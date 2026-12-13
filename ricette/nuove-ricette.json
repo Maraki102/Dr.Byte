@@ -2217,5 +2217,6536 @@
   },
   "hasPhoto": true,
   "status": "draft – Sergio review"
+ },
+ {
+  "id": "pla",
+  "band": "03",
+  "no": "058",
+  "glassType": "coupe",
+  "abv": "16 %",
+  "name": {
+   "de": "Pink Lady",
+   "it": "Pink Lady",
+   "en": "Pink Lady",
+   "el": "Pink Lady",
+   "ru": "Пинк леди"
+  },
+  "sub": {
+   "de": "Rosa, seidig, Apfel & Granatapfel",
+   "it": "Rosa, setoso, mela e melograno",
+   "en": "Pink, silky, apple & pomegranate",
+   "el": "Ροζ, μεταξένιο, μήλο & ρόδι",
+   "ru": "Розовый, шёлковый, яблоко и гранат"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Calvados (Apfelbrand)",
+     "it": "Calvados (acquavite di mele)",
+     "en": "Calvados (apple brandy)",
+     "el": "Calvados (απόσταγμα μήλου)",
+     "ru": "Кальвадос (яблочный бренди)"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Grenadine (Granatapfelsirup)",
+     "it": "Granatina (sciroppo di melograno)",
+     "en": "Grenadine (pomegranate syrup)",
+     "el": "Γρεναδίνη (σιρόπι ροδιού)",
+     "ru": "Гренадин (гранатовый сироп)"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "Amarenakirsche",
+   "it": "Amarena",
+   "en": "Amarena cherry",
+   "el": "Κεράσι amarena",
+   "ru": "Вишня амарена"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen, Kirsche dazu."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte nella coppa fredda e aggiungi l'amarena."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain into the chilled coupe and add the cherry."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe και πρόσθεσε το κεράσι."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите в охлаждённое купе, добавьте вишню."
+   ]
+  },
+  "tip": {
+   "de": "Eiweiss nur pasteurisiert und frisch. Vegan: 20 ml Aquafaba.",
+   "it": "Albume solo pastorizzato e fresco. Vegano: 20 ml di aquafaba.",
+   "en": "Fresh, pasteurised egg white only. Vegan: 20 ml aquafaba.",
+   "el": "Μόνο φρέσκο, παστεριωμένο ασπράδι. Vegan: 20 ml aquafaba.",
+   "ru": "Только свежий пастеризованный белок. Веган: 20 мл аквафабы."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "USA, 1910er",
+   "it": "USA, anni 1910",
+   "en": "USA, 1910s",
+   "el": "ΗΠΑ, δεκαετία 1910",
+   "ru": "США, 1910-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "cch",
+  "band": "03",
+  "no": "059",
+  "glassType": "coupe",
+  "abv": "15 %",
+  "name": {
+   "de": "Charlie Chaplin",
+   "it": "Charlie Chaplin",
+   "en": "Charlie Chaplin",
+   "el": "Charlie Chaplin",
+   "ru": "Чарли Чаплин"
+  },
+  "sub": {
+   "de": "Schlehe, Aprikose, Limette",
+   "it": "Prugnolo, albicocca, lime",
+   "en": "Sloe, apricot, lime",
+   "el": "Τσαπουρνιά, βερίκοκο, λάιμ",
+   "ru": "Тёрн, абрикос, лайм"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Sloe Gin (Schlehenlikör)",
+     "it": "Sloe gin (liquore di prugnolo)",
+     "en": "Sloe gin",
+     "el": "Sloe gin (λικέρ τσαπουρνιάς)",
+     "ru": "Слоу джин (терновый ликёр)"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Aprikosenlikör",
+     "it": "Liquore all'albicocca",
+     "en": "Apricot liqueur",
+     "el": "Λικέρ βερίκοκο",
+     "ru": "Абрикосовый ликёр"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Limettenzeste",
+   "it": "Scorza di lime",
+   "en": "Lime zest",
+   "el": "Ξύσμα λάιμ",
+   "ru": "Цедра лайма"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Limettenzeste dazugeben."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Aggiungi la scorza di lime."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Add the lime zest."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Πρόσθεσε το ξύσμα λάιμ."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Добавьте цедру лайма."
+   ]
+  },
+  "tip": {
+   "de": "Drei Zutaten zu gleichen Teilen – leicht zu merken.",
+   "it": "Tre ingredienti in parti uguali: facile da ricordare.",
+   "en": "Three ingredients in equal parts – easy to remember.",
+   "el": "Τρία υλικά σε ίσα μέρη – εύκολο να το θυμάσαι.",
+   "ru": "Три ингредиента в равных частях — легко запомнить."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1920er",
+   "it": "New York, anni 1920",
+   "en": "New York, 1920s",
+   "el": "Νέα Υόρκη, δεκαετία 1920",
+   "ru": "Нью-Йорк, 1920-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gco",
+  "band": "03",
+  "no": "060",
+  "glassType": "rocks",
+  "abv": "14 %",
+  "name": {
+   "de": "Gin Cobbler",
+   "it": "Gin Cobbler",
+   "en": "Gin Cobbler",
+   "el": "Gin Cobbler",
+   "ru": "Джин коблер"
+  },
+  "sub": {
+   "de": "Beeren, Crushed Ice, sommerlich",
+   "it": "Frutti di bosco, ghiaccio tritato, estivo",
+   "en": "Berries, crushed ice, summery",
+   "el": "Μούρα, θρυμματισμένος πάγος, καλοκαιρινό",
+   "ru": "Ягоды, колотый лёд, летний"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "2 Spalten",
+     "it": "2 spicchi",
+     "en": "2 wedges",
+     "el": "2 φέτες",
+     "ru": "2 дольки"
+    },
+    {
+     "de": "Orange",
+     "it": "Arancia",
+     "en": "Orange",
+     "el": "Πορτοκάλι",
+     "ru": "Апельсин"
+    }
+   ],
+   [
+    {
+     "de": "4–5 Stück",
+     "it": "4–5 pezzi",
+     "en": "4–5 pieces",
+     "el": "4–5 κομμάτια",
+     "ru": "4–5 штук"
+    },
+    {
+     "de": "Gemischte Beeren",
+     "it": "Frutti di bosco misti",
+     "en": "Mixed berries",
+     "el": "Ανάμεικτα μούρα",
+     "ru": "Ягодное ассорти"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Stielglas oder Tumbler",
+   "it": "Calice basso o tumbler",
+   "en": "Goblet or rocks glass",
+   "el": "Ποτήρι με πόδι ή rocks",
+   "ru": "Бокал на ножке или олд фэшн"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Shaken mit Frucht, ungefiltert",
+   "it": "Shake con la frutta, senza filtrare",
+   "en": "Shaken with the fruit, unstrained",
+   "el": "Shake με τα φρούτα, χωρίς σούρωμα",
+   "ru": "Шейк с фруктами, без фильтрации"
+  },
+  "garn": {
+   "de": "Beeren, Minze, getrocknete Orangenscheibe",
+   "it": "Frutti di bosco, menta, arancia essiccata",
+   "en": "Berries, mint, dried orange wheel",
+   "el": "Μούρα, δυόσμος, αποξηραμένο πορτοκάλι",
+   "ru": "Ягоды, мята, сушёный апельсин"
+  },
+  "steps": {
+   "de": [
+    "Orange und Beeren im Shaker leicht andrücken.",
+    "Gin, Zuckersirup und eine Handvoll Crushed Ice dazu, kurz shaken.",
+    "Ungefiltert ins Glas giessen, mit Crushed Ice auftürmen und üppig garnieren."
+   ],
+   "it": [
+    "Pesta leggermente arancia e frutti di bosco nello shaker.",
+    "Aggiungi gin, sciroppo e una manciata di ghiaccio tritato, shakera brevemente.",
+    "Versa senza filtrare, completa con ghiaccio tritato e guarnisci con abbondanza."
+   ],
+   "en": [
+    "Lightly muddle the orange and berries in the shaker.",
+    "Add gin, syrup and a handful of crushed ice, shake briefly.",
+    "Pour unstrained, pile up crushed ice and garnish generously."
+   ],
+   "el": [
+    "Πίεσε ελαφρά πορτοκάλι και μούρα στο shaker.",
+    "Πρόσθεσε τζιν, σιρόπι και μια χούφτα θρυμματισμένο πάγο, κάνε σύντομο shake.",
+    "Ρίξε χωρίς σούρωμα, συμπλήρωσε πάγο σε σχήμα λόφου και γαρνίρισε πλούσια."
+   ],
+   "ru": [
+    "Слегка подавите апельсин и ягоды в шейкере.",
+    "Добавьте джин, сироп и горсть колотого льда, коротко встряхните.",
+    "Вылейте без фильтрации, досыпьте лёд горкой и щедро украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Cobbler heisst: Spirituose, Zucker, Frucht und viel Crushed Ice – die Deko darf üppig sein.",
+   "it": "Cobbler significa: distillato, zucchero, frutta e tanto ghiaccio tritato. La guarnizione può essere ricca.",
+   "en": "A cobbler is spirit, sugar, fruit and lots of crushed ice – go big on the garnish.",
+   "el": "Cobbler σημαίνει: απόσταγμα, ζάχαρη, φρούτα και πολύς θρυμματισμένος πάγος – η διακόσμηση μπορεί να είναι πλούσια.",
+   "ru": "Коблер — это крепкий алкоголь, сахар, фрукты и много колотого льда; украшение может быть пышным."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1840er",
+   "it": "USA, anni 1840",
+   "en": "USA, 1840s",
+   "el": "ΗΠΑ, δεκαετία 1840",
+   "ru": "США, 1840-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "kmt",
+  "band": "03",
+  "no": "061",
+  "glassType": "coupe",
+  "abv": "28 %",
+  "name": {
+   "de": "Knickerbocker Martini",
+   "it": "Knickerbocker Martini",
+   "en": "Knickerbocker Martini",
+   "el": "Knickerbocker Martini",
+   "ru": "Никербокер мартини"
+  },
+  "sub": {
+   "de": "Gin, zwei Wermuts, elegant",
+   "it": "Gin, due vermouth, elegante",
+   "en": "Gin, two vermouths, elegant",
+   "el": "Τζιν, δύο βερμούτ, κομψό",
+   "ru": "Джин, два вермута, элегантный"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Der Schuss roter Wermut macht ihn runder als einen Dry Martini.",
+   "it": "Il tocco di vermouth rosso lo rende più morbido di un Dry Martini.",
+   "en": "The splash of sweet vermouth makes it rounder than a Dry Martini.",
+   "el": "Η λίγη κόκκινη βερμούτ το κάνει πιο στρογγυλό από ένα Dry Martini.",
+   "ru": "Немного красного вермута делает его мягче драй мартини."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, um 1900",
+   "it": "New York, circa 1900",
+   "en": "New York, c. 1900",
+   "el": "Νέα Υόρκη, γύρω στο 1900",
+   "ru": "Нью-Йорк, около 1900"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "lpy",
+  "band": "03",
+  "no": "062",
+  "glassType": "coupe",
+  "abv": "25 %",
+  "name": {
+   "de": "Leap Year",
+   "it": "Leap Year",
+   "en": "Leap Year",
+   "el": "Leap Year",
+   "ru": "Лип йир"
+  },
+  "sub": {
+   "de": "Gin, Orange, ein Hauch Zitrone",
+   "it": "Gin, arancia, un tocco di limone",
+   "en": "Gin, orange, a touch of lemon",
+   "el": "Τζιν, πορτοκάλι, λίγο λεμόνι",
+   "ru": "Джин, апельсин, капля лимона"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Grand Marnier",
+     "it": "Grand Marnier",
+     "en": "Grand Marnier",
+     "el": "Grand Marnier",
+     "ru": "Гран Марнье"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    5,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Erfunden für den 29. Februar – perfekt für Schaltjahr-Partys.",
+   "it": "Inventato per il 29 febbraio: perfetto per le feste dell'anno bisestile.",
+   "en": "Created for 29 February – perfect for leap-year parties.",
+   "el": "Δημιουργήθηκε για την 29η Φεβρουαρίου – ιδανικό για δίσεκτα χρόνια.",
+   "ru": "Придуман к 29 февраля — идеален для вечеринок високосного года."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, Savoy, 1928",
+   "it": "Londra, Savoy, 1928",
+   "en": "London, Savoy, 1928",
+   "el": "Λονδίνο, Savoy, 1928",
+   "ru": "Лондон, «Савой», 1928"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "egm",
+  "band": "03",
+  "no": "063",
+  "glassType": "coupe",
+  "abv": "14 %",
+  "name": {
+   "de": "Earl Grey MarTEAni",
+   "it": "Earl Grey MarTEAni",
+   "en": "Earl Grey MarTEAni",
+   "el": "Earl Grey MarTEAni",
+   "ru": "Эрл Грей мартини"
+  },
+  "sub": {
+   "de": "Bergamotte, Zitrone, Schaum",
+   "it": "Bergamotto, limone, schiuma",
+   "en": "Bergamot, lemon, foam",
+   "el": "Περγαμόντο, λεμόνι, αφρός",
+   "ru": "Бергамот, лимон, пена"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin mit Earl Grey aromatisiert",
+     "it": "Gin infuso al tè Earl Grey",
+     "en": "Earl Grey-infused gin",
+     "el": "Τζιν αρωματισμένο με Earl Grey",
+     "ru": "Джин, настоянный на чае эрл грей"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "Zitronenzeste & ein paar Teeblätter",
+   "it": "Scorza di limone e qualche foglia di tè",
+   "en": "Lemon zest & a few tea leaves",
+   "el": "Ξύσμα λεμονιού & λίγα φύλλα τσαγιού",
+   "ru": "Лимонная цедра и несколько чаинок"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt in die Coupe abseihen, Zeste und Teeblätter auf den Schaum."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte nella coppa, metti scorza e foglie di tè sulla schiuma."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain into the coupe; zest and tea leaves on the foam."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην coupe, ξύσμα και φύλλα τσαγιού πάνω στον αφρό."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите в купе, цедру и чаинки — на пену."
+   ]
+  },
+  "tip": {
+   "de": "Gin-Infusion: 2 EL Earl-Grey-Tee in 750 ml Gin, 2 Stunden ziehen lassen, abseihen. Dazu Eiweiss nur pasteurisiert.",
+   "it": "Infusione: 2 cucchiai di tè Earl Grey in 750 ml di gin per 2 ore, poi filtra. Albume solo pastorizzato.",
+   "en": "Infusion: 2 tbsp Earl Grey tea in 750 ml gin for 2 hours, then strain. Pasteurised egg white only.",
+   "el": "Έγχυση: 2 κουταλιές τσάι Earl Grey σε 750 ml τζιν για 2 ώρες, μετά σούρωμα. Μόνο παστεριωμένο ασπράδι.",
+   "ru": "Настой: 2 ст. л. чая эрл грей на 750 мл джина на 2 часа, затем процедить. Белок только пастеризованный."
+  },
+  "all": {
+   "de": "Ei · enthält etwas Koffein (Tee)",
+   "it": "Uovo · contiene un po' di caffeina (tè)",
+   "en": "Egg · contains a little caffeine (tea)",
+   "el": "Αυγό · περιέχει λίγη καφεΐνη (τσάι)",
+   "ru": "Яйцо · немного кофеина (чай)"
+  },
+  "ori": {
+   "de": "New York, 2000er",
+   "it": "New York, anni 2000",
+   "en": "New York, 2000s",
+   "el": "Νέα Υόρκη, δεκαετία 2000",
+   "ru": "Нью-Йорк, 2000-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "tcy",
+  "band": "03",
+  "no": "064",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Twentieth Century",
+   "it": "Twentieth Century",
+   "en": "Twentieth Century",
+   "el": "Twentieth Century",
+   "ru": "Твентиет сенчури"
+  },
+  "sub": {
+   "de": "Gin, Lillet, ein Hauch Kakao",
+   "it": "Gin, Lillet, un tocco di cacao",
+   "en": "Gin, Lillet, a hint of cacao",
+   "el": "Τζιν, Lillet, λίγο κακάο",
+   "ru": "Джин, Лилле, нотка какао"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Lillet Blanc",
+     "it": "Lillet Blanc",
+     "en": "Lillet Blanc",
+     "el": "Lillet Blanc",
+     "ru": "Лилле блан"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Crème de Cacao, weiss",
+     "it": "Crème de cacao bianca",
+     "en": "White crème de cacao",
+     "el": "Λευκό crème de cacao",
+     "ru": "Белый крем-де-какао"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Benannt nach dem berühmten Zug New York–Chicago. Der Kakao soll man kaum schmecken – nur riechen.",
+   "it": "Prende il nome dal celebre treno New York–Chicago. Il cacao si sente appena, più al naso.",
+   "en": "Named after the famous New York–Chicago train. The cacao should be a whisper, more on the nose.",
+   "el": "Πήρε το όνομα από το διάσημο τρένο Νέα Υόρκη–Σικάγο. Το κακάο σχεδόν δεν γεύεται, μόνο μυρίζει.",
+   "ru": "Назван в честь знаменитого поезда Нью-Йорк — Чикаго. Какао едва ощутимо, больше в аромате."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, 1937",
+   "it": "Londra, 1937",
+   "en": "London, 1937",
+   "el": "Λονδίνο, 1937",
+   "ru": "Лондон, 1937"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "swh",
+  "band": "03",
+  "no": "065",
+  "glassType": "coupe",
+  "abv": "18 %",
+  "name": {
+   "de": "Satan's Whiskers",
+   "it": "Satan's Whiskers",
+   "en": "Satan's Whiskers",
+   "el": "Satan's Whiskers",
+   "ru": "Сатанинские усы"
+  },
+  "sub": {
+   "de": "Gin, Orange, zwei Wermuts",
+   "it": "Gin, arancia, due vermouth",
+   "en": "Gin, orange, two vermouths",
+   "el": "Τζιν, πορτοκάλι, δύο βερμούτ",
+   "ru": "Джин, апельсин, два вермута"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Orangensaft, frisch",
+     "it": "Succo d'arancia fresco",
+     "en": "Fresh orange juice",
+     "el": "Φρέσκος χυμός πορτοκαλιού",
+     "ru": "Свежий апельсиновый сок"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Grand Marnier",
+     "it": "Grand Marnier",
+     "en": "Grand Marnier",
+     "el": "Grand Marnier",
+     "ru": "Гран Марнье"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Orangenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza d'arancia."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the orange zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα πορτοκαλιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами апельсиновой цедры."
+   ]
+  },
+  "tip": {
+   "de": "Mit Grand Marnier heisst er «straight», mit Orange Curaçao «curled».",
+   "it": "Con Grand Marnier si chiama «straight», con curaçao all'arancia «curled».",
+   "en": "Made with Grand Marnier it's 'straight'; with orange curaçao it's 'curled'.",
+   "el": "Με Grand Marnier λέγεται «straight», με orange curaçao «curled».",
+   "ru": "С Гран Марнье — «straight», с апельсиновым кюрасао — «curled»."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, Savoy, 1930",
+   "it": "Londra, Savoy, 1930",
+   "en": "London, Savoy, 1930",
+   "el": "Λονδίνο, Savoy, 1930",
+   "ru": "Лондон, «Савой», 1930"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "rsn",
+  "band": "03",
+  "no": "066",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Red Snapper",
+   "it": "Red Snapper",
+   "en": "Red Snapper",
+   "el": "Red Snapper",
+   "ru": "Ред снэппер"
+  },
+  "sub": {
+   "de": "Die Bloody Mary mit Gin",
+   "it": "Il Bloody Mary con il gin",
+   "en": "The gin Bloody Mary",
+   "el": "Το Bloody Mary με τζιν",
+   "ru": "Кровавая Мэри на джине"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    90,
+    {
+     "de": "Tomatensaft",
+     "it": "Succo di pomodoro",
+     "en": "Tomato juice",
+     "el": "Χυμός ντομάτας",
+     "ru": "Томатный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Worcestershire-Sauce",
+     "it": "Salsa Worcestershire",
+     "en": "Worcestershire sauce",
+     "el": "Σάλτσα Worcestershire",
+     "ru": "Вустерширский соус"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Scharfe Sauce (Tabasco)",
+     "it": "Salsa piccante (Tabasco)",
+     "en": "Hot sauce (Tabasco)",
+     "el": "Καυτερή σάλτσα (Tabasco)",
+     "ru": "Острый соус (табаско)"
+    }
+   ],
+   [
+    {
+     "de": "1 Prise",
+     "it": "1 pizzico",
+     "en": "1 pinch",
+     "el": "1 πρέζα",
+     "ru": "1 щепотка"
+    },
+    {
+     "de": "Selleriesalz & Pfeffer",
+     "it": "Sale al sedano e pepe",
+     "en": "Celery salt & pepper",
+     "el": "Αλάτι σέλινου & πιπέρι",
+     "ru": "Сельдерейная соль и перец"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Highball",
+   "it": "Highball",
+   "en": "Highball",
+   "el": "Highball",
+   "ru": "Хайбол"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Gerollt (zwischen zwei Gläsern)",
+   "it": "Rolling (tra due bicchieri)",
+   "en": "Rolled (between two tins)",
+   "el": "Rolling (ανάμεσα σε δύο shaker)",
+   "ru": "Роллинг (переливание между шейкерами)"
+  },
+  "garn": {
+   "de": "Selleriestange & Zitronenspalte",
+   "it": "Gambo di sedano e spicchio di limone",
+   "en": "Celery stalk & lemon wedge",
+   "el": "Κοτσάνι σέλινου & φέτα λεμονιού",
+   "ru": "Стебель сельдерея и долька лимона"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis in einen Shaker geben.",
+    "Vier- bis fünfmal zwischen zwei Shakern hin- und hergiessen (nicht shaken).",
+    "Ins Glas auf frisches Eis giessen, Sellerie und Zitrone dazu."
+   ],
+   "it": [
+    "Metti tutti gli ingredienti con ghiaccio nello shaker.",
+    "Versa avanti e indietro tra due shaker 4–5 volte (non shakerare).",
+    "Versa nel bicchiere su ghiaccio nuovo, aggiungi sedano e limone."
+   ],
+   "en": [
+    "Put all ingredients with ice into a shaker tin.",
+    "Pour back and forth between two tins 4–5 times (don't shake).",
+    "Pour into the glass over fresh ice; add celery and lemon."
+   ],
+   "el": [
+    "Βάλε όλα τα υλικά με πάγο σε ένα shaker.",
+    "Μετάγγισε 4–5 φορές από το ένα shaker στο άλλο (όχι shake).",
+    "Ρίξε στο ποτήρι πάνω σε φρέσκο πάγο, πρόσθεσε σέλινο και λεμόνι."
+   ],
+   "ru": [
+    "Положите все ингредиенты со льдом в шейкер.",
+    "Переливайте 4–5 раз между двумя шейкерами (не встряхивать).",
+    "Перелейте в бокал на свежий лёд, добавьте сельдерей и лимон."
+   ]
+  },
+  "tip": {
+   "de": "Rollen statt shaken – so bleibt der Tomatensaft samtig und schäumt nicht.",
+   "it": "Rolling invece di shakerare: il pomodoro resta vellutato e non fa schiuma.",
+   "en": "Roll, don't shake – the tomato juice stays silky instead of foaming.",
+   "el": "Rolling αντί για shake – ο χυμός ντομάτας μένει βελούδινος και δεν αφρίζει.",
+   "ru": "Роллинг вместо шейка — томатный сок остаётся бархатным и не пенится."
+  },
+  "all": {
+   "de": "Sellerie · Fisch (Worcestershire-Sauce)",
+   "it": "Sedano · pesce (salsa Worcestershire)",
+   "en": "Celery · fish (Worcestershire sauce)",
+   "el": "Σέλινο · ψάρι (σάλτσα Worcestershire)",
+   "ru": "Сельдерей · рыба (вустерширский соус)"
+  },
+  "ori": {
+   "de": "New York, St. Regis, 1930er",
+   "it": "New York, St. Regis, anni 1930",
+   "en": "New York, St. Regis, 1930s",
+   "el": "Νέα Υόρκη, St. Regis, δεκαετία 1930",
+   "ru": "Нью-Йорк, «Сент-Реджис», 1930-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "efc",
+  "band": "03",
+  "no": "067",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Elderflower Collins",
+   "it": "Elderflower Collins",
+   "en": "Elderflower Collins",
+   "el": "Elderflower Collins",
+   "ru": "Элдерфлауэр коллинз"
+  },
+  "sub": {
+   "de": "Holunderblüte, spritzig, leicht",
+   "it": "Sambuco, frizzante, leggero",
+   "en": "Elderflower, fizzy, light",
+   "el": "Σαμπούκος, αφρώδες, ελαφρύ",
+   "ru": "Бузина, игристый, лёгкий"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Holunderblütenlikör",
+     "it": "Liquore ai fiori di sambuco",
+     "en": "Elderflower liqueur",
+     "el": "Λικέρ σαμπούκου",
+     "ru": "Ликёр из бузины"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Highball",
+   "it": "Highball",
+   "en": "Highball",
+   "el": "Highball",
+   "ru": "Хайбол"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Kurz shaken, mit Soda auffüllen",
+   "it": "Shake breve, completare con soda",
+   "en": "Short shake, top with soda",
+   "el": "Σύντομο shake, συμπλήρωση με σόδα",
+   "ru": "Короткий шейк, долить содовой"
+  },
+  "garn": {
+   "de": "Getrocknete Zitronenscheibe, Minze, Holunderblüten",
+   "it": "Limone essiccato, menta, fiori di sambuco",
+   "en": "Dried lemon wheel, mint, elderflowers",
+   "el": "Αποξηραμένο λεμόνι, δυόσμος, άνθη σαμπούκου",
+   "ru": "Сушёный лимон, мята, цветы бузины"
+  },
+  "steps": {
+   "de": [
+    "Gin, Holunderblütenlikör und Zitronensaft mit Eis kurz shaken.",
+    "Ins Glas auf frisches Eis abseihen.",
+    "Mit Soda auffüllen, einmal sanft umrühren und garnieren."
+   ],
+   "it": [
+    "Shakera brevemente gin, liquore di sambuco e limone con ghiaccio.",
+    "Filtra nel bicchiere su ghiaccio nuovo.",
+    "Completa con soda, mescola una volta piano e guarnisci."
+   ],
+   "en": [
+    "Briefly shake gin, elderflower liqueur and lemon with ice.",
+    "Strain into the glass over fresh ice.",
+    "Top with soda, stir once gently and garnish."
+   ],
+   "el": [
+    "Κάνε σύντομο shake τζιν, λικέρ σαμπούκου και λεμόνι με πάγο.",
+    "Σούρωσε στο ποτήρι πάνω σε φρέσκο πάγο.",
+    "Συμπλήρωσε με σόδα, ανακάτεψε μία φορά απαλά και γαρνίρισε."
+   ],
+   "ru": [
+    "Коротко встряхните джин, ликёр из бузины и лимон со льдом.",
+    "Процедите в бокал на свежий лёд.",
+    "Долейте содовой, один раз мягко перемешайте и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Holunderblüten nur zur Deko verwenden, wenn sie sicher essbar und unbehandelt sind.",
+   "it": "Usa i fiori di sambuco come decorazione solo se commestibili e non trattati.",
+   "en": "Use elderflowers as garnish only if they are food-safe and untreated.",
+   "el": "Χρησιμοποίησε άνθη σαμπούκου για διακόσμηση μόνο αν είναι βρώσιμα και χωρίς ψεκασμό.",
+   "ru": "Цветы бузины для украшения — только пищевые и необработанные."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Moderner Klassiker, 2000er",
+   "it": "Classico moderno, anni 2000",
+   "en": "Modern classic, 2000s",
+   "el": "Μοντέρνο κλασικό, δεκαετία 2000",
+   "ru": "Современная классика, 2000-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "obl",
+  "band": "03",
+  "no": "068",
+  "glassType": "coupe",
+  "abv": "16 %",
+  "name": {
+   "de": "Orange Blossom",
+   "it": "Orange Blossom",
+   "en": "Orange Blossom",
+   "el": "Orange Blossom",
+   "ru": "Ориндж блоссом"
+  },
+  "sub": {
+   "de": "Gin & frische Orange",
+   "it": "Gin e arancia fresca",
+   "en": "Gin & fresh orange",
+   "el": "Τζιν & φρέσκο πορτοκάλι",
+   "ru": "Джин и свежий апельсин"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Orangensaft, frisch",
+     "it": "Succo d'arancia fresco",
+     "en": "Fresh orange juice",
+     "el": "Φρέσκος χυμός πορτοκαλιού",
+     "ru": "Свежий апельсиновый сок"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "2 Tropfen",
+     "it": "2 gocce",
+     "en": "2 drops",
+     "el": "2 σταγόνες",
+     "ru": "2 капли"
+    },
+    {
+     "de": "Orangenblütenwasser",
+     "it": "Acqua di fiori d'arancio",
+     "en": "Orange flower water",
+     "el": "Ανθόνερο",
+     "ru": "Апельсиновая цветочная вода"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Orangenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza d'arancia."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the orange zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα πορτοκαλιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами апельсиновой цедры."
+   ]
+  },
+  "tip": {
+   "de": "Immer frisch gepresste Orange – Saft aus dem Karton macht ihn flach.",
+   "it": "Sempre arancia spremuta al momento: il succo in brick lo rende piatto.",
+   "en": "Always freshly squeezed orange – carton juice makes it flat.",
+   "el": "Πάντα φρεσκοστυμμένο πορτοκάλι – ο χυμός από κουτί τον κάνει άνοστο.",
+   "ru": "Только свежевыжатый апельсин — пакетированный сок делает его плоским."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, Prohibition, 1920er",
+   "it": "USA, Proibizionismo, anni 1920",
+   "en": "USA, Prohibition, 1920s",
+   "el": "ΗΠΑ, ποτοαπαγόρευση, δεκαετία 1920",
+   "ru": "США, сухой закон, 1920-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gso",
+  "band": "05",
+  "no": "101",
+  "glassType": "rocks",
+  "abv": "14 %",
+  "name": {
+   "de": "Gin Sour",
+   "it": "Gin Sour",
+   "en": "Gin Sour",
+   "el": "Gin Sour",
+   "ru": "Джин сауэр"
+  },
+  "sub": {
+   "de": "Frisch, sauer, Schaumkrone",
+   "it": "Fresco, aspro, corona di schiuma",
+   "en": "Fresh, sour, foam crown",
+   "el": "Φρέσκο, ξινό, αφρός",
+   "ru": "Свежий, кислый, пенная шапка"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "1 grosser Eiswürfel",
+   "it": "1 cubo grande",
+   "en": "1 large cube",
+   "el": "1 μεγάλο παγάκι",
+   "ru": "1 крупный кубик"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "3 Tropfen Angostura & getrocknete Zitronenscheibe",
+   "it": "3 gocce di Angostura e limone essiccato",
+   "en": "3 drops Angostura & dried lemon wheel",
+   "el": "3 σταγόνες Angostura & αποξηραμένο λεμόνι",
+   "ru": "3 капли ангостуры и сушёный лимон"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt auf den grossen Eiswürfel abseihen.",
+    "Angostura auf den Schaum tropfen, Zitronenscheibe dazu."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte sul cubo grande.",
+    "Gocce di Angostura sulla schiuma e fetta di limone."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain over the large cube.",
+    "Dot Angostura on the foam and add the lemon wheel."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές πάνω στο μεγάλο παγάκι.",
+    "Σταγόνες Angostura στον αφρό και φέτα λεμονιού."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите на крупный кубик.",
+    "Капните ангостуру на пену, добавьте лимон."
+   ]
+  },
+  "tip": {
+   "de": "Eiweiss nur pasteurisiert und frisch. Vegan: 20 ml Aquafaba.",
+   "it": "Albume solo pastorizzato e fresco. Vegano: 20 ml di aquafaba.",
+   "en": "Fresh, pasteurised egg white only. Vegan: 20 ml aquafaba.",
+   "el": "Μόνο φρέσκο, παστεριωμένο ασπράδι. Vegan: 20 ml aquafaba.",
+   "ru": "Только свежий пастеризованный белок. Веган: 20 мл аквафабы."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "USA, 1860er",
+   "it": "USA, anni 1860",
+   "en": "USA, 1860s",
+   "el": "ΗΠΑ, δεκαετία 1860",
+   "ru": "США, 1860-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gbk",
+  "band": "05",
+  "no": "102",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Gin Buck",
+   "it": "Gin Buck",
+   "en": "Gin Buck",
+   "el": "Gin Buck",
+   "ru": "Джин бак"
+  },
+  "sub": {
+   "de": "Gin, Zitrone, Ginger Ale",
+   "it": "Gin, limone, ginger ale",
+   "en": "Gin, lemon, ginger ale",
+   "el": "Τζιν, λεμόνι, ginger ale",
+   "ru": "Джин, лимон, имбирный эль"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    100,
+    {
+     "de": "Ginger Ale",
+     "it": "Ginger ale",
+     "en": "Ginger ale",
+     "el": "Ginger ale",
+     "ru": "Имбирный эль"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Highball",
+   "it": "Highball",
+   "en": "Highball",
+   "el": "Highball",
+   "ru": "Хайбол"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Direkt im Glas",
+   "it": "Costruito nel bicchiere",
+   "en": "Built in glass",
+   "el": "Απευθείας στο ποτήρι",
+   "ru": "Билд в бокале"
+  },
+  "garn": {
+   "de": "Limettenscheibe & Minze",
+   "it": "Fetta di lime e menta",
+   "en": "Lime wheel & mint",
+   "el": "Φέτα λάιμ & δυόσμος",
+   "ru": "Ломтик лайма и мята"
+  },
+  "steps": {
+   "de": [
+    "Glas mit Eis füllen.",
+    "Gin und Zitronensaft dazugeben.",
+    "Mit Ginger Ale auffüllen und einmal sanft umrühren."
+   ],
+   "it": [
+    "Riempi il bicchiere di ghiaccio.",
+    "Aggiungi gin e succo di limone.",
+    "Completa con ginger ale e mescola una volta piano."
+   ],
+   "en": [
+    "Fill the glass with ice.",
+    "Add gin and lemon juice.",
+    "Top with ginger ale and stir once gently."
+   ],
+   "el": [
+    "Γέμισε το ποτήρι με πάγο.",
+    "Πρόσθεσε τζιν και χυμό λεμονιού.",
+    "Συμπλήρωσε με ginger ale και ανακάτεψε μία φορά απαλά."
+   ],
+   "ru": [
+    "Наполните бокал льдом.",
+    "Добавьте джин и лимонный сок.",
+    "Долейте имбирным элем и один раз мягко перемешайте."
+   ]
+  },
+  "tip": {
+   "de": "«Buck» heisst: Spirituose, Zitrus und Ginger Ale. Mit Ginger Beer wird daraus ein Mule.",
+   "it": "«Buck» significa: distillato, agrume e ginger ale. Con ginger beer diventa un Mule.",
+   "en": "A 'buck' is spirit, citrus and ginger ale. With ginger beer it becomes a mule.",
+   "el": "«Buck» σημαίνει: απόσταγμα, εσπεριδοειδές και ginger ale. Με ginger beer γίνεται Mule.",
+   "ru": "«Бак» — это крепкий алкоголь, цитрус и имбирный эль. С имбирным пивом получается мул."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1890er",
+   "it": "USA, anni 1890",
+   "en": "USA, 1890s",
+   "el": "ΗΠΑ, δεκαετία 1890",
+   "ru": "США, 1890-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "pgc",
+  "band": "05",
+  "no": "103",
+  "glassType": "coupe",
+  "abv": "25 %",
+  "name": {
+   "de": "Pegu Club",
+   "it": "Pegu Club",
+   "en": "Pegu Club",
+   "el": "Pegu Club",
+   "ru": "Пегу клаб"
+  },
+  "sub": {
+   "de": "Gin, Curaçao, Limette, Bitters",
+   "it": "Gin, curaçao, lime, bitter",
+   "en": "Gin, curaçao, lime, bitters",
+   "el": "Τζιν, curaçao, λάιμ, bitters",
+   "ru": "Джин, кюрасао, лайм, биттеры"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Orange Curaçao",
+     "it": "Curaçao all'arancia",
+     "en": "Orange curaçao",
+     "el": "Orange curaçao",
+     "ru": "Апельсиновый кюрасао"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Limettenscheibe",
+   "it": "Fetta di lime",
+   "en": "Lime wheel",
+   "el": "Φέτα λάιμ",
+   "ru": "Ломтик лайма"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Limettenscheibe an den Rand."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Fetta di lime sul bordo."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Lime wheel on the rim."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Φέτα λάιμ στο χείλος."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Ломтик лайма на край."
+   ]
+  },
+  "tip": {
+   "de": "Der Hausdrink eines britischen Offiziersclubs – trocken und spritzig, nicht süss.",
+   "it": "Il drink del club degli ufficiali britannici: secco e vivace, non dolce.",
+   "en": "House drink of a British officers' club – dry and zesty, not sweet.",
+   "el": "Το ποτό μιας λέσχης Βρετανών αξιωματικών – ξηρό και ζωηρό, όχι γλυκό.",
+   "ru": "Фирменный напиток британского офицерского клуба — сухой и бодрый, не сладкий."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Rangun (Myanmar), 1920er",
+   "it": "Rangoon (Myanmar), anni 1920",
+   "en": "Rangoon (Myanmar), 1920s",
+   "el": "Ρανγκούν (Μιανμάρ), δεκαετία 1920",
+   "ru": "Рангун (Мьянма), 1920-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "sfz",
+  "band": "05",
+  "no": "104",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Silver Fizz",
+   "it": "Silver Fizz",
+   "en": "Silver Fizz",
+   "el": "Silver Fizz",
+   "ru": "Сильвер физ"
+  },
+  "sub": {
+   "de": "Gin Fizz mit Eiweiss",
+   "it": "Gin Fizz con albume",
+   "en": "Gin Fizz with egg white",
+   "el": "Gin Fizz με ασπράδι",
+   "ru": "Джин-физ с белком"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Kleiner Highball (Fizz-Glas)",
+   "it": "Piccolo highball (bicchiere fizz)",
+   "en": "Small highball (fizz glass)",
+   "el": "Μικρό highball (ποτήρι fizz)",
+   "ru": "Небольшой хайбол (физ)"
+  },
+  "ice": {
+   "de": "Nur zum Shaken – ohne Eis serviert",
+   "it": "Solo per shakerare – servito senza ghiaccio",
+   "en": "For shaking only – served without ice",
+   "el": "Μόνο για το shake – σερβίρεται χωρίς πάγο",
+   "ru": "Только для шейка — подаётся без льда"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake, mit Soda auffüllen",
+   "it": "Dry shake + shake, completare con soda",
+   "en": "Dry shake + shake, top with soda",
+   "el": "Dry shake + shake, συμπλήρωση με σόδα",
+   "ru": "Драй-шейк + шейк, долить содовой"
+  },
+  "garn": {
+   "de": "Zitronenscheibe",
+   "it": "Fetta di limone",
+   "en": "Lemon wheel",
+   "el": "Φέτα λεμονιού",
+   "ru": "Ломтик лимона"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ausser Soda ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 15 Sekunden sehr kräftig shaken.",
+    "Ins gekühlte Glas ohne Eis abseihen.",
+    "Mit kaltem Soda auffüllen."
+   ],
+   "it": [
+    "Shakera tutto tranne la soda senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con forza per 15 secondi.",
+    "Filtra nel bicchiere freddo senza ghiaccio.",
+    "Completa con soda fredda."
+   ],
+   "en": [
+    "Shake everything except the soda without ice for 10 seconds (dry shake).",
+    "Add ice and shake very hard for 15 seconds.",
+    "Strain into the chilled glass without ice.",
+    "Top with cold soda."
+   ],
+   "el": [
+    "Κάνε shake όλα εκτός από τη σόδα χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε πολύ δυνατό shake για 15 δευτερόλεπτα.",
+    "Σούρωσε στο παγωμένο ποτήρι χωρίς πάγο.",
+    "Συμπλήρωσε με κρύα σόδα."
+   ],
+   "ru": [
+    "Встряхивайте всё, кроме содовой, без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и очень интенсивно встряхивайте 15 секунд.",
+    "Процедите в охлаждённый бокал без льда.",
+    "Долейте холодной содовой."
+   ]
+  },
+  "tip": {
+   "de": "Eiweiss nur pasteurisiert und frisch. Vegan: 20 ml Aquafaba.",
+   "it": "Albume solo pastorizzato e fresco. Vegano: 20 ml di aquafaba.",
+   "en": "Fresh, pasteurised egg white only. Vegan: 20 ml aquafaba.",
+   "el": "Μόνο φρέσκο, παστεριωμένο ασπράδι. Vegan: 20 ml aquafaba.",
+   "ru": "Только свежий пастеризованный белок. Веган: 20 мл аквафабы."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "USA, 1880er",
+   "it": "USA, anni 1880",
+   "en": "USA, 1880s",
+   "el": "ΗΠΑ, δεκαετία 1880",
+   "ru": "США, 1880-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gdf",
+  "band": "05",
+  "no": "105",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Golden Fizz",
+   "it": "Golden Fizz",
+   "en": "Golden Fizz",
+   "el": "Golden Fizz",
+   "ru": "Голден физ"
+  },
+  "sub": {
+   "de": "Gin Fizz mit Eigelb",
+   "it": "Gin Fizz con tuorlo",
+   "en": "Gin Fizz with egg yolk",
+   "el": "Gin Fizz με κρόκο",
+   "ru": "Джин-физ с желтком"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "1",
+     "it": "1",
+     "en": "1",
+     "el": "1",
+     "ru": "1"
+    },
+    {
+     "de": "Eigelb",
+     "it": "Tuorlo d'uovo",
+     "en": "Egg yolk",
+     "el": "Κρόκος αυγού",
+     "ru": "Яичный желток"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Kleiner Highball (Fizz-Glas)",
+   "it": "Piccolo highball (bicchiere fizz)",
+   "en": "Small highball (fizz glass)",
+   "el": "Μικρό highball (ποτήρι fizz)",
+   "ru": "Небольшой хайбол (физ)"
+  },
+  "ice": {
+   "de": "Nur zum Shaken – ohne Eis serviert",
+   "it": "Solo per shakerare – servito senza ghiaccio",
+   "en": "For shaking only – served without ice",
+   "el": "Μόνο για το shake – σερβίρεται χωρίς πάγο",
+   "ru": "Только для шейка — подаётся без льда"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake, mit Soda auffüllen",
+   "it": "Dry shake + shake, completare con soda",
+   "en": "Dry shake + shake, top with soda",
+   "el": "Dry shake + shake, συμπλήρωση με σόδα",
+   "ru": "Драй-шейк + шейк, долить содовой"
+  },
+  "garn": {
+   "de": "Zitronenscheibe",
+   "it": "Fetta di limone",
+   "en": "Lemon wheel",
+   "el": "Φέτα λεμονιού",
+   "ru": "Ломтик лимона"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ausser Soda ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 15 Sekunden sehr kräftig shaken.",
+    "Ins gekühlte Glas ohne Eis abseihen.",
+    "Mit kaltem Soda auffüllen."
+   ],
+   "it": [
+    "Shakera tutto tranne la soda senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con forza per 15 secondi.",
+    "Filtra nel bicchiere freddo senza ghiaccio.",
+    "Completa con soda fredda."
+   ],
+   "en": [
+    "Shake everything except the soda without ice for 10 seconds (dry shake).",
+    "Add ice and shake very hard for 15 seconds.",
+    "Strain into the chilled glass without ice.",
+    "Top with cold soda."
+   ],
+   "el": [
+    "Κάνε shake όλα εκτός από τη σόδα χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε πολύ δυνατό shake για 15 δευτερόλεπτα.",
+    "Σούρωσε στο παγωμένο ποτήρι χωρίς πάγο.",
+    "Συμπλήρωσε με κρύα σόδα."
+   ],
+   "ru": [
+    "Встряхивайте всё, кроме содовой, без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и очень интенсивно встряхивайте 15 секунд.",
+    "Процедите в охлаждённый бокал без льда.",
+    "Долейте холодной содовой."
+   ]
+  },
+  "tip": {
+   "de": "Das Eigelb macht ihn cremig und goldfarben. Nur sehr frische Eier verwenden.",
+   "it": "Il tuorlo lo rende cremoso e dorato. Usa solo uova freschissime.",
+   "en": "The yolk makes it creamy and golden. Use only very fresh eggs.",
+   "el": "Ο κρόκος το κάνει κρεμώδες και χρυσό. Μόνο πολύ φρέσκα αυγά.",
+   "ru": "Желток делает его сливочным и золотистым. Только очень свежие яйца."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "USA, 1880er",
+   "it": "USA, anni 1880",
+   "en": "USA, 1880s",
+   "el": "ΗΠΑ, δεκαετία 1880",
+   "ru": "США, 1880-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "tfc",
+  "band": "05",
+  "no": "106",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Turf Club",
+   "it": "Turf Club",
+   "en": "Turf Club",
+   "el": "Turf Club",
+   "ru": "Терф клаб"
+  },
+  "sub": {
+   "de": "Old Tom Gin & roter Wermut",
+   "it": "Old Tom gin e vermouth rosso",
+   "en": "Old Tom gin & sweet vermouth",
+   "el": "Old Tom τζιν & κόκκινο βερμούτ",
+   "ru": "Олд Том джин и красный вермут"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Old Tom Gin",
+     "it": "Old Tom gin",
+     "en": "Old Tom gin",
+     "el": "Old Tom τζιν",
+     "ru": "Олд Том джин"
+    }
+   ],
+   [
+    45,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Maraschino-Likör",
+     "it": "Maraschino",
+     "en": "Maraschino liqueur",
+     "el": "Λικέρ maraschino",
+     "ru": "Мараскино"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Orangenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi sopra la scorza d'arancia."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the orange zest over the top."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα πορτοκαλιού από πάνω."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните маслами апельсиновой цедры."
+   ]
+  },
+  "tip": {
+   "de": "Old Tom ist ein leicht gesüsster Gin – typisch für das 19. Jahrhundert.",
+   "it": "L'Old Tom è un gin leggermente dolce, tipico dell'Ottocento.",
+   "en": "Old Tom is a lightly sweetened gin, typical of the 19th century.",
+   "el": "Το Old Tom είναι ελαφρά γλυκό τζιν, τυπικό του 19ου αιώνα.",
+   "ru": "Олд Том — слегка сладкий джин, типичный для XIX века."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1880er",
+   "it": "New York, anni 1880",
+   "en": "New York, 1880s",
+   "el": "Νέα Υόρκη, δεκαετία 1880",
+   "ru": "Нью-Йорк, 1880-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gds",
+  "band": "05",
+  "no": "107",
+  "glassType": "coupe",
+  "abv": "15 %",
+  "name": {
+   "de": "Gin Daisy",
+   "it": "Gin Daisy",
+   "en": "Gin Daisy",
+   "el": "Gin Daisy",
+   "ru": "Джин дейзи"
+  },
+  "sub": {
+   "de": "Gin, Zitrone, Granatapfel, Crushed Ice",
+   "it": "Gin, limone, melograno, ghiaccio tritato",
+   "en": "Gin, lemon, pomegranate, crushed ice",
+   "el": "Τζιν, λεμόνι, ρόδι, θρυμματισμένος πάγος",
+   "ru": "Джин, лимон, гранат, колотый лёд"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Grenadine (Granatapfelsirup)",
+     "it": "Granatina (sciroppo di melograno)",
+     "en": "Grenadine (pomegranate syrup)",
+     "el": "Γρεναδίνη (σιρόπι ροδιού)",
+     "ru": "Гренадин (гранатовый сироп)"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Triple Sec (Orangenlikör)",
+     "it": "Triple sec (liquore all'arancia)",
+     "en": "Triple sec (orange liqueur)",
+     "el": "Triple sec (λικέρ πορτοκαλιού)",
+     "ru": "Трипл сек (апельсиновый ликёр)"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Coupe oder Stielglas",
+   "it": "Coppa o calice",
+   "en": "Coupe or goblet",
+   "el": "Coupe ή ποτήρι με πόδι",
+   "ru": "Купе или бокал на ножке"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Shaken, auf Crushed Ice",
+   "it": "Shake, su ghiaccio tritato",
+   "en": "Shake, over crushed ice",
+   "el": "Shake, πάνω σε θρυμματισμένο πάγο",
+   "ru": "Шейк, на колотый лёд"
+  },
+  "garn": {
+   "de": "Zitronenscheibe, Kirsche & Minze",
+   "it": "Fetta di limone, ciliegia e menta",
+   "en": "Lemon wheel, cherry & mint",
+   "el": "Φέτα λεμονιού, κεράσι & δυόσμος",
+   "ru": "Ломтик лимона, вишня и мята"
+  },
+  "steps": {
+   "de": [
+    "Gin, Zitronensaft, Grenadine und Triple Sec mit Eis 12 Sekunden shaken.",
+    "Auf Crushed Ice ins Glas abseihen.",
+    "Mit einem Schuss Soda toppen und garnieren."
+   ],
+   "it": [
+    "Shakera gin, limone, granatina e triple sec con ghiaccio per 12 secondi.",
+    "Filtra nel bicchiere su ghiaccio tritato.",
+    "Completa con uno spruzzo di soda e guarnisci."
+   ],
+   "en": [
+    "Shake gin, lemon, grenadine and triple sec with ice for 12 seconds.",
+    "Strain into the glass over crushed ice.",
+    "Top with a splash of soda and garnish."
+   ],
+   "el": [
+    "Κάνε shake τζιν, λεμόνι, γρεναδίνη και triple sec με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε στο ποτήρι πάνω σε θρυμματισμένο πάγο.",
+    "Συμπλήρωσε με λίγη σόδα και γαρνίρισε."
+   ],
+   "ru": [
+    "Встряхивайте джин, лимон, гренадин и трипл сек со льдом 12 секунд.",
+    "Процедите в бокал на колотый лёд.",
+    "Добавьте немного содовой и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Eine «Daisy» ist ein Sour mit Likör und einem Schuss Soda – die Vorfahrin der Margarita.",
+   "it": "La «Daisy» è un sour con liquore e uno spruzzo di soda: l'antenata del Margarita.",
+   "en": "A 'daisy' is a sour with liqueur and a splash of soda – the ancestor of the Margarita.",
+   "el": "Η «Daisy» είναι sour με λικέρ και λίγη σόδα – ο πρόγονος της Margarita.",
+   "ru": "«Дейзи» — сауэр с ликёром и каплей содовой, предок «Маргариты»."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1870er",
+   "it": "USA, anni 1870",
+   "en": "USA, 1870s",
+   "el": "ΗΠΑ, δεκαετία 1870",
+   "ru": "США, 1870-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "alk",
+  "band": "05",
+  "no": "108",
+  "glassType": "coupe",
+  "abv": "33 %",
+  "name": {
+   "de": "Alaska",
+   "it": "Alaska",
+   "en": "Alaska",
+   "el": "Alaska",
+   "ru": "Аляска"
+  },
+  "sub": {
+   "de": "Gin & gelbe Chartreuse",
+   "it": "Gin e Chartreuse gialla",
+   "en": "Gin & yellow Chartreuse",
+   "el": "Τζιν & κίτρινη Chartreuse",
+   "ru": "Джин и жёлтый шартрез"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Old Tom Gin",
+     "it": "Old Tom gin",
+     "en": "Old Tom gin",
+     "el": "Old Tom τζιν",
+     "ru": "Олд Том джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Gelbe Chartreuse",
+     "it": "Chartreuse gialla",
+     "en": "Yellow Chartreuse",
+     "el": "Κίτρινη Chartreuse",
+     "ru": "Жёлтый шартрез"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Stark und kräuterig – langsam geniessen.",
+   "it": "Forte ed erbaceo: da gustare lentamente.",
+   "en": "Strong and herbal – sip slowly.",
+   "el": "Δυνατό και αρωματικό από βότανα – πίνεται αργά.",
+   "ru": "Крепкий и травяной — пейте медленно."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1910er",
+   "it": "USA, anni 1910",
+   "en": "USA, 1910s",
+   "el": "ΗΠΑ, δεκαετία 1910",
+   "ru": "США, 1910-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "jas",
+  "band": "05",
+  "no": "109",
+  "glassType": "coupe",
+  "abv": "21 %",
+  "name": {
+   "de": "Jasmine",
+   "it": "Jasmine",
+   "en": "Jasmine",
+   "el": "Jasmine",
+   "ru": "Жасмин"
+  },
+  "sub": {
+   "de": "Schmeckt wie Grapefruit – ohne Grapefruit",
+   "it": "Sa di pompelmo, senza pompelmo",
+   "en": "Tastes like grapefruit – without any grapefruit",
+   "el": "Έχει γεύση γκρέιπφρουτ – χωρίς γκρέιπφρουτ",
+   "ru": "Вкус грейпфрута — без грейпфрута"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Campari",
+     "it": "Campari",
+     "en": "Campari",
+     "el": "Campari",
+     "ru": "Кампари"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Cointreau",
+     "it": "Cointreau",
+     "en": "Cointreau",
+     "el": "Cointreau",
+     "ru": "Куантро"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Campari, Cointreau und Zitrone ergeben zusammen einen Grapefruit-Geschmack.",
+   "it": "Campari, Cointreau e limone insieme ricordano il pompelmo.",
+   "en": "Campari, Cointreau and lemon together taste of grapefruit.",
+   "el": "Campari, Cointreau και λεμόνι μαζί θυμίζουν γκρέιπφρουτ.",
+   "ru": "Кампари, куантро и лимон вместе дают вкус грейпфрута."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Columbus (Ohio), 1990",
+   "it": "Columbus (Ohio), 1990",
+   "en": "Columbus, Ohio, 1990",
+   "el": "Κολόμπους (Οχάιο), 1990",
+   "ru": "Колумбус (Огайо), 1990"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bij",
+  "band": "05",
+  "no": "110",
+  "glassType": "coupe",
+  "abv": "30 %",
+  "name": {
+   "de": "Bijou",
+   "it": "Bijou",
+   "en": "Bijou",
+   "el": "Bijou",
+   "ru": "Бижу"
+  },
+  "sub": {
+   "de": "Gin, Wermut, grüne Chartreuse",
+   "it": "Gin, vermouth, Chartreuse verde",
+   "en": "Gin, vermouth, green Chartreuse",
+   "el": "Τζιν, βερμούτ, πράσινη Chartreuse",
+   "ru": "Джин, вермут, зелёный шартрез"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Grüne Chartreuse",
+     "it": "Chartreuse verde",
+     "en": "Green Chartreuse",
+     "el": "Πράσινη Chartreuse",
+     "ru": "Зелёный шартрез"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste & Kirsche",
+   "it": "Scorza di limone e ciliegia",
+   "en": "Lemon zest & cherry",
+   "el": "Ξύσμα λεμονιού & κεράσι",
+   "ru": "Лимонная цедра и вишня"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Zitronenzeste ausdrücken, Kirsche dazu."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi la scorza di limone e aggiungi la ciliegia."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the lemon zest and add the cherry."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού και πρόσθεσε το κεράσι."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните лимонной цедрой и добавьте вишню."
+   ]
+  },
+  "tip": {
+   "de": "«Bijou» heisst Juwel: Gin wie Diamant, Wermut wie Rubin, Chartreuse wie Smaragd.",
+   "it": "«Bijou» significa gioiello: gin come diamante, vermouth come rubino, Chartreuse come smeraldo.",
+   "en": "'Bijou' means jewel: gin for diamond, vermouth for ruby, Chartreuse for emerald.",
+   "el": "«Bijou» σημαίνει κόσμημα: το τζιν διαμάντι, το βερμούτ ρουμπίνι, η Chartreuse σμαράγδι.",
+   "ru": "«Бижу» — драгоценность: джин — алмаз, вермут — рубин, шартрез — изумруд."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1890er",
+   "it": "USA, anni 1890",
+   "en": "USA, 1890s",
+   "el": "ΗΠΑ, δεκαετία 1890",
+   "ru": "США, 1890-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "ggm",
+  "band": "05",
+  "no": "111",
+  "glassType": "rocks",
+  "abv": "13 %",
+  "name": {
+   "de": "Gin Gin Mule",
+   "it": "Gin Gin Mule",
+   "en": "Gin Gin Mule",
+   "el": "Gin Gin Mule",
+   "ru": "Джин джин мул"
+  },
+  "sub": {
+   "de": "Mojito trifft Moscow Mule – mit Gin",
+   "it": "Mojito incontra Moscow Mule, con gin",
+   "en": "Mojito meets Moscow Mule – with gin",
+   "el": "Mojito συναντά Moscow Mule – με τζιν",
+   "ru": "Мохито встречает Московского мула — на джине"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "6–8 Blätter",
+     "it": "6–8 foglie",
+     "en": "6–8 leaves",
+     "el": "6–8 φύλλα",
+     "ru": "6–8 листьев"
+    },
+    {
+     "de": "Minze, frisch",
+     "it": "Menta fresca",
+     "en": "Fresh mint",
+     "el": "Φρέσκος δυόσμος",
+     "ru": "Свежая мята"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Ginger Beer",
+     "it": "Ginger beer",
+     "en": "Ginger beer",
+     "el": "Ginger beer",
+     "ru": "Имбирное пиво"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Kupferbecher",
+   "it": "Mug di rame",
+   "en": "Copper mug",
+   "el": "Χάλκινη κούπα",
+   "ru": "Медная кружка"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Shaken, mit Ginger Beer auffüllen",
+   "it": "Shake, completare con ginger beer",
+   "en": "Shake, top with ginger beer",
+   "el": "Shake, συμπλήρωση με ginger beer",
+   "ru": "Шейк, долить имбирным пивом"
+  },
+  "garn": {
+   "de": "Minzstrauss, kandierter Ingwer, Limettenscheibe",
+   "it": "Mazzetto di menta, zenzero candito, lime",
+   "en": "Mint bouquet, candied ginger, lime wheel",
+   "el": "Μπουκέτο δυόσμου, ζαχαρωμένο τζίντζερ, λάιμ",
+   "ru": "Букет мяты, засахаренный имбирь, лайм"
+  },
+  "steps": {
+   "de": [
+    "Minze, Zuckersirup und Limettensaft im Shaker leicht andrücken.",
+    "Gin und Eis dazu, 10 Sekunden shaken.",
+    "Auf Crushed Ice in den Becher abseihen, mit Ginger Beer auffüllen und garnieren."
+   ],
+   "it": [
+    "Pesta leggermente menta, sciroppo e lime nello shaker.",
+    "Aggiungi gin e ghiaccio, shakera per 10 secondi.",
+    "Filtra nel mug su ghiaccio tritato, completa con ginger beer e guarnisci."
+   ],
+   "en": [
+    "Lightly muddle mint, syrup and lime juice in the shaker.",
+    "Add gin and ice, shake for 10 seconds.",
+    "Strain into the mug over crushed ice, top with ginger beer and garnish."
+   ],
+   "el": [
+    "Πίεσε ελαφρά δυόσμο, σιρόπι και λάιμ στο shaker.",
+    "Πρόσθεσε τζιν και πάγο, shake για 10 δευτερόλεπτα.",
+    "Σούρωσε στην κούπα πάνω σε θρυμματισμένο πάγο, συμπλήρωσε με ginger beer και γαρνίρισε."
+   ],
+   "ru": [
+    "Слегка подавите мяту, сироп и лайм в шейкере.",
+    "Добавьте джин и лёд, встряхивайте 10 секунд.",
+    "Процедите в кружку на колотый лёд, долейте имбирным пивом и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Ein moderner Klassiker aus New York – die Minze nur sanft andrücken.",
+   "it": "Un classico moderno di New York: pesta la menta con delicatezza.",
+   "en": "A modern New York classic – press the mint gently.",
+   "el": "Μοντέρνο κλασικό της Νέας Υόρκης – πίεσε τον δυόσμο απαλά.",
+   "ru": "Современная нью-йоркская классика — мяту подавливайте бережно."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 2000",
+   "it": "New York, 2000",
+   "en": "New York, 2000",
+   "el": "Νέα Υόρκη, 2000",
+   "ru": "Нью-Йорк, 2000"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gsl",
+  "band": "05",
+  "no": "112",
+  "glassType": "highball",
+  "abv": "11 %",
+  "name": {
+   "de": "Gin Sling",
+   "it": "Gin Sling",
+   "en": "Gin Sling",
+   "el": "Gin Sling",
+   "ru": "Джин слинг"
+  },
+  "sub": {
+   "de": "Gin, Kirsche, spritzig",
+   "it": "Gin, ciliegia, frizzante",
+   "en": "Gin, cherry, fizzy",
+   "el": "Τζιν, κεράσι, αφρώδες",
+   "ru": "Джин, вишня, игристый"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Kirschlikör",
+     "it": "Liquore di ciliegia",
+     "en": "Cherry liqueur",
+     "el": "Λικέρ κερασιού",
+     "ru": "Вишнёвый ликёр"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Highball",
+   "it": "Highball",
+   "en": "Highball",
+   "el": "Highball",
+   "ru": "Хайбол"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Kurz shaken, mit Soda auffüllen",
+   "it": "Shake breve, completare con soda",
+   "en": "Short shake, top with soda",
+   "el": "Σύντομο shake, συμπλήρωση με σόδα",
+   "ru": "Короткий шейк, долить содовой"
+  },
+  "garn": {
+   "de": "Zitronenzeste & Kirsche",
+   "it": "Scorza di limone e ciliegia",
+   "en": "Lemon zest & cherry",
+   "el": "Ξύσμα λεμονιού & κεράσι",
+   "ru": "Лимонная цедра и вишня"
+  },
+  "steps": {
+   "de": [
+    "Gin, Zitronensaft, Zuckersirup und Kirschlikör mit Eis kurz shaken.",
+    "Ins Glas auf frisches Eis abseihen.",
+    "Mit Soda auffüllen und garnieren."
+   ],
+   "it": [
+    "Shakera brevemente gin, limone, sciroppo e liquore di ciliegia con ghiaccio.",
+    "Filtra nel bicchiere su ghiaccio nuovo.",
+    "Completa con soda e guarnisci."
+   ],
+   "en": [
+    "Briefly shake gin, lemon, syrup and cherry liqueur with ice.",
+    "Strain into the glass over fresh ice.",
+    "Top with soda and garnish."
+   ],
+   "el": [
+    "Κάνε σύντομο shake τζιν, λεμόνι, σιρόπι και λικέρ κερασιού με πάγο.",
+    "Σούρωσε στο ποτήρι πάνω σε φρέσκο πάγο.",
+    "Συμπλήρωσε με σόδα και γαρνίρισε."
+   ],
+   "ru": [
+    "Коротко встряхните джин, лимон, сироп и вишнёвый ликёр со льдом.",
+    "Процедите в бокал на свежий лёд.",
+    "Долейте содовой и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Der einfache Vorfahre des Singapore Sling – ohne Ananas und Bénédictine.",
+   "it": "L'antenato semplice del Singapore Sling, senza ananas né Bénédictine.",
+   "en": "The simple ancestor of the Singapore Sling – no pineapple, no Bénédictine.",
+   "el": "Ο απλός πρόγονος του Singapore Sling – χωρίς ανανά και Bénédictine.",
+   "ru": "Простой предок «Сингапурского слинга» — без ананаса и бенедиктина."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA/England, 1800er",
+   "it": "USA/Inghilterra, Ottocento",
+   "en": "USA/England, 1800s",
+   "el": "ΗΠΑ/Αγγλία, 19ος αιώνας",
+   "ru": "США/Англия, XIX век"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bkm",
+  "band": "05",
+  "no": "113",
+  "glassType": "coupe",
+  "abv": "22 %",
+  "name": {
+   "de": "Breakfast Martini",
+   "it": "Breakfast Martini",
+   "en": "Breakfast Martini",
+   "el": "Breakfast Martini",
+   "ru": "Брекфаст мартини"
+  },
+  "sub": {
+   "de": "Gin, Orangenmarmelade, Zitrone",
+   "it": "Gin, marmellata d'arancia, limone",
+   "en": "Gin, orange marmalade, lemon",
+   "el": "Τζιν, μαρμελάδα πορτοκάλι, λεμόνι",
+   "ru": "Джин, апельсиновый джем, лимон"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Cointreau",
+     "it": "Cointreau",
+     "en": "Cointreau",
+     "el": "Cointreau",
+     "ru": "Куантро"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    {
+     "de": "1 Barlöffel",
+     "it": "1 bar spoon",
+     "en": "1 bar spoon",
+     "el": "1 κουτάλι bar",
+     "ru": "1 барная ложка"
+    },
+    {
+     "de": "Orangenmarmelade",
+     "it": "Marmellata d'arancia",
+     "en": "Orange marmalade",
+     "el": "Μαρμελάδα πορτοκάλι",
+     "ru": "Апельсиновый джем"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Orangenzeste & getrocknete Orangenscheibe",
+   "it": "Scorza e fetta d'arancia essiccata",
+   "en": "Orange zest & dried orange wheel",
+   "el": "Ξύσμα & αποξηραμένη φέτα πορτοκαλιού",
+   "ru": "Апельсиновая цедра и сушёный апельсин"
+  },
+  "steps": {
+   "de": [
+    "Marmelade mit dem Gin im Shaker verrühren, bis sie sich löst.",
+    "Restliche Zutaten und Eis dazu, 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen und garnieren."
+   ],
+   "it": [
+    "Sciogli la marmellata nel gin dentro lo shaker.",
+    "Aggiungi il resto e il ghiaccio, shakera con energia per 12 secondi.",
+    "Filtra due volte nella coppa fredda e guarnisci."
+   ],
+   "en": [
+    "Stir the marmalade into the gin in the shaker until dissolved.",
+    "Add the rest and ice, shake hard for 12 seconds.",
+    "Double strain into the chilled coupe and garnish."
+   ],
+   "el": [
+    "Διάλυσε τη μαρμελάδα στο τζιν μέσα στο shaker.",
+    "Πρόσθεσε τα υπόλοιπα και πάγο, δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe και γαρνίρισε."
+   ],
+   "ru": [
+    "Размешайте джем с джином в шейкере до растворения.",
+    "Добавьте остальное и лёд, интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите в охлаждённое купе и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Doppelt abseihen, sonst bleiben Marmeladestücke im Glas. Bitter-Orangenmarmelade schmeckt am besten.",
+   "it": "Filtra due volte, altrimenti restano pezzetti di marmellata. Meglio la marmellata d'arance amare.",
+   "en": "Double strain or marmalade bits end up in the glass. Bitter-orange marmalade works best.",
+   "el": "Διπλό σούρωμα, αλλιώς μένουν κομμάτια μαρμελάδας. Καλύτερη είναι η μαρμελάδα νεράντζι.",
+   "ru": "Процеживайте дважды, иначе в бокале останутся кусочки джема. Лучше всего — из горького апельсина."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, 1996",
+   "it": "Londra, 1996",
+   "en": "London, 1996",
+   "el": "Λονδίνο, 1996",
+   "ru": "Лондон, 1996"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "cas",
+  "band": "05",
+  "no": "114",
+  "glassType": "coupe",
+  "abv": "27 %",
+  "name": {
+   "de": "Casino",
+   "it": "Casino",
+   "en": "Casino",
+   "el": "Casino",
+   "ru": "Казино"
+  },
+  "sub": {
+   "de": "Old Tom Gin, Maraschino, Zitrone",
+   "it": "Old Tom gin, maraschino, limone",
+   "en": "Old Tom gin, maraschino, lemon",
+   "el": "Old Tom τζιν, maraschino, λεμόνι",
+   "ru": "Олд Том джин, мараскино, лимон"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Old Tom Gin",
+     "it": "Old Tom gin",
+     "en": "Old Tom gin",
+     "el": "Old Tom τζιν",
+     "ru": "Олд Том джин"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Maraschino-Likör",
+     "it": "Maraschino",
+     "en": "Maraschino liqueur",
+     "el": "Λικέρ maraschino",
+     "ru": "Мараскино"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenzeste & Kirsche",
+   "it": "Scorza di limone e ciliegia",
+   "en": "Lemon zest & cherry",
+   "el": "Ξύσμα λεμονιού & κεράσι",
+   "ru": "Лимонная цедра и вишня"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste und Kirsche dazugeben."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Aggiungi scorza di limone e ciliegia."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Add the lemon zest and cherry."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Πρόσθεσε ξύσμα λεμονιού και κεράσι."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Добавьте лимонную цедру и вишню."
+   ]
+  },
+  "tip": {
+   "de": "Wie ein Aviation ohne Veilchenlikör – trocken und elegant.",
+   "it": "Come un Aviation senza liquore di violetta: secco ed elegante.",
+   "en": "Like an Aviation without violet liqueur – dry and elegant.",
+   "el": "Σαν Aviation χωρίς λικέρ βιολέτας – ξηρό και κομψό.",
+   "ru": "Как «Авиация» без фиалкового ликёра — сухой и элегантный."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1916",
+   "it": "New York, 1916",
+   "en": "New York, 1916",
+   "el": "Νέα Υόρκη, 1916",
+   "ru": "Нью-Йорк, 1916"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "fzg",
+  "band": "05",
+  "no": "115",
+  "glassType": "coupe",
+  "abv": "18 %",
+  "name": {
+   "de": "Fitzgerald",
+   "it": "Fitzgerald",
+   "en": "Fitzgerald",
+   "el": "Fitzgerald",
+   "ru": "Фицджеральд"
+  },
+  "sub": {
+   "de": "Gin Sour mit Angostura",
+   "it": "Gin sour con Angostura",
+   "en": "Gin sour with Angostura",
+   "el": "Gin sour με Angostura",
+   "ru": "Джин сауэр с ангостурой"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenscheibe & Zeste",
+   "it": "Fetta e scorza di limone",
+   "en": "Lemon wheel & zest",
+   "el": "Φέτα & ξύσμα λεμονιού",
+   "ru": "Ломтик и цедра лимона"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Zitrone garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con il limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with lemon."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με λεμόνι."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте лимоном."
+   ]
+  },
+  "tip": {
+   "de": "Ohne Eiweiss – klar, frisch und schnell gemacht.",
+   "it": "Senza albume: limpido, fresco e veloce.",
+   "en": "No egg white – clear, fresh and quick.",
+   "el": "Χωρίς ασπράδι – διαυγές, φρέσκο και γρήγορο.",
+   "ru": "Без белка — прозрачный, свежий и быстрый."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1990er",
+   "it": "New York, anni 1990",
+   "en": "New York, 1990s",
+   "el": "Νέα Υόρκη, δεκαετία 1990",
+   "ru": "Нью-Йорк, 1990-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "avi",
+  "band": "05",
+  "no": "116",
+  "glassType": "coupe",
+  "abv": "22 %",
+  "name": {
+   "de": "Aviation",
+   "it": "Aviation",
+   "en": "Aviation",
+   "el": "Aviation",
+   "ru": "Авиация"
+  },
+  "sub": {
+   "de": "Gin, Maraschino, Veilchen",
+   "it": "Gin, maraschino, violetta",
+   "en": "Gin, maraschino, violet",
+   "el": "Τζιν, maraschino, βιολέτα",
+   "ru": "Джин, мараскино, фиалка"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Maraschino-Likör",
+     "it": "Maraschino",
+     "en": "Maraschino liqueur",
+     "el": "Λικέρ maraschino",
+     "ru": "Мараскино"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Crème de Violette",
+     "it": "Crème de violette",
+     "en": "Crème de violette",
+     "el": "Crème de violette",
+     "ru": "Фиалковый ликёр"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Kirsche & Zitronenzeste",
+   "it": "Ciliegia e scorza di limone",
+   "en": "Cherry & lemon zest",
+   "el": "Κεράσι & ξύσμα λεμονιού",
+   "ru": "Вишня и лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Kirsche ins Glas, Zitronenzeste dazu."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Ciliegia nel bicchiere e scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Drop in the cherry and add the lemon zest."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Βάλε το κεράσι στο ποτήρι και το ξύσμα λεμονιού."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Опустите вишню, добавьте лимонную цедру."
+   ]
+  },
+  "tip": {
+   "de": "Nur wenig Veilchenlikör – zu viel schmeckt nach Seife. Die Farbe ist hellblau-lila.",
+   "it": "Poca violetta: troppa sa di sapone. Il colore è lilla chiaro.",
+   "en": "Go easy on the violet – too much tastes soapy. The colour is pale lilac.",
+   "el": "Λίγη βιολέτα – η πολλή θυμίζει σαπούνι. Το χρώμα είναι απαλό λιλά.",
+   "ru": "Фиалкового ликёра немного — иначе вкус мыла. Цвет — светло-сиреневый."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1916",
+   "it": "New York, 1916",
+   "en": "New York, 1916",
+   "el": "Νέα Υόρκη, 1916",
+   "ru": "Нью-Йорк, 1916"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "tux",
+  "band": "05",
+  "no": "117",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Tuxedo",
+   "it": "Tuxedo",
+   "en": "Tuxedo",
+   "el": "Tuxedo",
+   "ru": "Смокинг"
+  },
+  "sub": {
+   "de": "Gin, trockener Wermut, Maraschino",
+   "it": "Gin, vermouth dry, maraschino",
+   "en": "Gin, dry vermouth, maraschino",
+   "el": "Τζιν, ξηρό βερμούτ, maraschino",
+   "ru": "Джин, сухой вермут, мараскино"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    45,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ],
+   [
+    {
+     "de": "1 Barlöffel",
+     "it": "1 bar spoon",
+     "en": "1 bar spoon",
+     "el": "1 κουτάλι bar",
+     "ru": "1 барная ложка"
+    },
+    {
+     "de": "Maraschino-Likör",
+     "it": "Maraschino",
+     "en": "Maraschino liqueur",
+     "el": "Λικέρ maraschino",
+     "ru": "Мараскино"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Orangenbitter",
+     "it": "Orange bitters",
+     "en": "Orange bitters",
+     "el": "Orange bitters",
+     "ru": "Апельсиновый биттер"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste & Kirsche",
+   "it": "Scorza di limone e ciliegia",
+   "en": "Lemon zest & cherry",
+   "el": "Ξύσμα λεμονιού & κεράσι",
+   "ru": "Лимонная цедра и вишня"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Zitronenzeste und Kirsche am Spiess."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Scorza di limone e ciliegia sullo stecco."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Lemon zest and cherry on a pick."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Ξύσμα λεμονιού και κεράσι σε στικ."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Лимонная цедра и вишня на шпажке."
+   ]
+  },
+  "tip": {
+   "de": "Ein Martini mit Absinth- und Maraschino-Note. Gut gekühlt servieren.",
+   "it": "Un Martini con note di assenzio e maraschino. Servire molto freddo.",
+   "en": "A Martini with hints of absinthe and maraschino. Serve very cold.",
+   "el": "Ένα Martini με νότες αψεντιού και maraschino. Σερβίρεται πολύ κρύο.",
+   "ru": "Мартини с нотами абсента и мараскино. Подавать очень холодным."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, 1890er",
+   "it": "New York, anni 1890",
+   "en": "New York, 1890s",
+   "el": "Νέα Υόρκη, δεκαετία 1890",
+   "ru": "Нью-Йорк, 1890-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gib",
+  "band": "05",
+  "no": "118",
+  "glassType": "coupe",
+  "abv": "32 %",
+  "name": {
+   "de": "Gibson",
+   "it": "Gibson",
+   "en": "Gibson",
+   "el": "Gibson",
+   "ru": "Гибсон"
+  },
+  "sub": {
+   "de": "Dry Martini mit Silberzwiebel",
+   "it": "Dry Martini con cipollina",
+   "en": "Dry Martini with a cocktail onion",
+   "el": "Dry Martini με κρεμμυδάκι",
+   "ru": "Драй мартини с луковкой"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "2 Silberzwiebeln am Spiess",
+   "it": "2 cipolline sullo stecco",
+   "en": "2 cocktail onions on a pick",
+   "el": "2 κρεμμυδάκια σε στικ",
+   "ru": "2 луковки на шпажке"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "2 Silberzwiebeln am Spiess ins Glas legen."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Metti 2 cipolline sullo stecco nel bicchiere."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Place 2 cocktail onions on a pick in the glass."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Βάλε 2 κρεμμυδάκια σε στικ στο ποτήρι."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Положите в бокал 2 луковки на шпажке."
+   ]
+  },
+  "tip": {
+   "de": "Der einzige Unterschied zum Dry Martini ist die Garnitur – die Zwiebel gibt eine leicht salzige Note.",
+   "it": "L'unica differenza dal Dry Martini è la guarnizione: la cipollina dà una nota sapida.",
+   "en": "The only difference from a Dry Martini is the garnish – the onion adds a savoury note.",
+   "el": "Η μόνη διαφορά από το Dry Martini είναι το γαρνίρισμα – το κρεμμυδάκι δίνει αλμυρή νότα.",
+   "ru": "Единственное отличие от драй мартини — украшение: лук даёт солоноватую ноту."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, um 1900",
+   "it": "USA, circa 1900",
+   "en": "USA, around 1900",
+   "el": "ΗΠΑ, γύρω στο 1900",
+   "ru": "США, около 1900"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "clc",
+  "band": "05",
+  "no": "119",
+  "glassType": "coupe",
+  "abv": "16 %",
+  "name": {
+   "de": "Clover Club",
+   "it": "Clover Club",
+   "en": "Clover Club",
+   "el": "Clover Club",
+   "ru": "Кловер клаб"
+  },
+  "sub": {
+   "de": "Gin, Himbeere, Schaumkrone",
+   "it": "Gin, lampone, schiuma",
+   "en": "Gin, raspberry, foam",
+   "el": "Τζιν, βατόμουρο, αφρός",
+   "ru": "Джин, малина, пена"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Himbeersirup",
+     "it": "Sciroppo di lampone",
+     "en": "Raspberry syrup",
+     "el": "Σιρόπι βατόμουρου",
+     "ru": "Малиновый сироп"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "3 Himbeeren am Spiess",
+   "it": "3 lamponi sullo stecco",
+   "en": "3 raspberries on a pick",
+   "el": "3 βατόμουρα σε στικ",
+   "ru": "3 малины на шпажке"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Himbeeren am Spiess garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con i lamponi sullo stecco."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with raspberries on a pick."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με βατόμουρα σε στικ."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте малиной на шпажке."
+   ]
+  },
+  "tip": {
+   "de": "Eiweiss nur pasteurisiert und frisch. Vegan: 20 ml Aquafaba.",
+   "it": "Albume solo pastorizzato e fresco. Vegano: 20 ml di aquafaba.",
+   "en": "Fresh, pasteurised egg white only. Vegan: 20 ml aquafaba.",
+   "el": "Μόνο φρέσκο, παστεριωμένο ασπράδι. Vegan: 20 ml aquafaba.",
+   "ru": "Только свежий пастеризованный белок. Веган: 20 мл аквафабы."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "Philadelphia, um 1900",
+   "it": "Filadelfia, circa 1900",
+   "en": "Philadelphia, around 1900",
+   "el": "Φιλαδέλφεια, γύρω στο 1900",
+   "ru": "Филадельфия, около 1900"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "cr2",
+  "band": "05",
+  "no": "120",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Corpse Reviver No. 2",
+   "it": "Corpse Reviver No. 2",
+   "en": "Corpse Reviver No. 2",
+   "el": "Corpse Reviver No. 2",
+   "ru": "Корпс ривайвер № 2"
+  },
+  "sub": {
+   "de": "Vier gleiche Teile, ein Hauch Absinth",
+   "it": "Quattro parti uguali, un tocco di assenzio",
+   "en": "Four equal parts, a hint of absinthe",
+   "el": "Τέσσερα ίσα μέρη, λίγο αψέντι",
+   "ru": "Четыре равные части, капля абсента"
+  },
+  "ing": [
+   [
+    22.5,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    22.5,
+    {
+     "de": "Cointreau",
+     "it": "Cointreau",
+     "en": "Cointreau",
+     "el": "Cointreau",
+     "ru": "Куантро"
+    }
+   ],
+   [
+    22.5,
+    {
+     "de": "Lillet Blanc",
+     "it": "Lillet Blanc",
+     "en": "Lillet Blanc",
+     "el": "Lillet Blanc",
+     "ru": "Лилле Блан"
+    }
+   ],
+   [
+    22.5,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Der Name ist ein Scherz – früher als «Katerkur» gedacht. Mit Mass geniessen.",
+   "it": "Il nome è uno scherzo: un tempo era il «rimedio per il dopo sbornia». Con moderazione.",
+   "en": "The name is a joke – once meant as a hangover cure. Enjoy in moderation.",
+   "el": "Το όνομα είναι αστείο – παλιά «γιατρικό» για το hangover. Με μέτρο.",
+   "ru": "Название — шутка: когда-то «лекарство от похмелья». Пейте умеренно."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, 1930",
+   "it": "Londra, 1930",
+   "en": "London, 1930",
+   "el": "Λονδίνο, 1930",
+   "ru": "Лондон, 1930"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "arn",
+  "band": "05",
+  "no": "121",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Army & Navy",
+   "it": "Army & Navy",
+   "en": "Army & Navy",
+   "el": "Army & Navy",
+   "ru": "Армия и флот"
+  },
+  "sub": {
+   "de": "Gin Sour mit Mandelsirup",
+   "it": "Gin sour con orzata",
+   "en": "Gin sour with orgeat",
+   "el": "Gin sour με orgeat",
+   "ru": "Джин сауэр с оршадом"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    22.5,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Orgeat (Mandelsirup)",
+     "it": "Orzata (sciroppo di mandorla)",
+     "en": "Orgeat (almond syrup)",
+     "el": "Orgeat (σιρόπι αμυγδάλου)",
+     "ru": "Оршад (миндальный сироп)"
+    }
+   ],
+   [
+    {
+     "de": "2 Spritzer",
+     "it": "2 spruzzi",
+     "en": "2 dashes",
+     "el": "2 σταγόνες",
+     "ru": "2 дэша"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Getrocknete Zitronenscheibe & Zeste",
+   "it": "Limone essiccato e scorza",
+   "en": "Dried lemon wheel & zest",
+   "el": "Αποξηραμένο λεμόνι & ξύσμα",
+   "ru": "Сушёный лимон и цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Zitrone garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con il limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with lemon."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με λεμόνι."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте лимоном."
+   ]
+  },
+  "tip": {
+   "de": "Enthält Mandeln – bei Nussallergie nicht servieren.",
+   "it": "Contiene mandorle: non servire a chi è allergico.",
+   "en": "Contains almonds – do not serve to guests with nut allergies.",
+   "el": "Περιέχει αμύγδαλα – όχι για άτομα με αλλεργία.",
+   "ru": "Содержит миндаль — не подавать при аллергии на орехи."
+  },
+  "all": {
+   "de": "Nüsse (Mandeln)",
+   "it": "Frutta a guscio (mandorle)",
+   "en": "Tree nuts (almonds)",
+   "el": "Ξηροί καρποί (αμύγδαλα)",
+   "ru": "Орехи (миндаль)"
+  },
+  "ori": {
+   "de": "USA, 1940er",
+   "it": "USA, anni 1940",
+   "en": "USA, 1940s",
+   "el": "ΗΠΑ, δεκαετία 1940",
+   "ru": "США, 1940-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "hpk",
+  "band": "05",
+  "no": "122",
+  "glassType": "coupe",
+  "abv": "24 %",
+  "name": {
+   "de": "Hanky Panky",
+   "it": "Hanky Panky",
+   "en": "Hanky Panky",
+   "el": "Hanky Panky",
+   "ru": "Хэнки-панки"
+  },
+  "sub": {
+   "de": "Gin, roter Wermut, Fernet",
+   "it": "Gin, vermouth rosso, Fernet",
+   "en": "Gin, sweet vermouth, Fernet",
+   "el": "Τζιν, κόκκινο βερμούτ, Fernet",
+   "ru": "Джин, красный вермут, фернет"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    45,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Fernet-Branca",
+     "it": "Fernet-Branca",
+     "en": "Fernet-Branca",
+     "el": "Fernet-Branca",
+     "ru": "Фернет-Бранка"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Orangenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi sopra la scorza d'arancia."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the orange zest over the top."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα πορτοκαλιού από πάνω."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните маслами апельсиновой цедры."
+   ]
+  },
+  "tip": {
+   "de": "Erfunden von Ada Coleman, Barchefin im Savoy. Der Fernet nur sparsam – er ist sehr bitter.",
+   "it": "Creato da Ada Coleman, capo barman al Savoy. Poco Fernet: è molto amaro.",
+   "en": "Created by Ada Coleman, head bartender at the Savoy. Use little Fernet – it is very bitter.",
+   "el": "Δημιουργία της Ada Coleman, επικεφαλής bartender στο Savoy. Λίγο Fernet – είναι πολύ πικρό.",
+   "ru": "Создан Адой Коулман, шеф-барменом «Савоя». Фернета немного — он очень горький."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, um 1903",
+   "it": "Londra, circa 1903",
+   "en": "London, around 1903",
+   "el": "Λονδίνο, γύρω στο 1903",
+   "ru": "Лондон, около 1903"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "mgl",
+  "band": "05",
+  "no": "123",
+  "glassType": "coupe",
+  "abv": "16 %",
+  "name": {
+   "de": "Monkey Gland",
+   "it": "Monkey Gland",
+   "en": "Monkey Gland",
+   "el": "Monkey Gland",
+   "ru": "Манки гланд"
+  },
+  "sub": {
+   "de": "Gin, Orange, Grenadine, Absinth",
+   "it": "Gin, arancia, granatina, assenzio",
+   "en": "Gin, orange, grenadine, absinthe",
+   "el": "Τζιν, πορτοκάλι, γρεναδίνη, αψέντι",
+   "ru": "Джин, апельсин, гренадин, абсент"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    45,
+    {
+     "de": "Orangensaft, frisch",
+     "it": "Succo d'arancia fresco",
+     "en": "Fresh orange juice",
+     "el": "Φρέσκος χυμός πορτοκαλιού",
+     "ru": "Свежий апельсиновый сок"
+    }
+   ],
+   [
+    {
+     "de": "1 Barlöffel",
+     "it": "1 bar spoon",
+     "en": "1 bar spoon",
+     "el": "1 κουτάλι bar",
+     "ru": "1 барная ложка"
+    },
+    {
+     "de": "Grenadine (Granatapfelsirup)",
+     "it": "Granatina (sciroppo di melograno)",
+     "en": "Grenadine (pomegranate syrup)",
+     "el": "Γρεναδίνη (σιρόπι ροδιού)",
+     "ru": "Гренадин (гранатовый сироп)"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Orangenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza d'arancia."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the orange zest over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα πορτοκαλιού από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами апельсиновой цедры."
+   ]
+  },
+  "tip": {
+   "de": "Frisch gepresster Orangensaft macht den Unterschied.",
+   "it": "Il succo d'arancia appena spremuto fa la differenza.",
+   "en": "Freshly squeezed orange juice makes all the difference.",
+   "el": "Ο φρεσκοστυμμένος χυμός πορτοκαλιού κάνει τη διαφορά.",
+   "ru": "Свежевыжатый апельсиновый сок решает всё."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Paris, 1920er",
+   "it": "Parigi, anni 1920",
+   "en": "Paris, 1920s",
+   "el": "Παρίσι, δεκαετία 1920",
+   "ru": "Париж, 1920-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "brm",
+  "band": "05",
+  "no": "124",
+  "glassType": "rocks",
+  "abv": "15 %",
+  "name": {
+   "de": "Bramble",
+   "it": "Bramble",
+   "en": "Bramble",
+   "el": "Bramble",
+   "ru": "Брамбл"
+  },
+  "sub": {
+   "de": "Gin, Zitrone, Brombeere",
+   "it": "Gin, limone, mora",
+   "en": "Gin, lemon, blackberry",
+   "el": "Τζιν, λεμόνι, βατόμουρο",
+   "ru": "Джин, лимон, ежевика"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    12.5,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Crème de Mûre (Brombeerlikör)",
+     "it": "Crème de mûre (liquore di mora)",
+     "en": "Crème de mûre (blackberry liqueur)",
+     "el": "Crème de mûre (λικέρ βατόμουρου)",
+     "ru": "Ежевичный ликёр"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Shaken, Likör darübergiessen",
+   "it": "Shake, liquore versato sopra",
+   "en": "Shaken, liqueur drizzled on top",
+   "el": "Shake, λικέρ από πάνω",
+   "ru": "Шейк, ликёр сверху"
+  },
+  "garn": {
+   "de": "Brombeeren & Zitronenscheibe",
+   "it": "More e fetta di limone",
+   "en": "Blackberries & lemon wheel",
+   "el": "Βατόμουρα & φέτα λεμονιού",
+   "ru": "Ежевика и ломтик лимона"
+  },
+  "steps": {
+   "de": [
+    "Gin, Zitronensaft und Zuckersirup mit Eis 10 Sekunden shaken.",
+    "Ins Glas auf Crushed Ice abseihen.",
+    "Brombeerlikör langsam darübergiessen, so dass er nach unten läuft, und garnieren."
+   ],
+   "it": [
+    "Shakera gin, limone e sciroppo con ghiaccio per 10 secondi.",
+    "Filtra nel bicchiere su ghiaccio tritato.",
+    "Versa lentamente il liquore di mora sopra, che scende verso il basso, e guarnisci."
+   ],
+   "en": [
+    "Shake gin, lemon and syrup with ice for 10 seconds.",
+    "Strain into the glass over crushed ice.",
+    "Slowly drizzle the blackberry liqueur on top so it bleeds down, then garnish."
+   ],
+   "el": [
+    "Κάνε shake τζιν, λεμόνι και σιρόπι με πάγο για 10 δευτερόλεπτα.",
+    "Σούρωσε στο ποτήρι πάνω σε θρυμματισμένο πάγο.",
+    "Ρίξε αργά το λικέρ βατόμουρου από πάνω να κατέβει προς τα κάτω και γαρνίρισε."
+   ],
+   "ru": [
+    "Встряхивайте джин, лимон и сироп со льдом 10 секунд.",
+    "Процедите в бокал на колотый лёд.",
+    "Медленно влейте ежевичный ликёр сверху, чтобы он стекал вниз, и украсьте."
+   ]
+  },
+  "tip": {
+   "de": "Der Likör zuletzt – so entsteht der schöne Farbverlauf.",
+   "it": "Il liquore per ultimo: così si crea la bella sfumatura.",
+   "en": "Add the liqueur last for the lovely colour gradient.",
+   "el": "Το λικέρ μπαίνει τελευταίο – έτσι βγαίνει το ωραίο χρώμα.",
+   "ru": "Ликёр — в последнюю очередь, ради красивого перехода цвета."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "London, 1984",
+   "it": "Londra, 1984",
+   "en": "London, 1984",
+   "el": "Λονδίνο, 1984",
+   "ru": "Лондон, 1984"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "brx",
+  "band": "05",
+  "no": "125",
+  "glassType": "coupe",
+  "abv": "16 %",
+  "name": {
+   "de": "Bronx",
+   "it": "Bronx",
+   "en": "Bronx",
+   "el": "Bronx",
+   "ru": "Бронкс"
+  },
+  "sub": {
+   "de": "Ein Perfect Martini mit Orangensaft",
+   "it": "Un Perfect Martini con succo d'arancia",
+   "en": "A Perfect Martini with orange juice",
+   "el": "Perfect Martini με χυμό πορτοκαλιού",
+   "ru": "«Перфект мартини» с апельсиновым соком"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Trockener Wermut",
+     "it": "Vermouth dry",
+     "en": "Dry vermouth",
+     "el": "Ξηρό βερμούτ",
+     "ru": "Сухой вермут"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Orangensaft, frisch",
+     "it": "Succo d'arancia fresco",
+     "en": "Fresh orange juice",
+     "el": "Φρέσκος χυμός πορτοκαλιού",
+     "ru": "Свежий апельсиновый сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Getrocknete Orangenscheibe & Zeste",
+   "it": "Arancia essiccata e scorza",
+   "en": "Dried orange wheel & zest",
+   "el": "Αποξηραμένο πορτοκάλι & ξύσμα",
+   "ru": "Сушёный апельсин и цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Orange garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con l'arancia."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with orange."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με πορτοκάλι."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте апельсином."
+   ]
+  },
+  "tip": {
+   "de": "Benannt nach dem New Yorker Stadtteil und seinem Zoo.",
+   "it": "Prende il nome dal quartiere di New York e dal suo zoo.",
+   "en": "Named after the New York borough and its zoo.",
+   "el": "Πήρε το όνομα από τη συνοικία της Νέας Υόρκης και τον ζωολογικό της κήπο.",
+   "ru": "Назван в честь района Нью-Йорка и его зоопарка."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New York, um 1900",
+   "it": "New York, circa 1900",
+   "en": "New York, around 1900",
+   "el": "Νέα Υόρκη, γύρω στο 1900",
+   "ru": "Нью-Йорк, около 1900"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "sth",
+  "band": "05",
+  "no": "126",
+  "glassType": "coupe",
+  "abv": "18 %",
+  "name": {
+   "de": "Southside",
+   "it": "Southside",
+   "en": "Southside",
+   "el": "Southside",
+   "ru": "Саутсайд"
+  },
+  "sub": {
+   "de": "Gin, Limette, Minze",
+   "it": "Gin, lime, menta",
+   "en": "Gin, lime, mint",
+   "el": "Τζιν, λάιμ, δυόσμος",
+   "ru": "Джин, лайм, мята"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "6–8 Blätter",
+     "it": "6–8 foglie",
+     "en": "6–8 leaves",
+     "el": "6–8 φύλλα",
+     "ru": "6–8 листьев"
+    },
+    {
+     "de": "Minze, frisch",
+     "it": "Menta fresca",
+     "en": "Fresh mint",
+     "el": "Φρέσκος δυόσμος",
+     "ru": "Свежая мята"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Minzzweig & getrocknete Limette",
+   "it": "Rametto di menta e lime essiccato",
+   "en": "Mint sprig & dried lime wheel",
+   "el": "Κλωναράκι δυόσμου & αποξηραμένο λάιμ",
+   "ru": "Веточка мяты и сушёный лайм"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Minzzweig garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con un rametto di menta."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with a mint sprig."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με κλωναράκι δυόσμου."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте веточкой мяты."
+   ]
+  },
+  "tip": {
+   "de": "Wie ein Mojito ohne Soda, mit Gin statt Rum. Doppelt abseihen, damit keine Minzstücke im Glas sind.",
+   "it": "Come un Mojito senza soda, con gin invece del rum. Doppia filtrazione per togliere la menta.",
+   "en": "Like a Mojito without soda, with gin instead of rum. Double strain to catch the mint bits.",
+   "el": "Σαν Mojito χωρίς σόδα, με τζιν αντί για ρούμι. Διπλό σούρωμα για να μη μείνει δυόσμος.",
+   "ru": "Как мохито без содовой, с джином вместо рома. Процеживайте дважды, чтобы убрать мяту."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1920er",
+   "it": "USA, anni 1920",
+   "en": "USA, 1920s",
+   "el": "ΗΠΑ, δεκαετία 1920",
+   "ru": "США, 1920-е"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "wld",
+  "band": "05",
+  "no": "127",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "White Lady",
+   "it": "White Lady",
+   "en": "White Lady",
+   "el": "White Lady",
+   "ru": "Белая леди"
+  },
+  "sub": {
+   "de": "Gin, Cointreau, Zitrone",
+   "it": "Gin, Cointreau, limone",
+   "en": "Gin, Cointreau, lemon",
+   "el": "Τζιν, Cointreau, λεμόνι",
+   "ru": "Джин, куантро, лимон"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    25,
+    {
+     "de": "Cointreau",
+     "it": "Cointreau",
+     "en": "Cointreau",
+     "el": "Cointreau",
+     "ru": "Куантро"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Eiweiss nur pasteurisiert und frisch. Vegan: 20 ml Aquafaba.",
+   "it": "Albume solo pastorizzato e fresco. Vegano: 20 ml di aquafaba.",
+   "en": "Fresh, pasteurised egg white only. Vegan: 20 ml aquafaba.",
+   "el": "Μόνο φρέσκο, παστεριωμένο ασπράδι. Vegan: 20 ml aquafaba.",
+   "ru": "Только свежий пастеризованный белок. Веган: 20 мл аквафабы."
+  },
+  "all": {
+   "de": "Ei",
+   "it": "Uovo",
+   "en": "Egg",
+   "el": "Αυγό",
+   "ru": "Яйцо"
+  },
+  "ori": {
+   "de": "London, 1929",
+   "it": "Londra, 1929",
+   "en": "London, 1929",
+   "el": "Λονδίνο, 1929",
+   "ru": "Лондон, 1929"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "pkg",
+  "band": "05",
+  "no": "128",
+  "glassType": "coupe",
+  "abv": "35 %",
+  "name": {
+   "de": "Pink Gin",
+   "it": "Pink Gin",
+   "en": "Pink Gin",
+   "el": "Pink Gin",
+   "ru": "Пинк джин"
+  },
+  "sub": {
+   "de": "Gin mit Angostura – Marine-Klassiker",
+   "it": "Gin con Angostura, classico della marina",
+   "en": "Gin with Angostura – a navy classic",
+   "el": "Τζιν με Angostura – κλασικό του ναυτικού",
+   "ru": "Джин с ангостурой — флотская классика"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    {
+     "de": "3 Spritzer",
+     "it": "3 spruzzi",
+     "en": "3 dashes",
+     "el": "3 σταγόνες",
+     "ru": "3 дэша"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Rühren",
+   "it": "Solo per mescolare",
+   "en": "For stirring only",
+   "el": "Μόνο για το ανακάτεμα",
+   "ru": "Только для перемешивания"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste",
+   "it": "Scorza di limone",
+   "en": "Lemon zest",
+   "el": "Ξύσμα λεμονιού",
+   "ru": "Лимонная цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 30 Sekunden rühren.",
+    "In die gekühlte Coupe abseihen.",
+    "Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 30 secondi.",
+    "Filtra nella coppa fredda.",
+    "Spremi sopra la scorza di limone."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 30 seconds.",
+    "Strain into the chilled coupe.",
+    "Express the lemon zest over the top."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 30 δευτερόλεπτα.",
+    "Σούρωσε στην παγωμένη coupe.",
+    "Στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 30 секунд.",
+    "Процедите в охлаждённое купе.",
+    "Сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Die Angostura färbt den Gin zartrosa. Sehr stark – klein servieren.",
+   "it": "L'Angostura colora il gin di rosa tenue. Molto forte: servire piccolo.",
+   "en": "The Angostura turns the gin pale pink. Very strong – serve small.",
+   "el": "Η Angostura βάφει το τζιν απαλό ροζ. Πολύ δυνατό – σε μικρή δόση.",
+   "ru": "Ангостура окрашивает джин в бледно-розовый. Очень крепкий — небольшой порцией."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Britische Marine, 1800er",
+   "it": "Marina britannica, Ottocento",
+   "en": "British Royal Navy, 1800s",
+   "el": "Βρετανικό ναυτικό, 19ος αιώνας",
+   "ru": "Британский флот, XIX век"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bkn",
+  "band": "05",
+  "no": "129",
+  "glassType": "coupe",
+  "abv": "20 %",
+  "name": {
+   "de": "Bee's Knees",
+   "it": "Bee's Knees",
+   "en": "Bee's Knees",
+   "el": "Bee's Knees",
+   "ru": "Бис низ"
+  },
+  "sub": {
+   "de": "Gin, Zitrone, Honig",
+   "it": "Gin, limone, miele",
+   "en": "Gin, lemon, honey",
+   "el": "Τζιν, λεμόνι, μέλι",
+   "ru": "Джин, лимон, мёд"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Honigsirup 2:1",
+     "it": "Sciroppo di miele 2:1",
+     "en": "Honey syrup 2:1",
+     "el": "Σιρόπι μελιού 2:1",
+     "ru": "Медовый сироп 2:1"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Getrocknete Zitronenscheibe",
+   "it": "Limone essiccato",
+   "en": "Dried lemon wheel",
+   "el": "Αποξηραμένη φέτα λεμονιού",
+   "ru": "Сушёный ломтик лимона"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Zitronenscheibe garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con la fetta di limone."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with the lemon wheel."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με τη φέτα λεμονιού."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте ломтиком лимона."
+   ]
+  },
+  "tip": {
+   "de": "Honigsirup: 2 Teile Honig mit 1 Teil warmem Wasser verrühren, sonst löst sich der Honig nicht.",
+   "it": "Sciroppo di miele: 2 parti di miele e 1 di acqua calda, altrimenti il miele non si scioglie.",
+   "en": "Honey syrup: mix 2 parts honey with 1 part warm water, or the honey won't dissolve.",
+   "el": "Σιρόπι μελιού: 2 μέρη μέλι με 1 μέρος ζεστό νερό, αλλιώς το μέλι δεν διαλύεται.",
+   "ru": "Медовый сироп: 2 части мёда на 1 часть тёплой воды, иначе мёд не растворится."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1920er (Prohibition)",
+   "it": "USA, anni 1920 (Proibizionismo)",
+   "en": "USA, 1920s (Prohibition)",
+   "el": "ΗΠΑ, δεκαετία 1920 (Ποτοαπαγόρευση)",
+   "ru": "США, 1920-е (сухой закон)"
+  },
+  "bandName": {
+   "de": "Gin-Klassiker",
+   "it": "Classici al gin",
+   "en": "Gin classics",
+   "el": "Κλασικά με τζιν",
+   "ru": "Джин-классика"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "ssl",
+  "band": "02",
+  "no": "033",
+  "glassType": "highball",
+  "abv": "10 %",
+  "name": {
+   "de": "Singapore Sling",
+   "it": "Singapore Sling",
+   "en": "Singapore Sling",
+   "el": "Singapore Sling",
+   "ru": "Сингапурский слинг"
+  },
+  "sub": {
+   "de": "Gin, Kirsche, Ananas – Raffles-Klassiker",
+   "it": "Gin, ciliegia, ananas: il classico del Raffles",
+   "en": "Gin, cherry, pineapple – the Raffles classic",
+   "el": "Τζιν, κεράσι, ανανάς – το κλασικό του Raffles",
+   "ru": "Джин, вишня, ананас — классика отеля «Раффлз»"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Kirschlikör",
+     "it": "Liquore di ciliegia",
+     "en": "Cherry liqueur",
+     "el": "Λικέρ κερασιού",
+     "ru": "Вишнёвый ликёр"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Cointreau",
+     "it": "Cointreau",
+     "en": "Cointreau",
+     "el": "Cointreau",
+     "ru": "Куантро"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Bénédictine",
+     "it": "Bénédictine",
+     "en": "Bénédictine",
+     "el": "Bénédictine",
+     "ru": "Бенедиктин"
+    }
+   ],
+   [
+    120,
+    {
+     "de": "Ananassaft",
+     "it": "Succo d'ananas",
+     "en": "Pineapple juice",
+     "el": "Χυμός ανανά",
+     "ru": "Ананасовый сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Grenadine (Granatapfelsirup)",
+     "it": "Granatina (sciroppo di melograno)",
+     "en": "Grenadine (pomegranate syrup)",
+     "el": "Γρεναδίνη (σιρόπι ροδιού)",
+     "ru": "Гренадин (гранатовый сироп)"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Hurricane-Glas",
+   "it": "Bicchiere hurricane",
+   "en": "Hurricane glass",
+   "el": "Ποτήρι hurricane",
+   "ru": "Бокал «харрикейн»"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Shaken, auf Eis",
+   "it": "Shake, su ghiaccio",
+   "en": "Shaken, over ice",
+   "el": "Shake, πάνω σε πάγο",
+   "ru": "Шейк, на лёд"
+  },
+  "garn": {
+   "de": "Ananas, Kirsche, Minze",
+   "it": "Ananas, ciliegia, menta",
+   "en": "Pineapple, cherry, mint",
+   "el": "Ανανάς, κεράσι, δυόσμος",
+   "ru": "Ананас, вишня, мята"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken – das gibt den Schaum.",
+    "Ins Glas auf frisches Eis abseihen.",
+    "Mit Ananas, Kirsche und Minze garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi: così si forma la schiuma.",
+    "Filtra nel bicchiere su ghiaccio nuovo.",
+    "Guarnisci con ananas, ciliegia e menta."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds – this builds the foam.",
+    "Strain into the glass over fresh ice.",
+    "Garnish with pineapple, cherry and mint."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα – έτσι βγαίνει ο αφρός.",
+    "Σούρωσε στο ποτήρι πάνω σε φρέσκο πάγο.",
+    "Γαρνίρισε με ανανά, κεράσι και δυόσμο."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд — так появится пена.",
+    "Процедите в бокал на свежий лёд.",
+    "Украсьте ананасом, вишней и мятой."
+   ]
+  },
+  "tip": {
+   "de": "Der Ananassaft sorgt für den typischen Schaum oben.",
+   "it": "Il succo d'ananas crea la tipica schiuma in superficie.",
+   "en": "The pineapple juice creates the typical foam on top.",
+   "el": "Ο χυμός ανανά δίνει τον χαρακτηριστικό αφρό από πάνω.",
+   "ru": "Ананасовый сок даёт характерную пену сверху."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Raffles Hotel, Singapur, um 1915",
+   "it": "Raffles Hotel, Singapore, circa 1915",
+   "en": "Raffles Hotel, Singapore, around 1915",
+   "el": "Ξενοδοχείο Raffles, Σιγκαπούρη, γύρω στο 1915",
+   "ru": "Отель «Раффлз», Сингапур, около 1915"
+  },
+  "bandName": {
+   "de": "Fruchtig & exotisch",
+   "it": "Fruttati & esotici",
+   "en": "Fruity & exotic",
+   "el": "Φρουτώδη & εξωτικά",
+   "ru": "Фруктовые и экзотические"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "hna",
+  "band": "02",
+  "no": "034",
+  "glassType": "coupe",
+  "abv": "15 %",
+  "name": {
+   "de": "Hotel Nacional",
+   "it": "Hotel Nacional",
+   "en": "Hotel Nacional",
+   "el": "Hotel Nacional",
+   "ru": "Отель Насьональ"
+  },
+  "sub": {
+   "de": "Rum, Aprikose, Ananas, Limette",
+   "it": "Rum, albicocca, ananas, lime",
+   "en": "Rum, apricot, pineapple, lime",
+   "el": "Ρούμι, βερίκοκο, ανανάς, λάιμ",
+   "ru": "Ром, абрикос, ананас, лайм"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Heller Rum (leicht gereift)",
+     "it": "Rum chiaro (leggermente invecchiato)",
+     "en": "Light rum (lightly aged)",
+     "el": "Λευκό ρούμι (ελαφρά παλαιωμένο)",
+     "ru": "Светлый ром (слегка выдержанный)"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Aprikosenlikör",
+     "it": "Liquore all'albicocca",
+     "en": "Apricot liqueur",
+     "el": "Λικέρ βερίκοκου",
+     "ru": "Абрикосовый ликёр"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Ananassaft",
+     "it": "Succo d'ananas",
+     "en": "Pineapple juice",
+     "el": "Χυμός ανανά",
+     "ru": "Ананасовый сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Ananasstück & Limettenscheibe",
+   "it": "Spicchio d'ananas e lime",
+   "en": "Pineapple wedge & lime wheel",
+   "el": "Κομμάτι ανανά & φέτα λάιμ",
+   "ru": "Долька ананаса и лайм"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Mit Ananas und Limette garnieren."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Guarnisci con ananas e lime."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the chilled coupe.",
+    "Garnish with pineapple and lime."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Γαρνίρισε με ανανά και λάιμ."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Украсьте ананасом и лаймом."
+   ]
+  },
+  "tip": {
+   "de": "Benannt nach dem berühmten Hotel in Havanna.",
+   "it": "Prende il nome dal famoso hotel dell'Avana.",
+   "en": "Named after the famous hotel in Havana.",
+   "el": "Πήρε το όνομα από το διάσημο ξενοδοχείο της Αβάνας.",
+   "ru": "Назван в честь знаменитого отеля в Гаване."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Havanna, Kuba, 1930er",
+   "it": "L'Avana, Cuba, anni 1930",
+   "en": "Havana, Cuba, 1930s",
+   "el": "Αβάνα, Κούβα, δεκαετία 1930",
+   "ru": "Гавана, Куба, 1930-е"
+  },
+  "bandName": {
+   "de": "Fruchtig & exotisch",
+   "it": "Fruttati & esotici",
+   "en": "Fruity & exotic",
+   "el": "Φρουτώδη & εξωτικά",
+   "ru": "Фруктовые и экзотические"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
  }
 ]
