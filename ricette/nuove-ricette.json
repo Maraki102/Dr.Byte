@@ -1,0 +1,2221 @@
+[
+ {
+  "id": "saz",
+  "band": "03",
+  "no": "051",
+  "glassType": "rocks",
+  "abv": "32 %",
+  "name": {
+   "de": "Sazerac",
+   "it": "Sazerac",
+   "en": "Sazerac",
+   "el": "Sazerac",
+   "ru": "Сазерак"
+  },
+  "sub": {
+   "de": "Würzig, kräftig, New Orleans",
+   "it": "Speziato, deciso, New Orleans",
+   "en": "Spicy, bold, New Orleans",
+   "el": "Πικάντικο, δυνατό, Νέα Ορλεάνη",
+   "ru": "Пряный, крепкий, Новый Орлеан"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Rye Whiskey",
+     "it": "Rye whiskey",
+     "en": "Rye whiskey",
+     "el": "Rye ουίσκι",
+     "ru": "Ржаной виски"
+    }
+   ],
+   [
+    7.5,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "3 Spritzer",
+     "it": "3 spruzzi",
+     "en": "3 dashes",
+     "el": "3 σταγόνες",
+     "ru": "3 дэша"
+    },
+    {
+     "de": "Peychaud's Bitters",
+     "it": "Peychaud's bitters",
+     "en": "Peychaud's bitters",
+     "el": "Peychaud's bitters",
+     "ru": "Биттер Пейшо"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ],
+   [
+    {
+     "de": "zum Ausspülen",
+     "it": "per sciacquare",
+     "en": "to rinse",
+     "el": "για ξέπλυμα",
+     "ru": "для ополаскивания"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "Ohne Eis (Glas gekühlt)",
+   "it": "Senza ghiaccio (bicchiere freddo)",
+   "en": "No ice (chilled glass)",
+   "el": "Χωρίς πάγο (παγωμένο ποτήρι)",
+   "ru": "Без льда (охлаждённый бокал)"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Zitronenzeste (ausgedrückt)",
+   "it": "Scorza di limone (spremuta)",
+   "en": "Lemon zest (expressed)",
+   "el": "Ξύσμα λεμονιού (στυμμένο)",
+   "ru": "Цедра лимона (сбрызнуть)"
+  },
+  "steps": {
+   "de": [
+    "Tumbler mit Eis kühlen.",
+    "Rye, Zuckersirup und beide Bitters mit Eis 30 Sekunden rühren.",
+    "Eis aus dem Tumbler entfernen, Glas mit Absinth ausspülen, Rest wegschütten.",
+    "Ins Glas abseihen, Zitronenzeste darüber ausdrücken."
+   ],
+   "it": [
+    "Raffredda il tumbler con ghiaccio.",
+    "Mescola rye, sciroppo e i due bitter con ghiaccio per 30 secondi.",
+    "Svuota il tumbler, sciacqualo con l'assenzio e butta l'eccesso.",
+    "Filtra nel bicchiere e spremi la scorza di limone sopra."
+   ],
+   "en": [
+    "Chill the rocks glass with ice.",
+    "Stir rye, syrup and both bitters with ice for 30 seconds.",
+    "Empty the glass, rinse it with absinthe and discard the rest.",
+    "Strain into the glass and express the lemon zest over the top."
+   ],
+   "el": [
+    "Πάγωσε το ποτήρι rocks με πάγο.",
+    "Ανακάτεψε rye, σιρόπι και τα δύο bitters με πάγο για 30 δευτερόλεπτα.",
+    "Άδειασε το ποτήρι, ξέπλυνέ το με αψέντι και πέτα το υπόλοιπο.",
+    "Σούρωσε στο ποτήρι και στύψε το ξύσμα λεμονιού από πάνω."
+   ],
+   "ru": [
+    "Охладите бокал льдом.",
+    "Перемешайте виски, сироп и оба биттера со льдом 30 секунд.",
+    "Освободите бокал, ополосните его абсентом, излишек вылейте.",
+    "Процедите в бокал и сбрызните маслами лимонной цедры."
+   ]
+  },
+  "tip": {
+   "de": "Klassisch ohne Eis serviert. Die Zeste nur ausdrücken – nicht ins Glas legen.",
+   "it": "Classicamente servito senza ghiaccio. Spremi la scorza, senza lasciarla nel bicchiere.",
+   "en": "Traditionally served without ice. Express the zest, don't drop it in.",
+   "el": "Σερβίρεται κλασικά χωρίς πάγο. Στύψε το ξύσμα, μην το ρίξεις μέσα.",
+   "ru": "Классически подаётся без льда. Цедру только сбрызнуть, не класть в бокал."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "New Orleans, 1850er",
+   "it": "New Orleans, anni 1850",
+   "en": "New Orleans, 1850s",
+   "el": "Νέα Ορλεάνη, δεκαετία 1850",
+   "ru": "Новый Орлеан, 1850-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bou",
+  "band": "03",
+  "no": "052",
+  "glassType": "rocks",
+  "abv": "24 %",
+  "name": {
+   "de": "Boulevardier",
+   "it": "Boulevardier",
+   "en": "Boulevardier",
+   "el": "Boulevardier",
+   "ru": "Бульвардье"
+  },
+  "sub": {
+   "de": "Der Negroni mit Whiskey",
+   "it": "Il Negroni con whiskey",
+   "en": "The whiskey Negroni",
+   "el": "Το Negroni με ουίσκι",
+   "ru": "Негрони на виски"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Bourbon Whiskey",
+     "it": "Bourbon",
+     "en": "Bourbon whiskey",
+     "el": "Bourbon ουίσκι",
+     "ru": "Бурбон"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Campari",
+     "it": "Campari",
+     "en": "Campari",
+     "el": "Campari",
+     "ru": "Кампари"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Roter Wermut (süss)",
+     "it": "Vermouth rosso",
+     "en": "Sweet red vermouth",
+     "el": "Κόκκινο γλυκό βερμούτ",
+     "ru": "Красный сладкий вермут"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "1 grosser Eiswürfel",
+   "it": "1 cubo grande",
+   "en": "1 large cube",
+   "el": "1 μεγάλο παγάκι",
+   "ru": "1 крупный кубик"
+  },
+  "tech": {
+   "de": "Im Rührglas gerührt",
+   "it": "Mescolato nel mixing glass",
+   "en": "Stirred in a mixing glass",
+   "el": "Ανακάτεμα σε mixing glass",
+   "ru": "Стир в смесительном стакане"
+  },
+  "garn": {
+   "de": "Orangenzeste",
+   "it": "Scorza d'arancia",
+   "en": "Orange zest",
+   "el": "Ξύσμα πορτοκαλιού",
+   "ru": "Апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 25 Sekunden rühren.",
+    "Auf den grossen Eiswürfel abseihen.",
+    "Orangenzeste darüber ausdrücken und ins Glas legen."
+   ],
+   "it": [
+    "Mescola tutti gli ingredienti con ghiaccio per 25 secondi.",
+    "Filtra sul cubo grande.",
+    "Spremi la scorza d'arancia e mettila nel bicchiere."
+   ],
+   "en": [
+    "Stir all ingredients with ice for 25 seconds.",
+    "Strain over the large cube.",
+    "Express the orange zest and drop it in."
+   ],
+   "el": [
+    "Ανακάτεψε όλα τα υλικά με πάγο για 25 δευτερόλεπτα.",
+    "Σούρωσε πάνω στο μεγάλο παγάκι.",
+    "Στύψε το ξύσμα πορτοκαλιού και βάλ' το μέσα."
+   ],
+   "ru": [
+    "Перемешайте все ингредиенты со льдом 25 секунд.",
+    "Процедите на крупный кубик.",
+    "Сбрызните апельсиновой цедрой и положите её в бокал."
+   ]
+  },
+  "tip": {
+   "de": "Mit Rye statt Bourbon wird er trockener und würziger.",
+   "it": "Con rye al posto del bourbon diventa più secco e speziato.",
+   "en": "Rye instead of bourbon makes it drier and spicier.",
+   "el": "Με rye αντί για bourbon γίνεται πιο ξηρό και πικάντικο.",
+   "ru": "С ржаным виски вместо бурбона — суше и пряней."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Paris, 1920er",
+   "it": "Parigi, anni 1920",
+   "en": "Paris, 1920s",
+   "el": "Παρίσι, δεκαετία 1920",
+   "ru": "Париж, 1920-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "mju",
+  "band": "03",
+  "no": "053",
+  "glassType": "rocks",
+  "abv": "25 %",
+  "name": {
+   "de": "Mint Julep",
+   "it": "Mint Julep",
+   "en": "Mint Julep",
+   "el": "Mint Julep",
+   "ru": "Минт джулеп"
+  },
+  "sub": {
+   "de": "Eiskalt, Minze, Bourbon",
+   "it": "Ghiacciato, menta, bourbon",
+   "en": "Ice-cold, mint, bourbon",
+   "el": "Παγωμένο, δυόσμος, bourbon",
+   "ru": "Ледяной, мята, бурбон"
+  },
+  "ing": [
+   [
+    60,
+    {
+     "de": "Bourbon Whiskey",
+     "it": "Bourbon",
+     "en": "Bourbon whiskey",
+     "el": "Bourbon ουίσκι",
+     "ru": "Бурбон"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    {
+     "de": "8–10 Blätter",
+     "it": "8–10 foglie",
+     "en": "8–10 leaves",
+     "el": "8–10 φύλλα",
+     "ru": "8–10 листьев"
+    },
+    {
+     "de": "Minze, frisch",
+     "it": "Menta fresca",
+     "en": "Fresh mint",
+     "el": "Φρέσκος δυόσμος",
+     "ru": "Свежая мята"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Julep-Becher (Metall) oder Tumbler",
+   "it": "Julep cup (metallo) o tumbler",
+   "en": "Julep cup (metal) or rocks glass",
+   "el": "Κύπελλο julep (μεταλλικό) ή ποτήρι rocks",
+   "ru": "Металлический джулеп-кап или олд фэшн"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Direkt im Becher, gerührt",
+   "it": "Costruito nella coppa, mescolato",
+   "en": "Built in the cup, churned",
+   "el": "Απευθείας στο κύπελλο, ανακάτεμα",
+   "ru": "Билд в кубке, перемешать"
+  },
+  "garn": {
+   "de": "Grosser Minzstrauss",
+   "it": "Grande mazzetto di menta",
+   "en": "Big mint bouquet",
+   "el": "Μεγάλο μπουκέτο δυόσμου",
+   "ru": "Большой букет мяты"
+  },
+  "steps": {
+   "de": [
+    "Minze und Zuckersirup im Becher sanft andrücken.",
+    "Bourbon dazugeben, Becher mit Crushed Ice füllen.",
+    "Rühren, bis der Becher aussen beschlägt.",
+    "Mit Crushed Ice auftürmen, Minzstrauss daneben stecken."
+   ],
+   "it": [
+    "Pesta delicatamente menta e sciroppo nella coppa.",
+    "Aggiungi il bourbon e riempi di ghiaccio tritato.",
+    "Mescola finché la coppa si appanna all'esterno.",
+    "Completa con altro ghiaccio tritato e il mazzetto di menta."
+   ],
+   "en": [
+    "Gently press the mint with the syrup in the cup.",
+    "Add bourbon and fill with crushed ice.",
+    "Churn until the outside of the cup frosts.",
+    "Top with a mound of crushed ice and the mint bouquet."
+   ],
+   "el": [
+    "Πίεσε απαλά τον δυόσμο με το σιρόπι στο κύπελλο.",
+    "Πρόσθεσε bourbon και γέμισε με θρυμματισμένο πάγο.",
+    "Ανακάτεψε μέχρι να θαμπώσει το κύπελλο απ' έξω.",
+    "Συμπλήρωσε με πάγο σε σχήμα λόφου και βάλε το μπουκέτο δυόσμου."
+   ],
+   "ru": [
+    "Слегка подавите мяту с сиропом в кубке.",
+    "Добавьте бурбон и наполните колотым льдом.",
+    "Перемешивайте, пока кубок не покроется инеем.",
+    "Досыпьте лёд горкой и добавьте букет мяты."
+   ]
+  },
+  "tip": {
+   "de": "Minze nur andrücken, nicht zerreissen – sonst wird es bitter. Strauss vorher kurz an der Hand klopfen.",
+   "it": "Premi la menta senza strapparla, altrimenti diventa amara. Batti il mazzetto sul palmo prima.",
+   "en": "Press the mint, don't shred it, or it turns bitter. Slap the bouquet on your palm first.",
+   "el": "Πίεσε τον δυόσμο χωρίς να τον σκίσεις, αλλιώς πικρίζει. Χτύπα πρώτα το μπουκέτο στην παλάμη.",
+   "ru": "Мяту только прижимайте, не рвите — иначе горчит. Букет сначала хлопните о ладонь."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Südstaaten der USA, um 1800",
+   "it": "Sud degli USA, circa 1800",
+   "en": "American South, c. 1800",
+   "el": "Νότος των ΗΠΑ, γύρω στο 1800",
+   "ru": "Юг США, около 1800"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "sid",
+  "band": "03",
+  "no": "054",
+  "glassType": "coupe",
+  "abv": "26 %",
+  "name": {
+   "de": "Sidecar",
+   "it": "Sidecar",
+   "en": "Sidecar",
+   "el": "Sidecar",
+   "ru": "Сайдкар"
+  },
+  "sub": {
+   "de": "Cognac, Orange, Zitrone",
+   "it": "Cognac, arancia, limone",
+   "en": "Cognac, orange, lemon",
+   "el": "Κονιάκ, πορτοκάλι, λεμόνι",
+   "ru": "Коньяк, апельсин, лимон"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Cognac",
+     "it": "Cognac",
+     "en": "Cognac",
+     "el": "Κονιάκ",
+     "ru": "Коньяк"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Triple Sec (Orangenlikör)",
+     "it": "Triple sec (liquore all'arancia)",
+     "en": "Triple sec (orange liqueur)",
+     "el": "Triple sec (λικέρ πορτοκαλιού)",
+     "ru": "Трипл сек (апельсиновый ликёр)"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Halber Zuckerrand & Orangenzeste",
+   "it": "Mezzo bordo di zucchero e scorza d'arancia",
+   "en": "Half sugar rim & orange zest",
+   "el": "Μισό χείλος ζάχαρη & ξύσμα πορτοκαλιού",
+   "ru": "Полу-ободок из сахара и апельсиновая цедра"
+  },
+  "steps": {
+   "de": [
+    "Halben Rand der Coupe mit Zucker versehen.",
+    "Alle Zutaten mit Eis 12 Sekunden kräftig shaken.",
+    "Doppelt in die Coupe abseihen, Orangenzeste dazu."
+   ],
+   "it": [
+    "Fai mezzo bordo di zucchero sulla coppa.",
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra due volte nella coppa e aggiungi la scorza d'arancia."
+   ],
+   "en": [
+    "Sugar half the rim of the coupe.",
+    "Shake all ingredients hard with ice for 12 seconds.",
+    "Double strain into the coupe and add the orange zest."
+   ],
+   "el": [
+    "Βάλε ζάχαρη στο μισό χείλος της coupe.",
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην coupe και πρόσθεσε το ξύσμα πορτοκαλιού."
+   ],
+   "ru": [
+    "Сделайте сахарный ободок на половине купе.",
+    "Интенсивно встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Дважды процедите в купе, добавьте апельсиновую цедру."
+   ]
+  },
+  "tip": {
+   "de": "Nur den halben Rand zuckern – so kann jeder selbst wählen.",
+   "it": "Zucchera solo metà bordo: così ognuno sceglie.",
+   "en": "Sugar only half the rim so the guest can choose.",
+   "el": "Ζάχαρη μόνο στο μισό χείλος, για να διαλέγει ο καλεσμένος.",
+   "ru": "Сахар только на половину ободка — гость выбирает сам."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Paris oder London, um 1920",
+   "it": "Parigi o Londra, circa 1920",
+   "en": "Paris or London, c. 1920",
+   "el": "Παρίσι ή Λονδίνο, γύρω στο 1920",
+   "ru": "Париж или Лондон, около 1920"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "ams",
+  "band": "03",
+  "no": "055",
+  "glassType": "rocks",
+  "abv": "12 %",
+  "name": {
+   "de": "Amaretto Sour",
+   "it": "Amaretto Sour",
+   "en": "Amaretto Sour",
+   "el": "Amaretto Sour",
+   "ru": "Амаретто сауэр"
+  },
+  "sub": {
+   "de": "Mandel, Zitrone, samtiger Schaum",
+   "it": "Mandorla, limone, schiuma vellutata",
+   "en": "Almond, lemon, velvety foam",
+   "el": "Αμύγδαλο, λεμόνι, βελούδινος αφρός",
+   "ru": "Миндаль, лимон, бархатная пена"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Amaretto",
+     "it": "Amaretto",
+     "en": "Amaretto",
+     "el": "Amaretto",
+     "ru": "Амаретто"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Bourbon Whiskey",
+     "it": "Bourbon",
+     "en": "Bourbon whiskey",
+     "el": "Bourbon ουίσκι",
+     "ru": "Бурбон"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "1 grosser Eiswürfel",
+   "it": "1 cubo grande",
+   "en": "1 large cube",
+   "el": "1 μεγάλο παγάκι",
+   "ru": "1 крупный кубик"
+  },
+  "tech": {
+   "de": "Dry Shake + Shake",
+   "it": "Dry shake + shake",
+   "en": "Dry shake + shake",
+   "el": "Dry shake + shake",
+   "ru": "Драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "Getrocknete Orangenscheibe & Amarenakirsche",
+   "it": "Fetta d'arancia essiccata e amarena",
+   "en": "Dried orange wheel & amarena cherry",
+   "el": "Αποξηραμένη φέτα πορτοκαλιού & κεράσι amarena",
+   "ru": "Сушёный апельсин и вишня амарена"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ohne Eis 10 Sekunden shaken (Dry Shake).",
+    "Eis dazugeben und 12 Sekunden kräftig shaken.",
+    "Doppelt auf den grossen Eiswürfel abseihen.",
+    "Orangenscheibe und Kirsche dazugeben."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti senza ghiaccio per 10 secondi (dry shake).",
+    "Aggiungi ghiaccio e shakera con energia per 12 secondi.",
+    "Filtra due volte sul cubo grande.",
+    "Aggiungi la fetta d'arancia e l'amarena."
+   ],
+   "en": [
+    "Shake all ingredients without ice for 10 seconds (dry shake).",
+    "Add ice and shake hard for 12 seconds.",
+    "Double strain over the large cube.",
+    "Add the orange wheel and the cherry."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά χωρίς πάγο για 10 δευτερόλεπτα (dry shake).",
+    "Πρόσθεσε πάγο και κάνε δυνατό shake για 12 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές πάνω στο μεγάλο παγάκι.",
+    "Πρόσθεσε τη φέτα πορτοκαλιού και το κεράσι."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты без льда 10 секунд (драй-шейк).",
+    "Добавьте лёд и интенсивно встряхивайте 12 секунд.",
+    "Дважды процедите на крупный кубик.",
+    "Добавьте дольку апельсина и вишню."
+   ]
+  },
+  "tip": {
+   "de": "Der Schuss Bourbon nimmt dem Amaretto die Süsse. Vegan: 20 ml Aquafaba statt Eiweiss.",
+   "it": "Il tocco di bourbon toglie dolcezza all'amaretto. Vegano: 20 ml di aquafaba al posto dell'albume.",
+   "en": "The splash of bourbon balances the amaretto's sweetness. Vegan: 20 ml aquafaba instead of egg white.",
+   "el": "Η λίγη bourbon ισορροπεί τη γλύκα του amaretto. Vegan: 20 ml aquafaba αντί για ασπράδι.",
+   "ru": "Немного бурбона убирает приторность. Веган: 20 мл аквафабы вместо белка."
+  },
+  "all": {
+   "de": "Ei · Amaretto kann Spuren von Nüssen enthalten",
+   "it": "Uovo · l'amaretto può contenere tracce di frutta a guscio",
+   "en": "Egg · amaretto may contain traces of nuts",
+   "el": "Αυγό · το amaretto μπορεί να περιέχει ίχνη ξηρών καρπών",
+   "ru": "Яйцо · амаретто может содержать следы орехов"
+  },
+  "ori": {
+   "de": "USA, 1970er",
+   "it": "USA, anni 1970",
+   "en": "USA, 1970s",
+   "el": "ΗΠΑ, δεκαετία 1970",
+   "ru": "США, 1970-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gfz",
+  "band": "03",
+  "no": "056",
+  "glassType": "highball",
+  "abv": "12 %",
+  "name": {
+   "de": "Gin Fizz",
+   "it": "Gin Fizz",
+   "en": "Gin Fizz",
+   "el": "Gin Fizz",
+   "ru": "Джин-физ"
+  },
+  "sub": {
+   "de": "Spritzig, sauer, erfrischend",
+   "it": "Frizzante, aspro, rinfrescante",
+   "en": "Fizzy, sour, refreshing",
+   "el": "Αφρώδες, ξινό, δροσιστικό",
+   "ru": "Игристый, кислый, освежающий"
+  },
+  "ing": [
+   [
+    50,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Kleiner Highball (Fizz-Glas)",
+   "it": "Piccolo highball (bicchiere fizz)",
+   "en": "Small highball (fizz glass)",
+   "el": "Μικρό highball (ποτήρι fizz)",
+   "ru": "Небольшой хайбол (физ)"
+  },
+  "ice": {
+   "de": "Nur zum Shaken – ohne Eis serviert",
+   "it": "Solo per shakerare – servito senza ghiaccio",
+   "en": "For shaking only – served without ice",
+   "el": "Μόνο για το shake – σερβίρεται χωρίς πάγο",
+   "ru": "Только для шейка — подаётся без льда"
+  },
+  "tech": {
+   "de": "Shaken, mit Soda auffüllen",
+   "it": "Shake, completare con soda",
+   "en": "Shake, top with soda",
+   "el": "Shake, συμπλήρωση με σόδα",
+   "ru": "Шейк, долить содовой"
+  },
+  "garn": {
+   "de": "Zitronenscheibe",
+   "it": "Fetta di limone",
+   "en": "Lemon wheel",
+   "el": "Φέτα λεμονιού",
+   "ru": "Ломтик лимона"
+  },
+  "steps": {
+   "de": [
+    "Gin, Zitronensaft und Zuckersirup mit Eis 12 Sekunden kräftig shaken.",
+    "Ins gekühlte Glas ohne Eis abseihen.",
+    "Mit kaltem Soda auffüllen – es schäumt kurz auf.",
+    "Zitronenscheibe an den Rand."
+   ],
+   "it": [
+    "Shakera gin, limone e sciroppo con ghiaccio per 12 secondi.",
+    "Filtra nel bicchiere freddo senza ghiaccio.",
+    "Completa con soda fredda: farà un po' di schiuma.",
+    "Fetta di limone sul bordo."
+   ],
+   "en": [
+    "Shake gin, lemon and syrup hard with ice for 12 seconds.",
+    "Strain into the chilled glass without ice.",
+    "Top with cold soda – it will foam up briefly.",
+    "Lemon wheel on the rim."
+   ],
+   "el": [
+    "Κάνε δυνατό shake τζιν, λεμόνι και σιρόπι με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε στο παγωμένο ποτήρι χωρίς πάγο.",
+    "Συμπλήρωσε με κρύα σόδα – θα αφρίσει λίγο.",
+    "Φέτα λεμονιού στο χείλος."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте джин, лимон и сироп со льдом 12 секунд.",
+    "Процедите в охлаждённый бокал без льда.",
+    "Долейте холодной содовой — немного вспенится.",
+    "Ломтик лимона на край."
+   ]
+  },
+  "tip": {
+   "de": "Der Unterschied zum Tom Collins: Fizz wird geshakt und ohne Eis serviert, also kleiner und schneller zu trinken.",
+   "it": "La differenza con il Tom Collins: il Fizz si shakera e si serve senza ghiaccio, più corto e da bere subito.",
+   "en": "Unlike a Tom Collins, a Fizz is shaken and served without ice – shorter, drink it right away.",
+   "el": "Η διαφορά με το Tom Collins: το Fizz γίνεται shake και σερβίρεται χωρίς πάγο, πιο μικρό, πίνεται αμέσως.",
+   "ru": "В отличие от Тома Коллинза, физ встряхивают и подают без льда — короче, пить сразу."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "USA, 1870er",
+   "it": "USA, anni 1870",
+   "en": "USA, 1870s",
+   "el": "ΗΠΑ, δεκαετία 1870",
+   "ru": "США, 1870-е"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "rgf",
+  "band": "03",
+  "no": "057",
+  "glassType": "highball",
+  "abv": "9 %",
+  "name": {
+   "de": "Ramos Gin Fizz",
+   "it": "Ramos Gin Fizz",
+   "en": "Ramos Gin Fizz",
+   "el": "Ramos Gin Fizz",
+   "ru": "Рамос джин-физ"
+  },
+  "sub": {
+   "de": "Wolkig, cremig, Orangenblüte",
+   "it": "Nuvola cremosa, fiori d'arancio",
+   "en": "Cloud-like, creamy, orange blossom",
+   "el": "Σαν σύννεφο, κρεμώδες, ανθόνερο",
+   "ru": "Облачный, сливочный, флёрдоранж"
+  },
+  "ing": [
+   [
+    45,
+    {
+     "de": "Gin",
+     "it": "Gin",
+     "en": "Gin",
+     "el": "Τζιν",
+     "ru": "Джин"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zitronensaft, frisch",
+     "it": "Succo di limone fresco",
+     "en": "Fresh lemon juice",
+     "el": "Φρέσκος χυμός λεμονιού",
+     "ru": "Свежий лимонный сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Zuckersirup 1:1",
+     "it": "Sciroppo di zucchero 1:1",
+     "en": "Sugar syrup 1:1",
+     "el": "Σιρόπι ζάχαρης 1:1",
+     "ru": "Сахарный сироп 1:1"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm (Sahne)",
+     "it": "Panna fresca",
+     "en": "Fresh cream",
+     "el": "Φρέσκια κρέμα γάλακτος",
+     "ru": "Сливки"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Eiweiss",
+     "it": "Albume",
+     "en": "Egg white",
+     "el": "Ασπράδι αυγού",
+     "ru": "Яичный белок"
+    }
+   ],
+   [
+    {
+     "de": "3 Tropfen",
+     "it": "3 gocce",
+     "en": "3 drops",
+     "el": "3 σταγόνες",
+     "ru": "3 капли"
+    },
+    {
+     "de": "Orangenblütenwasser",
+     "it": "Acqua di fiori d'arancio",
+     "en": "Orange flower water",
+     "el": "Ανθόνερο",
+     "ru": "Апельсиновая цветочная вода"
+    }
+   ],
+   [
+    40,
+    {
+     "de": "Sodawasser",
+     "it": "Acqua di soda",
+     "en": "Soda water",
+     "el": "Σόδα",
+     "ru": "Содовая"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Schmaler Highball (Collins)",
+   "it": "Highball stretto (Collins)",
+   "en": "Narrow highball (Collins)",
+   "el": "Στενό highball (Collins)",
+   "ru": "Узкий хайбол (коллинз)"
+  },
+  "ice": {
+   "de": "Nur zum Shaken – ohne Eis serviert",
+   "it": "Solo per shakerare – servito senza ghiaccio",
+   "en": "For shaking only – served without ice",
+   "el": "Μόνο για το shake – σερβίρεται χωρίς πάγο",
+   "ru": "Только для шейка — подаётся без льда"
+  },
+  "tech": {
+   "de": "Langer Dry Shake + Shake",
+   "it": "Dry shake lungo + shake",
+   "en": "Long dry shake + shake",
+   "el": "Μακρύ dry shake + shake",
+   "ru": "Долгий драй-шейк + шейк"
+  },
+  "garn": {
+   "de": "Keine – der Schaum ist die Deko",
+   "it": "Nessuna – la schiuma è la decorazione",
+   "en": "None – the foam is the garnish",
+   "el": "Καμία – ο αφρός είναι η διακόσμηση",
+   "ru": "Нет — пена и есть украшение"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten ausser Soda ohne Eis 30 Sekunden shaken.",
+    "Eis dazugeben und nochmals 30 Sekunden sehr kräftig shaken.",
+    "Ins Glas abseihen und 1 Minute ruhen lassen.",
+    "Soda langsam in die Mitte giessen, bis der Schaum über den Rand steigt."
+   ],
+   "it": [
+    "Shakera tutto tranne la soda senza ghiaccio per 30 secondi.",
+    "Aggiungi ghiaccio e shakera di nuovo con forza per 30 secondi.",
+    "Filtra nel bicchiere e lascia riposare 1 minuto.",
+    "Versa la soda piano al centro finché la schiuma sale oltre il bordo."
+   ],
+   "en": [
+    "Shake everything except the soda without ice for 30 seconds.",
+    "Add ice and shake very hard for another 30 seconds.",
+    "Strain into the glass and let it rest for 1 minute.",
+    "Pour the soda slowly into the centre until the foam rises above the rim."
+   ],
+   "el": [
+    "Κάνε shake όλα εκτός από τη σόδα χωρίς πάγο για 30 δευτερόλεπτα.",
+    "Πρόσθεσε πάγο και κάνε πολύ δυνατό shake για άλλα 30 δευτερόλεπτα.",
+    "Σούρωσε στο ποτήρι και άφησέ το 1 λεπτό.",
+    "Ρίξε σιγά σιγά τη σόδα στο κέντρο, μέχρι ο αφρός να ανέβει πάνω από το χείλος."
+   ],
+   "ru": [
+    "Встряхивайте всё, кроме содовой, без льда 30 секунд.",
+    "Добавьте лёд и очень интенсивно встряхивайте ещё 30 секунд.",
+    "Процедите в бокал и дайте постоять 1 минуту.",
+    "Медленно влейте содовую в центр, пока пена не поднимется над краем."
+   ]
+  },
+  "tip": {
+   "de": "Geduld zahlt sich aus: je länger geshakt, desto höher der Schaum. Eiweiss nur pasteurisiert und frisch.",
+   "it": "La pazienza paga: più shakeri, più alta la schiuma. Albume solo pastorizzato e fresco.",
+   "en": "Patience pays: the longer the shake, the taller the foam. Use fresh, pasteurised egg white only.",
+   "el": "Η υπομονή αξίζει: όσο περισσότερο shake, τόσο ψηλότερος αφρός. Μόνο φρέσκο, παστεριωμένο ασπράδι.",
+   "ru": "Терпение окупается: чем дольше шейк, тем выше пена. Только свежий пастеризованный белок."
+  },
+  "all": {
+   "de": "Ei, Milch (Rahm)",
+   "it": "Uovo, latte (panna)",
+   "en": "Egg, milk (cream)",
+   "el": "Αυγό, γάλα (κρέμα)",
+   "ru": "Яйцо, молоко (сливки)"
+  },
+  "ori": {
+   "de": "New Orleans, 1888",
+   "it": "New Orleans, 1888",
+   "en": "New Orleans, 1888",
+   "el": "Νέα Ορλεάνη, 1888",
+   "ru": "Новый Орлеан, 1888"
+  },
+  "bandName": {
+   "de": "Klassiker für Kenner",
+   "it": "Classici per intenditori",
+   "en": "Classics for connoisseurs",
+   "el": "Κλασικά για γνώστες",
+   "ru": "Классика для знатоков"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "zom",
+  "band": "02",
+  "no": "032",
+  "glassType": "highball",
+  "abv": "22 %",
+  "name": {
+   "de": "Zombie",
+   "it": "Zombie",
+   "en": "Zombie",
+   "el": "Zombie",
+   "ru": "Зомби"
+  },
+  "sub": {
+   "de": "Tiki-Legende, drei Rums",
+   "it": "Leggenda tiki, tre rum",
+   "en": "Tiki legend, three rums",
+   "el": "Θρύλος tiki, τρία ρούμια",
+   "ru": "Тики-легенда, три рома"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Jamaika-Rum, gereift",
+     "it": "Rum giamaicano invecchiato",
+     "en": "Aged Jamaican rum",
+     "el": "Παλαιωμένο ρούμι Τζαμάικας",
+     "ru": "Выдержанный ямайский ром"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Goldener Rum",
+     "it": "Rum dorato",
+     "en": "Gold rum",
+     "el": "Χρυσό ρούμι",
+     "ru": "Золотой ром"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Demerara-Rum, hochprozentig",
+     "it": "Rum Demerara overproof",
+     "en": "Overproof Demerara rum",
+     "el": "Δυνατό ρούμι Demerara (overproof)",
+     "ru": "Крепкий ром демерара"
+    }
+   ],
+   [
+    20,
+    {
+     "de": "Limettensaft, frisch",
+     "it": "Succo di lime fresco",
+     "en": "Fresh lime juice",
+     "el": "Φρέσκος χυμός λάιμ",
+     "ru": "Свежий сок лайма"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Grapefruitsaft, frisch",
+     "it": "Succo di pompelmo fresco",
+     "en": "Fresh grapefruit juice",
+     "el": "Φρέσκος χυμός γκρέιπφρουτ",
+     "ru": "Свежий грейпфрутовый сок"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Zimtsirup",
+     "it": "Sciroppo di cannella",
+     "en": "Cinnamon syrup",
+     "el": "Σιρόπι κανέλας",
+     "ru": "Коричный сироп"
+    }
+   ],
+   [
+    10,
+    {
+     "de": "Velvet Falernum",
+     "it": "Velvet Falernum",
+     "en": "Velvet Falernum",
+     "el": "Velvet Falernum",
+     "ru": "Велвет фалернум"
+    }
+   ],
+   [
+    5,
+    {
+     "de": "Grenadine (Granatapfelsirup)",
+     "it": "Granatina (sciroppo di melograno)",
+     "en": "Grenadine (pomegranate syrup)",
+     "el": "Γρεναδίνη (σιρόπι ροδιού)",
+     "ru": "Гренадин (гранатовый сироп)"
+    }
+   ],
+   [
+    {
+     "de": "1 Spritzer",
+     "it": "1 spruzzo",
+     "en": "1 dash",
+     "el": "1 σταγόνα",
+     "ru": "1 дэш"
+    },
+    {
+     "de": "Angostura Bitters",
+     "it": "Angostura",
+     "en": "Angostura bitters",
+     "el": "Angostura bitters",
+     "ru": "Ангостура"
+    }
+   ],
+   [
+    {
+     "de": "6 Tropfen",
+     "it": "6 gocce",
+     "en": "6 drops",
+     "el": "6 σταγόνες",
+     "ru": "6 капель"
+    },
+    {
+     "de": "Absinth",
+     "it": "Assenzio",
+     "en": "Absinthe",
+     "el": "Αψέντι",
+     "ru": "Абсент"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tiki-Becher oder Highball",
+   "it": "Tiki mug o highball",
+   "en": "Tiki mug or highball",
+   "el": "Κούπα tiki ή highball",
+   "ru": "Тики-кружка или хайбол"
+  },
+  "ice": {
+   "de": "Crushed Ice",
+   "it": "Ghiaccio tritato",
+   "en": "Crushed ice",
+   "el": "Θρυμματισμένος πάγος",
+   "ru": "Колотый лёд"
+  },
+  "tech": {
+   "de": "Kurz shaken, ungefiltert",
+   "it": "Shake breve, senza filtrare",
+   "en": "Short shake, dump unstrained",
+   "el": "Σύντομο shake, χωρίς σούρωμα",
+   "ru": "Короткий шейк, без фильтрации"
+  },
+  "garn": {
+   "de": "Minzzweig & Ananasstück",
+   "it": "Rametto di menta e spicchio d'ananas",
+   "en": "Mint sprig & pineapple wedge",
+   "el": "Κλωνάρι δυόσμου & κομμάτι ανανά",
+   "ru": "Веточка мяты и долька ананаса"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit einer Handvoll Crushed Ice 6 Sekunden shaken.",
+    "Ungefiltert ins Glas giessen, mit Crushed Ice auffüllen.",
+    "Minzzweig und Ananasstück dazugeben."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con una manciata di ghiaccio tritato per 6 secondi.",
+    "Versa senza filtrare nel bicchiere e completa con ghiaccio tritato.",
+    "Aggiungi il rametto di menta e l'ananas."
+   ],
+   "en": [
+    "Shake all ingredients with a handful of crushed ice for 6 seconds.",
+    "Pour unstrained into the glass and top with crushed ice.",
+    "Add the mint sprig and pineapple wedge."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά με μια χούφτα θρυμματισμένο πάγο για 6 δευτερόλεπτα.",
+    "Ρίξ' τα χωρίς σούρωμα στο ποτήρι και συμπλήρωσε με θρυμματισμένο πάγο.",
+    "Πρόσθεσε δυόσμο και ανανά."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты с горстью колотого льда 6 секунд.",
+    "Вылейте без фильтрации в бокал, досыпьте колотого льда.",
+    "Добавьте мяту и дольку ананаса."
+   ]
+  },
+  "tip": {
+   "de": "Sehr stark – schon der Erfinder servierte höchstens zwei pro Gast. Brennende Deko nur mit grosser Vorsicht.",
+   "it": "Molto forte: già l'inventore ne serviva al massimo due a persona. Decorazioni flambé solo con molta cautela.",
+   "en": "Very strong – its creator served no more than two per guest. Flaming garnishes only with great care.",
+   "el": "Πολύ δυνατό – ο δημιουργός του σέρβιρε το πολύ δύο σε κάθε καλεσμένο. Φλεγόμενη διακόσμηση μόνο με μεγάλη προσοχή.",
+   "ru": "Очень крепкий — сам автор подавал не больше двух на гостя. Горящий декор — только с большой осторожностью."
+  },
+  "all": {
+   "de": "Keine",
+   "it": "Nessuno",
+   "en": "None",
+   "el": "Κανένα",
+   "ru": "Нет"
+  },
+  "ori": {
+   "de": "Hollywood, 1934",
+   "it": "Hollywood, 1934",
+   "en": "Hollywood, 1934",
+   "el": "Χόλιγουντ, 1934",
+   "ru": "Голливуд, 1934"
+  },
+  "bandName": {
+   "de": "Fruchtig & exotisch",
+   "it": "Fruttati & esotici",
+   "en": "Fruity & exotic",
+   "el": "Φρουτώδη & εξωτικά",
+   "ru": "Фруктовые и экзотические"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gra",
+  "band": "09",
+  "no": "192",
+  "glassType": "coupe",
+  "abv": "15 %",
+  "name": {
+   "de": "Grasshopper",
+   "it": "Grasshopper",
+   "en": "Grasshopper",
+   "el": "Grasshopper",
+   "ru": "Грассхоппер"
+  },
+  "sub": {
+   "de": "Minze, Schokolade, Rahm",
+   "it": "Menta, cioccolato, panna",
+   "en": "Mint, chocolate, cream",
+   "el": "Μέντα, σοκολάτα, κρέμα",
+   "ru": "Мята, шоколад, сливки"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Crème de Menthe, grün",
+     "it": "Crème de menthe verde",
+     "en": "Green crème de menthe",
+     "el": "Πράσινο crème de menthe",
+     "ru": "Зелёный крем-де-мент"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Crème de Cacao, weiss",
+     "it": "Crème de cacao bianca",
+     "en": "White crème de cacao",
+     "el": "Λευκό crème de cacao",
+     "ru": "Белый крем-де-какао"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm (Sahne)",
+     "it": "Panna fresca",
+     "en": "Fresh cream",
+     "el": "Φρέσκια κρέμα γάλακτος",
+     "ru": "Сливки"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Geriebene Schokolade & Minzblatt",
+   "it": "Cioccolato grattugiato e foglia di menta",
+   "en": "Grated chocolate & mint leaf",
+   "el": "Τριμμένη σοκολάτα & φύλλο μέντας",
+   "ru": "Тёртый шоколад и листик мяты"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 15 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Schokolade darüber reiben, Minzblatt an den Rand."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 15 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Grattugia sopra il cioccolato e metti la foglia di menta."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 15 seconds.",
+    "Double strain into the chilled coupe.",
+    "Grate chocolate on top and add the mint leaf."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 15 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Τρίψε σοκολάτα από πάνω και βάλε το φύλλο μέντας."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 15 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Натрите сверху шоколад, добавьте листик мяты."
+   ]
+  },
+  "tip": {
+   "de": "Wie ein Pfefferminz-Dessert im Glas – ideal nach dem Essen.",
+   "it": "Come un dessert alla menta nel bicchiere: perfetto dopo cena.",
+   "en": "Like an after-dinner mint in a glass.",
+   "el": "Σαν επιδόρπιο μέντας στο ποτήρι – ιδανικό μετά το φαγητό.",
+   "ru": "Как мятный десерт в бокале — идеально после ужина."
+  },
+  "all": {
+   "de": "Milch (Rahm)",
+   "it": "Latte (panna)",
+   "en": "Milk (cream)",
+   "el": "Γάλα (κρέμα)",
+   "ru": "Молоко (сливки)"
+  },
+  "ori": {
+   "de": "New Orleans, 1918",
+   "it": "New Orleans, 1918",
+   "en": "New Orleans, 1918",
+   "el": "Νέα Ορλεάνη, 1918",
+   "ru": "Новый Орлеан, 1918"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bal",
+  "band": "09",
+  "no": "193",
+  "glassType": "coupe",
+  "abv": "17 %",
+  "name": {
+   "de": "Brandy Alexander",
+   "it": "Brandy Alexander",
+   "en": "Brandy Alexander",
+   "el": "Brandy Alexander",
+   "ru": "Бренди Александр"
+  },
+  "sub": {
+   "de": "Cognac, Kakao, Muskat",
+   "it": "Cognac, cacao, noce moscata",
+   "en": "Cognac, cacao, nutmeg",
+   "el": "Κονιάκ, κακάο, μοσχοκάρυδο",
+   "ru": "Коньяк, какао, мускат"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Cognac",
+     "it": "Cognac",
+     "en": "Cognac",
+     "el": "Κονιάκ",
+     "ru": "Коньяк"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Crème de Cacao, dunkel",
+     "it": "Crème de cacao scura",
+     "en": "Dark crème de cacao",
+     "el": "Σκούρο crème de cacao",
+     "ru": "Тёмный крем-де-какао"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm (Sahne)",
+     "it": "Panna fresca",
+     "en": "Fresh cream",
+     "el": "Φρέσκια κρέμα γάλακτος",
+     "ru": "Сливки"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Frisch geriebene Muskatnuss",
+   "it": "Noce moscata grattugiata",
+   "en": "Freshly grated nutmeg",
+   "el": "Φρεσκοτριμμένο μοσχοκάρυδο",
+   "ru": "Свежетёртый мускатный орех"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 15 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Muskatnuss frisch darüber reiben."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 15 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Grattugia sopra la noce moscata fresca."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 15 seconds.",
+    "Double strain into the chilled coupe.",
+    "Grate fresh nutmeg over the top."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 15 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Τρίψε φρέσκο μοσχοκάρυδο από πάνω."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 15 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Натрите сверху свежий мускатный орех."
+   ]
+  },
+  "tip": {
+   "de": "Muskat immer frisch reiben – das Aroma macht den Drink.",
+   "it": "Grattugia sempre la noce moscata al momento: è il suo profumo a fare il drink.",
+   "en": "Always grate the nutmeg fresh – its aroma makes the drink.",
+   "el": "Τρίβε πάντα φρέσκο μοσχοκάρυδο – το άρωμά του κάνει το ποτό.",
+   "ru": "Мускат всегда натирайте свежим — его аромат и делает напиток."
+  },
+  "all": {
+   "de": "Milch (Rahm)",
+   "it": "Latte (panna)",
+   "en": "Milk (cream)",
+   "el": "Γάλα (κρέμα)",
+   "ru": "Молоко (сливки)"
+  },
+  "ori": {
+   "de": "USA, 1920er",
+   "it": "USA, anni 1920",
+   "en": "USA, 1920s",
+   "el": "ΗΠΑ, δεκαετία 1920",
+   "ru": "США, 1920-е"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "gca",
+  "band": "09",
+  "no": "194",
+  "glassType": "coupe",
+  "abv": "13 %",
+  "name": {
+   "de": "Golden Cadillac",
+   "it": "Golden Cadillac",
+   "en": "Golden Cadillac",
+   "el": "Golden Cadillac",
+   "ru": "Голден кадиллак"
+  },
+  "sub": {
+   "de": "Vanille, Anis, Kakao",
+   "it": "Vaniglia, anice, cacao",
+   "en": "Vanilla, anise, cacao",
+   "el": "Βανίλια, γλυκάνισο, κακάο",
+   "ru": "Ваниль, анис, какао"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Galliano",
+     "it": "Galliano",
+     "en": "Galliano",
+     "el": "Galliano",
+     "ru": "Гальяно"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Crème de Cacao, weiss",
+     "it": "Crème de cacao bianca",
+     "en": "White crème de cacao",
+     "el": "Λευκό crème de cacao",
+     "ru": "Белый крем-де-какао"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm (Sahne)",
+     "it": "Panna fresca",
+     "en": "Fresh cream",
+     "el": "Φρέσκια κρέμα γάλακτος",
+     "ru": "Сливки"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Gekühlte Coupe",
+   "it": "Coppa raffreddata",
+   "en": "Chilled coupe",
+   "el": "Παγωμένη coupe",
+   "ru": "Охлаждённое купе"
+  },
+  "ice": {
+   "de": "Nur zum Shaken",
+   "it": "Solo per shakerare",
+   "en": "For shaking only",
+   "el": "Μόνο για το shake",
+   "ru": "Только для шейка"
+  },
+  "tech": {
+   "de": "Shaken, doppelt abseihen",
+   "it": "Shake, doppia filtrazione",
+   "en": "Shake, double strain",
+   "el": "Shake, διπλό σούρωμα",
+   "ru": "Шейк, двойная фильтрация"
+  },
+  "garn": {
+   "de": "Orangenzeste & etwas Zimt",
+   "it": "Scorza d'arancia e un pizzico di cannella",
+   "en": "Orange zest & a pinch of cinnamon",
+   "el": "Ξύσμα πορτοκαλιού & λίγη κανέλα",
+   "ru": "Апельсиновая цедра и щепотка корицы"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 15 Sekunden kräftig shaken.",
+    "Doppelt in die gekühlte Coupe abseihen.",
+    "Etwas Zimt darüberstreuen, Orangenzeste an den Rand."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 15 secondi.",
+    "Filtra due volte nella coppa fredda.",
+    "Spolvera un po' di cannella e metti la scorza d'arancia sul bordo."
+   ],
+   "en": [
+    "Shake all ingredients hard with ice for 15 seconds.",
+    "Double strain into the chilled coupe.",
+    "Dust with cinnamon and add the orange zest to the rim."
+   ],
+   "el": [
+    "Κάνε δυνατό shake όλα τα υλικά με πάγο για 15 δευτερόλεπτα.",
+    "Σούρωσε δύο φορές στην παγωμένη coupe.",
+    "Πασπάλισε λίγη κανέλα και βάλε το ξύσμα στο χείλος."
+   ],
+   "ru": [
+    "Интенсивно встряхивайте все ингредиенты со льдом 15 секунд.",
+    "Дважды процедите в охлаждённое купе.",
+    "Посыпьте корицей, цедру — на край."
+   ]
+  },
+  "tip": {
+   "de": "Galliano ist der Star – ein italienischer Kräuterlikör mit Vanille.",
+   "it": "La star è il Galliano, liquore italiano alle erbe e vaniglia.",
+   "en": "Galliano is the star – an Italian herbal liqueur with vanilla.",
+   "el": "Πρωταγωνιστής είναι το Galliano, ιταλικό λικέρ με βότανα και βανίλια.",
+   "ru": "Главный герой — Гальяно, итальянский травяной ликёр с ванилью."
+  },
+  "all": {
+   "de": "Milch (Rahm)",
+   "it": "Latte (panna)",
+   "en": "Milk (cream)",
+   "el": "Γάλα (κρέμα)",
+   "ru": "Молоко (сливки)"
+  },
+  "ori": {
+   "de": "Kalifornien, 1952",
+   "it": "California, 1952",
+   "en": "California, 1952",
+   "el": "Καλιφόρνια, 1952",
+   "ru": "Калифорния, 1952"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "bus",
+  "band": "09",
+  "no": "195",
+  "glassType": "highball",
+  "abv": "9 %",
+  "name": {
+   "de": "Bushwacker",
+   "it": "Bushwacker",
+   "en": "Bushwacker",
+   "el": "Bushwacker",
+   "ru": "Бушвакер"
+  },
+  "sub": {
+   "de": "Gefroren, Schokolade, Kokos",
+   "it": "Frozen, cioccolato, cocco",
+   "en": "Frozen, chocolate, coconut",
+   "el": "Frozen, σοκολάτα, καρύδα",
+   "ru": "Фроузен, шоколад, кокос"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Dunkler Rum",
+     "it": "Rum scuro",
+     "en": "Dark rum",
+     "el": "Σκούρο ρούμι",
+     "ru": "Тёмный ром"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Kaffeelikör",
+     "it": "Liquore al caffè",
+     "en": "Coffee liqueur",
+     "el": "Λικέρ καφέ",
+     "ru": "Кофейный ликёр"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Crème de Cacao, dunkel",
+     "it": "Crème de cacao scura",
+     "en": "Dark crème de cacao",
+     "el": "Σκούρο crème de cacao",
+     "ru": "Тёмный крем-де-какао"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Kokoscreme",
+     "it": "Crema di cocco",
+     "en": "Coconut cream",
+     "el": "Κρέμα καρύδας",
+     "ru": "Кокосовые сливки"
+    }
+   ],
+   [
+    60,
+    {
+     "de": "Vollmilch",
+     "it": "Latte intero",
+     "en": "Whole milk",
+     "el": "Πλήρες γάλα",
+     "ru": "Цельное молоко"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Hurricane-Glas",
+   "it": "Bicchiere hurricane",
+   "en": "Hurricane glass",
+   "el": "Ποτήρι hurricane",
+   "ru": "Бокал харрикейн"
+  },
+  "ice": {
+   "de": "1 Becher Eis zum Mixen",
+   "it": "1 tazza di ghiaccio per frullare",
+   "en": "1 cup of ice for blending",
+   "el": "1 φλιτζάνι πάγο για το μπλέντερ",
+   "ru": "1 стакан льда для блендера"
+  },
+  "tech": {
+   "de": "Im Blender gemixt",
+   "it": "Frullato nel blender",
+   "en": "Blended",
+   "el": "Στο μπλέντερ",
+   "ru": "Блендер"
+  },
+  "garn": {
+   "de": "Schokoladensauce im Glas, Schlagrahm, Schokoraspeln",
+   "it": "Salsa al cioccolato nel bicchiere, panna montata, scaglie di cioccolato",
+   "en": "Chocolate sauce in the glass, whipped cream, chocolate shavings",
+   "el": "Σάλτσα σοκολάτας στο ποτήρι, σαντιγί, τρίμμα σοκολάτας",
+   "ru": "Шоколадный соус в бокале, взбитые сливки, шоколадная стружка"
+  },
+  "steps": {
+   "de": [
+    "Schokoladensauce innen am Glas herunterlaufen lassen.",
+    "Alle Zutaten mit dem Eis glatt mixen.",
+    "Ins Glas giessen.",
+    "Mit Schlagrahm und Schokoraspeln krönen."
+   ],
+   "it": [
+    "Fai colare la salsa al cioccolato all'interno del bicchiere.",
+    "Frulla tutti gli ingredienti con il ghiaccio fino a renderli lisci.",
+    "Versa nel bicchiere.",
+    "Completa con panna montata e scaglie di cioccolato."
+   ],
+   "en": [
+    "Drizzle chocolate sauce down the inside of the glass.",
+    "Blend all ingredients with the ice until smooth.",
+    "Pour into the glass.",
+    "Top with whipped cream and chocolate shavings."
+   ],
+   "el": [
+    "Άφησε σάλτσα σοκολάτας να τρέξει στο εσωτερικό του ποτηριού.",
+    "Χτύπησε όλα τα υλικά με τον πάγο στο μπλέντερ μέχρι να γίνουν λεία.",
+    "Ρίξε στο ποτήρι.",
+    "Στεφάνωσε με σαντιγί και τρίμμα σοκολάτας."
+   ],
+   "ru": [
+    "Пустите шоколадный соус по внутренней стенке бокала.",
+    "Взбейте все ингредиенты со льдом до однородности.",
+    "Перелейте в бокал.",
+    "Украсьте взбитыми сливками и шоколадной стружкой."
+   ]
+  },
+  "tip": {
+   "de": "Ein Dessert-Drink – lieber klein servieren.",
+   "it": "Un drink da dessert: meglio servirlo piccolo.",
+   "en": "A dessert drink – better served small.",
+   "el": "Ποτό-επιδόρπιο – καλύτερα σε μικρή ποσότητα.",
+   "ru": "Десертный напиток — лучше подавать небольшую порцию."
+  },
+  "all": {
+   "de": "Milch · enthält Koffein",
+   "it": "Latte · contiene caffeina",
+   "en": "Milk · contains caffeine",
+   "el": "Γάλα · περιέχει καφεΐνη",
+   "ru": "Молоко · содержит кофеин"
+  },
+  "ori": {
+   "de": "Amerikanische Jungferninseln, 1975",
+   "it": "Isole Vergini americane, 1975",
+   "en": "US Virgin Islands, 1975",
+   "el": "Αμερικανικές Παρθένοι Νήσοι, 1975",
+   "ru": "Американские Виргинские острова, 1975"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "mud",
+  "band": "09",
+  "no": "196",
+  "glassType": "rocks",
+  "abv": "15 %",
+  "name": {
+   "de": "Mudslide",
+   "it": "Mudslide",
+   "en": "Mudslide",
+   "el": "Mudslide",
+   "ru": "Мадслайд"
+  },
+  "sub": {
+   "de": "Kaffee, Irish Cream, Wodka",
+   "it": "Caffè, Irish cream, vodka",
+   "en": "Coffee, Irish cream, vodka",
+   "el": "Καφές, Irish cream, βότκα",
+   "ru": "Кофе, айриш крим, водка"
+  },
+  "ing": [
+   [
+    30,
+    {
+     "de": "Wodka",
+     "it": "Vodka",
+     "en": "Vodka",
+     "el": "Βότκα",
+     "ru": "Водка"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Kaffeelikör",
+     "it": "Liquore al caffè",
+     "en": "Coffee liqueur",
+     "el": "Λικέρ καφέ",
+     "ru": "Кофейный ликёр"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Irish-Cream-Likör",
+     "it": "Liquore Irish cream",
+     "en": "Irish cream liqueur",
+     "el": "Λικέρ Irish cream",
+     "ru": "Ликёр айриш крим"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm (Sahne)",
+     "it": "Panna fresca",
+     "en": "Fresh cream",
+     "el": "Φρέσκια κρέμα γάλακτος",
+     "ru": "Сливки"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Tumbler",
+   "it": "Tumbler basso",
+   "en": "Rocks glass",
+   "el": "Ποτήρι rocks",
+   "ru": "Олд фэшн"
+  },
+  "ice": {
+   "de": "Viele Eiswürfel",
+   "it": "Molti cubetti",
+   "en": "Plenty of cubes",
+   "el": "Πολλά παγάκια",
+   "ru": "Много кубиков льда"
+  },
+  "tech": {
+   "de": "Shaken, auf Eis",
+   "it": "Shake, su ghiaccio",
+   "en": "Shake, over ice",
+   "el": "Shake, πάνω σε πάγο",
+   "ru": "Шейк, на лёд"
+  },
+  "garn": {
+   "de": "Schokoraspeln",
+   "it": "Scaglie di cioccolato",
+   "en": "Chocolate shavings",
+   "el": "Τρίμμα σοκολάτας",
+   "ru": "Шоколадная стружка"
+  },
+  "steps": {
+   "de": [
+    "Alle Zutaten mit Eis 12 Sekunden shaken.",
+    "Auf frisches Eis in den Tumbler abseihen.",
+    "Schokoraspeln darüberstreuen."
+   ],
+   "it": [
+    "Shakera tutti gli ingredienti con ghiaccio per 12 secondi.",
+    "Filtra nel tumbler su ghiaccio nuovo.",
+    "Spolvera con scaglie di cioccolato."
+   ],
+   "en": [
+    "Shake all ingredients with ice for 12 seconds.",
+    "Strain into the rocks glass over fresh ice.",
+    "Sprinkle with chocolate shavings."
+   ],
+   "el": [
+    "Κάνε shake όλα τα υλικά με πάγο για 12 δευτερόλεπτα.",
+    "Σούρωσε στο ποτήρι rocks πάνω σε φρέσκο πάγο.",
+    "Πασπάλισε τρίμμα σοκολάτας."
+   ],
+   "ru": [
+    "Встряхивайте все ингредиенты со льдом 12 секунд.",
+    "Процедите в олд фэшн на свежий лёд.",
+    "Посыпьте шоколадной стружкой."
+   ]
+  },
+  "tip": {
+   "de": "Gefrorene Variante: mit 1 Becher Eis im Blender mixen und mit Schokoladensauce servieren.",
+   "it": "Versione frozen: frulla con 1 tazza di ghiaccio e servi con salsa al cioccolato.",
+   "en": "Frozen version: blend with a cup of ice and serve with chocolate sauce.",
+   "el": "Εκδοχή frozen: χτύπησέ το στο μπλέντερ με 1 φλιτζάνι πάγο και σέρβιρε με σάλτσα σοκολάτας.",
+   "ru": "Фроузен-версия: взбейте с 1 стаканом льда и подайте с шоколадным соусом."
+  },
+  "all": {
+   "de": "Milch · enthält Koffein",
+   "it": "Latte · contiene caffeina",
+   "en": "Milk · contains caffeine",
+   "el": "Γάλα · περιέχει καφεΐνη",
+   "ru": "Молоко · содержит кофеин"
+  },
+  "ori": {
+   "de": "Grand Cayman, 1970er",
+   "it": "Grand Cayman, anni 1970",
+   "en": "Grand Cayman, 1970s",
+   "el": "Γκραντ Κέιμαν, δεκαετία 1970",
+   "ru": "Большой Кайман, 1970-е"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ },
+ {
+  "id": "iri",
+  "band": "09",
+  "no": "197",
+  "glassType": "wine",
+  "abv": "11 %",
+  "name": {
+   "de": "Irish Coffee",
+   "it": "Irish Coffee",
+   "en": "Irish Coffee",
+   "el": "Irish Coffee",
+   "ru": "Айриш кофе"
+  },
+  "sub": {
+   "de": "Heiss, Whiskey, kalter Rahm",
+   "it": "Caldo, whiskey, panna fredda",
+   "en": "Hot, whiskey, cold cream",
+   "el": "Ζεστό, ουίσκι, κρύα κρέμα",
+   "ru": "Горячий, виски, холодные сливки"
+  },
+  "ing": [
+   [
+    40,
+    {
+     "de": "Irish Whiskey",
+     "it": "Irish whiskey",
+     "en": "Irish whiskey",
+     "el": "Ιρλανδικό ουίσκι",
+     "ru": "Ирландский виски"
+    }
+   ],
+   [
+    15,
+    {
+     "de": "Brauner Zuckersirup (Demerara)",
+     "it": "Sciroppo di zucchero di canna (demerara)",
+     "en": "Demerara sugar syrup",
+     "el": "Σιρόπι καστανής ζάχαρης (demerara)",
+     "ru": "Сироп из тростникового сахара (демерара)"
+    }
+   ],
+   [
+    90,
+    {
+     "de": "Heisser Filterkaffee",
+     "it": "Caffè filtro caldo",
+     "en": "Hot filter coffee",
+     "el": "Ζεστός καφές φίλτρου",
+     "ru": "Горячий фильтр-кофе"
+    }
+   ],
+   [
+    30,
+    {
+     "de": "Rahm, leicht geschlagen",
+     "it": "Panna leggermente montata",
+     "en": "Lightly whipped cream",
+     "el": "Ελαφρά χτυπημένη κρέμα",
+     "ru": "Слегка взбитые сливки"
+    }
+   ]
+  ],
+  "glass": {
+   "de": "Irish-Coffee-Glas (vorgewärmt)",
+   "it": "Bicchiere Irish coffee (riscaldato)",
+   "en": "Irish coffee glass (pre-warmed)",
+   "el": "Ποτήρι Irish coffee (προθερμασμένο)",
+   "ru": "Бокал для айриш кофе (подогретый)"
+  },
+  "ice": {
+   "de": "Ohne Eis",
+   "it": "Senza ghiaccio",
+   "en": "No ice",
+   "el": "Χωρίς πάγο",
+   "ru": "Без льда"
+  },
+  "tech": {
+   "de": "Direkt im Glas",
+   "it": "Costruito nel bicchiere",
+   "en": "Built in glass",
+   "el": "Απευθείας στο ποτήρι",
+   "ru": "Билд в бокале"
+  },
+  "garn": {
+   "de": "Keine – oder 1 Kaffeebohne",
+   "it": "Nessuna – o 1 chicco di caffè",
+   "en": "None – or 1 coffee bean",
+   "el": "Καμία – ή 1 κόκκος καφέ",
+   "ru": "Нет — или 1 кофейное зерно"
+  },
+  "steps": {
+   "de": [
+    "Glas mit heissem Wasser vorwärmen, Wasser weggiessen.",
+    "Zuckersirup und Whiskey hineingeben, mit heissem Kaffee auffüllen und umrühren.",
+    "Den leicht geschlagenen Rahm über einen Löffelrücken auf den Kaffee gleiten lassen.",
+    "Nicht umrühren – durch den kalten Rahm trinken."
+   ],
+   "it": [
+    "Scalda il bicchiere con acqua calda e svuotalo.",
+    "Metti sciroppo e whiskey, completa con caffè caldo e mescola.",
+    "Fai scivolare la panna leggermente montata sul caffè con il dorso di un cucchiaio.",
+    "Non mescolare: si beve attraverso la panna fredda."
+   ],
+   "en": [
+    "Warm the glass with hot water, then empty it.",
+    "Add syrup and whiskey, top with hot coffee and stir.",
+    "Float the lightly whipped cream on top over the back of a spoon.",
+    "Don't stir – sip the coffee through the cold cream."
+   ],
+   "el": [
+    "Ζέστανε το ποτήρι με ζεστό νερό και άδειασέ το.",
+    "Βάλε σιρόπι και ουίσκι, συμπλήρωσε με ζεστό καφέ και ανακάτεψε.",
+    "Άφησε την ελαφρά χτυπημένη κρέμα να γλιστρήσει πάνω από την πλάτη ενός κουταλιού.",
+    "Μην ανακατέψεις – πίνεται μέσα από την κρύα κρέμα."
+   ],
+   "ru": [
+    "Прогрейте бокал горячей водой, воду вылейте.",
+    "Добавьте сироп и виски, долейте горячий кофе и перемешайте.",
+    "По обратной стороне ложки выложите слегка взбитые сливки.",
+    "Не перемешивайте — пейте кофе сквозь холодные сливки."
+   ]
+  },
+  "tip": {
+   "de": "Der Rahm darf nicht steif sein – nur so dick, dass er gerade noch fliesst. Dann bleibt er oben.",
+   "it": "La panna non deve essere ferma: solo densa quanto basta per scorrere ancora. Così resta in superficie.",
+   "en": "The cream must not be stiff – just thick enough to still pour. That way it floats.",
+   "el": "Η κρέμα δεν πρέπει να είναι σφιχτή – μόνο τόσο πηχτή ώστε να ρέει ακόμα. Έτσι μένει από πάνω.",
+   "ru": "Сливки не должны быть густыми — ровно настолько, чтобы ещё текли. Тогда они держатся сверху."
+  },
+  "all": {
+   "de": "Milch · enthält Koffein",
+   "it": "Latte · contiene caffeina",
+   "en": "Milk · contains caffeine",
+   "el": "Γάλα · περιέχει καφεΐνη",
+   "ru": "Молоко · содержит кофеин"
+  },
+  "ori": {
+   "de": "Foynes, Irland, 1943",
+   "it": "Foynes, Irlanda, 1943",
+   "en": "Foynes, Ireland, 1943",
+   "el": "Φόινς, Ιρλανδία, 1943",
+   "ru": "Фойнс, Ирландия, 1943"
+  },
+  "bandName": {
+   "de": "Cremig & Kaffee",
+   "it": "Cremosi & caffè",
+   "en": "Creamy & coffee",
+   "el": "Κρεμώδη & καφές",
+   "ru": "Сливочные и кофейные"
+  },
+  "hasPhoto": true,
+  "status": "draft – Sergio review"
+ }
+]
