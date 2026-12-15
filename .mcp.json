@@ -2,10 +2,19 @@
   "mcpServers": {
     "memory": {
       "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.2"],
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-memory@2.2.2"
+      ],
       "env": {
         "MEMORY_FILE_PATH": "${CLAUDE_PROJECT_DIR:-/home/user/Dr.Byte}/memory/dr-byte-memory.jsonl"
       }
+    },
+    "youtube-uploader": {
+      "command": "bash",
+      "args": [
+        "${CLAUDE_PROJECT_DIR:-/home/user/Dr.Byte}/scripts/yt_uploader_mcp.sh"
+      ]
     }
   }
 }
