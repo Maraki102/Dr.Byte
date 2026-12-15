@@ -15,8 +15,8 @@
 - Voice and rules: `.claude/youtube/voice.md`; format: `shorts/FORMULA.md`;
   character: `shorts/DR-BYTE-BIBLE.md`; plan: `shorts/MASTER-PLAN-90-DAYS.md`.
 - YouTube skills live in `.claude/skills/yt-*` and read the project `voice.md`.
-- A daily scheduled task prepares the Short package and waits for two OKs:
-  OK #1 before generating the video, OK #2 before publishing.
+- A daily scheduled task (13:43 Europe/Zurich) runs the free `/autopilot` on the topic of the day from `shorts/PLAN-*.md`,
+  uploads it Private and asks for OK #2 to publish at 18:00. Paid tools still need an OK first.
 
 ## YouTube autopilot (`/autopilot [topic]`)
 Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>/`, `shorts/<slug>/`,
