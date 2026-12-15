@@ -1,0 +1,133 @@
+{
+  "channel": "@Wendoverproductions",
+  "date": "2026-12-15",
+  "source": "yt-dlp flat listing",
+  "videos_scanned": 60,
+  "with_views": 60,
+  "gaps": [
+    "shorts: listing failed (ERROR: [youtube:tab] @Wendoverproductions: This channel does not have a shorts tab)",
+    "no captions for yIZRffLA294 (blocked or none); paste them or use the transcript MCP",
+    "no captions for RckX1yiVPIE (blocked or none); paste them or use the transcript MCP",
+    "no captions for BD-rLIz9XUo (blocked or none); paste them or use the transcript MCP",
+    "no captions for HuMxQzX0uso (blocked or none); paste them or use the transcript MCP"
+  ],
+  "missing_view_ids": [],
+  "outliers": [
+    {
+      "id": "yIZRffLA294",
+      "title": "How the Trucking Industry Got So Terrible",
+      "views": 3900000,
+      "duration": 1211,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=yIZRffLA294",
+      "score": 3.25,
+      "median_of_kind": 1200000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 41,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "how"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "1zzE-Qw5W9c",
+      "title": "How American Cars Got So Bad",
+      "views": 3300000,
+      "duration": 1069,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=1zzE-Qw5W9c",
+      "score": 2.75,
+      "median_of_kind": 1200000.0,
+      "hook_15s": "In late 2008, the CEOs of General Motors, Ford, and Chrysler pulled up to the Russell Senate office building in DC following a 500-mile road trip from Detroit. Each drove one of their company's newest, most fuelefficient hybrid vehicles, a Chevrolet Malibu,",
+      "title_features": {
+        "chars": 28,
+        "words": 6,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "how"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "RckX1yiVPIE",
+      "title": "How Arenas Transform Overnight",
+      "views": 3200000,
+      "duration": 819,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=RckX1yiVPIE",
+      "score": 2.67,
+      "median_of_kind": 1200000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 30,
+        "words": 4,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "how"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "BD-rLIz9XUo",
+      "title": "The Downfall of Southwest Airlines",
+      "views": 2900000,
+      "duration": 1614,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=BD-rLIz9XUo",
+      "score": 2.42,
+      "median_of_kind": 1200000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 34,
+        "words": 5,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "HuMxQzX0uso",
+      "title": "The Logistics of Natural Gas",
+      "views": 2400000,
+      "duration": 1147,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=HuMxQzX0uso",
+      "score": 2.0,
+      "median_of_kind": 1200000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 28,
+        "words": 5,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    }
+  ]
+}

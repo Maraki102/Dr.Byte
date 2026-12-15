@@ -1,0 +1,59 @@
+{
+  "channel": "@BarelySociable",
+  "date": "2026-12-15",
+  "source": "yt-dlp flat listing",
+  "videos_scanned": 34,
+  "with_views": 34,
+  "gaps": [
+    "shorts: listing failed (ERROR: [youtube:tab] @BarelySociable: This channel does not have a shorts tab)",
+    "no captions for GpMP6Nh3FvU (blocked or none); paste them or use the transcript MCP",
+    "no captions for 1VZkiQUzITU (blocked or none); paste them or use the transcript MCP"
+  ],
+  "missing_view_ids": [],
+  "outliers": [
+    {
+      "id": "GpMP6Nh3FvU",
+      "title": "The Dark Side Of The Silk Road",
+      "views": 13000000,
+      "duration": 4485,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=GpMP6Nh3FvU",
+      "score": 5.78,
+      "median_of_kind": 2250000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 30,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "1VZkiQUzITU",
+      "title": "Dream - The Infiltration Of The Dark Net",
+      "views": 4800000,
+      "duration": 3421,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=1VZkiQUzITU",
+      "score": 2.13,
+      "median_of_kind": 2250000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 40,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": true
+      }
+    }
+  ]
+}

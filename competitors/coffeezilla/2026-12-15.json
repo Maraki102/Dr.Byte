@@ -1,0 +1,152 @@
+{
+  "channel": "@Coffeezilla",
+  "date": "2026-12-15",
+  "source": "yt-dlp flat listing",
+  "videos_scanned": 60,
+  "with_views": 59,
+  "gaps": [
+    "videos: 1 of 60 without view counts (use Composio YOUTUBE_GET_VIDEO_DETAILS_BATCH + `ingest` for exact numbers)",
+    "shorts: listing failed (ERROR: [youtube:tab] @Coffeezilla: This channel does not have a shorts tab)",
+    "no captions for cMIgyS34MxA (blocked or none); paste them or use the transcript MCP",
+    "no captions for N3ftBeP16TA (blocked or none); paste them or use the transcript MCP",
+    "no captions for 386p68_lDHA (blocked or none); paste them or use the transcript MCP",
+    "no captions for W4PIkmjwGsQ (blocked or none); paste them or use the transcript MCP",
+    "no captions for 9Ii1ROzeSwU (blocked or none); paste them or use the transcript MCP"
+  ],
+  "missing_view_ids": [
+    "ACijyfS3ya4"
+  ],
+  "outliers": [
+    {
+      "id": "cMIgyS34MxA",
+      "title": "Youtuber Accidentally Exposes the Scam He's Promoting",
+      "views": 12000000,
+      "duration": 844,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=cMIgyS34MxA",
+      "score": 2.5,
+      "median_of_kind": 4800000,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 53,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "N3ftBeP16TA",
+      "title": "Exposing a Podcast Scam",
+      "views": 11000000,
+      "duration": 1267,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=N3ftBeP16TA",
+      "score": 2.29,
+      "median_of_kind": 4800000,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 23,
+        "words": 4,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "386p68_lDHA",
+      "title": "Investigating Logan Paul's Biggest Scam",
+      "views": 11000000,
+      "duration": 1489,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=386p68_lDHA",
+      "score": 2.29,
+      "median_of_kind": 4800000,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 39,
+        "words": 5,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "W4PIkmjwGsQ",
+      "title": "Investigating The President",
+      "views": 10000000,
+      "duration": 3061,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=W4PIkmjwGsQ",
+      "score": 2.08,
+      "median_of_kind": 4800000,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 27,
+        "words": 3,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "9Ii1ROzeSwU",
+      "title": "Exposing the Gambling Epidemic",
+      "views": 10000000,
+      "duration": 2099,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=9Ii1ROzeSwU",
+      "score": 2.08,
+      "median_of_kind": 4800000,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 30,
+        "words": 4,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "dslLBsHkVzE",
+      "title": "Investigating MrBeast",
+      "views": 9900000,
+      "duration": 1481,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=dslLBsHkVzE",
+      "score": 2.06,
+      "median_of_kind": 4800000,
+      "title_features": {
+        "chars": 21,
+        "words": 2,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    }
+  ]
+}

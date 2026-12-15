@@ -1,0 +1,317 @@
+{
+  "channel": "@MagnatesMedia",
+  "date": "2026-12-15",
+  "source": "yt-dlp flat listing",
+  "videos_scanned": 89,
+  "with_views": 60,
+  "gaps": [
+    "shorts: 29 of 29 without view counts (use Composio YOUTUBE_GET_VIDEO_DETAILS_BATCH + `ingest` for exact numbers)",
+    "no captions for 51fWzJ-A5w4 (blocked or none); paste them or use the transcript MCP",
+    "no captions for fNh_GyRbJDA (blocked or none); paste them or use the transcript MCP",
+    "no captions for v2OYxD_7uuI (blocked or none); paste them or use the transcript MCP",
+    "no captions for LgDQG-ZKRFg (blocked or none); paste them or use the transcript MCP",
+    "no captions for x1_a20ZDBlU (blocked or none); paste them or use the transcript MCP"
+  ],
+  "missing_view_ids": [
+    "N6IWoMOSPEU",
+    "3EaFIzdWnm8",
+    "LrE_IznjvUY",
+    "jJ-BUyhNStk",
+    "PiOD0C61UiQ",
+    "xxO81tbylKs",
+    "tnakppz0QNk",
+    "rJyqYxeQtY0",
+    "OXOB8ld1Uv4",
+    "d4hypdMl3G4",
+    "14S5zSomshc",
+    "a_Pzv7CAtGs",
+    "6XDIYVT_aUY",
+    "kAROFCaSY1g",
+    "BO59DylB49A",
+    "Sqh94ds2VW8",
+    "2H8QZEktqgY",
+    "v5iV7Qyb17A",
+    "ammQ5a9ZZZg",
+    "A1zK48vHp3k",
+    "LtFIEyWkSO0",
+    "OPNiWN467yI",
+    "6VQCGzXMTL8",
+    "SfxfjwE8zKo",
+    "bZf7rEF-gUQ",
+    "zpqqZifhFQQ",
+    "Bb3hIogNaGc",
+    "m-bZTnCJ-Yc",
+    "dddajUeIm1U"
+  ],
+  "outliers": [
+    {
+      "id": "51fWzJ-A5w4",
+      "title": "The Secret Chinese Company That Owns Everything",
+      "views": 12000000,
+      "duration": 4726,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=51fWzJ-A5w4",
+      "score": 12.0,
+      "median_of_kind": 1000000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 47,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "secret"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "fNh_GyRbJDA",
+      "title": "Rockefeller: The World’s First Billionaire",
+      "views": 7800000,
+      "duration": 2973,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=fNh_GyRbJDA",
+      "score": 7.8,
+      "median_of_kind": 1000000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 42,
+        "words": 6,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "v2OYxD_7uuI",
+      "title": "The Homeless Teen Who Created Louis Vuitton",
+      "views": 5300000,
+      "duration": 936,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=v2OYxD_7uuI",
+      "score": 5.3,
+      "median_of_kind": 1000000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 43,
+        "words": 7,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "LgDQG-ZKRFg",
+      "title": "Ponzi: The Financial Idiot Who Scammed the World",
+      "views": 4600000,
+      "duration": 1199,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=LgDQG-ZKRFg",
+      "score": 4.6,
+      "median_of_kind": 1000000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 48,
+        "words": 8,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "x1_a20ZDBlU",
+      "title": "J.P. Morgan: The Man Who Owned America",
+      "views": 4300000,
+      "duration": 1134,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=x1_a20ZDBlU",
+      "score": 4.3,
+      "median_of_kind": 1000000.0,
+      "hook_15s": null,
+      "title_features": {
+        "chars": 38,
+        "words": 8,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "gHXaUDx7P0Y",
+      "title": "How A Kid With $0 Created Nike",
+      "views": 4000000,
+      "duration": 2038,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=gHXaUDx7P0Y",
+      "score": 4.0,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 30,
+        "words": 7,
+        "number": true,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "how"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "MhspjNiER9Q",
+      "title": "The CRAZY Truth About McDonald's",
+      "views": 2900000,
+      "duration": 2721,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=MhspjNiER9Q",
+      "score": 2.9,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 32,
+        "words": 5,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": true,
+        "curiosity_words": [
+          "truth"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "QJh1LkOM4KY",
+      "title": "The INSANE Story of Domino's Pizza",
+      "views": 2500000,
+      "duration": 2923,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=QJh1LkOM4KY",
+      "score": 2.5,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 34,
+        "words": 6,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": true,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "8uNgfFwbziU",
+      "title": "The INSANE Truth About IKEA",
+      "views": 2300000,
+      "duration": 1863,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=8uNgfFwbziU",
+      "score": 2.3,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 27,
+        "words": 5,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": true,
+        "curiosity_words": [
+          "truth"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "W8faexXg3fo",
+      "title": "The Untold TRUTH of Burger King",
+      "views": 2300000,
+      "duration": 1876,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=W8faexXg3fo",
+      "score": 2.3,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 31,
+        "words": 6,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": true,
+        "curiosity_words": [
+          "truth"
+        ],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "c9Xm1bT50DQ",
+      "title": "The $47 Billion Cult",
+      "views": 2000000,
+      "duration": 7506,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=c9Xm1bT50DQ",
+      "score": 2.0,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 20,
+        "words": 4,
+        "number": true,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [],
+        "ellipsis_or_dash": false
+      }
+    },
+    {
+      "id": "JQeptSh_o7I",
+      "title": "Why Pepsi Went Bankrupt",
+      "views": 2000000,
+      "duration": 1731,
+      "kind": "long",
+      "url": "https://www.youtube.com/watch?v=JQeptSh_o7I",
+      "score": 2.0,
+      "median_of_kind": 1000000.0,
+      "title_features": {
+        "chars": 23,
+        "words": 4,
+        "number": false,
+        "question": false,
+        "you": false,
+        "i_me": false,
+        "caps_word": false,
+        "curiosity_words": [
+          "why"
+        ],
+        "ellipsis_or_dash": false
+      }
+    }
+  ]
+}
