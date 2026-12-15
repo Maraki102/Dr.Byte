@@ -1,5 +1,5 @@
 ---
-description: Full free YouTube pipeline for one topic - trends, script and SEO, video and thumbnail, 3 Shorts, private upload and log
+description: Full free YouTube pipeline for one topic - trends, script with open loops and end-screen bridge, prompts, video and thumbnail, 3 Shorts with TikTok/Reels pack, private upload and log
 argument-hint: "[topic]"
 ---
 
@@ -22,24 +22,33 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 
 ## Step B - Script and packaging
 1. Write the spoken script for the main video (60-180 s unless Maria asked otherwise): hook in the first
-   5 seconds, something new every 3-4 seconds, Dr. Byte's signature close. Save the words only in
-   `videos/<SLUG>/script.txt` and the full shot plan in `videos/<SLUG>/plan.md`.
-2. Mark 3 self-contained moments (15-50 s each, each with its own hook) for the Shorts.
-3. Title (3 options, best first), description (keyword in the first two lines, chapters if long), 10-15 tags,
+   5 seconds, something new every 3-4 seconds, and **Open Loops**: a small open question at least every
+   30-45 s, each paid off later, the next opened before the last closes (rules in `CLAUDE.md`).
+2. End with Dr. Byte's signature "That'll be fifty euros." and then the **End-Screen Bridge** (last 5-20 s):
+   read `videos/CATALOG.md` (refresh it as its header says if it looks stale), pick the one Dr. Byte video that best continues this topic and write the line that makes the viewer
+   need it. No goodbye, no "subscribe". Save the words only in `videos/<SLUG>/script.txt` and the full shot
+   plan in `videos/<SLUG>/plan.md`, with every `[LOOP n opens/closes @ m:ss]` and `[BRIDGE -> <video id>]` marked.
+   Check before moving on: no gap between loops longer than 45 s, every loop closed.
+3. Mark 3 self-contained moments (15-50 s each) for the Shorts; each needs its own first-second hook and
+   one loop that closes at its end.
+4. Title (3 options, best first), description (keyword in the first two lines, chapters if long), 10-15 tags,
    pinned comment, using the `youtube` / `yt-package` / `yt-seo` skills → `videos/<SLUG>/package.md`.
-4. Show Maria the hook, the title and the script in the chat and continue unless she objects
+5. Show Maria the hook, the title and the script in the chat and continue unless she objects
    (the private upload in Step E is her final check).
 
 ## Step C - Video and thumbnail
 1. Voice: `python3 scripts/voiceover.py videos/<SLUG>/script.txt videos/<SLUG>/ --voice en-US-GuyNeural --rate=-5%`
    → `voice.mp3`, `words.json`, `captions.srt`.
-2. Picture, built to the voice's length, with free tools only:
+2. Prompts first: give every planned scene, still and clip to the `prompt-architect` agent
+   (Agent tool, subagent_type `prompt-architect`, with the slug, the beat, the target tool and the seconds).
+   It saves cinematic prompts in `prompt-vault/<SLUG>/`; build from those, not from the rough idea.
+3. Picture, built to the voice's length, with free tools only:
    - OpenMontage (`~/OpenMontage`, read its `AGENT_GUIDE.md`; pipelines `animated-explainer`, `animation`,
      `documentary-montage`), or the `cinecode` / `hyperframes` skills for code-made animation.
    - Dr. Byte's look: `shorts/ref/dr-byte-reference.jpg`. Never use other creators' footage.
    - Render 16:9 1920x1080 to `videos/<SLUG>/final.mp4` with the voice and captions burned in.
-3. Look at stills from the render (start, middle, end) before calling it done.
-4. Thumbnail: designed HTML/CSS rendered locally to 1920x1080 (free, no AI service):
+4. Look at stills from the render (start, middle, end) before calling it done.
+5. Thumbnail (its text and any scene prompt also come from `prompt-architect`): designed HTML/CSS rendered locally to 1920x1080 (free, no AI service):
    `python3 scripts/thumbnail.py --text "Your *laptop* is lying" --sub "<optional line>" --out thumbnails/<SLUG>-a.jpg`
    and a second variant with `--layout left` (and/or another `--tag`/text) as `thumbnails/<SLUG>-b.jpg`.
    *Stars* mark the yellow word; 2-5 words; Dr. Byte comes from `shorts/ref/dr-byte-reference.jpg`;
@@ -48,14 +57,22 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 ## Step D - Three vertical Shorts
 `python3 scripts/make_shorts.py videos/<SLUG>/final.mp4 --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f> --out shorts/<SLUG>/`
 Check one frame of each Short: captions readable, nothing important in the bottom 20% or right 15%.
-Write a title, description and #shorts tags for each Short into `shorts/<SLUG>/package.md`.
+Social pack for YouTube Shorts, TikTok and Instagram Reels:
+1. `python3 scripts/social_pack.py build shorts/<SLUG>/ --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f>`
+2. Fill every field of `shorts/<SLUG>/social.json` in Dr. Byte's voice (English): on-screen hook (max 8 words,
+   matching `spoken_first_2s`), cover text (2-5 words), loop line, YouTube title + description with #shorts,
+   TikTok caption, Reels caption, 3-5 hashtags, first comment. No fake numbers or fake urgency.
+3. `python3 scripts/social_pack.py check shorts/<SLUG>/` must pass; it writes the copy-paste sheet
+   `shorts/<SLUG>/social.md`. Nothing is posted to TikTok or Instagram by this command.
 
 ## Step E - Upload (Private) and log
-1. Send Maria the finished files with SendUserFile (main video, thumbnail, Shorts).
+1. Send Maria the finished files with SendUserFile (main video, thumbnails, Shorts, `shorts/<SLUG>/social.md`).
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
    `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
    otherwise Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
    Never set a video public in this command: going public needs Maria's explicit OK #2.
-3. Finish `logs/<date>-<SLUG>.md`: video ids and links, files, sources used, what failed, time taken.
-4. Commit the scripts, packages and log (not the large media), push to the working branch, and tell Maria in
+3. Add the new video(s) to the top of `videos/CATALOG.md` (status private), and in the log remind Maria
+   to set the end screen to the bridged video when she makes it public.
+4. Finish `logs/<date>-<SLUG>.md`: video ids and links, files, sources used, what failed, time taken.
+5. Commit the scripts, packages, prompts, catalog and log (not the large media), push to the working branch, and tell Maria in
    Greek: what was made, the private links, and what she needs to approve to make it public.

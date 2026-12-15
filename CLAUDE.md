@@ -29,6 +29,23 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Shorts:** every long video is cut into 3-5 vertical 9:16 Shorts with dynamic word-by-word captions
   (`scripts/make_shorts.py`, FFmpeg). Captions come from the voiceover's word timings; Whisper only
   for footage without our own voiceover.
+- **Open Loops (binge-watch):** every script plants a small open question ("why does it only happen at 2 AM?
+  hold that") at least every 30-45 seconds and pays each one off later; the next loop opens before the
+  previous one closes, so there is never a natural place to leave. Mark them in `plan.md` as
+  `[LOOP n opens/closes @ m:ss]`. Shorts (under 60 s) get one loop: opened in the first 3 seconds,
+  closed in the last 3, and the last line flows back into the first for the replay.
+- **End-Screen Bridge:** no goodbye, no "thanks for watching", no "subscribe". After Dr. Byte's signature
+  "That'll be fifty euros.", the last 5-20 seconds hand the viewer to one specific Dr. Byte video from
+  `videos/CATALOG.md` with a reason to click: a new "patient" or an unanswered question that video solves
+  ("...but the patient in this next file did something worse."). That video goes on the YouTube end screen.
+  If no fitting video exists yet, bridge to the planned next episode and note in the log to update
+  the end screen when it is out.
+- **Social pack:** every Short gets a ready text pack for YouTube Shorts, TikTok and Instagram Reels in
+  `shorts/<slug>/social.json` + `social.md` (on-screen hook, cover text, loop line, captions, 3-5 hashtags,
+  first comment), built and validated with `scripts/social_pack.py`.
+- **Prompts:** before any image, thumbnail, clip or animated scene is generated or rendered, the
+  `prompt-architect` agent turns the idea into a cinematic prompt (light, composition, camera, emotion,
+  rhythm, Dr. Byte character lock) saved in `prompt-vault/<slug>/`. Approved prompts go to `prompt-vault/library.md`.
 - **Voice:** free local voice only, `scripts/voiceover.py` (edge-tts). No paid TTS APIs.
 - **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public,
   through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.

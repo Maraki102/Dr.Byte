@@ -135,5 +135,43 @@ class CompetitorTests(unittest.TestCase):
         self.assertIn("why", f["curiosity_words"])
 
 
+class SocialPackTests(unittest.TestCase):
+    def test_build_and_check(self):
+        sys.path.insert(0, str(HERE))
+        import json as _json
+        import social_pack
+        words = [{"word": w, "start": i * 0.4, "end": i * 0.4 + 0.35}
+                 for i, w in enumerate("Your phone is lying to you about battery health today".split())]
+        with tempfile.TemporaryDirectory() as tmp:
+            wf = Path(tmp) / "words.json"
+            wf.write_text(_json.dumps(words))
+            out = social_pack.build(Path(tmp) / "s", wf, ["0-4"])
+            data = _json.loads(out.read_text())
+            entry = data["shorts"][0]
+            self.assertEqual(entry["file"], "short-1.mp4")
+            self.assertEqual(entry["spoken_first_2s"], "Your phone is lying to")
+            self.assertIn("0 hashtags", " ".join(social_pack.problems(entry)))
+            self.assertEqual(social_pack.check(Path(tmp) / "s"), 1)
+            entry.update({"on_screen_hook": "Your battery is lying", "cover_text": "Battery *lies*",
+                          "loop_line": "And that's why your phone...", "yt_title": "Your battery lies #shorts",
+                          "yt_description": "Diagnosis #shorts", "tiktok_caption": "Diagnosis: denial.",
+                          "reels_caption": "Diagnosis: denial.", "hashtags": ["#tech", "#battery", "#drbyte"],
+                          "first_comment": "Whose phone is at 1% right now?"})
+            (Path(tmp) / "s" / "social.json").write_text(_json.dumps(data))
+            self.assertEqual(social_pack.problems(entry), [])
+            self.assertEqual(social_pack.check(Path(tmp) / "s"), 0)
+            self.assertTrue((Path(tmp) / "s" / "social.md").exists())
+
+    def test_rejects_fake_urgency_and_long_hook(self):
+        sys.path.insert(0, str(HERE))
+        import social_pack
+        e = {"on_screen_hook": "one two three four five six seven eight nine", "tiktok_caption": "Last chance only today",
+             "hashtags": ["#a"], "yt_title": "x"}
+        text = " ".join(social_pack.problems(e))
+        self.assertIn("over 8 words", text)
+        self.assertIn("fake urgency", text)
+        self.assertIn("#shorts missing", text)
+
+
 if __name__ == "__main__":
     unittest.main()
