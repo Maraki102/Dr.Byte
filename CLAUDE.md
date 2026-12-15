@@ -15,8 +15,18 @@
 - Voice and rules: `.claude/youtube/voice.md`; format: `shorts/FORMULA.md`;
   character: `shorts/DR-BYTE-BIBLE.md`; plan: `shorts/MASTER-PLAN-90-DAYS.md`.
 - YouTube skills live in `.claude/skills/yt-*` and read the project `voice.md`.
-- A daily scheduled task (13:43 Europe/Zurich) runs the free `/autopilot` on the topic of the day from `shorts/PLAN-*.md`,
-  uploads it Private and asks for OK #2 to publish at 18:00. Paid tools still need an OK first.
+- A daily scheduled task (13:43 Europe/Zurich) runs the free `/autopilot` on the topic of the day from `shorts/PLAN-*.md`.
+  **Standing OK from Maria (15.12.2026):** the daily Short is published automatically at 18:00 Europe/Zurich
+  (uploaded with a scheduled publish time), no per-video OK #2 needed - but ONLY if every quality and safety
+  gate in `.claude/commands/autopilot.md` passes. Any failed gate: upload stays Private and Maria decides.
+  Other uploads (long videos, extra Shorts) still need OK #2. Paid tools still need an OK first.
+- **Stay safe on YouTube (never get the channel blocked):** at most 1 public Short per day from automation;
+  original voice, script and Dr. Byte in every video (stock B-roll is never the whole video - YouTube's
+  "reused content" rule); no copyrighted music; title/thumbnail must match the video (no misleading metadata);
+  realistic AI shots are disclosed ("altered or synthetic content" setting if the upload tool supports it,
+  otherwise the line "Some scenes are AI-generated." in the description); no medical/financial promises,
+  no real private people, no shocking or violent imagery; varied descriptions and 3-5 hashtags (no tag spam);
+  no links or self-promotion in other channels' comments; Data API calls kept small (one upload, one thumbnail).
 
 ## YouTube autopilot (`/autopilot [topic]`)
 Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>/`, `shorts/<slug>/`,
@@ -64,7 +74,8 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   worked against the channel's own median, and saves lessons to the Memory MCP (`.mcp.json`) and
   `memory/insights.md`. `/autopilot`, `/analyze` and `prompt-architect` read `memory/insights.md` first.
 - **Voice:** free local voice only, `scripts/voiceover.py` (edge-tts). No paid TTS APIs.
-- **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public,
+- **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public
+  (exception: the daily Short under the standing OK above),
   through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.
   Making a video public still needs Maria's explicit OK #2. Every run is logged in `logs/`.
 - **Comments:** `scripts/comments_dub.py comments` builds a reply sheet; replies are posted only after Maria

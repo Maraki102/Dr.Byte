@@ -96,12 +96,29 @@ Social pack for YouTube Shorts, TikTok and Instagram Reels:
 3. `python3 scripts/social_pack.py check shorts/<SLUG>/` must pass; it writes the copy-paste sheet
    `shorts/<SLUG>/social.md`. Nothing is posted to TikTok or Instagram by this command.
 
-## Step E - Upload (Private) and log
+## Step E - Upload (Private, or scheduled 18:00 for the daily Short) and log
 1. Send Maria the finished files with SendUserFile (main video, thumbnails, Shorts, `shorts/<SLUG>/social.md`).
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
    `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
    otherwise Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
    Never set a video public in this command: going public needs Maria's explicit OK #2.
+   **Exception - the daily scheduled Short (standing OK in CLAUDE.md):** it is uploaded with a scheduled publish
+   time of 18:00 Europe/Zurich the same day (`publishAt`; if 18:00 has passed, the next day 18:00), so it goes
+   public by itself - ONLY when every gate below passes. If any gate fails, it stays private, and Maria gets the
+   reason and decides.
+   Gates (all must pass, write each result in the log):
+   a. Facts: every claim has a source in `plan.md`; no invented numbers; no real private person; no medical or
+      financial promise (practical tips only).
+   b. Originality: our own script, voice and Dr. Byte on screen; stock/AI shots cover at most ~70% of the runtime.
+   c. Rights: music is our generated bed (or licence-free); stock only Pixabay/Wikimedia (free licences),
+      credits in the description; no other creators' footage, logos or game footage.
+   d. Packaging: title <= 60 characters and matches the video; thumbnail shows something that is in the video;
+      3-5 hashtags; description first 2 lines carry the search phrase; if realistic AI shots are used, the
+      "altered or synthetic content" setting (when the tool supports it) or the line "Some scenes are AI-generated."
+   e. Technical: 1080x1920, under 60 s, hook in the first second, captions in sync, no text over faces,
+      loudness about -14 LUFS, `python -m unittest scripts/test_autopilot.py` passes.
+   f. Safety: nothing shocking, violent or sexual; scam topics show objects/screens, never a real person as
+      the scammer or victim; at most one public Short from automation per day (check CATALOG for today).
 3. Add the new video(s) to the top of `videos/CATALOG.md` (status private), and in the log remind Maria
    to set the end screen to the bridged video when she makes it public.
 4. Finish `logs/<date>-<SLUG>.md`: video ids and links, files, sources used, what failed, time taken.
