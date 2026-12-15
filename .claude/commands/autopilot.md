@@ -39,8 +39,11 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
    - Dr. Byte's look: `shorts/ref/dr-byte-reference.jpg`. Never use other creators' footage.
    - Render 16:9 1920x1080 to `videos/<SLUG>/final.mp4` with the voice and captions burned in.
 3. Look at stills from the render (start, middle, end) before calling it done.
-4. Thumbnail: `python3 scripts/thumbnail.py --prompt "<scene>" --text "<2-5 words>" --out thumbnails/<SLUG>.jpg`
-   (Pollinations/Flux, free). Make 2 variants; keep text off faces; check it reads at phone size.
+4. Thumbnail: designed HTML/CSS rendered locally to 1920x1080 (free, no AI service):
+   `python3 scripts/thumbnail.py --text "Your *laptop* is lying" --sub "<optional line>" --out thumbnails/<SLUG>-a.jpg`
+   and a second variant with `--layout left` (and/or another `--tag`/text) as `thumbnails/<SLUG>-b.jpg`.
+   *Stars* mark the yellow word; 2-5 words; Dr. Byte comes from `shorts/ref/dr-byte-reference.jpg`;
+   `--image <scene>` adds a background picture. Look at both and check they read at phone size.
 
 ## Step D - Three vertical Shorts
 `python3 scripts/make_shorts.py videos/<SLUG>/final.mp4 --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f> --out shorts/<SLUG>/`

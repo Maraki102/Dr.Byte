@@ -77,11 +77,29 @@ class Video(unittest.TestCase):
         with self.assertRaises(ValueError):
             make_shorts.parse_segment("40-12")
 
-    def test_thumbnail_without_network(self):
+    def test_thumbnail_simple_fallback(self):
         with tempfile.TemporaryDirectory() as tmp:
             out = Path(tmp) / "t.jpg"
             subprocess.run([sys.executable, str(HERE / "thumbnail.py"), "--text", "He switched devices",
-                            "--no-ai", "--out", str(out)], check=True, capture_output=True)
+                            "--simple", "--out", str(out)], check=True, capture_output=True)
+            self.assertLess(out.stat().st_size, 2 * 1024 * 1024)
+
+    def test_thumbnail_headline_markup(self):
+        sys.path.insert(0, str(HERE))
+        from thumbnail import headline_html
+        self.assertEqual(headline_html("Your *laptop* lies"), 'Your <span class="hl">laptop</span> lies')
+        self.assertEqual(headline_html("Stop at 100%"), 'Stop at <span class="hl">100%</span>')
+        self.assertNotIn("<b>", headline_html("<b>hi</b> there"))
+
+    def test_thumbnail_html_render(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            out = Path(tmp) / "t.jpg"
+            res = subprocess.run([sys.executable, str(HERE / "thumbnail.py"), "--text", "Your *laptop* is lying",
+                                  "--out", str(out)], capture_output=True, text=True)
+            self.assertEqual(res.returncode, 0, res.stderr)
+            self.assertNotIn("fallback", res.stdout)
+            self.assertEqual(Image.open(out).size, (1920, 1080))
             self.assertLess(out.stat().st_size, 2 * 1024 * 1024)
 
 
