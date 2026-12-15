@@ -20,6 +20,9 @@
   (uploaded with a scheduled publish time), no per-video OK #2 needed - but ONLY if every quality and safety
   gate in `.claude/commands/autopilot.md` passes. Any failed gate: upload stays Private and Maria decides.
   Other uploads (long videos, extra Shorts) still need OK #2. Paid tools still need an OK first.
+- A weekly scheduled task (Saturday 09:47 Europe/Zurich) makes the 10-minute "The Dr. Byte Files" episode listed in
+  `videos/PLAN-LONG-SATURDAYS.md`. **Standing OK from Maria (16.12.2026):** it is published automatically at 19:00
+  Europe/Zurich the same Saturday, under the same gates as the daily Short; any failed gate = Private, Maria decides.
 - **Stay safe on YouTube (never get the channel blocked):** at most 1 public Short per day from automation;
   original voice, script and Dr. Byte in every video (stock B-roll is never the whole video - YouTube's
   "reused content" rule); no copyrighted music; title/thumbnail must match the video (no misleading metadata);
