@@ -280,7 +280,8 @@ def concat(parts: list[Path], out: Path) -> None:
     lst.unlink()
 
 
-def build(plan_path: Path, out: Path, cache: Path) -> dict:
+def build(plan_path: Path, out: Path, cache: Path, size: tuple[int, int] = (1080, 1920)) -> dict:
+    """size = (1080, 1920) for Shorts, (1920, 1080) for long videos."""
     plan = json.loads(plan_path.read_text())
     cache.mkdir(parents=True, exist_ok=True)
     parts_dir = out.parent / "broll-parts"
@@ -308,10 +309,10 @@ def build(plan_path: Path, out: Path, cache: Path) -> dict:
         try:
             raw = download(c["url"], cache / f"{c['id']}-{c['width']}x{c['height']}{ext}")
             if c.get("kind") == "photo":
-                photo_clip(raw, part, need)
+                photo_clip(raw, part, need, *size)
             else:
                 offset = 0.5 if c["duration"] and c["duration"] > need + 1.0 else 0.0  # skip a shaky first frame
-                cut(raw, part, need, offset=offset)
+                cut(raw, part, need, *size, offset=offset)
         except Exception as exc:  # download refused / rate limit / broken file: keep code animation
             shot.setdefault("errors", []).append(f"download {c['source']}: {exc}"[:200])
             shot["source"] = "code"
@@ -343,6 +344,7 @@ def main() -> None:
     b.add_argument("plan")
     b.add_argument("--out", required=True)
     b.add_argument("--cache", default=str(Path.home() / ".cache" / "dr-byte-broll"))
+    b.add_argument("--size", default="1080x1920", help="1080x1920 (Shorts) or 1920x1080 (long videos)")
     a = ap.parse_args()
     load_env()
     if a.cmd == "plan":
@@ -354,7 +356,7 @@ def main() -> None:
         print(f"{len(shots)} shots -> {a.out} (edit the queries, then run build)")
     else:
         try:
-            build(Path(a.plan), Path(a.out), Path(a.cache))
+            build(Path(a.plan), Path(a.out), Path(a.cache), tuple(int(x) for x in a.size.lower().split("x")))
         except Exception as exc:
             print(f"FAILED: {exc}")
             sys.exit(1)
