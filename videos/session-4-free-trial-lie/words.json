@@ -1,0 +1,547 @@
+[
+ {
+  "word": "You're",
+  "start": 0.098,
+  "end": 0.338
+ },
+ {
+  "word": "paying",
+  "start": 0.362,
+  "end": 0.663
+ },
+ {
+  "word": "for",
+  "start": 0.687,
+  "end": 0.843
+ },
+ {
+  "word": "something",
+  "start": 0.867,
+  "end": 1.252
+ },
+ {
+  "word": "you",
+  "start": 1.264,
+  "end": 1.372
+ },
+ {
+  "word": "forgot",
+  "start": 1.396,
+  "end": 1.781
+ },
+ {
+  "word": "exists",
+  "start": 1.805,
+  "end": 2.406
+ },
+ {
+  "word": "And",
+  "start": 3.245,
+  "end": 3.425
+ },
+ {
+  "word": "it's",
+  "start": 3.45,
+  "end": 3.606
+ },
+ {
+  "word": "not",
+  "start": 3.618,
+  "end": 3.858
+ },
+ {
+  "word": "the",
+  "start": 3.882,
+  "end": 3.99
+ },
+ {
+  "word": "gym",
+  "start": 4.002,
+  "end": 4.423
+ },
+ {
+  "word": "Session",
+  "start": 5.264,
+  "end": 5.745
+ },
+ {
+  "word": "four",
+  "start": 5.769,
+  "end": 6.25
+ },
+ {
+  "word": "Kevin",
+  "start": 7.091,
+  "end": 7.44
+ },
+ {
+  "word": "says",
+  "start": 7.464,
+  "end": 7.728
+ },
+ {
+  "word": "he",
+  "start": 7.752,
+  "end": 7.849
+ },
+ {
+  "word": "doesn't",
+  "start": 7.873,
+  "end": 8.209
+ },
+ {
+  "word": "pay",
+  "start": 8.221,
+  "end": 8.437
+ },
+ {
+  "word": "for",
+  "start": 8.45,
+  "end": 8.618
+ },
+ {
+  "word": "subscriptions",
+  "start": 8.63,
+  "end": 9.423
+ },
+ {
+  "word": "Symptom",
+  "start": 10.276,
+  "end": 10.733
+ },
+ {
+  "word": "one",
+  "start": 10.757,
+  "end": 11.022
+ },
+ {
+  "word": "a",
+  "start": 11.214,
+  "end": 11.274
+ },
+ {
+  "word": "free",
+  "start": 11.298,
+  "end": 11.514
+ },
+ {
+  "word": "trial",
+  "start": 11.538,
+  "end": 11.887
+ },
+ {
+  "word": "from",
+  "start": 11.911,
+  "end": 12.067
+ },
+ {
+  "word": "March",
+  "start": 12.091,
+  "end": 12.524
+ },
+ {
+  "word": "I'll",
+  "start": 13.365,
+  "end": 13.63
+ },
+ {
+  "word": "cancel",
+  "start": 13.654,
+  "end": 14.074
+ },
+ {
+  "word": "tomorrow",
+  "start": 14.099,
+  "end": 14.651
+ },
+ {
+  "word": "Symptom",
+  "start": 15.505,
+  "end": 15.974
+ },
+ {
+  "word": "two",
+  "start": 15.998,
+  "end": 16.25
+ },
+ {
+  "word": "three",
+  "start": 16.37,
+  "end": 16.611
+ },
+ {
+  "word": "streaming",
+  "start": 16.635,
+  "end": 17.055
+ },
+ {
+  "word": "apps",
+  "start": 17.079,
+  "end": 17.368
+ },
+ {
+  "word": "one",
+  "start": 17.512,
+  "end": 17.704
+ },
+ {
+  "word": "show",
+  "start": 17.728,
+  "end": 18.065
+ },
+ {
+  "word": "on",
+  "start": 18.233,
+  "end": 18.365
+ },
+ {
+  "word": "repeat",
+  "start": 18.377,
+  "end": 18.882
+ },
+ {
+  "word": "Symptom",
+  "start": 19.724,
+  "end": 20.192
+ },
+ {
+  "word": "three",
+  "start": 20.216,
+  "end": 20.541
+ },
+ {
+  "word": "a",
+  "start": 20.721,
+  "end": 20.781
+ },
+ {
+  "word": "meditation",
+  "start": 20.793,
+  "end": 21.418
+ },
+ {
+  "word": "app",
+  "start": 21.442,
+  "end": 21.611
+ },
+ {
+  "word": "he",
+  "start": 21.623,
+  "end": 21.743
+ },
+ {
+  "word": "opened",
+  "start": 21.767,
+  "end": 22.067
+ },
+ {
+  "word": "once",
+  "start": 22.091,
+  "end": 22.524
+ },
+ {
+  "word": "Very",
+  "start": 23.365,
+  "end": 23.774
+ },
+ {
+  "word": "relaxing",
+  "start": 23.798,
+  "end": 24.471
+ },
+ {
+  "word": "For",
+  "start": 25.3,
+  "end": 25.577
+ },
+ {
+  "word": "the",
+  "start": 25.601,
+  "end": 25.721
+ },
+ {
+  "word": "app.",
+  "start": 25.733,
+  "end": 26.118
+ },
+ {
+  "word": "Running",
+  "start": 26.959,
+  "end": 27.368
+ },
+ {
+  "word": "diagnosis",
+  "start": 27.38,
+  "end": 28.245
+ },
+ {
+  "word": "Subscription",
+  "start": 29.075,
+  "end": 29.808
+ },
+ {
+  "word": "amnesia",
+  "start": 29.832,
+  "end": 30.457
+ },
+ {
+  "word": "Your",
+  "start": 31.298,
+  "end": 31.538
+ },
+ {
+  "word": "bank",
+  "start": 31.55,
+  "end": 31.827
+ },
+ {
+  "word": "remembers",
+  "start": 31.839,
+  "end": 32.344
+ },
+ {
+  "word": "everything",
+  "start": 32.356,
+  "end": 32.861
+ },
+ {
+  "word": "You",
+  "start": 33.714,
+  "end": 33.99
+ },
+ {
+  "word": "remember",
+  "start": 34.002,
+  "end": 34.459
+ },
+ {
+  "word": "nothing",
+  "start": 34.483,
+  "end": 34.94
+ },
+ {
+  "word": "And",
+  "start": 35.769,
+  "end": 35.925
+ },
+ {
+  "word": "the",
+  "start": 35.95,
+  "end": 36.046
+ },
+ {
+  "word": "thing",
+  "start": 36.07,
+  "end": 36.31
+ },
+ {
+  "word": "Kevin",
+  "start": 36.334,
+  "end": 36.659
+ },
+ {
+  "word": "forgot",
+  "start": 36.683,
+  "end": 37.224
+ },
+ {
+  "word": "Cloud",
+  "start": 38.077,
+  "end": 38.365
+ },
+ {
+  "word": "storage",
+  "start": 38.389,
+  "end": 38.834
+ },
+ {
+  "word": "holding",
+  "start": 39.026,
+  "end": 39.339
+ },
+ {
+  "word": "one",
+  "start": 39.363,
+  "end": 39.543
+ },
+ {
+  "word": "photo",
+  "start": 39.567,
+  "end": 39.94
+ },
+ {
+  "word": "the",
+  "start": 40.096,
+  "end": 40.204
+ },
+ {
+  "word": "free",
+  "start": 40.228,
+  "end": 40.433
+ },
+ {
+  "word": "trial",
+  "start": 40.457,
+  "end": 40.793
+ },
+ {
+  "word": "receipt",
+  "start": 40.805,
+  "end": 41.31
+ },
+ {
+  "word": "That'll",
+  "start": 42.163,
+  "end": 42.548
+ },
+ {
+  "word": "be",
+  "start": 42.572,
+  "end": 42.692
+ },
+ {
+  "word": "fifty",
+  "start": 42.704,
+  "end": 43.089
+ },
+ {
+  "word": "euros",
+  "start": 43.113,
+  "end": 43.678
+ },
+ {
+  "word": "Monthly",
+  "start": 44.507,
+  "end": 45.156
+ },
+ {
+  "word": "Cancel",
+  "start": 45.986,
+  "end": 46.514
+ },
+ {
+  "word": "anytime",
+  "start": 46.526,
+  "end": 47.151
+ },
+ {
+  "word": "The",
+  "start": 48.005,
+  "end": 48.137
+ },
+ {
+  "word": "broke",
+  "start": 48.149,
+  "end": 48.401
+ },
+ {
+  "word": "patient",
+  "start": 48.425,
+  "end": 48.762
+ },
+ {
+  "word": "in",
+  "start": 48.786,
+  "end": 48.858
+ },
+ {
+  "word": "my",
+  "start": 48.882,
+  "end": 48.99
+ },
+ {
+  "word": "last",
+  "start": 49.014,
+  "end": 49.327
+ },
+ {
+  "word": "file",
+  "start": 49.351,
+  "end": 49.615
+ },
+ {
+  "word": "has",
+  "start": 49.627,
+  "end": 49.808
+ },
+ {
+  "word": "it",
+  "start": 49.832,
+  "end": 49.928
+ },
+ {
+  "word": "worse",
+  "start": 49.952,
+  "end": 50.385
+ },
+ {
+  "word": "Check",
+  "start": 51.226,
+  "end": 51.478
+ },
+ {
+  "word": "your",
+  "start": 51.502,
+  "end": 51.635
+ },
+ {
+  "word": "bank",
+  "start": 51.647,
+  "end": 51.887
+ },
+ {
+  "word": "app",
+  "start": 51.911,
+  "end": 52.127
+ },
+ {
+  "word": "because",
+  "start": 52.356,
+  "end": 52.644
+ },
+ {
+  "word": "right",
+  "start": 52.668,
+  "end": 52.861
+ },
+ {
+  "word": "now",
+  "start": 52.885,
+  "end": 53.101
+ },
+ {
+  "word": "you're",
+  "start": 53.317,
+  "end": 53.449
+ },
+ {
+  "word": "paying",
+  "start": 53.474,
+  "end": 53.738
+ },
+ {
+  "word": "for",
+  "start": 53.762,
+  "end": 53.894
+ },
+ {
+  "word": "something",
+  "start": 53.918,
+  "end": 54.243
+ },
+ {
+  "word": "you",
+  "start": 54.255,
+  "end": 54.339
+ },
+ {
+  "word": "forgot",
+  "start": 54.363,
+  "end": 54.712
+ },
+ {
+  "word": "exists",
+  "start": 54.736,
+  "end": 55.276
+ }
+]

@@ -206,5 +206,14 @@ class AudioMixTests(unittest.TestCase):
             self.assertGreater(level(3.0), -60)              # but the bed is there in the pause
 
 
+class PauseGroupingTests(unittest.TestCase):
+    def test_group_breaks_on_pause(self):
+        sys.path.insert(0, str(HERE))
+        from ytlib import group_words
+        w = [{"word": "from", "start": 0.0, "end": 0.2}, {"word": "March", "start": 0.25, "end": 0.6},
+             {"word": "I'll", "start": 1.4, "end": 1.6}, {"word": "cancel", "start": 1.65, "end": 2.0}]
+        self.assertEqual([[x["word"] for x in g] for g in group_words(w)], [["from", "March"], ["I'll", "cancel"]])
+
+
 if __name__ == "__main__":
     unittest.main()

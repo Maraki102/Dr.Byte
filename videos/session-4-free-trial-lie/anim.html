@@ -1,0 +1,194 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Session 4 - The Free Trial Lie</title>
+<style>
+:root{--navy:#071a45;--ink:#020611;--cyan:#4fd8ff;--red:#ff2d3a;--yel:#FFE600;--paper:#f2efe6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:'Inter Display','Inter',sans-serif;color:#fff}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(ellipse at 50% 40%,#123a8c 0%,#071a45 40%,#020611 100%)}
+#grid{inset:-80px;opacity:.5;background-image:linear-gradient(rgba(79,216,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(79,216,255,.10) 1px,transparent 1px);background-size:60px 60px}
+#doc{transform-origin:0 0;will-change:transform}
+#eye{width:360px;height:360px;border-radius:50%;margin:-180px 0 0 -180px;background:radial-gradient(circle,rgba(255,45,58,.75) 0%,rgba(255,45,58,.25) 35%,transparent 70%);mix-blend-mode:screen}
+#vig{inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(2,6,17,.85) 100%)}
+#flash{inset:0;background:var(--cyan);opacity:0}
+.card{background:rgba(7,26,69,.92);border:3px solid rgba(79,216,255,.55);border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.h{font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:.95}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:800}
+.y{color:var(--yel)} .r{color:var(--red)} .c{color:var(--cyan)}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 26px;border-radius:12px;background:var(--red);font:800 40px/1 'JetBrains Mono',monospace;letter-spacing:.12em}
+.pill::before{content:"";width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 14px #fff}
+.stamp{border:10px solid var(--red);color:var(--red);border-radius:18px;padding:10px 30px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;background:rgba(2,6,17,.35)}
+.row{display:flex;justify-content:space-between;font:800 40px/1 'JetBrains Mono',monospace;padding:18px 28px;border-bottom:2px dashed rgba(79,216,255,.25)}
+.avatar{width:150px;height:150px;border-radius:50%;border:5px solid var(--cyan);background-image:url('../../shorts/ref/dr-byte-reference.jpg');background-size:420px;background-position:-170px -60px;box-shadow:0 0 30px rgba(79,216,255,.5)}
+</style></head><body>
+<div id="bg" class="abs"></div><div id="grid" class="abs"></div>
+<img id="doc" class="abs" src="../../shorts/ref/dr-byte-reference.jpg" alt="">
+<div id="eye" class="abs"></div>
+<div id="vig" class="abs"></div>
+
+<!-- 01 hook -->
+<div id="gym" class="abs h" style="left:560px;top:250px;font-size:56px;padding:16px 26px;border-radius:16px;background:rgba(2,6,17,.7);border:3px solid #8899aa;color:#cdd6e0">🏋️ THE GYM<div id="gymS" class="abs" style="left:10px;top:44%;height:10px;background:var(--red);border-radius:6px;width:0"></div></div>
+<div id="charged" class="abs card h" style="left:110px;top:1020px;width:860px;height:170px;display:flex;align-items:center;justify-content:center;font-size:66px;border-color:var(--red)">CHARGED: <span class="y" style="margin:0 14px">€?.??</span> / MONTH</div>
+
+<!-- 02 session -->
+<div id="sess" class="abs" style="left:0;top:150px;width:1080px;text-align:center">
+  <div class="h" style="font-size:170px">SESSION <span class="r">4</span></div>
+  <div class="h y" style="font-size:70px;margin-top:20px">THE FREE TRIAL LIE</div>
+</div>
+<div id="file" class="abs card" style="left:90px;top:560px;width:820px;height:520px;padding:40px 46px">
+  <div class="mono c" style="font-size:34px;letter-spacing:.2em">PATIENT FILE #0004</div>
+  <div class="h" style="font-size:78px;margin-top:34px">NAME: <span id="kev" class="y">KEVIN</span></div>
+  <div class="mono" style="font-size:36px;margin-top:40px;color:#9fb3d1">CLAIM:</div>
+  <div id="claim" class="h" style="font-size:58px;margin-top:14px;line-height:1.05;text-transform:none"></div>
+</div>
+<div id="denial" class="abs stamp" style="left:470px;top:960px;font-size:96px;transform:rotate(-12deg)">DENIAL</div>
+
+<!-- symptom label (03-05) -->
+<div id="sym" class="abs" style="left:90px;top:170px;display:flex;align-items:center;gap:30px"><div class="avatar"></div><div id="symTxt" class="pill">SYMPTOM 1</div></div>
+
+<!-- 03 calendar -->
+<div id="cal" class="abs card" style="left:190px;top:420px;width:700px;height:660px;overflow:hidden;padding:0">
+  <div id="month" class="h" style="background:var(--red);height:150px;display:flex;align-items:center;justify-content:center;font-size:92px">MARCH</div>
+  <div class="h" style="font-size:330px;text-align:center;margin-top:40px">1</div>
+  <div class="mono c" style="text-align:center;font-size:36px;letter-spacing:.15em">FREE TRIAL ENDS</div>
+</div>
+<div id="note" class="abs" style="left:520px;top:1000px;width:360px;padding:30px;background:var(--yel);color:#111;transform:rotate(6deg);box-shadow:0 20px 40px rgba(0,0,0,.5);font:900 50px/1.05 'Inter Display';">“I'll cancel tomorrow.”</div>
+
+<!-- 04 streaming -->
+<div id="tiles" class="abs" style="left:60px;top:470px;width:850px;height:460px">
+  <div class="tile abs card" style="left:0;width:270px;height:440px;padding:22px"></div>
+  <div class="tile abs card" style="left:290px;width:270px;height:440px;padding:22px"></div>
+  <div class="tile abs card" style="left:580px;width:270px;height:440px;padding:22px"></div>
+</div>
+<div id="count" class="abs h" style="left:90px;top:1010px;font-size:70px">WATCHED: <span class="y">9,999×</span></div>
+
+<!-- 05 meditation -->
+<div id="calm" class="abs card" style="left:130px;top:420px;width:780px;height:700px;overflow:hidden;padding:0">
+  <div style="display:flex;align-items:center;gap:30px;padding:36px 40px;border-bottom:3px solid rgba(79,216,255,.4)">
+    <div id="calmIcon" style="width:150px;height:150px;border-radius:36px;background:linear-gradient(135deg,#4fd8ff,#7a5cff);display:flex;align-items:center;justify-content:center;font-size:90px;position:relative">🧘<div id="relax" class="abs" style="right:-30px;top:-30px;font-size:80px">😌</div></div>
+    <div><div class="h" style="font-size:72px">CALM-ISH</div><div id="opened" class="mono y" style="font-size:40px;margin-top:14px">OPENED: 1 TIME</div></div>
+  </div>
+  <div style="height:470px;overflow:hidden;position:relative"><div id="bill" class="abs" style="left:0;right:0;top:0"></div></div>
+</div>
+<div id="forapp" class="abs h" style="left:130px;top:1150px;font-size:62px">VERY RELAXING. <span class="y">FOR THE APP.</span></div>
+
+<!-- 06 scan -->
+<div id="scanTxt" class="abs h" style="left:0;width:1080px;text-align:center;top:200px;font-size:84px;text-shadow:0 0 30px var(--red)"><span class="r">●</span> RUNNING DIAGNOSIS<span id="dots"></span></div>
+<div id="scanLine" class="abs" style="left:0;width:1080px;height:14px;background:var(--red);box-shadow:0 0 50px 20px rgba(255,45,58,.6)"></div>
+
+<!-- 07 amnesia -->
+<div id="amn" class="abs" style="left:0;top:150px;width:1080px;text-align:center"><div class="h" style="font-size:118px">SUBSCRIPTION</div><div class="h r" style="font-size:150px">AMNESIA</div></div>
+<div id="bank" class="abs card" style="left:60px;top:560px;width:450px;height:640px;overflow:hidden;padding:0"><div class="h c" style="font-size:52px;padding:26px 28px;border-bottom:3px solid rgba(79,216,255,.4)">YOUR BANK</div><div id="bankRows"></div></div>
+<div id="you" class="abs card" style="left:530px;top:560px;width:380px;height:640px;text-align:center"><div class="h c" style="font-size:52px;padding:26px 0;border-bottom:3px solid rgba(79,216,255,.4)">YOU</div><div style="font-size:200px;margin-top:40px">🧠</div><div id="bubble" class="h" style="font-size:110px;margin-top:10px">…</div><div id="nothing" class="h r" style="font-size:60px">NOTHING</div></div>
+
+<!-- 08 cloud -->
+<div id="cloud" class="abs card" style="left:90px;top:400px;width:820px;height:760px;padding:0;overflow:hidden">
+  <div class="mono" style="font-size:40px;padding:26px 34px;background:rgba(79,216,255,.15);letter-spacing:.08em">☁ MY CLOUD · <span class="y">1 PHOTO</span></div>
+  <div id="cgrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;padding:34px"></div>
+</div>
+<div id="receipt" class="abs" style="left:230px;top:360px;width:620px;height:860px;background:var(--paper);color:#1a1a1a;border-radius:8px;box-shadow:0 40px 90px rgba(0,0,0,.7);padding:50px 46px;font:800 44px/1.3 'JetBrains Mono',monospace">
+  <div style="text-align:center;font-size:52px;letter-spacing:.2em">RECEIPT</div>
+  <div style="border-top:4px dashed #999;margin:30px 0"></div>
+  <div style="display:flex;justify-content:space-between"><span>FREE TRIAL</span><span>€0.00</span></div>
+  <div style="display:flex;justify-content:space-between;margin-top:18px"><span>DATE</span><span>1 MAR</span></div>
+  <div style="border-top:4px dashed #999;margin:30px 0"></div>
+  <div style="text-align:center;font-size:52px;margin-top:40px;position:relative">CANCEL ANYTIME<div id="ring" class="abs" style="left:-30px;right:-30px;top:-30px;bottom:-30px;border:9px solid var(--red);border-radius:50%"></div></div>
+  <div style="text-align:center;margin-top:70px;font-size:34px;color:#666">THANK YOU FOR<br>FORGETTING</div>
+</div>
+
+<!-- 09 price -->
+<div id="tag" class="abs" style="left:110px;top:820px;width:330px;transform-origin:50% 0">
+  <div style="width:6px;height:90px;background:#ccd;margin:0 auto"></div>
+  <div class="h" style="background:var(--yel);color:#111;border-radius:24px;padding:24px 0;text-align:center;font-size:120px;box-shadow:0 20px 50px rgba(0,0,0,.6)">€50</div>
+  <div id="month2" class="abs h" style="left:150px;top:200px;background:var(--red);color:#fff;font-size:50px;padding:10px 20px;border-radius:12px;transform:rotate(-10deg)">/MONTH</div>
+</div>
+<div id="fine" class="abs mono" style="left:90px;top:1478px;font-size:34px;color:#9fb3d1">CANCEL ANYTIME* &nbsp;<span style="font-size:28px">*cancel button not included</span></div>
+
+<!-- 10 bridge -->
+<div id="folder" class="abs" style="left:110px;top:380px;width:800px">
+  <div class="mono" style="display:inline-block;background:var(--cyan);color:#020611;font-size:36px;padding:16px 30px;border-radius:18px 18px 0 0;letter-spacing:.12em">PREVIOUS FILE</div>
+  <div class="card" style="border-radius:0 28px 28px 28px;padding:44px;height:560px;border-color:var(--cyan)">
+    <div style="display:flex;gap:30px;align-items:center"><div class="avatar"></div><div class="mono c" style="font-size:34px;letter-spacing:.1em">AI THERAPIST<br>CASE FILE</div></div>
+    <div class="h" style="font-size:88px;margin-top:50px;text-transform:none">“Why am I <span class="y">broke?</span>”</div>
+  </div>
+</div>
+<div id="worse" class="abs stamp" style="left:330px;top:930px;font-size:72px;white-space:nowrap;transform:rotate(-10deg)">WORSE CASE</div>
+<div id="check" class="abs h" style="left:0;width:1080px;text-align:center;top:1110px;font-size:84px">CHECK YOUR <span class="y">BANK APP</span></div>
+
+<div id="flash" class="abs"></div>
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,a,d)=>cl((t-a)/d);
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const S=[0,5.25,10.25,15.45,19.65,26.95,29.05,35.75,42.15,47.95,53.3,56];
+const scene=t=>{for(let i=S.length-2;i>=0;i--) if(t>=S[i]) return i+1; return 1};
+function show(el,on,o=1){el.style.opacity=on?o:0;el.style.visibility=on&&o>0.001?'visible':'hidden'}
+function pop(el,t,at,from='translateY(60px)',extra=''){const k=P(t,at,.35);el.style.opacity=k>0?1:0;el.style.visibility=k>0?'visible':'hidden';el.style.transform=k<1?`${from.replace(/-?\d+(\.\d+)?px/g,m=>parseFloat(m)*(1-eo(k))+'px')} scale(${.85+.15*back(k)}) ${extra}`:`${extra}`}
+function stampIn(el,t,at,rot){const k=P(t,at,.22);show(el,k>0);el.style.transform=`rotate(${rot}deg) scale(${1+1.4*(1-eo(k))})`}
+// static content
+const names=['STRMR','FLIXO','WATCHLY'];
+document.querySelectorAll('.tile').forEach((el,i)=>{el.innerHTML=`<div class="mono c" style="font-size:34px">${names[i]}</div><div style="margin-top:22px;height:250px;border-radius:18px;background:linear-gradient(160deg,#2b1055,#7597de);display:flex;flex-direction:column;align-items:center;justify-content:center"><div class="spin" style="font-size:110px">↻</div></div><div class="h" style="font-size:38px;margin-top:20px;text-transform:none">Ep. 4 <span class="y">(again)</span></div>`});
+const months=['JAN','FEB','MAR','APR','MAY','JUN','JUL','AUG','SEP','OCT','NOV','DEC'];
+$('bill').innerHTML=[...months,...months].map(m=>`<div class="row"><span>${m} · CALM-ISH</span><span class="r">−€?.??</span></div>`).join('');
+const brows=['FREE TRIAL','STREAM 1','STREAM 2','STREAM 3','CALM-ISH','CLOUD','???','???'];
+$('bankRows').innerHTML=brows.map(b=>`<div class="row brow" style="font-size:32px;padding:16px 26px"><span>${b}</span><span class="r">−€?.??</span></div>`).join('');
+$('cgrid').innerHTML=Array.from({length:9},(_,i)=>`<div class="cell" style="height:190px;border-radius:16px;border:4px dashed rgba(79,216,255,.35);${i==4?'':''}"></div>`).join('');
+const cells=document.querySelectorAll('.cell');
+const claimText='“I don’t pay for subscriptions.”';
+const calMonths=['MARCH','APRIL','MAY','JUNE','JULY','AUGUST','SEPTEMBER','OCTOBER','NOVEMBER','DECEMBER'];
+
+function placeDoc(s,ix,iy,sx,sy,o){const d=$('doc');d.style.width='1290px';d.style.transform=`translate(${sx-ix*s}px,${sy-iy*s}px) scale(${s})`;show(d,o>0,o);const e=$('eye');e.style.left=(sx+(712-ix)*s)+'px';e.style.top=(sy+(462-iy)*s)+'px';e.style.transform=`scale(${s/1.6})`;return e}
+window.render=function(t){
+  const sc=scene(t);
+  $('grid').style.transform=`translate(${(t*4)%60}px,${(t*4)%60}px)`;
+  // hide all scene elements, then turn on per scene
+  ['gym','charged','sess','file','denial','sym','cal','note','tiles','count','calm','forapp','scanTxt','scanLine','amn','bank','you','cloud','receipt','tag','fine','folder','worse','check'].forEach(id=>show($(id),false));
+  let eye=null, eyeO=0;
+  // flash on cuts
+  let f=0;for(const c of S.slice(1,-1)){const d=t-c;if(d>=0&&d<.13)f=.18*(1-d/.13)}$('flash').style.opacity=f;
+  if(sc===1||sc===11){ // hook + loop return
+    const a=sc===1?0:S[10], k=P(t,a,5.2);
+    eye=placeDoc(1.5+0.17*Math.sin(k*Math.PI/2),650,520,540,640,1);
+    eyeO=.55+.45*Math.max(0,Math.sin((t-a)*Math.PI/.6))*((t-a)<1.2?1:.4);
+    pop($('charged'),t,a+.3);
+    if(sc===1){pop($('gym'),t,3.2,'translateY(-40px)');$('gymS').style.width=(cl((t-3.6)/.2)*92)+'%'}
+  } else if(sc===2){
+    placeDoc(.95,640,640,860,1600,.9); eye=null;
+    stampIn($('sess'),t,5.3,0); pop($('file'),t,6.6);
+    const k=P(t,7.6,1.6);$('claim').textContent=claimText.slice(0,Math.round(k*claimText.length));
+    stampIn($('denial'),t,9.6,-12);
+  } else if(sc>=3&&sc<=5){
+    placeDoc(1,0,0,0,0,0);
+    show($('sym'),true);$('symTxt').textContent='SYMPTOM '+(sc-2);
+    const a=S[sc-1];$('sym').style.transform=`translateX(${-200*(1-eo(P(t,a,.3)))}px)`;
+    if(sc===3){pop($('cal'),t,10.5);const mk=P(t,14.3,1.0);$('month').textContent=calMonths[Math.min(9,Math.floor(mk*10))];pop($('note'),t,13.4,'translateY(80px)','rotate(6deg)')}
+    if(sc===4){pop($('tiles'),t,15.5,'translateY(0px)');document.querySelectorAll('.tile').forEach((el,i)=>{const k=P(t,16.4+i*.3,.3);el.style.opacity=k;el.style.transform=`scale(${.7+.3*back(k)})`});document.querySelectorAll('.spin').forEach(s=>s.style.transform=`rotate(${t*360}deg)`);pop($('count'),t,18.2)}
+    if(sc===5){pop($('calm'),t,19.8);$('bill').style.transform=`translateY(${-((t-19.7)*70)%1104}px)`;show($('opened'),t>=21.8);show($('relax'),t>=25.3);pop($('forapp'),t,23.4)}
+  } else if(sc===6){
+    const k=P(t,27,2.05); eye=placeDoc(2.4+1.6*eo(k),712,462,540,760,1); eyeO=.8+.2*Math.sin(t*20);
+    show($('scanTxt'),true);$('dots').textContent='.'.repeat(1+Math.floor((t*4)%3));
+    show($('scanLine'),true);$('scanLine').style.top=(200+((t-27)*1100)%1400)+'px';
+  } else if(sc===7){
+    placeDoc(1,0,0,0,0,0); stampIn($('amn'),t,29.1,0); pop($('bank'),t,30.9); pop($('you'),t,33.3);
+    document.querySelectorAll('.brow').forEach((r,i)=>{r.style.opacity=t>=31.4+i*.27?1:0});
+    show($('bubble'),t>=33.7); show($('nothing'),t>=34.5);
+  } else if(sc===8){
+    placeDoc(1,0,0,0,0,0);
+    const z=P(t,39.6,.45);
+    pop($('cloud'),t,35.9); $('cloud').style.opacity=1-.75*z;
+    cells.forEach((c,i)=>{if(i===4&&t>=38.1){c.style.border='4px solid var(--yel)';c.style.background='var(--paper)';c.innerHTML='<div class="mono" style="color:#333;font-size:26px;text-align:center;padding-top:70px">receipt.jpg</div>'}else if(i===4){c.style.border='4px dashed rgba(79,216,255,.35)';c.style.background='none';c.innerHTML=''}});
+    if(z>0){show($('receipt'),true);$('receipt').style.transform=`scale(${.3+.7*eo(z)}) rotate(${-4*(1-z)+2}deg)`}
+    const rk=P(t,40.8,.3);$('ring').style.opacity=rk;$('ring').style.transform=`scale(${1.4-.4*eo(rk)})`;
+  } else if(sc===9){
+    eye=placeDoc(1.05,640,560,600,640,1); eyeO=.45;
+    const k=P(t,42.7,.4); show($('tag'),k>0); $('tag').style.transform=`translateY(${-300*(1-eo(k))}px) rotate(${14*Math.sin((t-42.7)*3)*Math.exp(-(t-42.7)*.5)}deg)`;
+    stampIn($('month2'),t,44.5,-10); pop($('fine'),t,46.0);
+  } else if(sc===10){
+    placeDoc(1,0,0,0,0,0); pop($('folder'),t,48.1); stampIn($('worse'),t,50.0,-10); pop($('check'),t,51.2);
+  }
+  const e=$('eye'); show(e,!!eye,eyeO);
+};
+window.__ready=true;
+</script></body></html>

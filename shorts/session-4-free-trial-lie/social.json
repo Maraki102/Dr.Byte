@@ -1,0 +1,25 @@
+{
+  "shorts": [
+    {
+      "short": 1,
+      "file": "short-1.mp4",
+      "segment": "0-55.4",
+      "seconds": 55.4,
+      "spoken_first_2s": "You're paying for something you forgot",
+      "on_screen_hook": "You're paying for something you forgot",
+      "yt_title": "Dr. Byte's Session 4: The Free Trial Lie! 🤖💸 #shorts",
+      "yt_description": "Free trial \"ended\" in March? Your bank disagrees. Diagnosis: subscription amnesia. #shorts",
+      "tiktok_caption": "Session 4. Patient: Kevin. Diagnosis: subscription amnesia. Your bank remembers everything 💸 What's the oldest one you forgot?",
+      "reels_caption": "Session 4: The Free Trial Lie 🤖💸\nKevin \"doesn't pay for subscriptions\". His bank app has notes.\nCheck yours tonight. Then tell me the oldest one you found 👇\nThat'll be fifty euros.",
+      "hashtags": [
+        "#subscriptions",
+        "#freetrial",
+        "#moneyhabits",
+        "#drbyte"
+      ],
+      "first_comment": "What's the oldest subscription you forgot you're paying for? 👀 Worst case gets a free diagnosis.",
+      "cover_text": "The *free trial* lie",
+      "loop_line": "...because right now, you're paying for something you forgot exists."
+    }
+  ]
+}

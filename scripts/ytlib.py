@@ -29,12 +29,14 @@ def words_in_range(words: list[dict], start: float, end: float) -> list[dict]:
 
 
 def group_words(words: list[dict], size: int = 3) -> list[list[dict]]:
-    """Short caption groups; a group also ends at sentence punctuation."""
+    """Short caption groups; a group also ends at sentence punctuation or a spoken pause."""
     groups: list[list[dict]] = []
     cur: list[dict] = []
-    for w in words:
+    for i, w in enumerate(words):
         cur.append(w)
-        if len(cur) >= size or re.search(r"[.!?,;:]$", w["word"]):
+        nxt = words[i + 1] if i + 1 < len(words) else None
+        pause = nxt is not None and nxt["start"] - w["end"] > 0.35  # edge-tts drops punctuation; pauses mark it
+        if len(cur) >= size or pause or re.search(r"[.!?,;:]$", w["word"]):
             groups.append(cur)
             cur = []
     if cur:
