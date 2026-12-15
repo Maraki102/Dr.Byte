@@ -1,0 +1,8 @@
+
+# autopilot media and caches (large files stay out of git)
+__pycache__/
+videos/*/voice.mp3
+videos/*/final.mp4
+videos/*/*/dubbed.mp4
+shorts/*/*.mp4
+shorts/*/*.ass

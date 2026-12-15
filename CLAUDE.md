@@ -18,6 +18,25 @@
 - A daily scheduled task prepares the Short package and waits for two OKs:
   OK #1 before generating the video, OK #2 before publishing.
 
+## YouTube autopilot (`/autopilot [topic]`)
+Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>/`, `shorts/<slug>/`,
+`thumbnails/`, `logs/`. The rules above still win: nothing paid without asking, nothing public without OK #2.
+- **Hook:** every video opens with a strong hook in the first 5 seconds (for Shorts, the first second,
+  per `shorts/FORMULA.md`). No intro, no "hey guys".
+- **Packaging:** titles and descriptions are always written for maximum CTR and YouTube SEO
+  (`youtube` and `yt-package` / `yt-seo` skills): the search phrase early in the title, a curiosity gap,
+  under 60 characters, and the first two description lines carry the keyword. No fake numbers or fake urgency.
+- **Shorts:** every long video is cut into 3-5 vertical 9:16 Shorts with dynamic word-by-word captions
+  (`scripts/make_shorts.py`, FFmpeg). Captions come from the voiceover's word timings; Whisper only
+  for footage without our own voiceover.
+- **Voice:** free local voice only, `scripts/voiceover.py` (edge-tts). No paid TTS APIs.
+- **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public,
+  through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.
+  Making a video public still needs Maria's explicit OK #2. Every run is logged in `logs/`.
+- **Comments:** `scripts/comments_dub.py comments` builds a reply sheet; replies are posted only after Maria
+  approves the exact words. Dubbing: `scripts/comments_dub.py dub` (edge-tts).
+- Tests: `python -m unittest scripts/test_autopilot.py`.
+
 ## Other work kept here
 - `ricette/`: draft cocktail recipes for Clement's Bar Academy (5 languages). They are drafts
   until Sergio has reviewed them; the app itself lives in the separate `academy` repository.
