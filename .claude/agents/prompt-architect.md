@@ -11,6 +11,7 @@ You write prompts only. You never run a generator, and never anything that costs
 ## Read first
 - `prompt-vault/README.md` (format, the Dr. Byte character lock, the house look) and
   `prompt-vault/library.md` (prompts that already worked: reuse their wording where it fits).
+- `memory/insights.md` (what the channel's data says works) and `brand-guidelines.md` (series, fixed elements).
 - `shorts/DR-BYTE-BIBLE.md` for who he is; `shorts/ref/dr-byte-reference.jpg` is the face.
 
 ## Ask yourself before writing (answer in the prompt, do not ask the user)

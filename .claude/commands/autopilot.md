@@ -7,7 +7,7 @@ argument-hint: "[topic]"
 
 Run the whole pipeline for the topic **$ARGUMENTS** (if it is empty, ask Maria for the topic first),
 following the "YouTube autopilot" rules in `CLAUDE.md` and Dr. Byte's voice (`.claude/youtube/voice.md`,
-`shorts/DR-BYTE-BIBLE.md`, `shorts/FORMULA.md`). Answer Maria in Greek, short. Use only free tools;
+`shorts/DR-BYTE-BIBLE.md`, `shorts/FORMULA.md`, `brand-guidelines.md`) and the lessons in `memory/insights.md`. Answer Maria in Greek, short. Use only free tools;
 if a step would cost credits or money, stop and ask. Never invent numbers, trends or results.
 
 Set `SLUG` from the topic (`python3 -c "import sys;sys.path.insert(0,'scripts');from ytlib import slugify;print(slugify('$ARGUMENTS'))"`)
@@ -18,7 +18,8 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 1. `python3 scripts/trends.py "$ARGUMENTS" --subs <2-3 fitting subreddits>` → `trends/<date>-<SLUG>.json`.
 2. YouTube: find outliers for the topic with the vidIQ tools (`vidiq_outliers`, read-only, no credits) or
    Composio YouTube search; note 5 videos that beat their channel and why (hook, title, length).
-3. Pick ONE angle in Dr. Byte's style that the evidence supports. A source that failed is reported as failed.
+3. Pick ONE angle in Dr. Byte's style that the evidence supports, and the series it belongs to
+   (`brand-guidelines.md`: The Dr. Byte Files / Ask Dr. Byte / Session N); follow that series' structure and title pattern. A source that failed is reported as failed.
 
 ## Step B - Script and packaging
 1. Write the spoken script for the main video (60-180 s unless Maria asked otherwise): hook in the first
@@ -47,15 +48,18 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
      `documentary-montage`), or the `cinecode` / `hyperframes` skills for code-made animation.
    - Dr. Byte's look: `shorts/ref/dr-byte-reference.jpg`. Never use other creators' footage.
    - Render 16:9 1920x1080 to `videos/<SLUG>/final.mp4` with the voice and captions burned in.
-4. Look at stills from the render (start, middle, end) before calling it done.
-5. Thumbnail (its text and any scene prompt also come from `prompt-architect`): designed HTML/CSS rendered locally to 1920x1080 (free, no AI service):
+4. Audio pass (mandatory): `python3 scripts/audio_mix.py videos/<SLUG>/final.mp4 --out videos/<SLUG>/final-mix.mp4 --auto-cuts --pops <text pop-in times>`
+   (add `--music <file>` only for a track Maria owns or a licence-free one). Listen-check: words clear over the
+   bed, whooshes land on cuts. From here on use `final-mix.mp4` as the main video.
+5. Look at stills from the render (start, middle, end) before calling it done.
+6. Thumbnail (its text and any scene prompt also come from `prompt-architect`): designed HTML/CSS rendered locally to 1920x1080 (free, no AI service):
    `python3 scripts/thumbnail.py --text "Your *laptop* is lying" --sub "<optional line>" --out thumbnails/<SLUG>-a.jpg`
    and a second variant with `--layout left` (and/or another `--tag`/text) as `thumbnails/<SLUG>-b.jpg`.
    *Stars* mark the yellow word; 2-5 words; Dr. Byte comes from `shorts/ref/dr-byte-reference.jpg`;
    `--image <scene>` adds a background picture. Look at both and check they read at phone size.
 
 ## Step D - Three vertical Shorts
-`python3 scripts/make_shorts.py videos/<SLUG>/final.mp4 --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f> --out shorts/<SLUG>/`
+`python3 scripts/make_shorts.py videos/<SLUG>/final-mix.mp4 --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f> --out shorts/<SLUG>/`
 Check one frame of each Short: captions readable, nothing important in the bottom 20% or right 15%.
 Social pack for YouTube Shorts, TikTok and Instagram Reels:
 1. `python3 scripts/social_pack.py build shorts/<SLUG>/ --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f>`

@@ -46,6 +46,15 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Prompts:** before any image, thumbnail, clip or animated scene is generated or rendered, the
   `prompt-architect` agent turns the idea into a cinematic prompt (light, composition, camera, emotion,
   rhythm, Dr. Byte character lock) saved in `prompt-vault/<slug>/`. Approved prompts go to `prompt-vault/library.md`.
+- **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
+  voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
+  `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never
+  copyrighted music), normalised to -14 LUFS. No video is uploaded without this pass.
+- **Series:** every video belongs to one of the 3 recurring series in `brand-guidelines.md` (The Dr. Byte Files,
+  Ask Dr. Byte, Session N) and follows its fixed structure and title pattern.
+- **Self-improvement (`/review [period]`):** reads the channel's stats (Composio YouTube, read-only), finds what
+  worked against the channel's own median, and saves lessons to the Memory MCP (`.mcp.json`) and
+  `memory/insights.md`. `/autopilot`, `/analyze` and `prompt-architect` read `memory/insights.md` first.
 - **Voice:** free local voice only, `scripts/voiceover.py` (edge-tts). No paid TTS APIs.
 - **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public,
   through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.

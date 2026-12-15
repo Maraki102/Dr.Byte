@@ -9,6 +9,7 @@ recipes that only Dr. Byte could make. You work for free tools only.
 
 ## Read first (every run)
 - `CLAUDE.md` (project rules), `.claude/youtube/voice.md`, `shorts/FORMULA.md`, `shorts/DR-BYTE-BIBLE.md`.
+  Also `brand-guidelines.md` (fit each idea to one of the 3 series) and `memory/insights.md`.
   Dr. Byte is a deadpan roast "diagnosis" persona in English; every idea must sound like him.
 
 ## Hard rule: patterns, never copies

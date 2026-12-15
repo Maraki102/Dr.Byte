@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
 import tempfile
@@ -171,6 +172,38 @@ class SocialPackTests(unittest.TestCase):
         self.assertIn("over 8 words", text)
         self.assertIn("fake urgency", text)
         self.assertIn("#shorts missing", text)
+
+
+class AudioMixTests(unittest.TestCase):
+    def test_sfx_shapes(self):
+        sys.path.insert(0, str(HERE))
+        import audio_mix
+        w, p = audio_mix.make_whoosh(), audio_mix.make_pop()
+        self.assertEqual(w.shape[1], 2)
+        self.assertLessEqual(abs(w).max(), 1.0)
+        self.assertLess(len(p), audio_mix.SR * 0.2)
+
+    def test_mix_ducks_bed_and_detects_cut(self):
+        sys.path.insert(0, str(HERE))
+        import audio_mix
+        with tempfile.TemporaryDirectory() as tmp:
+            src, out = Path(tmp) / "in.mp4", Path(tmp) / "out.mp4"
+            # 4 s: red then blue (a cut at 2 s); a loud tone as "voice" for the first 2 s, then silence
+            subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "color=red:s=320x180:d=2",
+                            "-f", "lavfi", "-i", "color=blue:s=320x180:d=2", "-f", "lavfi", "-i",
+                            "sine=frequency=300:duration=2", "-filter_complex",
+                            "[0:v][1:v]concat=n=2:v=1[v];[2:a]apad=pad_dur=2[a]", "-map", "[v]", "-map", "[a]",
+                            "-t", "4", "-c:v", "libx264", "-c:a", "aac", str(src)], check=True)
+            cuts = audio_mix.detect_cuts(src)
+            self.assertTrue(any(abs(c - 2.0) < 0.2 for c in cuts), cuts)
+            audio_mix.mix(src, out, None, [], [], seed=3)
+
+            def level(start):
+                r = subprocess.run(["ffmpeg", "-hide_banner", "-ss", str(start), "-t", "0.5", "-i", str(out),
+                                    "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True)
+                return float(re.search(r"mean_volume: (-?[0-9.]+) dB", r.stderr).group(1))
+            self.assertGreater(level(1.0), level(3.0) + 6)   # voice clearly above the bed
+            self.assertGreater(level(3.0), -60)              # but the bed is there in the pause
 
 
 if __name__ == "__main__":
