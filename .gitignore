@@ -17,3 +17,11 @@ videos/*/final-mix.mp4
 # local secrets (never commit)
 .env
 .env.*
+!.env.example
+
+# web studio: QA screenshots, deploy state, build output
+web-studio/qa/
+web-studio/sites/*/node_modules/
+web-studio/sites/*/.next/
+.vercel/
+.wrangler/

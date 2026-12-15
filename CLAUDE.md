@@ -86,6 +86,23 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   returns 5 original Dr. Byte ideas. Patterns only: never copy titles, lines, ideas or footage. Data in `competitors/`.
 - Tests: `python -m unittest scripts/test_autopilot.py`.
 
+## Web Studio (`web-studio/`)
+Websites and web apps for clients, free tools only. Details: `web-studio/README.md`.
+- **Stack:** every site or app uses Next.js (App Router, TypeScript), Tailwind CSS and shadcn/ui.
+  New projects start from `web-studio/scripts/new-site.sh <slug> [locale]` (copy of `web-studio/template/`).
+  UI parts come from the `shadcn` MCP / CLI; no other UI kit without asking.
+- **Mobile-first:** design for iPhone first (375-430 px, safe areas, tap targets >= 44 px, no horizontal
+  scroll), then scale up with `sm:`/`lg:`. Fast: static where possible, `next/image`, `next/font`, no heavy libraries.
+- **SEO in every page:** title, meta description, canonical, Open Graph, one `<h1>`, `sitemap.ts`, `robots.ts`,
+  JSON-LD where it fits, correct `<html lang>`.
+- **Switzerland:** for Swiss clients `lang="de-CH"` (or fr-CH / it-CH), Swiss German spelling (ss, never ß),
+  quotes «...», numbers 1'234.50, prices `CHF` (`src/lib/swiss.ts`).
+- **QA before delivery (mandatory):** build, start, run `web-studio/scripts/visual-check.mjs` (iPhone 15,
+  iPhone SE, desktop) or the `playwright` MCP, look at every screenshot myself, fix all errors, and only then
+  show Maria the site with the screenshots. Never deliver a site that has not passed this check.
+- **Hosting:** live demos on the free tiers of Vercel or Cloudflare Pages, only when Maria asks; tokens only
+  as environment network secrets. Client content, logos and photos only from the client or free licences.
+
 ## Other work kept here
 - `ricette/`: draft cocktail recipes for Clement's Bar Academy (5 languages). They are drafts
   until Sergio has reviewed them; the app itself lives in the separate `academy` repository.
