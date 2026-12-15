@@ -33,4 +33,5 @@ Reference image: `shorts/ref/dr-byte-reference.jpg` (attach it whenever the tool
 | Thumbnail | `scripts/thumbnail.py` (HTML/CSS) | free |
 | Animated scene, captions, motion graphics | HyperFrames / OpenMontage / cinecode | free |
 | Photo-real or 3D still | Google Flow (Maria's account) | her plan |
+| Moving clip from a still or text (5 s) | LTX via `scripts/ltx_clip.py` (Hugging Face Space) | free (ZeroGPU quota) |
 | Generated video clip | Flow/Veo, Higgsfield, Seedance | credits: ask Maria first |

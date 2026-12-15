@@ -48,6 +48,12 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
      `documentary-montage`), or the `cinecode` / `hyperframes` skills for code-made animation.
    - Dr. Byte's look: `shorts/ref/dr-byte-reference.jpg`. Never use other creators' footage.
    - Render 16:9 1920x1080 to `videos/<SLUG>/final.mp4` with the voice and captions burned in.
+   - Living shots (LTX, free): for the scenes the prompt architect marks `clip: ltx`, turn the still (the
+     reference image or a frame of the code animation) into a 5 s moving clip before the edit:
+     `python3 scripts/ltx_clip.py --image <still> --prompt "<LTX prompt from prompt-vault>" --seconds 5 --fit 1080x1920 --out videos/<SLUG>/clips/<scene>.mp4`
+     and use the clip as that scene's background layer (cards, text and captions stay on top). Exit code 3 =
+     free GPU quota used up: keep the code-animated version of that scene and note it in the log; never switch
+     to a paid video tool without Maria's yes.
 4. Audio pass (mandatory): `python3 scripts/audio_mix.py videos/<SLUG>/final.mp4 --out videos/<SLUG>/final-mix.mp4 --auto-cuts --pops <text pop-in times>`
    (add `--music <file>` only for a track Maria owns or a licence-free one). Listen-check: words clear over the
    bed, whooshes land on cuts. From here on use `final-mix.mp4` as the main video.

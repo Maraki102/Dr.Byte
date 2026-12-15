@@ -46,6 +46,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Prompts:** before any image, thumbnail, clip or animated scene is generated or rendered, the
   `prompt-architect` agent turns the idea into a cinematic prompt (light, composition, camera, emotion,
   rhythm, Dr. Byte character lock) saved in `prompt-vault/<slug>/`. Approved prompts go to `prompt-vault/library.md`.
+- **Living shots (LTX):** still scenes can become 5 s moving clips with LTX (Lightricks) through the free
+  Hugging Face Spaces `Lightricks/LTX-2-3` / `Lightricks/ltx-video-distilled` (`scripts/ltx_clip.py`, image-to-video
+  and text-to-video). Free ZeroGPU quota only; when it is used up the scene stays code-animated. No paid video
+  API without asking.
 - **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
   `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never

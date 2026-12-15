@@ -215,5 +215,18 @@ class PauseGroupingTests(unittest.TestCase):
         self.assertEqual([[x["word"] for x in g] for g in group_words(w)], [["from", "March"], ["I'll", "cancel"]])
 
 
+class LtxClipTests(unittest.TestCase):
+    def test_video_path_shapes(self):
+        sys.path.insert(0, str(HERE))
+        import ltx_clip
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / "v.mp4"
+            f.write_bytes(b"x")
+            for r in (str(f), {"video": str(f)}, (str(f), 42), ({"video": str(f), "subtitles": None}, 1)):
+                self.assertEqual(ltx_clip._video_path(r), str(f))
+            with self.assertRaises(RuntimeError):
+                ltx_clip._video_path({"video": None})
+
+
 if __name__ == "__main__":
     unittest.main()
