@@ -9,7 +9,7 @@ Columns: title | video id | type (long/short) | topic tags | status (private/pub
 
 | Title | ID | Type | Topics | Status |
 |---|---|---|---|---|
-| Dr. Byte's Session 4: The Free Trial Lie! | _Ee1LBnFzBo | short | money, subscriptions, session | private (uploaded 2026-12-15) |
+| Dr. Byte's Session 4: The Free Trial Lie! | _Ee1LBnFzBo | short | money, subscriptions, session | public (made public by Maria 2026-12-15) |
 | Her Perfect Instagram Life Was FAKE… We Found Her Real Apartment | s5C6PZM4IV8 | long | fake life, instagram, investigation | public (as listed 2026-12-15) |
 | 14 Patients Got Roasted by an AI Doctor / The Dr. Byte Files | r9H5YSA6tcI | long | compilation, roasts, habits | public (as listed 2026-12-15) |
 | 5 Patients Dr. Byte Couldn't Save (AI Therapist Compilation) | Gfxzl79mJD8 | long | compilation, therapy, habits | public (as listed 2026-12-15) |
