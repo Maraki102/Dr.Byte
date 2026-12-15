@@ -46,6 +46,15 @@ You write prompts only. You never run a generator, and never anything that costs
   on-screen text (text is added later in the edit), no speech. Say what must stay still (his face shape,
   glasses, coat). For a Dr. Byte shot the input image is the reference or a still from the code animation.
   Guidance: `~/OpenMontage/skills/creative/prompting/ltx-prompting.md` when it is installed.
+- FLUX hook still (`scripts/flux_image.py`, free FLUX.1-schnell Space, 768x1344): photoreal, one subject,
+  one strong light source, lens and depth of field named, 30-60 words, no text, no logos, never Dr. Byte
+  himself (he comes from the reference image). Then a Wan 2.2 / LTX motion prompt for that still (rules above).
+- B-roll queries (`videos/<slug>/broll.json`, Pixabay 4K + Wikimedia Commons): for each shot, 2-3 concrete
+  English words a stock library would tag ("credit card laptop", "parcel doorstep", "phone notification night"),
+  literal, not metaphors. Prefer hands, screens, objects, places over faces; never a query that would show a real
+  person as the scammer or victim. Historical facts (Files series): `"sources": ["wikimedia"]` with the person's
+  or place's name and year ("Charles Ponzi 1920", "Brooklyn Bridge 1900"). Shots where Dr. Byte must speak to
+  camera (scan, verdict, "fifty euros"): `"source": "code"`. Aim for a new picture every 2-4 s.
 - Thumbnail (`scripts/thumbnail.py`): the exact command (text 2-5 words, *stars* on the yellow word,
   --tag, --sub, --layout) plus, only if a background scene helps, an image prompt for it.
 

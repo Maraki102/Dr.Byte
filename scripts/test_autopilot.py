@@ -228,5 +228,66 @@ class LtxClipTests(unittest.TestCase):
                 ltx_clip._video_path({"video": None})
 
 
+class BrollTests(unittest.TestCase):
+    def setUp(self):
+        sys.path.insert(0, str(HERE))
+        import broll
+        self.b = broll
+
+    def _words(self):
+        text = "Hook line here. You pay for four apps. You watch one. Cancel two today and keep the rest."
+        out, t = [], 0.0
+        for w in text.split():
+            out.append({"word": w, "start": round(t, 2), "end": round(t + 0.35, 2)})
+            t += 0.45
+        return out
+
+    def test_shots_skip_hook_cover_voice_without_gaps(self):
+        shots = self.b.shots_from_words(self._words(), after=1.3)
+        self.assertGreaterEqual(shots[0]["start"], 1.3)
+        for a, c in zip(shots, shots[1:]):
+            self.assertEqual(a["end"], c["start"])
+        self.assertTrue(all(s["end"] - s["start"] >= 1.6 for s in shots[:-1]))
+        self.assertNotIn("Hook", " ".join(s["text"] for s in shots))
+
+    def test_guess_query_drops_filler(self):
+        q = self.b.guess_query("You pay for four streaming subscriptions")
+        self.assertIn("subscriptions", q)
+        self.assertNotIn("you", q.split())
+
+    def test_pick_prefers_4k_relevant_unused(self):
+        base = {"duration": 10, "page": "", "author": "", "source": "pixabay"}
+        cands = [dict(base, id="a", url="u", width=1920, height=1080, tags="credit card, laptop"),
+                 dict(base, id="b", url="u", width=3840, height=2160, tags="credit card, laptop, payment"),
+                 dict(base, id="c", url="u", width=3840, height=2160, tags="beach, sunset"),
+                 dict(base, id="d", url="u", width=1280, height=720, tags="credit card laptop")]
+        self.assertEqual(self.b.pick(cands, 3, set(), "credit card laptop")["id"], "b")
+        self.assertEqual(self.b.pick(cands, 3, {"b"}, "credit card laptop")["id"], "a")
+        self.assertIsNone(self.b.pick(cands, 3, set(), "volcano"))
+        self.assertIsNone(self.b.pick(cands, 30, set(), "credit card laptop"))  # too short
+
+    def test_commons_licence_filter_and_credits(self):
+        self.assertTrue(self.b._licence_ok("Public domain"))
+        self.assertTrue(self.b._licence_ok("CC BY-SA 4.0"))
+        self.assertFalse(self.b._licence_ok("CC BY-NC 2.0"))
+        self.assertFalse(self.b._licence_ok("Fair use"))
+        plan = {"shots": [{"source": "wikimedia", "author": "A. B.", "licence": "CC BY 4.0", "page": "p"},
+                          {"source": "pixabay"}, {"source": "code"}]}
+        lines = self.b.credits(plan)
+        self.assertIn("A. B., CC BY 4.0, via Wikimedia Commons: p", lines)
+        self.assertIn("B-roll: Pixabay", lines)
+
+    def test_env_file_never_overrides_and_is_gitignored(self):
+        import os
+        with tempfile.TemporaryDirectory() as tmp:
+            f = Path(tmp) / ".env"
+            f.write_text("BROLL_TEST_KEY=from_file\n# comment\n")
+            os.environ.pop("BROLL_TEST_KEY", None)
+            self.b.load_env(f)
+            self.assertEqual(os.environ.pop("BROLL_TEST_KEY"), "from_file")
+        r = subprocess.run(["git", "check-ignore", "-q", ".env"], cwd=HERE.parent)
+        self.assertEqual(r.returncode, 0)
+
+
 if __name__ == "__main__":
     unittest.main()

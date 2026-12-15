@@ -13,3 +13,7 @@ client_secrets.json
 .yt-uploader/
 youtube_uploader_mcp.log
 videos/*/final-mix.mp4
+
+# local secrets (never commit)
+.env
+.env.*

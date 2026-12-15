@@ -48,6 +48,27 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
      `documentary-montage`), or the `cinecode` / `hyperframes` skills for code-made animation.
    - Dr. Byte's look: `shorts/ref/dr-byte-reference.jpg`. Never use other creators' footage.
    - Render 16:9 1920x1080 to `videos/<SLUG>/final.mp4` with the voice and captions burned in.
+   - **Hook shot (0 - ~3 s, AI, free):** the prompt architect writes one striking realistic still prompt and one
+     motion prompt for the hook. Still: `python3 scripts/flux_image.py --prompt "<still prompt>" --size 768x1344 --upscale 1080x1920 --out videos/<SLUG>/hook.png`;
+     motion: `python3 scripts/ltx_clip.py --image videos/<SLUG>/hook.png --prompt "<motion prompt>" --seconds 3 --fit 1080x1920 --out videos/<SLUG>/clips/hook.mp4`
+     (Wan 2.2 first, then LTX). FLUX never draws Dr. Byte himself (character lock: he comes from the reference
+     image / code animation). Exit 3 on either = free quota used up: hook stays code-animated.
+   - **Real B-roll for the rest (Pixabay 4K + Wikimedia Commons, free):** after the voice exists,
+     `python3 scripts/broll.py plan videos/<SLUG>/words.json --after <hook end s> --out videos/<SLUG>/broll.json`
+     cuts the narration into shots (one per sentence, 1.6-4 s, no gaps). The prompt architect then rewrites
+     every shot's `query` (2-3 concrete visual English words that are likely tags, e.g. "credit card laptop",
+     "empty gym", "phone notification"), sets `"sources": ["wikimedia"]` for historical facts (Files series),
+     and `"source": "code"` for the shots where Dr. Byte himself must be on screen (scan, verdict, "fifty euros").
+     Then `python3 scripts/broll.py build videos/<SLUG>/broll.json --out videos/<SLUG>/broll.mp4`
+     downloads the best clip per shot (4K first; tags must match the query, else that shot stays code),
+     cuts it to the shot's exact seconds at 1080x1920 30 fps in `videos/<SLUG>/broll-parts/shot-NN.mp4`.
+     In the edit, each part sits under the narration at its shot's start time, so picture changes with every
+     sentence; captions, cards and Dr. Byte stay on top. Look at one frame per shot (contact sheet) and swap any
+     shot that does not show what is being said (new query, build again). Rules: real people in stock clips are
+     never labelled as the scammer, victim or "patient" (prefer hands, screens, objects, places); copy the
+     printed `CREDIT:` lines into the description (Wikimedia CC BY / BY-SA credit is mandatory).
+     The Pixabay key is read from `PIXABAY_API_KEY` (environment variable or the gitignored `.env`); without it
+     only Wikimedia is searched.
    - Living shots (LTX, free): for the scenes the prompt architect marks `clip: ltx`, turn the still (the
      reference image or a frame of the code animation) into a 5 s moving clip before the edit:
      `python3 scripts/ltx_clip.py --image <still> --prompt "<LTX prompt from prompt-vault>" --seconds 5 --fit 1080x1920 --out videos/<SLUG>/clips/<scene>.mp4`

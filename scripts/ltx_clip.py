@@ -4,7 +4,9 @@
         --seconds 5 --out videos/<slug>/clips/scene-03.mp4 --fit 1080x1920
     python scripts/ltx_clip.py --prompt "neon clinic corridor, camera glides forward" --out clip.mp4
 
-- Image-to-video: Space `Lightricks/LTX-2-3` first, then `Lightricks/ltx-video-distilled` as fallback.
+- Image-to-video: Wan 2.2 (14B Lightning, community Space `Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom`,
+  most realistic, up to ~5 s) first, then `Lightricks/LTX-2-3`, then `Lightricks/ltx-video-distilled`.
+  `--engine ltx` or `--engine wan` forces one family.
 - Text-to-video: `Lightricks/ltx-video-distilled` (`/text_to_video`).
 - Free: Hugging Face ZeroGPU. Anonymous quota from cloud servers is usually used up; a free Hugging Face
   account token gives more. The token is never typed here: set HF_TOKEN, or save it as a network secret for
@@ -22,7 +24,8 @@ import subprocess
 import sys
 from pathlib import Path
 
-SPACES_I2V = ["Lightricks/LTX-2-3", "Lightricks/ltx-video-distilled"]
+WAN_SPACE = "Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom"
+SPACES_I2V = [WAN_SPACE, "Lightricks/LTX-2-3", "Lightricks/ltx-video-distilled"]
 SPACE_T2V = "Lightricks/ltx-video-distilled"
 NEGATIVE = ("worst quality, inconsistent motion, blurry, jittery, distorted, warped face, extra fingers, "
             "text artifacts, watermark, logo")
@@ -52,7 +55,13 @@ def _video_path(result) -> str:
 def _call(space: str, token: str | None, image: str | None, prompt: str, seconds: float, w: int, h: int, seed: int):
     from gradio_client import handle_file
     c = _client(space, token)
-    if space == "Lightricks/LTX-2-3":
+    if space == WAN_SPACE:
+        r = c.predict(input_image=handle_file(image), last_image=None, prompt=prompt, steps=6,
+                      negative_prompt=NEGATIVE, duration_seconds=float(min(seconds, 5.0)), guidance_scale=1,
+                      guidance_scale_2=1, seed=seed, randomize_seed=False, quality=5,
+                      scheduler="UniPCMultistep", flow_shift=3.0, frame_multiplier=16, safe_mode=False,
+                      video_component=True, api_name="/generate_video")
+    elif space == "Lightricks/LTX-2-3":
         r = c.predict(handle_file(image), prompt, float(seconds), False, seed, False, h, w, api_name="/generate_video")
     elif image:
         r = c.predict(prompt, NEGATIVE, handle_file(image), None, h, w, "image-to-video", float(seconds), 9, seed,
@@ -63,10 +72,17 @@ def _call(space: str, token: str | None, image: str | None, prompt: str, seconds
     return _video_path(r)
 
 
-def generate(prompt: str, image: str | None, seconds: float, w: int, h: int, seed: int) -> tuple[str, str]:
+def generate(prompt: str, image: str | None, seconds: float, w: int, h: int, seed: int,
+             engine: str = "auto") -> tuple[str, str]:
     env_token = os.environ.get("HF_TOKEN") or os.environ.get("HUGGING_FACE_HUB_TOKEN")
     tokens = [env_token] if env_token else [None, PLACEHOLDER]
     spaces = SPACES_I2V if image else [SPACE_T2V]
+    if engine == "wan":
+        spaces = [WAN_SPACE] if image else []
+    elif engine == "ltx":
+        spaces = [x for x in spaces if x != WAN_SPACE]
+    if not spaces:
+        raise RuntimeError("Wan 2.2 needs --image (make the still first with scripts/flux_image.py)")
     errors = []
     for space in spaces:
         for token in tokens:
@@ -96,6 +112,7 @@ def main() -> None:
     ap.add_argument("--width", type=int, default=576, help="generation size (multiple of 32)")
     ap.add_argument("--height", type=int, default=1024)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--engine", choices=["auto", "wan", "ltx"], default="auto")
     ap.add_argument("--fit", help="final frame size, e.g. 1080x1920")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
@@ -106,7 +123,8 @@ def main() -> None:
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     try:
-        path, space = generate(args.prompt, args.image, args.seconds, args.width, args.height, args.seed)
+        path, space = generate(args.prompt, args.image, args.seconds, args.width, args.height, args.seed,
+                               args.engine)
     except QuotaError as exc:
         print(f"QUOTA: {exc}")
         sys.exit(3)

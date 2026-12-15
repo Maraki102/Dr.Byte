@@ -50,6 +50,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   Hugging Face Spaces `Lightricks/LTX-2-3` / `Lightricks/ltx-video-distilled` (`scripts/ltx_clip.py`, image-to-video
   and text-to-video). Free ZeroGPU quota only; when it is used up the scene stays code-animated. No paid video
   API without asking.
+- **Hook + real B-roll:** the hook shot is made free with FLUX (`scripts/flux_image.py`) + Wan 2.2/LTX
+  (`scripts/ltx_clip.py`); the rest of each Short is filled with real 4K footage from Pixabay and Wikimedia Commons,
+  one shot per sentence, synced to the voice (`scripts/broll.py`). Keys only in env vars / gitignored `.env`,
+  never in git. Credits from the build go into the description; Wikimedia credits are mandatory.
 - **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
   `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never
