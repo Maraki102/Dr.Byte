@@ -35,6 +35,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   Making a video public still needs Maria's explicit OK #2. Every run is logged in `logs/`.
 - **Comments:** `scripts/comments_dub.py comments` builds a reply sheet; replies are posted only after Maria
   approves the exact words. Dubbing: `scripts/comments_dub.py dub` (edge-tts).
+- **Competitors (`/analyze [channel or topic]`):** free research of top channels via the `competitor-analyst`
+  agent and `scripts/competitors.py` (yt-dlp listing, Composio YouTube read tools for exact views). It finds
+  outliers (views vs the channel's own median), studies hook, title psychology, pacing and emotion, and
+  returns 5 original Dr. Byte ideas. Patterns only: never copy titles, lines, ideas or footage. Data in `competitors/`.
 - Tests: `python -m unittest scripts/test_autopilot.py`.
 
 ## Other work kept here

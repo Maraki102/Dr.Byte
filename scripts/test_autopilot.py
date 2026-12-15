@@ -103,5 +103,37 @@ class Video(unittest.TestCase):
             self.assertLess(out.stat().st_size, 2 * 1024 * 1024)
 
 
+class CompetitorTests(unittest.TestCase):
+    def setUp(self):
+        sys.path.insert(0, str(HERE))
+        import competitors
+        self.c = competitors
+
+    def test_iso_duration(self):
+        self.assertEqual(self.c.iso_duration("PT1M5S"), 65)
+        self.assertEqual(self.c.iso_duration("PT1H2M"), 3720)
+        self.assertIsNone(self.c.iso_duration(None))
+
+    def test_outliers_per_kind(self):
+        vids = [{"id": str(i), "title": "t", "views": v, "kind": k}
+                for i, (v, k) in enumerate([(100, "long"), (110, "long"), (90, "long"), (500, "long"),
+                                            (1000, "short"), (1200, "short"), (900, "short"), (None, "short")])]
+        hits = self.c.find_outliers(vids)
+        self.assertEqual([h["views"] for h in hits], [500])
+        self.assertAlmostEqual(hits[0]["score"], 4.76, places=2)
+
+    def test_parse_composio_json(self):
+        data = {"data": {"items": [{"id": "abc", "snippet": {"title": "Why your phone lies?"},
+                                    "statistics": {"viewCount": "1500000"},
+                                    "contentDetails": {"duration": "PT45S"}}]}}
+        v = self.c.parse_api_json(data)[0]
+        self.assertEqual((v["id"], v["views"], v["duration"], v["kind"]), ("abc", 1500000, 45, "short"))
+
+    def test_title_features(self):
+        f = self.c.title_features("Why Your iPhone Is SLOWER in 2026?")
+        self.assertTrue(f["question"] and f["you"] and f["number"] and f["caps_word"])
+        self.assertIn("why", f["curiosity_words"])
+
+
 if __name__ == "__main__":
     unittest.main()
