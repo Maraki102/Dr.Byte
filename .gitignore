@@ -17,3 +17,11 @@ videos/*/final-mix.mp4
 # local secrets (never commit)
 .env
 .env.*
+
+# generated media (kept out of git)
+videos/*/*.mp4
+videos/*/*.mp3
+videos/*/*.png
+videos/*/clips/
+videos/*/broll-parts/
+videos/*/*.log

@@ -1,0 +1,105 @@
+{
+ "after": 3.9,
+ "shots": [
+  {
+   "start": 3.9,
+   "end": 6.9,
+   "query": "phone text message",
+   "source": "code",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-00.mp4",
+   "page": "https://pixabay.com/videos/id-204526/",
+   "author": "conte_public",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160",
+   "source_keep": "pixabay"
+  },
+  {
+   "start": 6.9,
+   "end": 9.4,
+   "query": "parcel package",
+   "source": "pixabay",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-01.mp4",
+   "page": "https://pixabay.com/videos/id-267362/",
+   "author": "EqualStock",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 9.4,
+   "end": 11.4,
+   "query": "finger tapping smartphone",
+   "source": "code",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-02.mp4",
+   "page": "https://pixabay.com/videos/id-137257/",
+   "author": "blackmarketmusic",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160",
+   "source_keep": "pixabay"
+  },
+  {
+   "start": 11.4,
+   "end": 13.8,
+   "query": "credit card laptop",
+   "source": "pixabay",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-03.mp4",
+   "page": "https://pixabay.com/videos/id-3160/",
+   "author": "Coverr-Free-Footage",
+   "licence": "Pixabay Content License",
+   "resolution": "1920x1080"
+  },
+  {
+   "start": 13.8,
+   "end": 17.8,
+   "query": "-",
+   "source": "code"
+  },
+  {
+   "start": 17.8,
+   "end": 20.3,
+   "query": "delivery truck",
+   "source": "code",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-05.mp4",
+   "page": "https://pixabay.com/videos/id-204218/",
+   "author": "useche360",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160",
+   "source_keep": "pixabay"
+  },
+  {
+   "start": 20.3,
+   "end": 23.3,
+   "query": "binary code screen",
+   "source": "code",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-06.mp4",
+   "page": "https://pixabay.com/videos/id-14912/",
+   "author": "VariousPhotography",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160",
+   "source_keep": "pixabay"
+  },
+  {
+   "start": 23.3,
+   "end": 26.5,
+   "query": "-",
+   "source": "code"
+  },
+  {
+   "start": 26.5,
+   "end": 31.0,
+   "query": "smartphone app",
+   "source": "code",
+   "clip": "/home/user/Dr.Byte/videos/sample-package-waiting/broll-parts/shot-08.mp4",
+   "page": "https://pixabay.com/videos/id-47743/",
+   "author": "crew_jak",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160",
+   "source_keep": "pixabay"
+  },
+  {
+   "start": 31.0,
+   "end": 35.2,
+   "query": "-",
+   "source": "code"
+  }
+ ]
+}

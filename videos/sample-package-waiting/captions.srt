@@ -1,0 +1,59 @@
+1
+00:00:00,101 --> 00:00:01,428
+Your package is waiting
+
+2
+00:00:02,334 --> 00:00:03,099
+It isn't
+
+3
+00:00:03,980 --> 00:00:06,212
+A text says small customs fee
+
+4
+00:00:07,092 --> 00:00:08,737
+Pay here or it goes back
+
+5
+00:00:09,630 --> 00:00:10,702
+You tap the link
+
+6
+00:00:11,594 --> 00:00:13,048
+You type your card number
+
+7
+00:00:13,954 --> 00:00:15,319
+Running diagnosis
+
+8
+00:00:16,199 --> 00:00:17,156
+Package Panic
+
+9
+00:00:18,048 --> 00:00:19,630
+That link isn't a courier
+
+10
+00:00:20,523 --> 00:00:22,589
+It's a stranger collecting cards
+
+11
+00:00:23,482 --> 00:00:25,816
+Prescription never pay from a text
+
+12
+00:00:26,709 --> 00:00:28,788
+Open the courier's own app and type
+
+13
+00:00:28,801 --> 00:00:30,293
+the tracking number yourself
+
+14
+00:00:31,199 --> 00:00:32,806
+That'll be fifty euros
+
+15
+00:00:33,686 --> 00:00:34,745
+Not by text

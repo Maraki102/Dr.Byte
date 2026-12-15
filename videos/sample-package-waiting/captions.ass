@@ -1,0 +1,85 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,DejaVu Sans,106,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,2,60,60,461,1
+
+Style: Tag,DejaVu Sans,64,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC8202020,-1,0,0,0,100,100,0,0,3,18,0,8,60,60,230,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.10,0:00:00.37,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}YOUR{\r} PACKAGE IS
+Dialogue: 0,0:00:00.37,0:00:00.79,Cap,,0,0,0,,YOUR {\c&H00E6FF&\fscx110\fscy110}PACKAGE{\r} IS
+Dialogue: 0,0:00:00.79,0:00:00.92,Cap,,0,0,0,,YOUR PACKAGE {\c&H00E6FF&\fscx110\fscy110}IS{\r}
+Dialogue: 0,0:00:00.94,0:00:01.43,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}WAITING{\r}
+Dialogue: 0,0:00:02.33,0:00:02.59,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}IT{\r} ISN'T
+Dialogue: 0,0:00:02.59,0:00:03.10,Cap,,0,0,0,,IT {\c&H00E6FF&\fscx110\fscy110}ISN'T{\r}
+Dialogue: 0,0:00:03.98,0:00:04.11,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}A{\r} TEXT SAYS
+Dialogue: 0,0:00:04.11,0:00:04.46,Cap,,0,0,0,,A {\c&H00E6FF&\fscx110\fscy110}TEXT{\r} SAYS
+Dialogue: 0,0:00:04.46,0:00:04.78,Cap,,0,0,0,,A TEXT {\c&H00E6FF&\fscx110\fscy110}SAYS{\r}
+Dialogue: 0,0:00:05.00,0:00:05.36,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}SMALL{\r} CUSTOMS FEE
+Dialogue: 0,0:00:05.36,0:00:05.86,Cap,,0,0,0,,SMALL {\c&H00E6FF&\fscx110\fscy110}CUSTOMS{\r} FEE
+Dialogue: 0,0:00:05.86,0:00:06.21,Cap,,0,0,0,,SMALL CUSTOMS {\c&H00E6FF&\fscx110\fscy110}FEE{\r}
+Dialogue: 0,0:00:07.09,0:00:07.35,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}PAY{\r} HERE OR
+Dialogue: 0,0:00:07.35,0:00:07.78,Cap,,0,0,0,,PAY {\c&H00E6FF&\fscx110\fscy110}HERE{\r} OR
+Dialogue: 0,0:00:07.78,0:00:07.93,Cap,,0,0,0,,PAY HERE {\c&H00E6FF&\fscx110\fscy110}OR{\r}
+Dialogue: 0,0:00:07.96,0:00:08.06,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}IT{\r} GOES BACK
+Dialogue: 0,0:00:08.06,0:00:08.34,Cap,,0,0,0,,IT {\c&H00E6FF&\fscx110\fscy110}GOES{\r} BACK
+Dialogue: 0,0:00:08.34,0:00:08.74,Cap,,0,0,0,,IT GOES {\c&H00E6FF&\fscx110\fscy110}BACK{\r}
+Dialogue: 0,0:00:09.63,0:00:09.86,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}YOU{\r} TAP THE
+Dialogue: 0,0:00:09.86,0:00:10.15,Cap,,0,0,0,,YOU {\c&H00E6FF&\fscx110\fscy110}TAP{\r} THE
+Dialogue: 0,0:00:10.15,0:00:10.27,Cap,,0,0,0,,YOU TAP {\c&H00E6FF&\fscx110\fscy110}THE{\r}
+Dialogue: 0,0:00:10.29,0:00:10.70,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}LINK{\r}
+Dialogue: 0,0:00:11.59,0:00:11.82,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}YOU{\r} TYPE YOUR
+Dialogue: 0,0:00:11.82,0:00:12.11,Cap,,0,0,0,,YOU {\c&H00E6FF&\fscx110\fscy110}TYPE{\r} YOUR
+Dialogue: 0,0:00:12.11,0:00:12.28,Cap,,0,0,0,,YOU TYPE {\c&H00E6FF&\fscx110\fscy110}YOUR{\r}
+Dialogue: 0,0:00:12.31,0:00:12.62,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}CARD{\r} NUMBER
+Dialogue: 0,0:00:12.62,0:00:13.05,Cap,,0,0,0,,CARD {\c&H00E6FF&\fscx110\fscy110}NUMBER{\r}
+Dialogue: 0,0:00:13.95,0:00:14.40,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}RUNNING{\r} DIAGNOSIS
+Dialogue: 0,0:00:14.40,0:00:15.32,Cap,,0,0,0,,RUNNING {\c&H00E6FF&\fscx110\fscy110}DIAGNOSIS{\r}
+Dialogue: 0,0:00:16.20,0:00:16.66,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}PACKAGE{\r} PANIC
+Dialogue: 0,0:00:16.66,0:00:17.16,Cap,,0,0,0,,PACKAGE {\c&H00E6FF&\fscx110\fscy110}PANIC{\r}
+Dialogue: 0,0:00:18.05,0:00:18.34,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}THAT{\r} LINK ISN'T
+Dialogue: 0,0:00:18.34,0:00:18.62,Cap,,0,0,0,,THAT {\c&H00E6FF&\fscx110\fscy110}LINK{\r} ISN'T
+Dialogue: 0,0:00:18.62,0:00:18.93,Cap,,0,0,0,,THAT LINK {\c&H00E6FF&\fscx110\fscy110}ISN'T{\r}
+Dialogue: 0,0:00:18.95,0:00:19.04,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}A{\r} COURIER
+Dialogue: 0,0:00:19.04,0:00:19.63,Cap,,0,0,0,,A {\c&H00E6FF&\fscx110\fscy110}COURIER{\r}
+Dialogue: 0,0:00:20.52,0:00:20.75,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}IT'S{\r} A STRANGER
+Dialogue: 0,0:00:20.75,0:00:20.84,Cap,,0,0,0,,IT'S {\c&H00E6FF&\fscx110\fscy110}A{\r} STRANGER
+Dialogue: 0,0:00:20.84,0:00:21.40,Cap,,0,0,0,,IT'S A {\c&H00E6FF&\fscx110\fscy110}STRANGER{\r}
+Dialogue: 0,0:00:21.54,0:00:22.05,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}COLLECTING{\r} CARDS
+Dialogue: 0,0:00:22.05,0:00:22.59,Cap,,0,0,0,,COLLECTING {\c&H00E6FF&\fscx110\fscy110}CARDS{\r}
+Dialogue: 0,0:00:23.48,0:00:24.44,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}PRESCRIPTION{\r} NEVER PAY
+Dialogue: 0,0:00:24.44,0:00:24.77,Cap,,0,0,0,,PRESCRIPTION {\c&H00E6FF&\fscx110\fscy110}NEVER{\r} PAY
+Dialogue: 0,0:00:24.77,0:00:25.00,Cap,,0,0,0,,PRESCRIPTION NEVER {\c&H00E6FF&\fscx110\fscy110}PAY{\r}
+Dialogue: 0,0:00:25.03,0:00:25.24,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}FROM{\r} A TEXT
+Dialogue: 0,0:00:25.24,0:00:25.32,Cap,,0,0,0,,FROM {\c&H00E6FF&\fscx110\fscy110}A{\r} TEXT
+Dialogue: 0,0:00:25.32,0:00:25.82,Cap,,0,0,0,,FROM A {\c&H00E6FF&\fscx110\fscy110}TEXT{\r}
+Dialogue: 0,0:00:26.71,0:00:27.03,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}OPEN{\r} THE COURIER'S
+Dialogue: 0,0:00:27.03,0:00:27.17,Cap,,0,0,0,,OPEN {\c&H00E6FF&\fscx110\fscy110}THE{\r} COURIER'S
+Dialogue: 0,0:00:27.17,0:00:27.65,Cap,,0,0,0,,OPEN THE {\c&H00E6FF&\fscx110\fscy110}COURIER'S{\r}
+Dialogue: 0,0:00:27.68,0:00:27.88,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}OWN{\r} APP AND
+Dialogue: 0,0:00:27.88,0:00:28.41,Cap,,0,0,0,,OWN {\c&H00E6FF&\fscx110\fscy110}APP{\r} AND
+Dialogue: 0,0:00:28.41,0:00:28.52,Cap,,0,0,0,,OWN APP {\c&H00E6FF&\fscx110\fscy110}AND{\r}
+Dialogue: 0,0:00:28.55,0:00:28.80,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}TYPE{\r} THE TRACKING
+Dialogue: 0,0:00:28.80,0:00:28.93,Cap,,0,0,0,,TYPE {\c&H00E6FF&\fscx110\fscy110}THE{\r} TRACKING
+Dialogue: 0,0:00:28.93,0:00:29.32,Cap,,0,0,0,,TYPE THE {\c&H00E6FF&\fscx110\fscy110}TRACKING{\r}
+Dialogue: 0,0:00:29.34,0:00:29.64,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}NUMBER{\r} YOURSELF
+Dialogue: 0,0:00:29.64,0:00:30.29,Cap,,0,0,0,,NUMBER {\c&H00E6FF&\fscx110\fscy110}YOURSELF{\r}
+Dialogue: 0,0:00:31.20,0:00:31.63,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}THAT'LL{\r} BE FIFTY
+Dialogue: 0,0:00:31.63,0:00:31.77,Cap,,0,0,0,,THAT'LL {\c&H00E6FF&\fscx110\fscy110}BE{\r} FIFTY
+Dialogue: 0,0:00:31.77,0:00:32.18,Cap,,0,0,0,,THAT'LL BE {\c&H00E6FF&\fscx110\fscy110}FIFTY{\r}
+Dialogue: 0,0:00:32.21,0:00:32.81,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}EUROS{\r}
+Dialogue: 0,0:00:33.69,0:00:34.03,Cap,,0,0,0,,{\c&H00E6FF&\fscx110\fscy110}NOT{\r} BY TEXT
+Dialogue: 0,0:00:34.03,0:00:34.22,Cap,,0,0,0,,NOT {\c&H00E6FF&\fscx110\fscy110}BY{\r} TEXT
+Dialogue: 0,0:00:34.22,0:00:34.74,Cap,,0,0,0,,NOT BY {\c&H00E6FF&\fscx110\fscy110}TEXT{\r}
+Dialogue: 1,0:00:00.00,0:00:03.90,Tag,,0,0,0,,{\c&H00E6FF&}DIAGNOSIS:{\r} PACKAGE PANIC?
+Dialogue: 1,0:00:13.90,0:00:16.10,Tag,,0,0,0,,{\c&H3C3CFF&}●{\r} RUNNING DIAGNOSIS...
+Dialogue: 1,0:00:16.10,0:00:17.80,Tag,,0,0,0,,{\c&H00E6FF&}DIAGNOSIS:{\r} PACKAGE PANIC
+Dialogue: 1,0:00:23.40,0:00:26.50,Tag,,0,0,0,,℞ NEVER PAY FROM A TEXT
+Dialogue: 1,0:00:26.50,0:00:31.00,Tag,,0,0,0,,OPEN THE COURIER'S OWN APP
+Dialogue: 1,0:00:31.10,0:00:35.20,Tag,,0,0,0,,THAT'LL BE {\c&H00E6FF&}€50{\r}
