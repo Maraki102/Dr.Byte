@@ -64,6 +64,8 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   (`scripts/ltx_clip.py`); the rest of each Short is filled with real 4K footage from Pixabay and Wikimedia Commons,
   one shot per sentence, synced to the voice (`scripts/broll.py`). Keys only in env vars / gitignored `.env`,
   never in git. Credits from the build go into the description; Wikimedia credits are mandatory.
+- **Dr. Byte alive + lip sync:** his on-screen shots use the idle clip `shorts/ref/dr-byte-idle.mp4` lip-synced to
+  the voice with the free LatentSync Space (`scripts/lipsync.py`); without GPU quota he moves without lip sync.
 - **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
   `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never

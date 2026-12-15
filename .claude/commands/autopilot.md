@@ -69,6 +69,12 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
      printed `CREDIT:` lines into the description (Wikimedia CC BY / BY-SA credit is mandatory).
      The Pixabay key is read from `PIXABAY_API_KEY` (environment variable or the gitignored `.env`); without it
      only Wikimedia is searched.
+   - **Dr. Byte talks (alive + lip sync, free):** every shot where Dr. Byte is on screen (scan, verdict,
+     prescription, "fifty euros") uses `shorts/ref/dr-byte-idle.mp4` (he breathes, blinks, his eye glows), lip-synced
+     to his words: `python3 scripts/lipsync.py --audio videos/<SLUG>/voice.mp3 --start <s> --end <e> --out videos/<SLUG>/clips/drbyte-<n>.mp4`.
+     LatentSync costs ~180 s of the free daily GPU quota per call, so: join his lines into as few calls as possible,
+     and spend the quota on lip sync FIRST, the AI hook second. Exit 3 (quota used up) = run the same command with
+     `--no-sync` (he still moves, the line plays as his voice-over) and note it in the log.
    - Living shots (LTX, free): for the scenes the prompt architect marks `clip: ltx`, turn the still (the
      reference image or a frame of the code animation) into a 5 s moving clip before the edit:
      `python3 scripts/ltx_clip.py --image <still> --prompt "<LTX prompt from prompt-vault>" --seconds 5 --fit 1080x1920 --out videos/<SLUG>/clips/<scene>.mp4`
