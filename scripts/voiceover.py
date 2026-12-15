@@ -1,6 +1,6 @@
 """Free voiceover with edge-tts, plus word timings and captions (no Whisper needed).
 
-    python scripts/voiceover.py script.txt videos/<slug>/ --voice en-US-GuyNeural --rate=-5%
+    python scripts/voiceover.py script.txt videos/<slug>/   (defaults = Dr. Byte voice: Brian, +4%, -6Hz)
 
 Writes voice.mp3, words.json (every word with its start/end in seconds) and captions.srt.
 List voices: python -m edge_tts --list-voices
@@ -44,9 +44,9 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("script", help="text file with only the words to be spoken")
     ap.add_argument("out_dir")
-    ap.add_argument("--voice", default="en-US-GuyNeural")
-    ap.add_argument("--rate", default="+0%")
-    ap.add_argument("--pitch", default="+0Hz")
+    ap.add_argument("--voice", default="en-US-BrianMultilingualNeural")  # Dr. Byte voice, chosen 15.12.2026
+    ap.add_argument("--rate", default="+4%")
+    ap.add_argument("--pitch", default="-6Hz")
     args = ap.parse_args()
 
     text = Path(args.script).read_text(encoding="utf-8").strip()

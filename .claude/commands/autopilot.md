@@ -38,7 +38,11 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
    (the private upload in Step E is her final check).
 
 ## Step C - Video and thumbnail
-1. Voice: `python3 scripts/voiceover.py videos/<SLUG>/script.txt videos/<SLUG>/ --voice en-US-GuyNeural --rate=-5%`
+1. Voice: `python3 scripts/voiceover.py videos/<SLUG>/script.txt videos/<SLUG>/` (defaults = Dr. Byte's voice, chosen by
+   Maria 15.12.2026: en-US-BrianMultilingualNeural, rate +4%, pitch -6Hz; never change it without her OK).
+   Write the script to be spoken like a person, not a robot: flowing sentences joined with commas and "and/so",
+   "..." only for one deliberate beat (e.g. "Running diagnosis..."), no string of 3-word sentences each ending
+   in a full stop (every full stop is a pause).
    → `voice.mp3`, `words.json`, `captions.srt`.
 2. Prompts first: give every planned scene, still and clip to the `prompt-architect` agent
    (Agent tool, subagent_type `prompt-architect`, with the slug, the beat, the target tool and the seconds).

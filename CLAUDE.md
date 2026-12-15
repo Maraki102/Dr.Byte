@@ -75,7 +75,7 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Self-improvement (`/review [period]`):** reads the channel's stats (Composio YouTube, read-only), finds what
   worked against the channel's own median, and saves lessons to the Memory MCP (`.mcp.json`) and
   `memory/insights.md`. `/autopilot`, `/analyze` and `prompt-architect` read `memory/insights.md` first.
-- **Voice:** free local voice only, `scripts/voiceover.py` (edge-tts). No paid TTS APIs.
+- **Voice:** free voice only, `scripts/voiceover.py` (edge-tts). Dr. Byte's voice is fixed: en-US-BrianMultilingualNeural, +4%, -6Hz (Maria's choice, 15.12.2026); scripts flow like speech, few full stops. No paid TTS APIs.
 - **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public
   (exception: the daily Short under the standing OK above),
   through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.
