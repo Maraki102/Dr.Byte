@@ -6,3 +6,9 @@ videos/*/final.mp4
 videos/*/*/dubbed.mp4
 shorts/*/*.mp4
 shorts/*/*.ass
+
+# YouTube OAuth secrets and tokens - never commit
+client_secret.json
+client_secrets.json
+.yt-uploader/
+youtube_uploader_mcp.log
