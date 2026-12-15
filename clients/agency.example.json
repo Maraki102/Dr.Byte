@@ -1,0 +1,23 @@
+{
+  "_note": "Copy to clients/agency.json (gitignored - the repo is public) and fill in the real data.",
+  "name": "[Agenturname]",
+  "owner": "[Vorname Nachname]",
+  "street": "[Strasse]",
+  "house_num": "[Nr.]",
+  "pcode": "8000",
+  "city": "Zürich",
+  "country": "CH",
+  "email": "hallo@example.ch",
+  "phone": "+41 00 000 00 00",
+  "website": "https://example.ch",
+  "uid": "",
+  "vat_registered": false,
+  "vat_rate": 8.1,
+  "iban": "CH93 0076 2011 6238 5295 7",
+  "bank": "[Bank]",
+  "payment_days": 30,
+  "offer_valid_days": 30,
+  "deposit_percent": 50,
+  "jurisdiction": "Zürich",
+  "cal_url": ""
+}

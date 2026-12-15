@@ -103,6 +103,18 @@ Websites and web apps for clients, free tools only. Details: `web-studio/README.
 - **Hosting:** live demos on the free tiers of Vercel or Cloudflare Pages, only when Maria asks; tokens only
   as environment network secrets. Client content, logos and photos only from the client or free licences.
 
+## Swiss agency business tools
+- `agency-site/`: our own portfolio site (de-CH, Swiss design, packages in CHF, nDSG privacy policy, Impressum,
+  Cal.com slot). Content only in `agency-site/src/lib/content.ts`; never invent case studies, clients or reviews.
+- `/offer [client] [CHF]` (`.claude/commands/offer.md`): Offerte + Auftragsbestätigung in de-CH / fr-CH / it-CH,
+  Markdown + PDF via `scripts/swiss_docs.py`.
+- `/followup [days]` (`.claude/commands/followup.md`): due leads from `clients/swiss-leads.csv`
+  (`scripts/followup.py`), polite drafts only, max 2 reminders, no fake urgency.
+- `scripts/swiss_invoice.py`: invoice PDF with Swiss QR-bill (qrbill + reportlab), MWST/UID, 5-Rappen rounding.
+- `clients/` holds client data and is **gitignored** (public repo): only `*.example.*` and README are committed.
+  Sender data in `clients/agency.json`. Nothing is ever sent to a client without Maria's explicit OK.
+- Tests: `python -m unittest scripts/test_swiss.py`.
+
 ## Other work kept here
 - `ricette/`: draft cocktail recipes for Clement's Bar Academy (5 languages). They are drafts
   until Sergio has reviewed them; the app itself lives in the separate `academy` repository.

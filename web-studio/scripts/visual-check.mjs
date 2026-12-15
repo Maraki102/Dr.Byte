@@ -66,7 +66,9 @@ for (const p of profiles) {
     const smallTargets = [...document.querySelectorAll("a, button, [role=button], input, select")]
       .filter((el) => {
         const r = el.getBoundingClientRect();
-        return r.width > 0 && (r.height < 24 || r.width < 24);
+        if (r.width <= 1 || r.height <= 1) return false; // visually hidden (sr-only)
+        if (getComputedStyle(el).display === "inline" && el.closest("p, li")) return false; // inline text link (WCAG 2.5.8 exception)
+        return r.height < 24 || r.width < 24;
       })
       .map((el) => (el.textContent || el.getAttribute("aria-label") || el.tagName).trim().slice(0, 40));
     const imgsNoAlt = [...document.images].filter((i) => !i.hasAttribute("alt")).map((i) => i.src);
@@ -82,6 +84,7 @@ for (const p of profiles) {
       canonical: document.querySelector('link[rel="canonical"]')?.href ?? null,
       h1Count: document.querySelectorAll("h1").length,
       hasEszett: /ß/.test(document.body.innerText),
+      placeholders: [...new Set(document.body.innerText.match(/\[[^\]\n]{2,60}\]/g) || [])].slice(0, 8),
     };
   });
 
@@ -106,6 +109,7 @@ if (!first.description) report.errors.push("missing meta description");
 if (!first.viewport) report.errors.push("missing viewport meta");
 if (!first.ogTitle) report.warnings.push("missing og:title");
 if (!first.canonical) report.warnings.push("missing canonical link");
+if (first.placeholders.length) report.warnings.push(`placeholders still on the page: ${first.placeholders.join(", ")}`);
 if (first.h1Count !== 1) report.warnings.push(`expected exactly one <h1>, found ${first.h1Count}`);
 if (wantLang && first.lang !== wantLang) report.errors.push(`html lang is "${first.lang}", expected "${wantLang}"`);
 if (wantLang === "de-CH" && first.hasEszett) report.errors.push('de-CH text contains "ß" (Swiss spelling uses "ss")');

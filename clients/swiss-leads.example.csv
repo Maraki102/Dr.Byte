@@ -1,0 +1,4 @@
+id,company,contact,email,language,city,offer_sent_date,offer_amount_chf,status,last_contact_date,followups_sent,notes
+L001,Muster AG,Anna Beispiel,anna@example.ch,de-CH,Bern,2026-12-01,4900,offer_sent,2026-12-01,0,Beispielzeile - löschen
+L002,Exemple Sàrl,Luc Exemple,luc@example.ch,fr-CH,Lausanne,2026-12-14,2400,offer_sent,2026-12-14,0,Ligne d'exemple
+L003,Esempio SA,Sara Esempio,sara@example.ch,it-CH,Lugano,2026-11-20,1900,replied,2026-11-25,1,Riga di esempio

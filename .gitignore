@@ -25,3 +25,8 @@ web-studio/sites/*/node_modules/
 web-studio/sites/*/.next/
 .vercel/
 .wrangler/
+
+# client data (public repo): only examples and README are committed
+clients/*
+!clients/README.md
+!clients/*.example.*
