@@ -49,6 +49,8 @@ You write prompts only. You never run a generator, and never anything that costs
 - FLUX hook still (`scripts/flux_image.py`, free FLUX.1-schnell Space, 768x1344): photoreal, one subject,
   one strong light source, lens and depth of field named, 30-60 words, no text, no logos, never Dr. Byte
   himself (he comes from the reference image). Then a Wan 2.2 / LTX motion prompt for that still (rules above).
+  Wan 2.2 takes words literally: never write "the camera" as a subject (it drew a real camera into the shot,
+  test 15.12.2026). Write the move as a shot term: "slow push-in", "slow dolly forward", "static shot".
 - B-roll queries (`videos/<slug>/broll.json`, Pixabay 4K + Wikimedia Commons): for each shot, 2-3 concrete
   English words a stock library would tag ("credit card laptop", "parcel doorstep", "phone notification night"),
   literal, not metaphors. Prefer hands, screens, objects, places over faces; never a query that would show a real
