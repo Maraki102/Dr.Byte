@@ -122,6 +122,12 @@ Social pack for YouTube Shorts, TikTok and Instagram Reels:
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
    `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
    otherwise Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
+   **Unattended CLI path (needs `COMPOSIO_USER_API_KEY` in the environment; run from the repo root, files must be under the cwd):**
+   - Upload: `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --account youtube_dazy-raad --file <path.mp4> -d '{"title":"...","description":"...","categoryId":"24","privacyStatus":"private","tags":[...]}'` - note the returned video id.
+   - Thumbnail: `composio execute YOUTUBE_UPDATE_THUMBNAIL --account youtube_dazy-raad -d '{"videoId":"<id>","thumbnailUrl":"<public url>"}'` (needs a public image URL; if none, skip and tell Maria).
+   - Schedule (daily Short only, after all gates pass): `YOUTUBE_UPDATE_VIDEO` cannot set `publishAt`, so use the proxy:
+     `composio proxy -t youtube --account youtube_dazy-raad -X PUT 'https://www.googleapis.com/youtube/v3/videos?part=status' -d '{"id":"<id>","status":{"privacyStatus":"private","publishAt":"<ISO UTC time of 18:00 Zurich>","selfDeclaredMadeForKids":false}}'`
+   - Not logged in / key missing / any error: upload nothing, log the exact error, send the files to Maria with SendUserFile.
    Never set a video public in this command: going public needs Maria's explicit OK #2.
    **Exception - the daily scheduled Short (standing OK in CLAUDE.md):** it is uploaded with a scheduled publish
    time of 18:00 Europe/Zurich the same day (`publishAt`; if 18:00 has passed, the next day 18:00), so it goes
