@@ -408,5 +408,32 @@ class ComposioUploadChunks(unittest.TestCase):
         import composio_upload
         self.assertEqual(composio_upload.marker("x\nS3KEY abc/1\n", "S3KEY"), "abc/1")
 
+
+class PixabayAudioAndPhoneCheck(unittest.TestCase):
+    def test_only_pixabay_tracks_picked(self):
+        import pixabay_audio
+        with tempfile.TemporaryDirectory() as d:
+            lib = Path(d)
+            (lib / "music").mkdir()
+            for n in ("a.mp3", "b.mp3", "c.mp3"):
+                (lib / "music" / n).write_bytes(b"x")
+            (lib / "credits.json").write_text(json.dumps({
+                "music/a.mp3": {"url": "https://pixabay.com/music/a", "moods": ["dark"]},
+                "music/b.mp3": {"url": "https://example.com/b", "moods": ["dark"]},
+                "music/c.mp3": {"url": "https://pixabay.com/music/c", "moods": ["happy"]}}))
+            picked = [p.name for p, _ in pixabay_audio.candidates("music", "dark", lib)]
+            self.assertEqual(picked, ["a.mp3"])
+            self.assertEqual(pixabay_audio.candidates("sfx", "", lib), [])
+
+    def test_phone_times_from_words(self):
+        import phone_check
+        with tempfile.TemporaryDirectory() as d:
+            w = Path(d) / "words.json"
+            w.write_text(json.dumps([{"start": i, "end": i + 0.5} for i in range(20)]))
+            times = phone_check.pick_times(30.0, str(w))
+            self.assertEqual(len(times), 3)
+            self.assertTrue(times[0] < times[1] < times[2])
+        self.assertEqual(phone_check.pick_times(10.0, None), [1.5, 5.0, 8.5])
+
 if __name__ == "__main__":
     unittest.main()

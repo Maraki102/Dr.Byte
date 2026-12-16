@@ -71,8 +71,14 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   the voice with the free LatentSync Space (`scripts/lipsync.py`); without GPU quota he moves without lip sync.
 - **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
-  `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never
-  copyrighted music), normalised to -14 LUFS. No video is uploaded without this pass.
+  `scripts/audio_mix.py` (music only from Pixabay via `scripts/pixabay_audio.py` and Maria's library `audio/library/`,
+  otherwise the original generated bed; SFX generated; never other music), normalised to -14 LUFS.
+  No video is uploaded without this pass.
+- **A/B packaging:** every video gets 3 title variants and 3 thumbnails (a/b/c) for YouTube "Test & Compare".
+- **Mobile check:** `scripts/phone_check.py` shows 3 caption frames at real iPhone size; must PASS and be looked at
+  before approval or upload.
+- **Prompts only (`/viral-prompt [idea + target]`):** 3 copy-ready prompts via `prompt-architect` for FLUX, Wan 2.2,
+  LTX-2.3, Veo, Sora, thumbnails or a 3D animated look; nothing is generated.
 - **Topic score gate (> 8/10):** every idea for a video is scored with `scripts/topic_score.py`
   (Search Demand x2, Trend Velocity x2, Competition, Production Feasibility, CPM Value; /7) from free YouTube
   search data, and must answer a viewer gap found in competitors' comments (`scripts/comment_gaps.py`).
