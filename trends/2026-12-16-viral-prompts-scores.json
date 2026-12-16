@@ -1,0 +1,552 @@
+[
+  {
+    "idea": "I asked AI to roast my bank statement",
+    "query": "chatgpt roast my spending",
+    "scores": {
+      "search_demand": 8.0,
+      "trend_velocity": 8.2,
+      "competition": 10.0,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 8.91,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 88951.5,
+      "month_results": 40,
+      "month_p80_views": 27963,
+      "verified_share": 0.0,
+      "stock_hits": 148,
+      "top": [
+        {
+          "id": "obsnPs-LZz4",
+          "title": "Asking ChatGPT \"How to delete chatgpt\" 🔥😂",
+          "channel": "Glitch Roast",
+          "views": 2894897
+        },
+        {
+          "id": "jX-vDHllLpI",
+          "title": "ChatGPT Copied Everything... Until I Said THIS 😭",
+          "channel": "Glitch Roast",
+          "views": 2403954
+        },
+        {
+          "id": "bC3N9u8cuw8",
+          "title": "I Told ChatGPT I'm an AI... It Added Me to a Group Chat 💀",
+          "channel": "GPT Roast",
+          "views": 1738960
+        },
+        {
+          "id": "tpPSXjs1SzQ",
+          "title": "I Banned ChatGPT From Using the Letter E…",
+          "channel": "GPT Roast",
+          "views": 787688
+        },
+        {
+          "id": "dHQqdBWRQ9A",
+          "title": "Telling ChatGPT i found his Dad . 🔥 😲",
+          "channel": "Glitch Roast",
+          "views": 539220
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The ChatGPT prompt that finds your forgotten subscriptions",
+    "query": "chatgpt cancel subscriptions prompt",
+    "scores": {
+      "search_demand": 4.1,
+      "trend_velocity": 0.8,
+      "competition": 8.8,
+      "feasibility": 8,
+      "cpm_value": 10
+    },
+    "total": 5.23,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 3243.5,
+      "month_results": 40,
+      "month_p80_views": 172,
+      "verified_share": 0.2,
+      "stock_hits": 10,
+      "top": [
+        {
+          "id": "P8rL6_yE6-k",
+          "title": "How to Cancel ChatGPT Go Auto-Pay Subscription  (Your Free Plan Will Stay Active Until Next Billing)",
+          "channel": "TechPP",
+          "views": 47057
+        },
+        {
+          "id": "JQADMiOFJcQ",
+          "title": "How To Turn Off ChatGPT Autopay | ChatGPT Cancel Subscription Phonepe Gpay",
+          "channel": "Techsore",
+          "views": 23546
+        },
+        {
+          "id": "UY6W4CQz9WE",
+          "title": "How to Cancel ChatGPT Subscription in 2026",
+          "channel": "Andrew Tsai's Tips",
+          "views": 21165
+        },
+        {
+          "id": "HKPIWxW29ls",
+          "title": "How to Cancel ChatGPT Plus Subscription",
+          "channel": "App Tutor",
+          "views": 21085
+        },
+        {
+          "id": "IWju68HzNKM",
+          "title": "How to Cancel ChatGPT Plus Subscription - iPhone, Android & Samsung Phones",
+          "channel": "Gauging Gadgets",
+          "views": 15396
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "AI prompt to spot a scam text before you click",
+    "query": "is this text a scam chatgpt",
+    "scores": {
+      "search_demand": 0.0,
+      "trend_velocity": 0.0,
+      "competition": 8.1,
+      "feasibility": 8,
+      "cpm_value": 9
+    },
+    "total": 3.59,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 11.5,
+      "month_results": 3,
+      "month_p80_views": 5,
+      "verified_share": 0.23,
+      "stock_hits": 0,
+      "top": [
+        {
+          "id": "RdAQnkDzGvc",
+          "title": "Testing the limits of ChatGPT and discovering a dark side",
+          "channel": "KARE 11",
+          "views": 4150667
+        },
+        {
+          "id": "rj78-Re0ecw",
+          "title": "Using ChatGPT to Call Scammers",
+          "channel": "Kitboga",
+          "views": 1462867
+        },
+        {
+          "id": "d0u5NEBPER8",
+          "title": "I Found Out Who’s Really Sending Those Scam Texts",
+          "channel": "Pleasant Green",
+          "views": 1367233
+        },
+        {
+          "id": "RHRisfGECi0",
+          "title": "Viral ChatGPT Conversation Left Millions Speechless...",
+          "channel": "Be Inspired",
+          "views": 1118063
+        },
+        {
+          "id": "XiS3n6Gs5Wg",
+          "title": "Correctly Use and Reference ChatGPT in Academic Writing | APA 7th Style |",
+          "channel": "Smart Student",
+          "views": 75869
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The prompt that makes AI negotiate your bills",
+    "query": "chatgpt negotiate bill prompt",
+    "scores": {
+      "search_demand": 0.0,
+      "trend_velocity": 6.9,
+      "competition": 9.1,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 6.13,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 26.0,
+      "month_results": 40,
+      "month_p80_views": 11466,
+      "verified_share": 0.13,
+      "stock_hits": 20,
+      "top": [
+        {
+          "id": "AIZ1iBzsRI0",
+          "title": "I Let ChatGPT Negotiate a Car Deal for Me (Gone Wrong)",
+          "channel": "Delivrd",
+          "views": 106980
+        },
+        {
+          "id": "eU1ICyI9bCs",
+          "title": "Meta’s Muse AI Agent Saved Me $800+ a Year on My Bills (10 Real Use Cases)",
+          "channel": "Peter Yang",
+          "views": 99763
+        },
+        {
+          "id": "sPBF53vPALA",
+          "title": "How to negotiate your medical bills | Life Kit",
+          "channel": "NPR",
+          "views": 77320
+        },
+        {
+          "id": "sPBF53vPALA",
+          "title": "How to negotiate your medical bills | Life Kit",
+          "channel": "NPR",
+          "views": 77320
+        },
+        {
+          "id": "c4zjmMvkTDg",
+          "title": "20 ChatGPT Hacks to Use It Like a PRO (Most People Don’t Know)",
+          "channel": "AI Master",
+          "views": 60547
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Ask AI what your phone habits say about you",
+    "query": "chatgpt psychoanalyze me prompt",
+    "scores": {
+      "search_demand": 8.7,
+      "trend_velocity": 4.2,
+      "competition": 6.0,
+      "feasibility": 8,
+      "cpm_value": 8
+    },
+    "total": 6.83,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 164228.5,
+      "month_results": 4,
+      "month_p80_views": 1771,
+      "verified_share": 0.53,
+      "stock_hits": 2,
+      "top": [
+        {
+          "id": "VRjgNgJms3Q",
+          "title": "ChatGPT made me delusional",
+          "channel": "Eddy Burback",
+          "views": 6374209
+        },
+        {
+          "id": "Gaf_jCnA6mc",
+          "title": "ChatGPT Tutorial: How to Use Chat GPT For Beginners",
+          "channel": "Charlie Chang",
+          "views": 5078598
+        },
+        {
+          "id": "RdAQnkDzGvc",
+          "title": "Testing the limits of ChatGPT and discovering a dark side",
+          "channel": "KARE 11",
+          "views": 4150667
+        },
+        {
+          "id": "jC4v5AS4RIM",
+          "title": "Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!",
+          "channel": "Jeff Su",
+          "views": 3978134
+        },
+        {
+          "id": "0tLHVyd7WtM",
+          "title": "How to Get Ahead of 99% of People (with AI)",
+          "channel": "Dan Martell",
+          "views": 2030823
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The prompt that writes your refund request",
+    "query": "chatgpt refund email prompt",
+    "scores": {
+      "search_demand": 2.0,
+      "trend_velocity": 0.0,
+      "competition": 9.8,
+      "feasibility": 8,
+      "cpm_value": 10
+    },
+    "total": 4.54,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 29,
+      "median_views": 535,
+      "month_results": 40,
+      "month_p80_views": 31,
+      "verified_share": 0.03,
+      "stock_hits": 2,
+      "top": [
+        {
+          "id": "6ewUkCPmh4c",
+          "title": "Can't Cancel ChatGPT Plus? Here's the Real Fix (Step-by-Step Guide)",
+          "channel": "Arman Firoz, Ph.D.",
+          "views": 12583
+        },
+        {
+          "id": "Vlt3h-Bj8zo",
+          "title": "Getting started with Tax Checkup in ChatGPT",
+          "channel": "OpenAI",
+          "views": 12005
+        },
+        {
+          "id": "08mYLD2aN2g",
+          "title": "How to Get a ChatGPT Refund (Step-by-Step)",
+          "channel": "Softreviewed",
+          "views": 8455
+        },
+        {
+          "id": "W4cM7N6mjQU",
+          "title": "How To Request A Refund For ChatGPT Subscription",
+          "channel": "Solution Lab",
+          "views": 6476
+        },
+        {
+          "id": "HyqobFfFGJw",
+          "title": "How to request a refund for ChatGPT subscription",
+          "channel": "AI Content Creation",
+          "views": 6473
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Viral 'what does AI know about me' prompt: the privacy check",
+    "query": "what does chatgpt know about me",
+    "scores": {
+      "search_demand": 10.0,
+      "trend_velocity": 10.0,
+      "competition": 4.3,
+      "feasibility": 10,
+      "cpm_value": 9
+    },
+    "total": 9.04,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 1045190.5,
+      "month_results": 40,
+      "month_p80_views": 353201,
+      "verified_share": 0.73,
+      "stock_hits": 267,
+      "top": [
+        {
+          "id": "VRjgNgJms3Q",
+          "title": "ChatGPT made me delusional",
+          "channel": "Eddy Burback",
+          "views": 6374209
+        },
+        {
+          "id": "AXn2XVLf7d0",
+          "title": "How To Use ChatGPT by OpenAI For Beginners",
+          "channel": "The AI Advantage",
+          "views": 5487376
+        },
+        {
+          "id": "Gaf_jCnA6mc",
+          "title": "ChatGPT Tutorial: How to Use Chat GPT For Beginners",
+          "channel": "Charlie Chang",
+          "views": 5078598
+        },
+        {
+          "id": "RdAQnkDzGvc",
+          "title": "Testing the limits of ChatGPT and discovering a dark side",
+          "channel": "KARE 11",
+          "views": 4150667
+        },
+        {
+          "id": "jC4v5AS4RIM",
+          "title": "Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!",
+          "channel": "Jeff Su",
+          "views": 3978139
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "One prompt to plan a no-spend week",
+    "query": "chatgpt budget plan prompt",
+    "scores": {
+      "search_demand": 4.6,
+      "trend_velocity": 0.0,
+      "competition": 9.2,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 5.49,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 5071.0,
+      "month_results": 40,
+      "month_p80_views": 50,
+      "verified_share": 0.13,
+      "stock_hits": 80,
+      "top": [
+        {
+          "id": "pBdjGd-inmE",
+          "title": "Unlock ChatGPT God‑Mode in 20 Minutes (2026 Easy Prompt Guide)",
+          "channel": "AI Master",
+          "views": 351991
+        },
+        {
+          "id": "ciLD0kYzFDc",
+          "title": "How I Turned ChatGPT Into My Personal Assistant [Saves Me $6K/Month]",
+          "channel": "AI Edge",
+          "views": 233389
+        },
+        {
+          "id": "ksfHQLmV-Fg",
+          "title": "Personal Finance in ChatGPT",
+          "channel": "OpenAI",
+          "views": 232961
+        },
+        {
+          "id": "vHojcG_eES4",
+          "title": "AI-Powered Finance: 9  Prompts You Must Try in ChatGPT | Google Gemini |",
+          "channel": "ENNUVATHELLAM UYARVU",
+          "views": 144886
+        },
+        {
+          "id": "yL_sF-oDCno",
+          "title": "Lets build a Personal Finance Dashboard using ChatGPT Work   Download my prompt!",
+          "channel": "The Tech Girl",
+          "views": 126538
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "AI prompt that reads the fine print for you",
+    "query": "chatgpt read terms and conditions",
+    "scores": {
+      "search_demand": 2.8,
+      "trend_velocity": 2.9,
+      "competition": 8.7,
+      "feasibility": 10,
+      "cpm_value": 8
+    },
+    "total": 5.44,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 29,
+      "median_views": 1105,
+      "month_results": 40,
+      "month_p80_views": 750,
+      "verified_share": 0.21,
+      "stock_hits": 500,
+      "top": [
+        {
+          "id": "Gaf_jCnA6mc",
+          "title": "ChatGPT Tutorial: How to Use Chat GPT For Beginners",
+          "channel": "Charlie Chang",
+          "views": 5078598
+        },
+        {
+          "id": "RdAQnkDzGvc",
+          "title": "Testing the limits of ChatGPT and discovering a dark side",
+          "channel": "KARE 11",
+          "views": 4150667
+        },
+        {
+          "id": "Y1WD1x0Yg4c",
+          "title": "When You Disagree to the Terms & Conditions...",
+          "channel": "Beluga",
+          "views": 1033281
+        },
+        {
+          "id": "fOTuIhOWFXU",
+          "title": "You Need to Read the Terms of Service for OpenAI and ChatGPT",
+          "channel": "Steve Lehto",
+          "views": 283958
+        },
+        {
+          "id": "ajQX5316KVk",
+          "title": "How To Accept Terms And Conditions on iPhone (not working?)",
+          "channel": "Saunders Tech²",
+          "views": 256834
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The prompt that diagnoses why you are always tired (habits, not medicine)",
+    "query": "chatgpt why am I always tired",
+    "scores": {
+      "search_demand": 9.6,
+      "trend_velocity": 3.6,
+      "competition": 5.0,
+      "feasibility": 8,
+      "cpm_value": 8
+    },
+    "total": 6.77,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 354804.5,
+      "month_results": 40,
+      "month_p80_views": 1218,
+      "verified_share": 0.63,
+      "stock_hits": 6,
+      "top": [
+        {
+          "id": "nn42RC1zT_A",
+          "title": "Why Are You Always Tired?",
+          "channel": "AsapSCIENCE",
+          "views": 6870062
+        },
+        {
+          "id": "qlf9-573MhI",
+          "title": "Why You're Always Tired - 7 Myths Ruining Your Sleep",
+          "channel": "Ali Abdaal",
+          "views": 6450823
+        },
+        {
+          "id": "RpaxxN8jTHo",
+          "title": "Why You're Always Tired (and how to fix it)",
+          "channel": "AsapSCIENCE",
+          "views": 5295689
+        },
+        {
+          "id": "l4kCN3Lgvdc",
+          "title": "Why You Are TIRED All the Time!!!",
+          "channel": "Dr. Eric Berg DC",
+          "views": 3909097
+        },
+        {
+          "id": "uAvs_0Nctek",
+          "title": "Why Am I Always Tired? Avoid These 6 Energy Vampires | Exhausted",
+          "channel": "Doctor Mike Hansen",
+          "views": 3662934
+        }
+      ],
+      "gaps": []
+    }
+  }
+]

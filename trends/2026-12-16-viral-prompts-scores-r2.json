@@ -1,0 +1,442 @@
+[
+  {
+    "idea": "I let ChatGPT roast my habits (viral 'roast me' prompt)",
+    "query": "chatgpt roast me",
+    "scores": {
+      "search_demand": 7.8,
+      "trend_velocity": 10.0,
+      "competition": 9.7,
+      "feasibility": 10,
+      "cpm_value": 8
+    },
+    "total": 9.04,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 78991.0,
+      "month_results": 40,
+      "month_p80_views": 110604,
+      "verified_share": 0.07,
+      "stock_hits": 148,
+      "top": [
+        {
+          "id": "obsnPs-LZz4",
+          "title": "Asking ChatGPT \"How to delete chatgpt\" 🔥😂",
+          "channel": "Glitch Roast",
+          "views": 2894897
+        },
+        {
+          "id": "jX-vDHllLpI",
+          "title": "ChatGPT Copied Everything... Until I Said THIS 😭",
+          "channel": "Glitch Roast",
+          "views": 2403954
+        },
+        {
+          "id": "bC3N9u8cuw8",
+          "title": "I Told ChatGPT I'm an AI... It Added Me to a Group Chat 💀",
+          "channel": "GPT Roast",
+          "views": 1739169
+        },
+        {
+          "id": "hTAMAMGE_DY",
+          "title": "I Banned \"H\" From ChatGPT...  He Lost Instantly 😂",
+          "channel": "Meahoo",
+          "views": 906374
+        },
+        {
+          "id": "tpPSXjs1SzQ",
+          "title": "I Banned ChatGPT From Using the Letter E…",
+          "channel": "GPT Roast",
+          "views": 787823
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Ask ChatGPT to describe your personality from your chats",
+    "query": "chatgpt describe me based on our conversations",
+    "scores": {
+      "search_demand": 9.5,
+      "trend_velocity": 5.0,
+      "competition": 5.4,
+      "feasibility": 8,
+      "cpm_value": 8
+    },
+    "total": 7.2,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 21,
+      "median_views": 328083,
+      "month_results": 40,
+      "month_p80_views": 3172,
+      "verified_share": 0.62,
+      "stock_hits": 2,
+      "top": [
+        {
+          "id": "VRjgNgJms3Q",
+          "title": "ChatGPT made me delusional",
+          "channel": "Eddy Burback",
+          "views": 6374209
+        },
+        {
+          "id": "Gaf_jCnA6mc",
+          "title": "ChatGPT Tutorial: How to Use Chat GPT For Beginners",
+          "channel": "Charlie Chang",
+          "views": 5078598
+        },
+        {
+          "id": "jC4v5AS4RIM",
+          "title": "Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!",
+          "channel": "Jeff Su",
+          "views": 3978139
+        },
+        {
+          "id": "5MWT_doo68k",
+          "title": "OpenAI’s Sam Altman Talks ChatGPT, AI Agents and Superintelligence — Live at TED2025",
+          "channel": "TED",
+          "views": 2569675
+        },
+        {
+          "id": "7zPQV1BSH_k",
+          "title": "23 Ways to Use ChatGPT So Well it Feels Like Cheating",
+          "channel": "Dan Martell",
+          "views": 1252225
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The viral 'ChatGPT, what is my biggest red flag' prompt",
+    "query": "chatgpt what is my red flag",
+    "scores": {
+      "search_demand": 9.3,
+      "trend_velocity": 3.5,
+      "competition": 5.9,
+      "feasibility": 8,
+      "cpm_value": 8
+    },
+    "total": 6.79,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 264881.0,
+      "month_results": 40,
+      "month_p80_views": 1139,
+      "verified_share": 0.53,
+      "stock_hits": 8,
+      "top": [
+        {
+          "id": "KBkkN12nVqs",
+          "title": "The Worst Red Flags I’ve Seen As A Therapist",
+          "channel": "HealthyGamerGG",
+          "views": 3673109
+        },
+        {
+          "id": "k7V5L6VedEg",
+          "title": "Dating Red Flags ft Nella Rose & Ms Banks",
+          "channel": "Channel 4.0",
+          "views": 1744425
+        },
+        {
+          "id": "UO-BqkQRKGc",
+          "title": "21 Minutes Of Red Flags And Green Flags",
+          "channel": "Dustin Poynter",
+          "views": 1489088
+        },
+        {
+          "id": "cdNfaJUoj5k",
+          "title": "This Viral CPS Scandal Is A Red Flag Mess",
+          "channel": "Dustin Poynter",
+          "views": 1354310
+        },
+        {
+          "id": "BHf0L8dZJbE",
+          "title": "Why Chasing Red Flags Leads To Love",
+          "channel": "HealthyGamerGG",
+          "views": 822293
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "AI tells me what I'd be like as a broke millionaire (money personality)",
+    "query": "chatgpt money personality prompt",
+    "scores": {
+      "search_demand": 6.1,
+      "trend_velocity": 10.0,
+      "competition": 7.5,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 8.53,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 27,
+      "median_views": 17617,
+      "month_results": 40,
+      "month_p80_views": 162141,
+      "verified_share": 0.3,
+      "stock_hits": 500,
+      "top": [
+        {
+          "id": "jC4v5AS4RIM",
+          "title": "Master the Perfect ChatGPT Prompt Formula (in just 8 minutes)!",
+          "channel": "Jeff Su",
+          "views": 3978139
+        },
+        {
+          "id": "0tLHVyd7WtM",
+          "title": "How to Get Ahead of 99% of People (with AI)",
+          "channel": "Dan Martell",
+          "views": 2030823
+        },
+        {
+          "id": "5XEtDw06vkw",
+          "title": "I Asked ChatGPT to Make Me Money as FAST as Possible",
+          "channel": "Dan Martell",
+          "views": 1050228
+        },
+        {
+          "id": "pBdjGd-inmE",
+          "title": "Unlock ChatGPT God‑Mode in 20 Minutes (2026 Easy Prompt Guide)",
+          "channel": "AI Master",
+          "views": 351991
+        },
+        {
+          "id": "yL_sF-oDCno",
+          "title": "Lets build a Personal Finance Dashboard using ChatGPT Work   Download my prompt!",
+          "channel": "The Tech Girl",
+          "views": 126520
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "I asked AI if my text was a scam (3 scam messages tested)",
+    "query": "chatgpt scam detector",
+    "scores": {
+      "search_demand": 0.0,
+      "trend_velocity": 0.0,
+      "competition": 8.2,
+      "feasibility": 8,
+      "cpm_value": 9
+    },
+    "total": 3.6,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 9,
+      "median_views": 23,
+      "month_results": 9,
+      "month_p80_views": 87,
+      "verified_share": 0.22,
+      "stock_hits": 6,
+      "top": [
+        {
+          "id": "TUM3TB1B8TA",
+          "title": "Forcing Scammers To Pass Lie Detection Tests",
+          "channel": "Kitboga",
+          "views": 424533
+        },
+        {
+          "id": "X8Cfpgli5Ng",
+          "title": "Using ChatGPT to Scam The Scammers",
+          "channel": "ScammerRevolts",
+          "views": 27285
+        },
+        {
+          "id": "a5gvuNi1eXA",
+          "title": "Turn Gemini Into an AI Scam Detector (FREE Prompt)",
+          "channel": "Filip Delac",
+          "views": 165
+        },
+        {
+          "id": "6e4dXeEsbrQ",
+          "title": "How I CREATED a SCAM-DETECTING GPT  #AI #chatgpt",
+          "channel": "Koko Ombu",
+          "views": 87
+        },
+        {
+          "id": "q-Sk0BCff_w",
+          "title": "Fight AI with AI: Using ChatGPT to BEAT the SCAMMERS! Worldwide use.",
+          "channel": "Tera Leigh",
+          "views": 23
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "ChatGPT audits my subscriptions: the answer hurt",
+    "query": "chatgpt subscription audit",
+    "scores": {
+      "search_demand": 0.0,
+      "trend_velocity": 0.0,
+      "competition": 8.9,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 4.13,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 23.5,
+      "month_results": 40,
+      "month_p80_views": 72,
+      "verified_share": 0.13,
+      "stock_hits": 324,
+      "top": [
+        {
+          "id": "AhmCKHNqhB8",
+          "title": "Introducing ChatGPT for Accounting",
+          "channel": "OpenAI",
+          "views": 167000
+        },
+        {
+          "id": "qE2qvh961zc",
+          "title": "ChatGPT Just Became Free & Unlimited — You Don’t Need a Subscription",
+          "channel": "AI Master",
+          "views": 139730
+        },
+        {
+          "id": "YM1_H2xa1V4",
+          "title": "GPT-6 Astra Pricing: Don't Pay Until You Watch This!",
+          "channel": "Evan Burger",
+          "views": 69950
+        },
+        {
+          "id": "ujmyzWSj8IU",
+          "title": "API credits, now in ChatGPT Pro and Business plans",
+          "channel": "OpenAI",
+          "views": 65232
+        },
+        {
+          "id": "kxdIwE1aZJE",
+          "title": "How to Use ChatGPT’s NEW Personal Finance Feature to Manage Your Money",
+          "channel": "Chris Verzwyvelt",
+          "views": 40921
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "AI explains my bank fees like I'm five",
+    "query": "chatgpt explain bank fees",
+    "scores": {
+      "search_demand": 0.3,
+      "trend_velocity": 5.5,
+      "competition": 9.3,
+      "feasibility": 8,
+      "cpm_value": 10
+    },
+    "total": 5.56,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 126.0,
+      "month_results": 12,
+      "month_p80_views": 4375,
+      "verified_share": 0.1,
+      "stock_hits": 18,
+      "top": [
+        {
+          "id": "ksfHQLmV-Fg",
+          "title": "Personal Finance in ChatGPT",
+          "channel": "OpenAI",
+          "views": 232969
+        },
+        {
+          "id": "kxdIwE1aZJE",
+          "title": "How to Use ChatGPT’s NEW Personal Finance Feature to Manage Your Money",
+          "channel": "Chris Verzwyvelt",
+          "views": 40921
+        },
+        {
+          "id": "LnO5DzsKTME",
+          "title": "ChatGPT Finance (Connect your banks!)",
+          "channel": "Hector Garcia CPA",
+          "views": 10242
+        },
+        {
+          "id": "vCplSdy9kg0",
+          "title": "Breaking Down Bank Fees",
+          "channel": "Aclopolipse: Accurate Adulting Advice",
+          "views": 9457
+        },
+        {
+          "id": "oZlCUvzri9Q",
+          "title": "Bank Fees Grade 11 & 12 Mathematical Literacy",
+          "channel": "TheWhiteboardSA",
+          "views": 7330
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "The viral prompt that tells you what AI remembers about you",
+    "query": "chatgpt memory what do you know about me",
+    "scores": {
+      "search_demand": 2.3,
+      "trend_velocity": 5.7,
+      "competition": 8.1,
+      "feasibility": 10,
+      "cpm_value": 9
+    },
+    "total": 6.16,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 712.0,
+      "month_results": 40,
+      "month_p80_views": 5276,
+      "verified_share": 0.23,
+      "stock_hits": 248,
+      "top": [
+        {
+          "id": "RHRisfGECi0",
+          "title": "Viral ChatGPT Conversation Left Millions Speechless...",
+          "channel": "Be Inspired",
+          "views": 1118068
+        },
+        {
+          "id": "w-lkP9XcZfg",
+          "title": "Give Me 28 Minutes, I’ll Give You 10,000 Hours of ChatGPT Knowledge",
+          "channel": "Iman Gadzhi",
+          "views": 919194
+        },
+        {
+          "id": "pBdjGd-inmE",
+          "title": "Unlock ChatGPT God‑Mode in 20 Minutes (2026 Easy Prompt Guide)",
+          "channel": "AI Master",
+          "views": 351991
+        },
+        {
+          "id": "7R3ZIVF-c1I",
+          "title": "How to Switch from ChatGPT to Claude (Without Losing Anything!)",
+          "channel": "The AI Advantage",
+          "views": 301522
+        },
+        {
+          "id": "pjrJfjsvHa4",
+          "title": "The Secret to Getting 10x More Relevant Results in ChatGPT",
+          "channel": "The AI Advantage",
+          "views": 66135
+        }
+      ],
+      "gaps": []
+    }
+  }
+]

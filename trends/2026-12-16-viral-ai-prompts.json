@@ -1,0 +1,97 @@
+{
+ "topic": "viral AI prompts",
+ "date": "2026-12-16",
+ "sources": {
+  "google_trends": [
+   {
+    "title": "ind vs sl",
+    "traffic": "2000+",
+    "news": [
+     "IND vs SL 2026/27, IND vs SL 2nd ODI Match Preview - India look to restore normalcy as Sri Lanka eye milestone win",
+     "India's World Cup check arrives in the unlikeliest of circumstances"
+    ]
+   },
+   {
+    "title": "cbs",
+    "traffic": "200+",
+    "news": [
+     "Why Some Viewers Say They Left ‘60 Minutes’: ‘Trust, Leadership, Bias’",
+     "Some ‘60 Minutes’ Viewers Told Skydance They Stopped Watching Over “Trust” Concerns"
+    ]
+   },
+   {
+    "title": "jeep",
+    "traffic": "100+",
+    "news": [
+     "Stellantis to Pause Production at Nine North American Plants",
+     "Stellantis cutting Q1 production across North America to reduce inventory"
+    ]
+   },
+   {
+    "title": "uday saharan",
+    "traffic": "500+",
+    "news": [
+     "Ajinkya Rahane picks former CSK star as most expensive capped Indian of IPL 2027 auction",
+     "IPL 2027 auction: LSG buy Deepak Chahar for ₹4 crore"
+    ]
+   },
+   {
+    "title": "nvidia ceo jensen huang",
+    "traffic": "5000+",
+    "news": [
+     "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
+     "Nvidia chief Huang admits to further foreign affairs, US media report"
+    ]
+   },
+   {
+    "title": "hugh jackman",
+    "traffic": "200+",
+    "news": [
+     "Hugh Jackman Seals the Deal on the $28.75 Million Sale of His Manhattan Apartment",
+     "Hugh Jackman and ex Deborra-Lee Furness sell New York apartment for $43m"
+    ]
+   },
+   {
+    "title": "nba trade rumors",
+    "traffic": "500+",
+    "news": [
+     "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
+     "NBA rumors: Knicks, Nuggets ready to move while Pacers bide their time, plus what's going on in Cleveland?"
+    ]
+   },
+   {
+    "title": "anya taylor joy",
+    "traffic": "100+",
+    "news": [
+     "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+     "Law Roach on Why He Avoids Watching Zendaya’s Movies Before Press Tours, Styling Anya Taylor-Joy for ‘Dune 3’ and Fighting for That Archival McQueen Moment"
+    ]
+   },
+   {
+    "title": "sa-w vs indw",
+    "traffic": "200+",
+    "news": [
+     "A thriller for the sake of it, as Test draw leaves women wanting more",
+     "Harmanpreet's historic hundred puts India in command in Gqeberha"
+    ]
+   },
+   {
+    "title": "wandavision",
+    "traffic": "100+",
+    "news": [
+     "'Avengers: Doomsday' stars debate which cast member could save the world",
+     "Wanda Maximoff's Return In Avengers: Doomsday Hyped By MCU Star"
+    ]
+   }
+  ],
+  "reddit/ChatGPT": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/ChatGPT/search.json?q=viral%20AI%20prompts&restrict_sr=1&sort=top&t=week&limit=10"
+  },
+  "reddit/PromptEngineering": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/PromptEngineering/search.json?q=viral%20AI%20prompts&restrict_sr=1&sort=top&t=week&limit=10"
+  },
+  "reddit/ChatGPTPromptGenius": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/ChatGPTPromptGenius/search.json?q=viral%20AI%20prompts&restrict_sr=1&sort=top&t=week&limit=10"
+  }
+ }
+}
