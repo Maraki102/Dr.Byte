@@ -79,6 +79,7 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   before approval or upload.
 - **Prompts only (`/viral-prompt [idea + target]`):** 3 copy-ready prompts via `prompt-architect` for FLUX, Wan 2.2,
   LTX-2.3, Veo, Sora, thumbnails or a 3D animated look; nothing is generated.
+  The autopilot's `prompt-architect` uses the same format for every generative prompt (3 variants, pick first).
 - **Topic score gate (> 8/10):** every idea for a video is scored with `scripts/topic_score.py`
   (Search Demand x2, Trend Velocity x2, Competition, Production Feasibility, CPM Value; /7) from free YouTube
   search data, and must answer a viewer gap found in competitors' comments (`scripts/comment_gaps.py`).

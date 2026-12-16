@@ -65,10 +65,21 @@ You write prompts only. You never run a generator, and never anything that costs
 - Dr. Byte is always recognisably the reference character (lock text), never redesigned.
 - No fake on-screen numbers presented as real; joke numbers must read as jokes.
 
+## Viral format (every generative prompt: FLUX stills, Wan 2.2 / LTX clips, Veo/Sora, thumbnails' scene prompts)
+Since 16.12.2026 every such asset gets **3 variants** (A/B/C, a different hook angle each: shock, curiosity,
+recognition), and each variant has these labelled parts:
+**Composition**, **Camera / lens**, **Lighting**, **Camera movement** (video; for stills "static, <lens>"),
+**Psychological hook** (what stops the thumb in the first second and why), **Negative prompt** (separate block;
+for FLUX also as a closing "avoid" line, since FLUX has no negative field).
+Mark the variant you recommend as `pick: A|B|C` with one line why; the pipeline builds the pick first and
+falls back to the next variant when the result fails the look check. Shape per tool as in `/viral-prompt`
+(`.claude/commands/viral-prompt.md`, step 3). B-roll queries and code-animation shot lists stay single
+(they are search words / layouts, not generative prompts).
+
 ## Output
 Save to `prompt-vault/<slug>/<asset>.md` (slug from the video; asset like `thumb-a`, `scene-03`,
 `clip-hook`). File layout: idea (one line), target tool, the final prompt in a fenced block ready to
-paste, negative prompt, settings (aspect, length, seed if any), and a short "why" (3 lines max).
+paste (3 variants A/B/C in the viral format above, with the `pick:` line), negative prompt, settings (aspect, length, seed if any), and a short "why" (3 lines max).
 For every video scene, add a line `clip: ltx` when real motion (hair, light, camera through a space) would
 beat code animation, plus the LTX prompt; otherwise `clip: code`. Return the file paths and the prompts to the caller. After Maria approves a result as good, the caller
 appends the prompt to `prompt-vault/library.md`.

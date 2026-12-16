@@ -60,6 +60,10 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 2. Prompts first: give every planned scene, still and clip to the `prompt-architect` agent
    (Agent tool, subagent_type `prompt-architect`, with the slug, the beat, the target tool and the seconds).
    It saves cinematic prompts in `prompt-vault/<SLUG>/`; build from those, not from the rough idea.
+   Every generative prompt (hook still, Wan/LTX clips, thumbnail scenes) comes in the `/viral-prompt` format:
+   3 variants A/B/C with Composition, Camera / lens, Lighting, Camera movement, Psychological hook and a
+   Negative prompt. Generate the `pick:` variant first (Wan/LTX: `scripts/ltx_clip.py --negative "<its negative prompt>"`; FLUX: the avoid line stays in the prompt);
+   if the result fails the look check, try the next variant before falling back to code animation.
 3. Picture, built to the voice's length, with free tools only:
    - OpenMontage (`~/OpenMontage`, read its `AGENT_GUIDE.md`; pipelines `animated-explainer`, `animation`,
      `documentary-montage`), or the `cinecode` / `hyperframes` skills for code-made animation.
