@@ -122,7 +122,11 @@ Social pack for YouTube Shorts, TikTok and Instagram Reels:
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
    `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
    otherwise Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
-   **Unattended CLI path (needs `COMPOSIO_USER_API_KEY` in the environment; run from the repo root, files must be under the cwd):**
+   **Preferred unattended path (Google API directly; needs `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN` in the environment):**
+   `python3 scripts/yt_upload.py check` first (exit 2 = credentials missing, 3 = API error), then
+   `python3 scripts/yt_upload.py upload <file.mp4> --title "..." --description-file <d.txt> --tags a,b --thumbnail <img.jpg> [--daily-18 | --publish-at <ISO UTC>] [--ai-disclosure]`.
+   It is always private (schedule only sets `publishAt`) and prints the video id. On any failure: upload nothing, log the error, SendUserFile to Maria.
+   **Fallback CLI path (needs `COMPOSIO_USER_API_KEY`; run from the repo root, files must be under the cwd):**
    - Upload: `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --account youtube_dazy-raad --file <path.mp4> -d '{"title":"...","description":"...","categoryId":"24","privacyStatus":"private","tags":[...]}'` - note the returned video id.
    - Thumbnail: `composio execute YOUTUBE_UPDATE_THUMBNAIL --account youtube_dazy-raad -d '{"videoId":"<id>","thumbnailUrl":"<public url>"}'` (needs a public image URL; if none, skip and tell Maria).
    - Schedule (daily Short only, after all gates pass): `YOUTUBE_UPDATE_VIDEO` cannot set `publishAt`, so use the proxy:
