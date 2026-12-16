@@ -25,3 +25,6 @@ videos/*/*.png
 videos/*/clips/
 videos/*/broll-parts/
 videos/*/*.log
+cocktails-preview/*.webp
+cocktails-preview/.tmp.png
+cocktails-preview/generate.log
