@@ -118,7 +118,11 @@ Done
 - Environment "Default" has PIXABAY_API_KEY and HF_TOKEN; setup script installs the pinned tools + Composio CLI.
 
 Next steps
-1. Unattended upload is NOT solved: Composio YouTube upload needs `COMPOSIO_USER_API_KEY` in the environment
+1. Unattended upload (in progress 16.12.2026): `scripts/yt_upload.py` (Google API, always Private) works with env
+   `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`; login was proven read-only (channel found). The Google project is in
+   Testing, so the refresh token expires every 7 days: renew with `scripts/yt_auth.py url` / `exchange <code>`. Maria prefers
+   waiting to see; the Composio key route (no expiry) is the alternative. No test video uploaded yet (needs her yes).
+   Older note: Unattended upload was NOT solved: Composio YouTube upload needs `COMPOSIO_USER_API_KEY` in the environment
    (Maria adds it herself) or a fresh `composio login` to test. Then put the CLI path
    `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --file ...` into autopilot Step E and both task prompts.
    Until then the scheduled runs produce the videos but cannot upload them.
