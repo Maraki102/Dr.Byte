@@ -50,10 +50,22 @@ recipes that only Dr. Byte could make. You work for free tools only.
 - **Emotional driver**: fear of missing out, status, outrage, relief, amusement, identity, greed.
 - **The recipe**: one line, abstract, reusable.
 
+## Comment gaps and score gate (before you hand in any idea)
+1. For the top 3-5 outliers: `python3 scripts/comment_gaps.py fetch <video id>` (yt-dlp, free; if blocked, the
+   Composio read tool `YOUTUBE_LIST_COMMENT_THREADS` on Maria's connection, saved to a file), then
+   `python3 scripts/comment_gaps.py analyze competitors/comments/<id>.json ... --out competitors/<slug>/<date>-gaps`.
+   Every idea must answer one of these gaps (or say plainly that none fits and why).
+2. Draft 8-12 candidates, write them to `competitors/<slug>/<date>-ideas.json`
+   (`[{"idea", "query", "category"?, "needs_faces"?, "needs_brand_footage"?, "needs_paid"?, "comment_gap"}]`;
+   `query` = the phrase a viewer really types into YouTube) and run
+   `python3 scripts/topic_score.py batch competitors/<slug>/<date>-ideas.json --out competitors/<slug>/<date>-scores`.
+3. Hand in ONLY ideas with `"pass": true` (total > 8.0), best first, at most 5. List the dropped ones in one
+   line each with their total and weakest criterion. Never edit or round a score.
+
 ## Output
 Write `competitors/<channel or topic>/<date>-analysis.md` with: data source and gaps, the outlier
 table, per-outlier breakdown, the 3-5 strongest recipes across channels, then the ideas requested.
-Each Dr. Byte idea: working title (under 60 chars, search phrase early), first-second hook line in
+Each Dr. Byte idea: score line (total + 5 parts), the comment gap it answers, working title (under 60 chars, search phrase early), first-second hook line in
 Dr. Byte's voice, the "patient" and the "diagnosis", 3-beat outline, thumbnail text (2-5 words, use
 *stars* for the yellow word, for `scripts/thumbnail.py`), which recipe it uses, and an originality
 note (why it is not their video). Return a short summary to the caller with the file path.

@@ -289,5 +289,99 @@ class BrollTests(unittest.TestCase):
         self.assertEqual(r.returncode, 0)
 
 
+class TopicScoreTests(unittest.TestCase):
+    def setUp(self):
+        import topic_score
+        self.ts = topic_score
+
+    def test_weights_are_demand_and_velocity_double(self):
+        scores = {"search_demand": 10, "trend_velocity": 10, "competition": 0,
+                  "feasibility": 0, "cpm_value": 0}
+        self.assertAlmostEqual(self.ts.total(scores), 40 / 7, places=2)
+
+    def test_pass_needs_more_than_eight(self):
+        self.assertFalse(self.ts.passes(8.0))
+        self.assertTrue(self.ts.passes(8.05))
+
+    def test_demand_grows_with_median_views(self):
+        low = self.ts.demand_score([10, 30, 50])
+        high = self.ts.demand_score([200_000, 300_000, 900_000])
+        self.assertLess(low, 1)
+        self.assertGreater(high, 8)
+        self.assertEqual(self.ts.demand_score([]), 0)
+
+    def test_velocity_uses_fresh_uploads(self):
+        self.assertGreater(self.ts.velocity_score([5] * 30 + [150_000] * 10), 8)
+        self.assertLess(self.ts.velocity_score([3] * 40), 1)
+
+    def test_competition_is_inverted(self):
+        crowded = [{"view_count": 500_000, "channel_is_verified": True}] * 20
+        open_field = [{"view_count": 900, "channel_is_verified": False}] * 20
+        self.assertLess(self.ts.competition_score(crowded), 2)
+        self.assertGreater(self.ts.competition_score(open_field), 8)
+
+    def test_small_channels_winning_lifts_competition_score(self):
+        base = [{"view_count": 500_000, "channel_is_verified": True}] * 15
+        winners = [{"view_count": 300_000, "channel_is_verified": False}] * 5
+        losers = [{"view_count": 300, "channel_is_verified": False}] * 5
+        self.assertGreater(self.ts.competition_score(base + winners),
+                           self.ts.competition_score(base + losers))
+
+    def test_feasibility_rubric(self):
+        self.assertEqual(self.ts.feasibility_score(), 10)
+        self.assertEqual(self.ts.feasibility_score(needs_faces=True, needs_paid=True), 4)
+        self.assertEqual(self.ts.feasibility_score(stock_hits=3), 8)
+        self.assertEqual(self.ts.feasibility_score(stock_hits=None), 10)
+
+    def test_cpm_table(self):
+        self.assertGreaterEqual(self.ts.cpm_score("credit card scam drains your bank"), 9)
+        self.assertLessEqual(self.ts.cpm_score("funny cat gaming clip"), 4)
+        self.assertEqual(self.ts.cpm_score("x", category="finance"), 10)
+
+    def test_report_marks_pass_and_fail(self):
+        rows = [self.ts.score_row("Good", "q1", {"search_demand": 9, "trend_velocity": 9,
+                "competition": 7, "feasibility": 9, "cpm_value": 9}),
+                self.ts.score_row("Weak", "q2", {"search_demand": 3, "trend_velocity": 2,
+                "competition": 9, "feasibility": 9, "cpm_value": 9})]
+        self.assertTrue(rows[0]["pass"])
+        self.assertFalse(rows[1]["pass"])
+        md = self.ts.report_md(rows)
+        self.assertIn("PASS", md)
+        self.assertIn("DROP", md)
+        self.assertLess(md.index("Good"), md.index("Weak"))
+
+
+class CommentGapTests(unittest.TestCase):
+    def setUp(self):
+        import comment_gaps
+        self.cg = comment_gaps
+
+    def test_classifies_questions_requests_complaints(self):
+        self.assertEqual(self.cg.classify("How do I block these texts on Android?"), "question")
+        self.assertEqual(self.cg.classify("Can you make a video on fake parcel apps"), "request")
+        self.assertEqual(self.cg.classify("You didn't explain what to do after clicking"), "complaint")
+        self.assertIsNone(self.cg.classify("Great video lol"))
+
+    def test_reads_ytdlp_and_composio_shapes(self):
+        ytdlp = {"title": "T", "description": "D",
+                 "comments": [{"text": "How do I report it?", "like_count": 4, "parent": "root"},
+                              {"text": "reply", "like_count": 0, "parent": "abc"}]}
+        composio = {"items": [{"snippet": {"topLevelComment": {"snippet": {
+            "textOriginal": "What about WhatsApp?", "likeCount": 7}}}}]}
+        a = self.cg.load_comments(ytdlp)
+        b = self.cg.load_comments(composio)
+        self.assertEqual([c["text"] for c in a], ["How do I report it?"])
+        self.assertEqual(b[0]["likes"], 7)
+
+    def test_gaps_skip_what_the_video_already_covers(self):
+        comments = [{"text": "What about WhatsApp scams?", "likes": 10},
+                    {"text": "Does this happen on WhatsApp too?", "likes": 3},
+                    {"text": "How do I block spam texts?", "likes": 1}]
+        gaps = self.cg.find_gaps(comments, covered="how to block spam texts on your phone")
+        self.assertEqual(gaps[0]["topic"], "whatsapp")
+        self.assertEqual(gaps[0]["count"], 2)
+        self.assertNotIn("block", [g["topic"] for g in gaps])
+
+
 if __name__ == "__main__":
     unittest.main()

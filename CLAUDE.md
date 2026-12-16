@@ -73,6 +73,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
   `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never
   copyrighted music), normalised to -14 LUFS. No video is uploaded without this pass.
+- **Topic score gate (> 8/10):** every idea for a video is scored with `scripts/topic_score.py`
+  (Search Demand x2, Trend Velocity x2, Competition, Production Feasibility, CPM Value; /7) from free YouTube
+  search data, and must answer a viewer gap found in competitors' comments (`scripts/comment_gaps.py`).
+  Only ideas above 8.0 are scripted (`scriptwriter` agent) or produced; scores are never edited or rounded up.
 - **Series:** every video belongs to one of the 3 recurring series in `brand-guidelines.md` (The Dr. Byte Files,
   Ask Dr. Byte, Session N) and follows its fixed structure and title pattern.
 - **Self-improvement (`/review [period]`):** reads the channel's stats (Composio YouTube, read-only), finds what

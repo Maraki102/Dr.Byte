@@ -18,10 +18,21 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 1. `python3 scripts/trends.py "$ARGUMENTS" --subs <2-3 fitting subreddits>` → `trends/<date>-<SLUG>.json`.
 2. YouTube: find outliers for the topic with the vidIQ tools (`vidiq_outliers`, read-only, no credits) or
    Composio YouTube search; note 5 videos that beat their channel and why (hook, title, length).
-3. Pick ONE angle in Dr. Byte's style that the evidence supports, and the series it belongs to
+3. **Comment gaps:** `python3 scripts/comment_gaps.py fetch <id>` for the 2-3 strongest competitor videos on the
+   topic, then `python3 scripts/comment_gaps.py analyze competitors/comments/<id>.json ...` → what viewers asked
+   for and did not get. Build 2-4 candidate angles that answer a gap.
+4. **Score gate (> 8/10 only):** put the candidates in a JSON list and run
+   `python3 scripts/topic_score.py batch <ideas.json> --out trends/<date>-<SLUG>-scores`
+   (Demand x2, Velocity x2, Competition, Feasibility, CPM; up to 3 honest search phrasings per angle).
+   Only a `PASS` (total > 8.0) may go on. If the plan's topic of the day fails, try its other angles; if all
+   fail, take the next unused plan row or the best passing gap idea, and log why. Never round up or edit a score.
+   No passing idea at all → no video today: log it and tell Maria (scheduled run: summary only, nothing uploaded).
+5. Pick the highest-scoring PASS in Dr. Byte's style and the series it belongs to
    (`brand-guidelines.md`: The Dr. Byte Files / Ask Dr. Byte / Session N); follow that series' structure and title pattern. A source that failed is reported as failed.
 
 ## Step B - Script and packaging
+0. The script is written by the `scriptwriter` agent (Agent tool, subagent_type `scriptwriter`) with the idea,
+   its score file and its gap; it refuses ideas at 8.0 or below. The rules below are what it follows.
 1. Write the spoken script for the main video (60-180 s unless Maria asked otherwise): hook in the first
    5 seconds, something new every 3-4 seconds, and **Open Loops**: a small open question at least every
    30-45 s, each paid off later, the next opened before the last closes (rules in `CLAUDE.md`).

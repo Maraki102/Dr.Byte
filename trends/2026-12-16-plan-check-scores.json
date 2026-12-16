@@ -1,0 +1,277 @@
+[
+  {
+    "idea": "Mom, it's me - new number scam",
+    "query": "hi mum new number scam",
+    "scores": {
+      "search_demand": 0.0,
+      "trend_velocity": 0.0,
+      "competition": 9.4,
+      "feasibility": 10,
+      "cpm_value": 9
+    },
+    "total": 4.06,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 9.5,
+      "month_results": 40,
+      "month_p80_views": 26,
+      "verified_share": 0.1,
+      "stock_hits": null,
+      "top": [
+        {
+          "id": "xRXYTeC_-rM",
+          "title": "Chilling \"hi mum\" scam targeting loving parents | A Current Affair",
+          "channel": "A Current Affair",
+          "views": 56375
+        },
+        {
+          "id": "WHBvJjHppZI",
+          "title": "I Replied To The “Hi Mum” Scam Just For Fun🤣",
+          "channel": "Daily Insight",
+          "views": 5285
+        },
+        {
+          "id": "hgSO2ALCBV0",
+          "title": "The 'Hi Mom' Scam - Tech with Jess",
+          "channel": "Newstalk",
+          "views": 1998
+        },
+        {
+          "id": "x6vp1gEfSPY",
+          "title": "'Hi Mum' Scam: How To Avoid Being Scammed By The Text Preying On Australian Mums",
+          "channel": "The Project",
+          "views": 1834
+        },
+        {
+          "id": "Q9YpNGuNOP0",
+          "title": "Why the \"Hi Mom, New Number\" Text Costs Victims $10,000 in 24 Hours",
+          "channel": "Safety Senior",
+          "views": 637
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Gift card payment scam",
+    "query": "gift card scam",
+    "scores": {
+      "search_demand": 8.6,
+      "trend_velocity": 10.0,
+      "competition": 5.0,
+      "feasibility": 10,
+      "cpm_value": 10
+    },
+    "total": 8.89,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 29,
+      "median_views": 157920,
+      "month_results": 15,
+      "month_p80_views": 254735,
+      "verified_share": 0.72,
+      "stock_hits": null,
+      "top": [
+        {
+          "id": "D7V0Oda3DAA",
+          "title": "Entire Scam Call Center Goes Mad While I Redeem Gift Cards",
+          "channel": "Kitboga",
+          "views": 7678699
+        },
+        {
+          "id": "uLgxjLMkRdY",
+          "title": "Scammers Don't Want Empty Gift Cards... Oops",
+          "channel": "Kitboga",
+          "views": 4100484
+        },
+        {
+          "id": "rvDTIdbM85g",
+          "title": "Making a Scam Call Center FURIOUS by Redeeming Gift Cards",
+          "channel": "Kitboga",
+          "views": 1566838
+        },
+        {
+          "id": "J1Y2uW52-AA",
+          "title": "I Redeem a SCAMMERS Google Play Gift cards (Scammed a Scammer)",
+          "channel": "Scammer Payback",
+          "views": 1337286
+        },
+        {
+          "id": "RtmyfZFeDtY",
+          "title": "How Are Gift Cards Used in Scams?",
+          "channel": "AARP",
+          "views": 1256913
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Fake Instagram shops",
+    "query": "fake online store scam",
+    "scores": {
+      "search_demand": 5.3,
+      "trend_velocity": 6.5,
+      "competition": 6.9,
+      "feasibility": 10,
+      "cpm_value": 9
+    },
+    "total": 7.07,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 9025.5,
+      "month_results": 40,
+      "month_p80_views": 8658,
+      "verified_share": 0.5,
+      "stock_hits": null,
+      "top": [
+        {
+          "id": "f9MbhNJ5EIU",
+          "title": "Don't Buy Stuff from Old AI People",
+          "channel": "Pleasant Green",
+          "views": 5882243
+        },
+        {
+          "id": "ZldtBfVRSyc",
+          "title": "Scammer Caught Using Stolen Credit Card & Fake ID to Buy $12K Rolex at Pawn Shop",
+          "channel": "Body Cam Goat",
+          "views": 4721757
+        },
+        {
+          "id": "lvvwLlu8EDw",
+          "title": "I Bought Obviously Fake Scams to See What Happens",
+          "channel": "Tranium",
+          "views": 3489974
+        },
+        {
+          "id": "GUYUmtdWHhk",
+          "title": "Be Careful Who You Buy From on Facebook!",
+          "channel": "Pleasant Green",
+          "views": 2319064
+        },
+        {
+          "id": "fT4mwdeOdgM",
+          "title": "AI Scams on Amazon",
+          "channel": "Jason McBason",
+          "views": 1017792
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "Why Christmas lights tangle",
+    "query": "why do christmas lights tangle",
+    "scores": {
+      "search_demand": 0.1,
+      "trend_velocity": 3.6,
+      "competition": 9.8,
+      "feasibility": 10,
+      "cpm_value": 3
+    },
+    "total": 4.31,
+    "pass": false,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 109.0,
+      "month_results": 40,
+      "month_p80_views": 1213,
+      "verified_share": 0.03,
+      "stock_hits": null,
+      "top": [
+        {
+          "id": "ZKcbNouB8Ec",
+          "title": "Try These Tricks For Storing Christmas Lights Tangle-Free | Better | NBC News",
+          "channel": "NBC News",
+          "views": 77144
+        },
+        {
+          "id": "V5PBBqd-klY",
+          "title": "How to store Christmas lights #christmaslights #garage #storage #christmasdecorations",
+          "channel": "Daily Original Vids",
+          "views": 71555
+        },
+        {
+          "id": "cSEvIxKdeY8",
+          "title": "Store Icicle Christmas Lights Tangle-Free!",
+          "channel": "Christmas on Crestline",
+          "views": 37260
+        },
+        {
+          "id": "Jo6EGMrqxIc",
+          "title": "3 GENIUS Ways To Store Christmas Lights Using Household Items (#3 is UNBELIEVABLE)",
+          "channel": "Gina Tepper",
+          "views": 28286
+        },
+        {
+          "id": "6XIbzO9T_Gg",
+          "title": "Pro Tip. Un-tangle Christmas lights fast!",
+          "channel": "Pro Tips",
+          "views": 24947
+        }
+      ],
+      "gaps": []
+    }
+  },
+  {
+    "idea": "New phone: change these 3 settings first",
+    "query": "new phone setup tips",
+    "scores": {
+      "search_demand": 9.1,
+      "trend_velocity": 10.0,
+      "competition": 5.3,
+      "feasibility": 10,
+      "cpm_value": 8
+    },
+    "total": 8.79,
+    "pass": true,
+    "comment_gap": null,
+    "evidence": {
+      "results": 30,
+      "median_views": 241351.0,
+      "month_results": 40,
+      "month_p80_views": 171160,
+      "verified_share": 0.63,
+      "stock_hits": null,
+      "top": [
+        {
+          "id": "gGftJwMa84M",
+          "title": "How to transfer your data and set up your new iPhone | Apple Support",
+          "channel": "Apple Support",
+          "views": 5250661
+        },
+        {
+          "id": "QPYbT36bosk",
+          "title": "The ULTIMATE iPhone Setup Tutorial – Settings, Apps & Tips",
+          "channel": "Andrew Ethan Zeng",
+          "views": 1752476
+        },
+        {
+          "id": "JtTYRH86vpo",
+          "title": "iPhone 16 & 16 Pro - First 23 Things To Do! (Tips & Tricks)",
+          "channel": "Brandon Butch",
+          "views": 1613369
+        },
+        {
+          "id": "KcMDuJFBXsU",
+          "title": "iPhone 17 & 17 Pro - First 24 Things To Do! (Tips & Tricks)",
+          "channel": "Brandon Butch",
+          "views": 1480331
+        },
+        {
+          "id": "pXvd8HNAdAk",
+          "title": "Getting Started with iPhone - Complete Guide for Beginners",
+          "channel": "Stephen Robles",
+          "views": 1293501
+        }
+      ],
+      "gaps": []
+    }
+  }
+]
