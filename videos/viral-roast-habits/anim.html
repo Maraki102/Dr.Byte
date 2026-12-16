@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Session: Roast Me</title>
+<style>
+:root{--navy:#071a45;--ink:#020611;--cyan:#4fd8ff;--red:#ff2d3a;--yel:#FFE600;--paper:#f2efe6}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:var(--ink);font-family:'Inter Display','Inter',sans-serif;color:#fff}
+.abs{position:absolute}
+#bg{inset:0;background:radial-gradient(ellipse at 50% 40%,#123a8c 0%,#071a45 40%,#020611 100%)}
+#grid{inset:-80px;opacity:.5;background-image:linear-gradient(rgba(79,216,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(79,216,255,.10) 1px,transparent 1px);background-size:60px 60px}
+#eye{width:360px;height:360px;border-radius:50%;margin:-180px 0 0 -180px;background:radial-gradient(circle,rgba(255,45,58,.75) 0%,rgba(255,45,58,.25) 35%,transparent 70%);mix-blend-mode:screen}
+#vig{inset:0;background:radial-gradient(ellipse at 50% 45%,transparent 45%,rgba(2,6,17,.85) 100%)}
+#flash{inset:0;background:var(--cyan);opacity:0}
+.card{background:rgba(7,26,69,.92);border:3px solid rgba(79,216,255,.55);border-radius:28px;box-shadow:0 30px 80px rgba(0,0,0,.6)}
+.h{font-weight:900;letter-spacing:-.02em;text-transform:uppercase;line-height:.95}
+.mono{font-family:'JetBrains Mono',monospace;font-weight:800}
+.y{color:var(--yel)}.r{color:var(--red)}.c{color:var(--cyan)}
+.pill{display:inline-flex;align-items:center;gap:14px;padding:14px 26px;border-radius:12px;background:var(--red);font:800 38px/1 'JetBrains Mono',monospace;letter-spacing:.1em}
+.pill::before{content:"";width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 0 14px #fff}
+.stamp{border:10px solid var(--red);color:var(--red);border-radius:18px;padding:10px 30px;font-weight:900;text-transform:uppercase;letter-spacing:.04em;background:rgba(2,6,17,.35)}
+.bub{position:absolute;left:90px;width:900px;padding:34px 40px;border-radius:34px;font:800 52px/1.12 'Inter Display';background:#1b2b52;border:3px solid rgba(79,216,255,.4)}
+.bub small{display:block;font:800 28px/1 'JetBrains Mono',monospace;color:#9fb3d1;letter-spacing:.12em;margin-bottom:14px}
+.avatar{width:150px;height:150px;border-radius:50%;border:5px solid var(--cyan);background-image:url('../../shorts/ref/dr-byte-reference.jpg');background-size:420px;background-position:-170px -60px;box-shadow:0 0 30px rgba(79,216,255,.5)}
+#cap{left:40px;width:1000px;top:1340px;text-align:center;font:900 76px/1.05 'Inter Display';text-transform:uppercase;text-shadow:0 6px 0 #000,0 0 28px #000}
+#cap span.cur{color:var(--yel)}
+#skit{left:0;width:1080px;top:1620px;text-align:center;font:800 28px/1 'JetBrains Mono',monospace;color:#9fb3d1;letter-spacing:.08em}
+</style></head><body>
+<div id="bg" class="abs"></div><div id="grid" class="abs"></div>
+<img id="doc" class="abs" src="../../shorts/ref/dr-byte-reference.jpg" alt="" style="transform-origin:0 0">
+<div id="eye" class="abs"></div>
+<div id="vig" class="abs"></div>
+
+<div id="tag" class="abs" style="left:60px;top:150px"><div class="avatar" style="display:inline-block;vertical-align:middle"></div> <span id="tagT" class="pill" style="margin-left:24px">DIAGNOSIS: 2 AM SCROLLING</span></div>
+
+<div id="b1" class="bub" style="top:300px"><small>CHAT · ROAST 1</small>Nine productivity apps, productive in none.</div>
+<div id="b2" class="bub" style="top:620px"><small>CHAT · ROAST 2</small>Your “quick check” is a full-time job with no salary.</div>
+<div id="b3" class="bub" style="top:940px"><small>CHAT · ROAST 3</small>“Just one more video” since before the sun was invented.</div>
+<div id="q" class="abs h r" style="left:800px;top:880px;font-size:300px;text-shadow:0 0 40px rgba(255,45,58,.7)">?</div>
+<div id="lol1" class="abs" style="left:820px;top:560px;font-size:90px">😂</div>
+<div id="lol2" class="abs" style="left:820px;top:880px;font-size:90px">😂</div>
+<div id="silence" class="abs mono c" style="left:0;width:1080px;text-align:center;top:1250px;font-size:40px;letter-spacing:.3em">… SILENCE …</div>
+<div id="true" class="abs stamp" style="left:390px;top:1200px;font-size:90px;transform:rotate(-8deg)">TRUE</div>
+
+<div id="phone" class="abs card" style="left:140px;top:340px;width:800px;height:760px;padding:40px">
+  <div class="mono c" style="font-size:32px;letter-spacing:.14em">PATIENT: DANA (MADE UP) · 2:07 AM</div>
+  <div style="margin-top:50px;background:#0b1530;border-radius:24px;padding:36px;font:800 50px/1.2 'JetBrains Mono',monospace"><span class="c">&gt;</span> <span id="typed"></span><span id="cur">▌</span></div>
+  <div class="mono" style="font-size:30px;color:#9fb3d1;margin-top:40px">prompt: viral “roast me” · generic AI chat</div>
+</div>
+<div id="apps" class="abs card" style="left:140px;top:300px;width:800px;height:640px;padding:36px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px"></div>
+<div id="made" class="abs stamp" style="left:300px;top:960px;font-size:70px;transform:rotate(-8deg)">MADE UP NUMBER</div>
+<div id="clock" class="abs card" style="left:190px;top:380px;width:700px;height:560px;text-align:center;padding-top:80px"><div class="mono" style="font-size:200px">2:07</div><div class="h r" style="font-size:80px">AM</div><div class="h" style="font-size:54px;margin-top:30px">salary: <span class="y">€0.00</span></div></div>
+<div id="video" class="abs card" style="left:140px;top:340px;width:800px;height:700px;padding:50px;text-align:center"><div class="h" style="font-size:80px">NEXT VIDEO IN</div><div id="cnt" class="mono y" style="font-size:300px;margin-top:20px">5</div><div class="mono c" style="font-size:36px">AUTOPLAY · SUN: <span id="sun">🌙</span></div></div>
+
+<div id="scanTxt" class="abs h" style="left:0;width:1080px;text-align:center;top:200px;font-size:84px;text-shadow:0 0 30px var(--red)"><span class="r">●</span> RUNNING DIAGNOSIS<span id="dots"></span></div>
+<div id="scanLine" class="abs" style="left:0;width:1080px;height:14px;background:var(--red);box-shadow:0 0 50px 20px rgba(255,45,58,.6)"></div>
+
+<div id="rx" class="abs card" style="left:100px;top:340px;width:880px;height:760px;padding:46px 50px;border-color:var(--yel)">
+  <div class="mono y" style="font-size:36px;letter-spacing:.16em">🩺 REAL PRESCRIPTION</div>
+  <div class="h" style="font-size:84px;margin-top:34px">Pick the roast that <span class="r">stung</span>.</div>
+  <div class="h" style="font-size:84px;margin-top:20px;color:var(--yel)">One tiny change.</div>
+  <div style="margin-top:40px;font:800 44px/1.2 'JetBrains Mono',monospace">7 NIGHTS:<br><span class="c">PHONE CHARGES</span><br>ACROSS THE ROOM</div>
+</div>
+<div id="room" class="abs card" style="left:100px;top:1120px;width:880px;height:150px;padding:30px 50px"><div style="position:relative;height:90px"><div style="position:absolute;left:0;top:0;font-size:80px">🛏️</div><div id="ph" class="abs" style="top:0;font-size:80px">📱</div><div style="position:absolute;right:0;top:0;font-size:80px">🔌</div></div></div>
+
+<div id="fifty" class="abs h" style="left:0;width:1080px;text-align:center;top:520px;font-size:120px;line-height:1">THAT'LL BE<br><span class="y" style="font-size:300px">€50</span></div>
+
+<div id="folder" class="abs" style="left:110px;top:380px;width:800px">
+  <div class="mono" style="display:inline-block;background:var(--cyan);color:#020611;font-size:36px;padding:16px 30px;border-radius:18px 18px 0 0;letter-spacing:.12em">PREVIOUS FILE</div>
+  <div class="card" style="border-radius:0 28px 28px 28px;padding:44px;height:520px;border-color:var(--cyan)">
+    <div style="display:flex;gap:30px;align-items:center"><div class="avatar"></div><div class="mono c" style="font-size:34px;letter-spacing:.1em">AI THERAPIST<br>CASE FILE</div></div>
+    <div class="h" style="font-size:84px;margin-top:50px;text-transform:none">“Why am I <span class="y">broke?</span>”</div>
+  </div>
+</div>
+<div id="worse" class="abs stamp" style="left:330px;top:880px;font-size:72px;white-space:nowrap;transform:rotate(-10deg)">WORSE CASE</div>
+
+<div id="cap" class="abs"></div>
+<div id="skit" class="abs">SCRIPTED SKIT · NOT A REAL CHAT · FICTIONAL PATIENT</div>
+<div id="flash" class="abs"></div>
+<script>
+const WORDS=[{"word": "Three", "start": 0.084, "end": 0.337}, {"word": "roasts", "start": 0.349, "end": 0.757}, {"word": "from", "start": 0.769, "end": 0.95}, {"word": "ChatGPT", "start": 0.962, "end": 1.839}, {"word": "and", "start": 1.983, "end": 2.175}, {"word": "only", "start": 2.188, "end": 2.464}, {"word": "one", "start": 2.476, "end": 2.644}, {"word": "of", "start": 2.656, "end": 2.728}, {"word": "them", "start": 2.74, "end": 2.909}, {"word": "is", "start": 2.921, "end": 3.041}, {"word": "true", "start": 3.053, "end": 3.425}, {"word": "so", "start": 3.438, "end": 3.606}, {"word": "guess", "start": 3.618, "end": 3.882}, {"word": "which", "start": 3.894, "end": 4.243}, {"word": "Our", "start": 4.627, "end": 4.748}, {"word": "made-up", "start": 4.76, "end": 5.084}, {"word": "patient", "start": 5.096, "end": 5.481}, {"word": "Dana", "start": 5.493, "end": 5.769}, {"word": "types", "start": 5.781, "end": 6.154}, {"word": "the", "start": 6.166, "end": 6.238}, {"word": "viral", "start": 6.25, "end": 6.611}, {"word": "prompt", "start": 6.623, "end": 7.043}, {"word": "at", "start": 7.055, "end": 7.2}, {"word": "2 AM", "start": 7.212, "end": 7.861}, {"word": "roast", "start": 8.462, "end": 8.822}, {"word": "my", "start": 8.834, "end": 8.978}, {"word": "habits", "start": 8.99, "end": 9.555}, {"word": "Roast", "start": 9.928, "end": 10.252}, {"word": "one", "start": 10.264, "end": 10.649}, {"word": "nine", "start": 11.166, "end": 11.575}, {"word": "productivity", "start": 11.587, "end": 12.26}, {"word": "apps", "start": 12.272, "end": 12.692}, {"word": "productive", "start": 13.005, "end": 13.546}, {"word": "in", "start": 13.558, "end": 13.702}, {"word": "none", "start": 13.714, "end": 14.099}, {"word": "Roast", "start": 14.483, "end": 14.784}, {"word": "two", "start": 14.796, "end": 15.168}, {"word": "your", "start": 15.673, "end": 15.841}, {"word": "quick", "start": 15.853, "end": 16.082}, {"word": "check", "start": 16.094, "end": 16.406}, {"word": "is", "start": 16.418, "end": 16.55}, {"word": "a", "start": 16.562, "end": 16.623}, {"word": "full-time", "start": 16.635, "end": 17.079}, {"word": "job", "start": 17.091, "end": 17.404}, {"word": "with", "start": 17.416, "end": 17.56}, {"word": "no", "start": 17.572, "end": 17.728}, {"word": "salary", "start": 17.74, "end": 18.305}, {"word": "Roast", "start": 18.69, "end": 19.014}, {"word": "three", "start": 19.026, "end": 19.399}, {"word": "just", "start": 20.0, "end": 20.276}, {"word": "one", "start": 20.288, "end": 20.517}, {"word": "more", "start": 20.529, "end": 20.745}, {"word": "video", "start": 20.757, "end": 21.214}, {"word": "since", "start": 21.49, "end": 21.791}, {"word": "before", "start": 21.803, "end": 22.151}, {"word": "the", "start": 22.163, "end": 22.248}, {"word": "sun", "start": 22.26, "end": 22.632}, {"word": "was", "start": 22.644, "end": 22.8}, {"word": "invented", "start": 22.812, "end": 23.353}, {"word": "Running", "start": 23.726, "end": 24.099}, {"word": "diagnosis", "start": 24.111, "end": 24.988}, {"word": "Dana", "start": 25.373, "end": 25.661}, {"word": "laughs", "start": 25.673, "end": 26.058}, {"word": "at", "start": 26.07, "end": 26.178}, {"word": "two", "start": 26.19, "end": 26.514}, {"word": "goes", "start": 26.538, "end": 26.755}, {"word": "quiet", "start": 26.767, "end": 27.175}, {"word": "at", "start": 27.188, "end": 27.296}, {"word": "three", "start": 27.308, "end": 27.764}, {"word": "and", "start": 28.137, "end": 28.305}, {"word": "that", "start": 28.317, "end": 28.486}, {"word": "silence", "start": 28.498, "end": 29.002}, {"word": "is", "start": 29.014, "end": 29.147}, {"word": "the", "start": 29.159, "end": 29.231}, {"word": "true", "start": 29.243, "end": 29.483}, {"word": "one", "start": 29.495, "end": 29.82}, {"word": "Real", "start": 30.192, "end": 30.433}, {"word": "prescription", "start": 30.445, "end": 31.07}, {"word": "take", "start": 31.767, "end": 31.971}, {"word": "the", "start": 31.983, "end": 32.055}, {"word": "roast", "start": 32.067, "end": 32.392}, {"word": "that", "start": 32.404, "end": 32.572}, {"word": "stung", "start": 32.584, "end": 33.005}, {"word": "and", "start": 33.401, "end": 33.51}, {"word": "make", "start": 33.522, "end": 33.702}, {"word": "it", "start": 33.714, "end": 33.822}, {"word": "one", "start": 33.834, "end": 34.075}, {"word": "tiny", "start": 34.087, "end": 34.399}, {"word": "change", "start": 34.411, "end": 34.904}, {"word": "for", "start": 35.349, "end": 35.457}, {"word": "seven", "start": 35.469, "end": 35.745}, {"word": "nights", "start": 35.757, "end": 36.094}, {"word": "the", "start": 36.106, "end": 36.202}, {"word": "phone", "start": 36.214, "end": 36.502}, {"word": "charges", "start": 36.514, "end": 36.923}, {"word": "across", "start": 36.935, "end": 37.272}, {"word": "the", "start": 37.284, "end": 37.356}, {"word": "room", "start": 37.368, "end": 37.704}, {"word": "That'll", "start": 38.077, "end": 38.305}, {"word": "be", "start": 38.317, "end": 38.474}, {"word": "fifty", "start": 38.486, "end": 38.81}, {"word": "euros", "start": 38.822, "end": 39.387}, {"word": "My", "start": 39.748, "end": 39.868}, {"word": "last", "start": 39.88, "end": 40.18}, {"word": "patient", "start": 40.192, "end": 40.577}, {"word": "asked", "start": 40.589, "end": 40.865}, {"word": "an", "start": 40.877, "end": 40.974}, {"word": "AI", "start": 40.986, "end": 41.31}, {"word": "why", "start": 41.322, "end": 41.466}, {"word": "she's", "start": 41.478, "end": 41.719}, {"word": "broke", "start": 41.731, "end": 42.055}, {"word": "so", "start": 42.067, "end": 42.248}, {"word": "watch", "start": 42.26, "end": 42.548}, {"word": "that", "start": 42.56, "end": 42.861}, {"word": "then", "start": 43.293, "end": 43.498}, {"word": "ask", "start": 43.51, "end": 43.762}, {"word": "your", "start": 43.774, "end": 43.87}, {"word": "own", "start": 43.882, "end": 44.002}, {"word": "chatbot", "start": 44.014, "end": 44.507}, {"word": "because", "start": 44.531, "end": 44.748}, {"word": "there", "start": 44.76, "end": 44.868}, {"word": "are", "start": 44.88, "end": 44.952}, {"word": "three", "start": 44.964, "end": 45.228}, {"word": "roasts", "start": 45.24, "end": 45.649}, {"word": "and", "start": 45.673, "end": 45.793}, {"word": "only", "start": 45.805, "end": 46.022}, {"word": "one", "start": 46.034, "end": 46.19}, {"word": "is", "start": 46.202, "end": 46.31}, {"word": "true", "start": 46.322, "end": 46.719}];
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const P=(t,a,d)=>cl((t-a)/d);
+const eo=x=>1-Math.pow(1-x,3);
+const back=x=>{const c1=1.9,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
+const S=[0,4.5,9.85,14.5,18.7,23.65,25.4,30.2,38.1,39.7,47.4];
+const scene=t=>{for(let i=S.length-2;i>=0;i--) if(t>=S[i]) return i+1; return 1};
+function show(el,on,o=1){el.style.opacity=on?o:0;el.style.visibility=on&&o>0.001?'visible':'hidden'}
+function pop(el,t,at,from='translateY(60px)',extra=''){const k=P(t,at,.35);el.style.opacity=k>0?1:0;el.style.visibility=k>0?'visible':'hidden';el.style.transform=k<1?`${from.replace(/-?\d+(\.\d+)?px/g,m=>parseFloat(m)*(1-eo(k))+'px')} scale(${.85+.15*back(k)}) ${extra}`:`${extra}`}
+function stampIn(el,t,at,rot){const k=P(t,at,.22);show(el,k>0);el.style.transform=`rotate(${rot}deg) scale(${1+1.4*(1-eo(k))})`}
+const apps=['📧','📝','✅','📅','🗂️','⏱️','📓','🎯','🧠'];
+$('apps').innerHTML=apps.map(a=>`<div style="background:#1b2b52;border-radius:28px;display:flex;align-items:center;justify-content:center;font-size:110px;height:170px">${a}</div>`).join('');
+const ptxt='roast my habits, no mercy';
+function placeDoc(s,ix,iy,sx,sy,o){const d=$('doc');d.style.width='1290px';d.style.transform=`translate(${sx-ix*s}px,${sy-iy*s}px) scale(${s})`;show(d,o>0,o);const e=$('eye');e.style.left=(sx+(712-ix)*s)+'px';e.style.top=(sy+(462-iy)*s)+'px';e.style.transform=`scale(${s/1.6})`;return e}
+function captions(t){
+  let idx=-1;for(let i=0;i<WORDS.length;i++){if(WORDS[i].start<=t)idx=i;else break}
+  if(idx<0||t>WORDS[idx].end+.5){$('cap').innerHTML='';return}
+  const a=Math.floor(idx/3)*3, g=WORDS.slice(a,a+3);
+  $('cap').innerHTML=g.map((w,i)=>`<span class="${a+i===idx?'cur':''}">${w.word}</span>`).join(' ');
+}
+const ALL=['tag','b1','b2','b3','q','lol1','lol2','silence','true','phone','apps','made','clock','video','scanTxt','scanLine','rx','room','fifty','folder','worse','skit'];
+window.render=function(t){
+  const sc=scene(t);
+  $('grid').style.transform=`translate(${(t*4)%60}px,${(t*4)%60}px)`;
+  ALL.forEach(id=>show($(id),false));
+  let eye=null,eyeO=0,doc=false;
+  let f=0;for(const c of S.slice(1,-1)){const d=t-c;if(d>=0&&d<.13)f=.18*(1-d/.13)}$('flash').style.opacity=f;
+  const bub=(id,at)=>pop($(id),t,at,'translateY(70px)');
+  if(sc===1){ // hook
+    eye=placeDoc(1.35+0.12*Math.sin(P(t,0,4.5)*Math.PI/2),650,520,540,520,1);eyeO=.55+.45*Math.max(0,Math.sin(t*Math.PI/.6))*(t<1.2?1:.4);doc=true;
+    show($('b1'),false);
+    ['b1','b2','b3'].forEach((id,i)=>{const k=P(t,.3+i*.35,.3);if(k>0){const e=$(id);show(e,true);e.style.transform=`scale(${.85+.15*back(k)})`;e.style.top=(1000+i*0)+'px'}});
+    // compact stacked small bubbles in lower area
+    ['b1','b2','b3'].forEach((id,i)=>{const e=$(id);if(parseFloat(e.style.opacity)>0){e.style.top=(860+i*140)+'px';e.style.font='800 36px/1.1 Inter Display';e.style.padding='20px 30px';e.style.opacity=i===2?1:.55}});
+    show($('q'),t>1.6);
+  } else {
+    ['b1','b2','b3'].forEach(id=>{const e=$(id);e.style.font='800 52px/1.12 Inter Display';e.style.padding='34px 40px'});
+    $('b1').style.top='300px';$('b2').style.top='620px';$('b3').style.top='940px';
+  }
+  if(sc===2){ placeDoc(.8,640,640,880,1720,.9);doc=true;eye=null;
+    show($('tag'),true);$('tag').style.transform=`translateX(${-200*(1-eo(P(t,4.5,.3)))}px)`;
+    pop($('phone'),t,5.6);const n=Math.round(P(t,6.6,2.6)*ptxt.length);$('typed').textContent=ptxt.slice(0,n);show($('cur'),Math.floor(t*2)%2===0);
+    show($('skit'),true);
+  } else if(sc===3){ placeDoc(1,0,0,0,0,0);
+    show($('tag'),true);$('tag').style.transform='none';
+    pop($('apps'),t,9.95);stampIn($('made'),t,11.6,-8);bub('b1',12.2);$('b1').style.top='1100px';show($('skit'),true);
+    // push apps up and bubble below
+  } else if(sc===4){ placeDoc(1,0,0,0,0,0);show($('tag'),true);$('tag').style.transform='none';
+    pop($('clock'),t,14.6);bub('b2',15.4);$('b2').style.top='1020px';show($('skit'),true);
+  } else if(sc===5){ placeDoc(1,0,0,0,0,0);show($('tag'),true);$('tag').style.transform='none';
+    pop($('video'),t,18.8);const c=Math.max(0,5-Math.floor((t-18.8)*1.0));$('cnt').textContent=c;$('sun').textContent=(t>22.4?'🌅':'🌙');
+    bub('b3',20.2);$('b3').style.top='1110px';show($('skit'),true);
+  } else if(sc===6){ const k=P(t,23.65,1.7);eye=placeDoc(2.4+1.6*eo(k),712,462,540,760,1);eyeO=.8+.2*Math.sin(t*20);doc=true;
+    show($('scanTxt'),true);$('dots').textContent='.'.repeat(1+Math.floor((t*4)%3));show($('scanLine'),true);$('scanLine').style.top=(200+((t-23.65)*1100)%1400)+'px';
+  } else if(sc===7){ placeDoc(1,0,0,0,0,0);
+    pop($('b1'),t,25.4);pop($('b2'),t,25.4);pop($('b3'),t,25.4);
+    show($('lol1'),t>26.2);show($('lol2'),t>26.6);
+    show($('silence'),t>27.4&&t<29.4);
+    if(t>29.0){stampIn($('true'),t,29.0,-10);const g=$('b3');g.style.borderColor='#ff2d3a';g.style.boxShadow='0 0 60px rgba(255,45,58,.7)'} else {const g=$('b3');g.style.borderColor='';g.style.boxShadow=''}
+    show($('skit'),true);
+  } else if(sc===8){ placeDoc(1,0,0,0,0,0);pop($('rx'),t,30.3);
+    const k=P(t,35.0,1.2);pop($('room'),t,34.4);$('ph').style.left=(40+700*eo(k))+'px';
+  } else if(sc===9){ eye=placeDoc(1.05,640,560,600,640,1);eyeO=.45;doc=true;stampIn($('fifty'),t,38.2,0);
+  } else if(sc===10){ placeDoc(1,0,0,0,0,0);pop($('folder'),t,39.9);stampIn($('worse'),t,43.0,-10);
+    if(t>45.0){ // replay: bubbles flash again at the end
+      ['b1','b2','b3'].forEach((id,i)=>{const e=$(id);const k=P(t,45.0+i*.25,.3);show(e,k>0);e.style.transform=`scale(${.85+.15*back(k)})`;e.style.font='800 34px/1.1 Inter Display';e.style.padding='18px 30px';e.style.top=(1010+i*100)+'px';e.style.opacity=i===2?1:.5});
+      show($('q'),t>46.0);$('q').style.top='960px';$('q').style.fontSize='160px';$('q').style.left='860px';
+    }
+  }
+  captions(t);
+  const e=$('eye');show(e,!!eye,eyeO);
+  if(!doc)show($('doc'),false);
+};
+window.__ready=true;
+</script></body></html>

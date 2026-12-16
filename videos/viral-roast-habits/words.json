@@ -1,0 +1,647 @@
+[
+ {
+  "word": "Three",
+  "start": 0.084,
+  "end": 0.337
+ },
+ {
+  "word": "roasts",
+  "start": 0.349,
+  "end": 0.757
+ },
+ {
+  "word": "from",
+  "start": 0.769,
+  "end": 0.95
+ },
+ {
+  "word": "ChatGPT",
+  "start": 0.962,
+  "end": 1.839
+ },
+ {
+  "word": "and",
+  "start": 1.983,
+  "end": 2.175
+ },
+ {
+  "word": "only",
+  "start": 2.188,
+  "end": 2.464
+ },
+ {
+  "word": "one",
+  "start": 2.476,
+  "end": 2.644
+ },
+ {
+  "word": "of",
+  "start": 2.656,
+  "end": 2.728
+ },
+ {
+  "word": "them",
+  "start": 2.74,
+  "end": 2.909
+ },
+ {
+  "word": "is",
+  "start": 2.921,
+  "end": 3.041
+ },
+ {
+  "word": "true",
+  "start": 3.053,
+  "end": 3.425
+ },
+ {
+  "word": "so",
+  "start": 3.438,
+  "end": 3.606
+ },
+ {
+  "word": "guess",
+  "start": 3.618,
+  "end": 3.882
+ },
+ {
+  "word": "which",
+  "start": 3.894,
+  "end": 4.243
+ },
+ {
+  "word": "Our",
+  "start": 4.627,
+  "end": 4.748
+ },
+ {
+  "word": "made-up",
+  "start": 4.76,
+  "end": 5.084
+ },
+ {
+  "word": "patient",
+  "start": 5.096,
+  "end": 5.481
+ },
+ {
+  "word": "Dana",
+  "start": 5.493,
+  "end": 5.769
+ },
+ {
+  "word": "types",
+  "start": 5.781,
+  "end": 6.154
+ },
+ {
+  "word": "the",
+  "start": 6.166,
+  "end": 6.238
+ },
+ {
+  "word": "viral",
+  "start": 6.25,
+  "end": 6.611
+ },
+ {
+  "word": "prompt",
+  "start": 6.623,
+  "end": 7.043
+ },
+ {
+  "word": "at",
+  "start": 7.055,
+  "end": 7.2
+ },
+ {
+  "word": "2 AM",
+  "start": 7.212,
+  "end": 7.861
+ },
+ {
+  "word": "roast",
+  "start": 8.462,
+  "end": 8.822
+ },
+ {
+  "word": "my",
+  "start": 8.834,
+  "end": 8.978
+ },
+ {
+  "word": "habits",
+  "start": 8.99,
+  "end": 9.555
+ },
+ {
+  "word": "Roast",
+  "start": 9.928,
+  "end": 10.252
+ },
+ {
+  "word": "one",
+  "start": 10.264,
+  "end": 10.649
+ },
+ {
+  "word": "nine",
+  "start": 11.166,
+  "end": 11.575
+ },
+ {
+  "word": "productivity",
+  "start": 11.587,
+  "end": 12.26
+ },
+ {
+  "word": "apps",
+  "start": 12.272,
+  "end": 12.692
+ },
+ {
+  "word": "productive",
+  "start": 13.005,
+  "end": 13.546
+ },
+ {
+  "word": "in",
+  "start": 13.558,
+  "end": 13.702
+ },
+ {
+  "word": "none",
+  "start": 13.714,
+  "end": 14.099
+ },
+ {
+  "word": "Roast",
+  "start": 14.483,
+  "end": 14.784
+ },
+ {
+  "word": "two",
+  "start": 14.796,
+  "end": 15.168
+ },
+ {
+  "word": "your",
+  "start": 15.673,
+  "end": 15.841
+ },
+ {
+  "word": "quick",
+  "start": 15.853,
+  "end": 16.082
+ },
+ {
+  "word": "check",
+  "start": 16.094,
+  "end": 16.406
+ },
+ {
+  "word": "is",
+  "start": 16.418,
+  "end": 16.55
+ },
+ {
+  "word": "a",
+  "start": 16.562,
+  "end": 16.623
+ },
+ {
+  "word": "full-time",
+  "start": 16.635,
+  "end": 17.079
+ },
+ {
+  "word": "job",
+  "start": 17.091,
+  "end": 17.404
+ },
+ {
+  "word": "with",
+  "start": 17.416,
+  "end": 17.56
+ },
+ {
+  "word": "no",
+  "start": 17.572,
+  "end": 17.728
+ },
+ {
+  "word": "salary",
+  "start": 17.74,
+  "end": 18.305
+ },
+ {
+  "word": "Roast",
+  "start": 18.69,
+  "end": 19.014
+ },
+ {
+  "word": "three",
+  "start": 19.026,
+  "end": 19.399
+ },
+ {
+  "word": "just",
+  "start": 20.0,
+  "end": 20.276
+ },
+ {
+  "word": "one",
+  "start": 20.288,
+  "end": 20.517
+ },
+ {
+  "word": "more",
+  "start": 20.529,
+  "end": 20.745
+ },
+ {
+  "word": "video",
+  "start": 20.757,
+  "end": 21.214
+ },
+ {
+  "word": "since",
+  "start": 21.49,
+  "end": 21.791
+ },
+ {
+  "word": "before",
+  "start": 21.803,
+  "end": 22.151
+ },
+ {
+  "word": "the",
+  "start": 22.163,
+  "end": 22.248
+ },
+ {
+  "word": "sun",
+  "start": 22.26,
+  "end": 22.632
+ },
+ {
+  "word": "was",
+  "start": 22.644,
+  "end": 22.8
+ },
+ {
+  "word": "invented",
+  "start": 22.812,
+  "end": 23.353
+ },
+ {
+  "word": "Running",
+  "start": 23.726,
+  "end": 24.099
+ },
+ {
+  "word": "diagnosis",
+  "start": 24.111,
+  "end": 24.988
+ },
+ {
+  "word": "Dana",
+  "start": 25.373,
+  "end": 25.661
+ },
+ {
+  "word": "laughs",
+  "start": 25.673,
+  "end": 26.058
+ },
+ {
+  "word": "at",
+  "start": 26.07,
+  "end": 26.178
+ },
+ {
+  "word": "two",
+  "start": 26.19,
+  "end": 26.514
+ },
+ {
+  "word": "goes",
+  "start": 26.538,
+  "end": 26.755
+ },
+ {
+  "word": "quiet",
+  "start": 26.767,
+  "end": 27.175
+ },
+ {
+  "word": "at",
+  "start": 27.188,
+  "end": 27.296
+ },
+ {
+  "word": "three",
+  "start": 27.308,
+  "end": 27.764
+ },
+ {
+  "word": "and",
+  "start": 28.137,
+  "end": 28.305
+ },
+ {
+  "word": "that",
+  "start": 28.317,
+  "end": 28.486
+ },
+ {
+  "word": "silence",
+  "start": 28.498,
+  "end": 29.002
+ },
+ {
+  "word": "is",
+  "start": 29.014,
+  "end": 29.147
+ },
+ {
+  "word": "the",
+  "start": 29.159,
+  "end": 29.231
+ },
+ {
+  "word": "true",
+  "start": 29.243,
+  "end": 29.483
+ },
+ {
+  "word": "one",
+  "start": 29.495,
+  "end": 29.82
+ },
+ {
+  "word": "Real",
+  "start": 30.192,
+  "end": 30.433
+ },
+ {
+  "word": "prescription",
+  "start": 30.445,
+  "end": 31.07
+ },
+ {
+  "word": "take",
+  "start": 31.767,
+  "end": 31.971
+ },
+ {
+  "word": "the",
+  "start": 31.983,
+  "end": 32.055
+ },
+ {
+  "word": "roast",
+  "start": 32.067,
+  "end": 32.392
+ },
+ {
+  "word": "that",
+  "start": 32.404,
+  "end": 32.572
+ },
+ {
+  "word": "stung",
+  "start": 32.584,
+  "end": 33.005
+ },
+ {
+  "word": "and",
+  "start": 33.401,
+  "end": 33.51
+ },
+ {
+  "word": "make",
+  "start": 33.522,
+  "end": 33.702
+ },
+ {
+  "word": "it",
+  "start": 33.714,
+  "end": 33.822
+ },
+ {
+  "word": "one",
+  "start": 33.834,
+  "end": 34.075
+ },
+ {
+  "word": "tiny",
+  "start": 34.087,
+  "end": 34.399
+ },
+ {
+  "word": "change",
+  "start": 34.411,
+  "end": 34.904
+ },
+ {
+  "word": "for",
+  "start": 35.349,
+  "end": 35.457
+ },
+ {
+  "word": "seven",
+  "start": 35.469,
+  "end": 35.745
+ },
+ {
+  "word": "nights",
+  "start": 35.757,
+  "end": 36.094
+ },
+ {
+  "word": "the",
+  "start": 36.106,
+  "end": 36.202
+ },
+ {
+  "word": "phone",
+  "start": 36.214,
+  "end": 36.502
+ },
+ {
+  "word": "charges",
+  "start": 36.514,
+  "end": 36.923
+ },
+ {
+  "word": "across",
+  "start": 36.935,
+  "end": 37.272
+ },
+ {
+  "word": "the",
+  "start": 37.284,
+  "end": 37.356
+ },
+ {
+  "word": "room",
+  "start": 37.368,
+  "end": 37.704
+ },
+ {
+  "word": "That'll",
+  "start": 38.077,
+  "end": 38.305
+ },
+ {
+  "word": "be",
+  "start": 38.317,
+  "end": 38.474
+ },
+ {
+  "word": "fifty",
+  "start": 38.486,
+  "end": 38.81
+ },
+ {
+  "word": "euros",
+  "start": 38.822,
+  "end": 39.387
+ },
+ {
+  "word": "My",
+  "start": 39.748,
+  "end": 39.868
+ },
+ {
+  "word": "last",
+  "start": 39.88,
+  "end": 40.18
+ },
+ {
+  "word": "patient",
+  "start": 40.192,
+  "end": 40.577
+ },
+ {
+  "word": "asked",
+  "start": 40.589,
+  "end": 40.865
+ },
+ {
+  "word": "an",
+  "start": 40.877,
+  "end": 40.974
+ },
+ {
+  "word": "AI",
+  "start": 40.986,
+  "end": 41.31
+ },
+ {
+  "word": "why",
+  "start": 41.322,
+  "end": 41.466
+ },
+ {
+  "word": "she's",
+  "start": 41.478,
+  "end": 41.719
+ },
+ {
+  "word": "broke",
+  "start": 41.731,
+  "end": 42.055
+ },
+ {
+  "word": "so",
+  "start": 42.067,
+  "end": 42.248
+ },
+ {
+  "word": "watch",
+  "start": 42.26,
+  "end": 42.548
+ },
+ {
+  "word": "that",
+  "start": 42.56,
+  "end": 42.861
+ },
+ {
+  "word": "then",
+  "start": 43.293,
+  "end": 43.498
+ },
+ {
+  "word": "ask",
+  "start": 43.51,
+  "end": 43.762
+ },
+ {
+  "word": "your",
+  "start": 43.774,
+  "end": 43.87
+ },
+ {
+  "word": "own",
+  "start": 43.882,
+  "end": 44.002
+ },
+ {
+  "word": "chatbot",
+  "start": 44.014,
+  "end": 44.507
+ },
+ {
+  "word": "because",
+  "start": 44.531,
+  "end": 44.748
+ },
+ {
+  "word": "there",
+  "start": 44.76,
+  "end": 44.868
+ },
+ {
+  "word": "are",
+  "start": 44.88,
+  "end": 44.952
+ },
+ {
+  "word": "three",
+  "start": 44.964,
+  "end": 45.228
+ },
+ {
+  "word": "roasts",
+  "start": 45.24,
+  "end": 45.649
+ },
+ {
+  "word": "and",
+  "start": 45.673,
+  "end": 45.793
+ },
+ {
+  "word": "only",
+  "start": 45.805,
+  "end": 46.022
+ },
+ {
+  "word": "one",
+  "start": 46.034,
+  "end": 46.19
+ },
+ {
+  "word": "is",
+  "start": 46.202,
+  "end": 46.31
+ },
+ {
+  "word": "true",
+  "start": 46.322,
+  "end": 46.719
+ }
+]
