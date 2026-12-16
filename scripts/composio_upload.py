@@ -10,10 +10,15 @@ store it with upload_local_file (-> s3key), then YOUTUBE_MULTIPART_UPLOAD_VIDEO.
 Privacy defaults to private; the caller decides about public (CLAUDE.md gates).
 
   python scripts/composio_upload.py --file out.mp4 --title "..." --description-file desc.txt \
-      --tags "scam,money" [--privacy private] [--account youtube_dazy-raad] [--dry-run]
+      --tags "scam,money" [--publish-at 18:00] [--account <id>] [--dry-run]
+
+--publish-at HH:MM (Europe/Zurich, today; tomorrow if already past) or an ISO time: the video is
+uploaded private and YouTube itself makes it public at that time (status.publishAt).
+Only for videos that passed every gate (CLAUDE.md standing OK).
 
 --dry-run does everything except the YouTube upload (prints the s3key).
-Exit codes: 0 ok, 2 bad input, 3 transfer/storage failed, 4 upload failed, 5 wrong channel.
+Exit codes: 0 ok, 2 bad input, 3 transfer/storage failed, 4 upload failed, 5 wrong channel,
+6 uploaded (private) but scheduling the publish time failed.
 """
 import argparse
 import base64
@@ -21,6 +26,8 @@ import hashlib
 import json
 import os
 import sys
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 
 import requests
 
@@ -81,6 +88,34 @@ def marker(stdout: str, tag: str) -> str:
     return ""
 
 
+def publish_time(value: str, now: datetime | None = None) -> str:
+    """'18:00' -> next 18:00 Europe/Zurich as UTC ISO; ISO strings must be in the future."""
+    tz = ZoneInfo("Europe/Zurich")
+    now = now or datetime.now(timezone.utc)
+    if len(value) <= 5 and ":" in value:
+        h, m = (int(x) for x in value.split(":"))
+        local = now.astimezone(tz).replace(hour=h, minute=m, second=0, microsecond=0)
+        if local <= now.astimezone(tz) + timedelta(minutes=5):
+            local += timedelta(days=1)
+        when = local.astimezone(timezone.utc)
+    else:
+        when = datetime.fromisoformat(value.replace("Z", "+00:00"))
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=tz)
+        if when <= now + timedelta(minutes=5):
+            raise ValueError("publish time must be at least 5 minutes in the future")
+    return when.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def schedule_publish(video_id: str, when_utc: str) -> dict:
+    """Keep the video private and let YouTube publish it at when_utc (default account)."""
+    return mcp_call("COMPOSIO_PROXY_EXECUTE", {
+        "toolkit_slug": "youtube", "endpoint": "/videos", "method": "PUT",
+        "parameters": [{"name": "part", "value": "status", "type": "query"}],
+        "body": {"id": video_id, "status": {"privacyStatus": "private", "publishAt": when_utc,
+                                            "selfDeclaredMadeForKids": False}}})
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--file", required=True)
@@ -90,7 +125,8 @@ def main() -> int:
     ap.add_argument("--tags", default="")
     ap.add_argument("--category", default="27")  # Education
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
-    ap.add_argument("--account", default="youtube_dazy-raad")
+    ap.add_argument("--account", default=None, help="Composio account id; default = the default YouTube account")
+    ap.add_argument("--publish-at", default=None)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
 
@@ -101,6 +137,14 @@ def main() -> int:
     if len(a.title) > 100:
         print("title over 100 characters", file=sys.stderr)
         return 2
+    publish_at = None
+    if a.publish_at:
+        try:
+            publish_at = publish_time(a.publish_at)
+        except ValueError as e:
+            print(f"bad --publish-at: {e}", file=sys.stderr)
+            return 2
+        a.privacy = "private"
     data = open(a.file, "rb").read()
     sha = hashlib.sha256(data).hexdigest()
 
@@ -134,7 +178,8 @@ def main() -> int:
             "videoFile": {"name": os.path.basename(a.file), "mimetype": "video/mp4", "s3key": s3key}}
     try:
         res = mcp_call("COMPOSIO_MULTI_EXECUTE_TOOL", {
-            "tools": [{"tool_slug": "YOUTUBE_MULTIPART_UPLOAD_VIDEO", "arguments": args, "account": a.account}],
+            "tools": [dict({"tool_slug": "YOUTUBE_MULTIPART_UPLOAD_VIDEO", "arguments": args},
+                           **({"account": a.account} if a.account else {}))],
             "thought": "upload the Dr. Byte video"}, timeout=600)
     except Exception as e:
         print(f"upload failed: {e}", file=sys.stderr)
@@ -157,6 +202,16 @@ def main() -> int:
         print(f"WARNING: channel {CHANNEL_ID} not seen in the response - check the account ({a.account})",
               file=sys.stderr)
         return 5
+    if publish_at:
+        try:
+            res = schedule_publish(vid, publish_at)
+        except Exception as e:
+            print(f"scheduling failed (video stays private): {e}", file=sys.stderr)
+            return 6
+        if publish_at[:16] not in json.dumps(res):
+            print(f"scheduling not confirmed (video stays private):\n{json.dumps(res)[:1200]}", file=sys.stderr)
+            return 6
+        print(f"PUBLISH_AT {publish_at} (YouTube makes it public then)")
     return 0
 
 

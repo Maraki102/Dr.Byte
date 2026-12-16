@@ -119,8 +119,10 @@ Done
 
 Next steps
 1. Unattended upload (16.12): `scripts/composio_upload.py` uploads through the Composio MCP endpoint
-   (connect.composio.dev, allowed) with the `ck_` key in `COMPOSIO_USER_API_KEY`; dry run passed, first real
-   upload is the daily run of 16.12 - check its log. The Composio CLI does NOT accept the `ck_` key (needs `composio login`).
+   (connect.composio.dev, allowed) with the `ck_` key in `COMPOSIO_USER_API_KEY`, to the default Composio YouTube
+   account (checked: it owns UC7ud3lkBWj_VaKBvpiAXVEg). `--publish-at 18:00` lets YouTube publish it (Maria confirmed
+   16.12: scheduled tasks go public automatically when all gates pass, Short 18:00, Saturday 19:00; failed gate = private).
+   Dry run passed; the first real upload is the daily run of 16.12 - check its log. The CLI does NOT accept the `ck_` key.
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.

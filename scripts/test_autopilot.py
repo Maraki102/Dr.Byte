@@ -394,6 +394,16 @@ class ComposioUploadChunks(unittest.TestCase):
         self.assertTrue(all(m == "ab" for _, m, _ in parts[1:]))
         self.assertEqual(b"".join(base64.b64decode(b) for _, _, b in parts), data)
 
+    def test_publish_time_zurich(self):
+        from datetime import datetime, timezone
+        import composio_upload
+        now = datetime(2026, 12, 16, 11, 0, tzinfo=timezone.utc)  # 12:00 in Zurich
+        self.assertEqual(composio_upload.publish_time("18:00", now), "2026-12-16T17:00:00Z")
+        late = datetime(2026, 12, 16, 17, 30, tzinfo=timezone.utc)  # 18:30 Zurich -> tomorrow
+        self.assertEqual(composio_upload.publish_time("18:00", late), "2026-12-17T17:00:00Z")
+        with self.assertRaises(ValueError):
+            composio_upload.publish_time("2026-12-16T10:00:00Z", now)
+
     def test_marker(self):
         import composio_upload
         self.assertEqual(composio_upload.marker("x\nS3KEY abc/1\n", "S3KEY"), "abc/1")

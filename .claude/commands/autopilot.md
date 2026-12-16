@@ -122,6 +122,8 @@ Social pack for YouTube Shorts, TikTok and Instagram Reels:
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
    **unattended default:** `python scripts/composio_upload.py --file <mp4> --title ... --description-file ... --tags ...`
    (Composio MCP with `COMPOSIO_USER_API_KEY`, no login; private by default; prints `VIDEO_ID`; exit 5 = wrong channel).
+   For the scheduled daily Short / Saturday episode with all gates passed add `--publish-at 18:00` / `--publish-at 19:00`:
+   YouTube itself makes it public then (`PUBLISH_AT` line; exit 6 = uploaded but not scheduled, stays private).
    Otherwise `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
    or Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
    Never set a video public in this command: going public needs Maria's explicit OK #2.
