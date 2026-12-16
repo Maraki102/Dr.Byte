@@ -95,7 +95,33 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   returns 5 original Dr. Byte ideas. Patterns only: never copy titles, lines, ideas or footage. Data in `competitors/`.
 - Tests: `python -m unittest scripts/test_autopilot.py`.
 
-## Other work kept here
-- `ricette/`: draft cocktail recipes for Clement's Bar Academy (5 languages). They are drafts
-  until Sergio has reviewed them; the app itself lives in the separate `academy` repository.
+## Other projects (separate sessions, not in this branch)
+- Clement's Bar Academy: repo `Clements-Bar-Academy/academy` (its own CLAUDE.md). Recipe drafts (`ricette/`) and
+  the cocktail photo tools moved there on 16.12.2026.
+- Clement's Bar Shop: orphan branch `clements-shop` of this repo (its own CLAUDE.md).
 - Sergio appears in no videos.
+
+## Status (16.12.2026) – read this first in a new session
+Repo `maraki102/dr.byte`, work branch `claude/dr-byte-shorts-seedance-gy55wk`, always fast-forwarded to `main`.
+Channel @dr.byte_official (UC7ud3lkBWj_VaKBvpiAXVEg); Composio YouTube connection `youtube_dazy-raad`.
+
+Done
+- Free pipeline: `/autopilot`, `/analyze`, `/review`; agents competitor-analyst, prompt-architect, scriptwriter.
+- Topic score gate > 8/10 (`scripts/topic_score.py`, 5 criteria) + competitor comment gaps (`scripts/comment_gaps.py`).
+  First run on the plan: gift cards 8.9 and new-phone setup 8.8 pass; fake shops 7.1, Christmas lights 4.3,
+  "hi mum" 4.1 dropped (`trends/2026-12-16-plan-check-scores.md`).
+- Voice Brian (edge-tts, fixed), B-roll Pixabay/Wikimedia (`scripts/broll.py`), FLUX + Wan/LTX hook shot,
+  idle Dr. Byte clip `shorts/ref/dr-byte-idle.mp4`, audio mix, social pack, sample Short "Package Panic".
+- Plans: `shorts/PLAN-2026-12-16-to-25.md` (daily Shorts), `videos/PLAN-LONG-SATURDAYS.md` (10 Saturday episodes).
+- Scheduled tasks: daily Short `trig_01KEe1E7XCV2dSxoC4zfNrjj` (13:43 Zurich, public 18:00 if all gates pass),
+  Saturday episode `trig_01Xvaf3cdZhWrMaFTbAoiWi1` (09:47 Zurich, public 19:00). Old trig_01QcsBypbmUTf5pEQRE5sPGU off.
+- Environment "Default" has PIXABAY_API_KEY and HF_TOKEN; setup script installs the pinned tools + Composio CLI.
+
+Next steps
+1. Unattended upload is NOT solved: Composio YouTube upload needs `COMPOSIO_USER_API_KEY` in the environment
+   (Maria adds it herself) or a fresh `composio login` to test. Then put the CLI path
+   `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --file ...` into autopilot Step E and both task prompts.
+   Until then the scheduled runs produce the videos but cannot upload them.
+2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
+3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
+4. Re-score "Mom, it's me" with other search phrasings before dropping it.
