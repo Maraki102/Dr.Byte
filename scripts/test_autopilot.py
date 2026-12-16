@@ -383,5 +383,20 @@ class CommentGapTests(unittest.TestCase):
         self.assertNotIn("block", [g["topic"] for g in gaps])
 
 
+
+class ComposioUploadChunks(unittest.TestCase):
+    def test_chunks_rebuild_file(self):
+        import base64
+        import composio_upload
+        data = bytes(range(256)) * 10_000
+        parts = list(composio_upload.chunks(data, 300_000))
+        self.assertEqual(parts[0][1], "wb")
+        self.assertTrue(all(m == "ab" for _, m, _ in parts[1:]))
+        self.assertEqual(b"".join(base64.b64decode(b) for _, _, b in parts), data)
+
+    def test_marker(self):
+        import composio_upload
+        self.assertEqual(composio_upload.marker("x\nS3KEY abc/1\n", "S3KEY"), "abc/1")
+
 if __name__ == "__main__":
     unittest.main()

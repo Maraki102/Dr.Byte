@@ -120,8 +120,10 @@ Social pack for YouTube Shorts, TikTok and Instagram Reels:
 ## Step E - Upload (Private, or scheduled 18:00 for the daily Short) and log
 1. Send Maria the finished files with SendUserFile (main video, thumbnails, Shorts, `shorts/<SLUG>/social.md`).
 2. Upload the main video and each Short as **private** (or scheduled with `publishAt`, still private until then):
-   `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
-   otherwise Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
+   **unattended default:** `python scripts/composio_upload.py --file <mp4> --title ... --description-file ... --tags ...`
+   (Composio MCP with `COMPOSIO_USER_API_KEY`, no login; private by default; prints `VIDEO_ID`; exit 5 = wrong channel).
+   Otherwise `youtube-uploader-mcp` (`upload_video`, then `update_video` for the thumbnail) if it is connected,
+   or Composio `YOUTUBE_MULTIPART_UPLOAD_VIDEO` with `privacyStatus: "private"` and `YOUTUBE_UPDATE_THUMBNAIL`.
    Never set a video public in this command: going public needs Maria's explicit OK #2.
    **Exception - the daily scheduled Short (standing OK in CLAUDE.md):** it is uploaded with a scheduled publish
    time of 18:00 Europe/Zurich the same day (`publishAt`; if 18:00 has passed, the next day 18:00), so it goes

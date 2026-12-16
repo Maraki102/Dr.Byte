@@ -118,10 +118,9 @@ Done
 - Environment "Default" has PIXABAY_API_KEY and HF_TOKEN; setup script installs the pinned tools + Composio CLI.
 
 Next steps
-1. Unattended upload is NOT solved: Composio YouTube upload needs `COMPOSIO_USER_API_KEY` in the environment
-   (Maria adds it herself) or a fresh `composio login` to test. Then put the CLI path
-   `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --file ...` into autopilot Step E and both task prompts.
-   Until then the scheduled runs produce the videos but cannot upload them.
+1. Unattended upload (16.12): `scripts/composio_upload.py` uploads through the Composio MCP endpoint
+   (connect.composio.dev, allowed) with the `ck_` key in `COMPOSIO_USER_API_KEY`; dry run passed, first real
+   upload is the daily run of 16.12 - check its log. The Composio CLI does NOT accept the `ck_` key (needs `composio login`).
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.
