@@ -1,0 +1,115 @@
+{
+ "after": 0,
+ "shots": [
+  {
+   "start": 0.0,
+   "end": 1.93,
+   "query": "countdown timer clock",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-00.mp4",
+   "page": "https://pixabay.com/videos/id-238231/",
+   "author": "MountainDweller",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 1.93,
+   "end": 3.85,
+   "query": "sale discount sign",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-01.mp4",
+   "page": "https://pixabay.com/videos/id-993/",
+   "author": "Coverr-Free-Footage",
+   "licence": "Pixabay Content License",
+   "resolution": "1920x1080"
+  },
+  {
+   "start": 3.85,
+   "end": 5.78,
+   "query": "online shopping laptop",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-02.mp4",
+   "page": "https://pixabay.com/videos/id-34589/",
+   "author": "Engin_Akyurt",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 5.78,
+   "end": 7.71,
+   "query": "hands typing credit card",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-03.mp4",
+   "page": "https://pixabay.com/videos/id-202987/",
+   "author": "Natures_Embrace",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 7.71,
+   "end": 9.63,
+   "query": "closed shop empty storefront",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-04.mp4",
+   "page": "https://pixabay.com/videos/id-132069/",
+   "author": "jadeallencook",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 9.63,
+   "end": 11.56,
+   "query": "magnifying glass search",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-05.mp4",
+   "page": "https://pixabay.com/videos/id-329304/",
+   "author": "u_8gsy6544ad",
+   "licence": "Pixabay Content License",
+   "resolution": "2160x4096"
+  },
+  {
+   "start": 11.56,
+   "end": 13.49,
+   "query": "map location street",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-06.mp4",
+   "page": "https://pixabay.com/videos/id-29879/",
+   "author": "conolan",
+   "licence": "Pixabay Content License",
+   "resolution": "1920x1080"
+  },
+  {
+   "start": 13.49,
+   "end": 15.42,
+   "query": "paying with credit card",
+   "source": "pixabay-photo",
+   "clip": "videos/test-fake-shop/broll-parts/shot-07.mp4",
+   "page": "https://pixabay.com/photos/credit-card-money-cash-credit-card-1080074/",
+   "author": "TechPhotoGal",
+   "licence": "Pixabay Content License",
+   "resolution": "4000x3000"
+  },
+  {
+   "start": 15.42,
+   "end": 17.34,
+   "query": "smartphone shopping app",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-08.mp4",
+   "page": "https://pixabay.com/videos/id-174003/",
+   "author": "Amorn_mimi",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  },
+  {
+   "start": 17.34,
+   "end": 19.27,
+   "query": "clock ticking close up",
+   "source": "pixabay",
+   "clip": "videos/test-fake-shop/broll-parts/shot-09.mp4",
+   "page": "https://pixabay.com/videos/id-68062/",
+   "author": "JustY\u00f8u",
+   "licence": "Pixabay Content License",
+   "resolution": "3840x2160"
+  }
+ ]
+}

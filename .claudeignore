@@ -1,0 +1,13 @@
+# Heavy media and build output - skip to save tokens
+cocktails-preview/
+shorts/
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.mp4
+*.mp3
+node_modules/
+dist/
+.next/
+*.log

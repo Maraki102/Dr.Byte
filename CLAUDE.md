@@ -133,3 +133,23 @@ Next steps
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.
+
+## Digital team (token saving)
+For complex tasks split the work and run subagents in parallel, so the main chat stays clean:
+`researcher` (research, haiku), `copywriter` (texts el/de-CH/en), `developer` (code, Supabase),
+`qa-reviewer` (check before delivery, haiku). Only short summaries come back. A hook blocks `git commit`
+if keys or `.env` files are in the changes.
+
+## File map and standard stack
+- Before ANY fix or change, read `MAP.md` first and open ONLY the file it names. Keep it under 30 lines.
+- Websites/e-shops (own repos) use only this free stack: Next.js + Tailwind + `shadcn/ui`, free Magic UI / Aceternity UI
+  components for a premium look, Supabase for data, Stripe Checkout (with TWINT for Switzerland, no monthly fee).
+
+## Shorts quality (rules since 20.12.2026)
+- Edit with the Remotion template `my-video/src/ShortTemplate.tsx` (1080x1920, 30 fps): word-by-word pop-in captions
+  (yellow = spoken word), a new shot every ~2 s with zoom/pan, camera shake in the hook, whoosh on every cut.
+  Render: `cd my-video && npx remotion render ShortTemplate out.mp4 --props=props.json --browser-executable=/opt/pw-browsers/chromium`,
+  then `scripts/audio_mix.py` (music, -14 LUFS). Voice: `scripts/voiceover.py script.txt dir --short` (ElevenLabs if key set, else edge-tts +15%, pauses cut).
+- No generic prompts ("vibrant, 4k, masterpiece"). Every visual prompt needs: a scroll-stopping, specific subject (pattern interrupt),
+  dramatic light, high contrast, one clear central object.
+- Every Short script: 18-25 s, starts at once with a shocking/odd hook (0-2 s), fast value, no filler, ends with a seamless loop into the hook.
