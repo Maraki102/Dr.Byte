@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/*.png)", "Read(**/*.jpg)", "Read(**/*.jpeg)", "Read(**/*.webp)",
+      "Read(**/*.mp4)", "Read(**/*.mp3)", "Read(**/*.log)",
+      "Read(**/node_modules/**)", "Read(**/.next/**)", "Read(**/dist/**)"
+    ]
+  }
+}
