@@ -12,6 +12,7 @@
 | Subagents | `.claude/agents/*.md` |
 | Secret-scan commit hook | `.claude/hooks/pre-commit-secrets.sh`, `.claude/settings.json` |
 | MCP servers | `.mcp.json` |
+| Shorts template (Remotion) | `my-video/src/ShortTemplate.tsx`, `Root.tsx`; props example `videos/test-fake-shop/props.json` |
 | Scripts: voice, B-roll, FLUX, LTX, lipsync, audio, social, scoring | `scripts/*.py` (tests: `scripts/test_autopilot.py`) |
 | Prompts for images/clips | `prompt-vault/`, `prompts/` |
 | Output per video | `videos/<slug>/`, `shorts/<slug>/`, `thumbnails/` |
