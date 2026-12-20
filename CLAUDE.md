@@ -131,3 +131,8 @@ For complex tasks split the work and run subagents in parallel, so the main chat
 `researcher` (research, haiku), `copywriter` (texts el/de-CH/en), `developer` (code, Supabase),
 `qa-reviewer` (check before delivery, haiku). Only short summaries come back. A hook blocks `git commit`
 if keys or `.env` files are in the changes.
+
+## File map and standard stack
+- Before ANY fix or change, read `MAP.md` first and open ONLY the file it names. Keep it under 30 lines.
+- Websites/e-shops (own repos) use only this free stack: Next.js + Tailwind + `shadcn/ui`, free Magic UI / Aceternity UI
+  components for a premium look, Supabase for data, Stripe Checkout (with TWINT for Switzerland, no monthly fee).
