@@ -125,3 +125,9 @@ Next steps
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.
+
+## Digital team (token saving)
+For complex tasks split the work and run subagents in parallel, so the main chat stays clean:
+`researcher` (research, haiku), `copywriter` (texts el/de-CH/en), `developer` (code, Supabase),
+`qa-reviewer` (check before delivery, haiku). Only short summaries come back. A hook blocks `git commit`
+if keys or `.env` files are in the changes.

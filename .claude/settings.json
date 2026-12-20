@@ -5,5 +5,15 @@
       "Read(**/*.mp4)", "Read(**/*.mp3)", "Read(**/*.log)",
       "Read(**/node_modules/**)", "Read(**/.next/**)", "Read(**/dist/**)"
     ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PROJECT_DIR:-.}/.claude/hooks/pre-commit-secrets.sh\"" }
+        ]
+      }
+    ]
   }
 }
