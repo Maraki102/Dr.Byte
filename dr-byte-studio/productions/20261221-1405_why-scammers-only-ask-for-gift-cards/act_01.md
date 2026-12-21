@@ -6,7 +6,7 @@
 
 Then the voice asked her to scratch the back of four gift cards.
 
-No bank has ever asked anyone to do that. Not once.
+No real bank asks anyone to do that.
 
 She did it anyway.
 
