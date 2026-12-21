@@ -1,59 +1,57 @@
 [
   {
-    "idea": "The 4th Frequency Experiment: why 400 people had the same dream",
-    "query": "infrasound dream experiment mass hysteria",
+    "idea": "Why scammers only ask for gift cards",
+    "query": "why scammers want gift cards",
     "scores": {
-      "search_demand": 2.8,
-      "trend_velocity": 0,
-      "competition": 8.3,
-      "feasibility": 10,
-      "cpm_value": 3
+      "search_demand": 8.3,
+      "trend_velocity": 0.0,
+      "competition": 4.3,
+      "feasibility": 8,
+      "cpm_value": 9
     },
-    "total": 3.84,
+    "total": 5.41,
     "pass": false,
     "comment_gap": null,
     "evidence": {
-      "results": 28,
-      "median_views": 1059.5,
-      "month_results": 0,
-      "month_p80_views": 0,
-      "verified_share": 0.25,
-      "stock_hits": 500,
+      "results": 29,
+      "median_views": 114281,
+      "month_results": 40,
+      "month_p80_views": 16,
+      "verified_share": 0.69,
+      "stock_hits": 3,
       "top": [
         {
-          "id": "YXy3emGbxHg",
-          "title": "Mass Hysteria Throughout History",
-          "channel": "Sam O'Nella Academy",
-          "views": 16494078
+          "id": "zaZYfpt9dZI",
+          "title": "I Redeemed This Scammer's Google Cards, And He Wanted To Quit",
+          "channel": "Scammer Payback",
+          "views": 9094403
         },
         {
-          "id": "_KkTTD1Dlwg",
-          "title": "The Mass Hysteria Iceberg Explained",
-          "channel": "Wendigoon",
-          "views": 6038453
+          "id": "D7V0Oda3DAA",
+          "title": "Entire Scam Call Center Goes Mad While I Redeem Gift Cards",
+          "channel": "Kitboga",
+          "views": 7684887
         },
         {
-          "id": "Jy4rJcYmtUM",
-          "title": "Dr. Matt Walker: The Science of Dreams, Nightmares & Lucid Dreaming | Huberman Lab Guest Series",
-          "channel": "Andrew Huberman",
-          "views": 936405
+          "id": "6nfGwSw-I14",
+          "title": "Scammer Payback Answers Scam Questions | Tech Support | WIRED",
+          "channel": "WIRED",
+          "views": 6830558
         },
         {
-          "id": "UTvr8L5v8u8",
-          "title": "Infrasound: What You Can't Hear CAN Hurt You",
-          "channel": "Benn Jordan",
-          "views": 913823
+          "id": "uLgxjLMkRdY",
+          "title": "Scammers Don't Want Empty Gift Cards... Oops",
+          "channel": "Kitboga",
+          "views": 4105174
         },
         {
-          "id": "6e_7FeaELUY",
-          "title": "The Sound of Fear",
-          "channel": "Cascade Ambience",
-          "views": 421481
+          "id": "hp6OJXSA3NI",
+          "title": "Scammers Wanted $17,000 - They Watch Me Waste It All",
+          "channel": "Kitboga",
+          "views": 2743566
         }
       ],
-      "gaps": [
-        "search failed or empty: score is not reliable"
-      ]
+      "gaps": []
     }
   }
 ]
