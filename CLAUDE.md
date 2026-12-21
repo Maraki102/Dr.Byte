@@ -99,6 +99,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Remotion (free):** `my-video/` holds the reusable Short template (`DrByteShort`, 1080x1920, 30 fps: Hormozi-style captions,
   Ken Burns on every shot, shake on the hook, SFX on cuts). `python3 scripts/remotion_short.py videos/<slug>` renders it
   from `words.json` + `broll.json`; renders locally with the pre-installed Chromium (about 2 min for 20 s).
+- **Dr. Byte Studio (`dr-byte-studio/`, 21.12.2026):** automatic 45-minute film pipeline (6 acts) built from headless `claude -p` calls:
+  `python3 dr-byte-studio/produce_movie.py --topic "..."` (agents in `agents/`, canon in `dr_byte_canon.md`, resumable with `--resume`,
+  `--dry-run` shows the plan). It uses a lot of Claude usage (6 sonnet acts + haiku steps), so start it only after Maria says go and the
+  topic passed the >8/10 score gate. `assemble_video.py` joins assets/ into a 1080p 24 fps film. Nothing is uploaded by it.
 - Tests: `python -m unittest scripts/test_autopilot.py scripts/test_voice.py scripts/test_yt_upload.py`.
 
 ## Rules for Shorts: scripts and visual prompts (Maria, 21.12.2026)

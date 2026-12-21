@@ -1,0 +1,100 @@
+{
+ "topic": "viral digital life problems",
+ "date": "2026-12-21",
+ "sources": {
+  "google_trends": [
+   {
+    "title": "catherine, princess of wales",
+    "traffic": "10000+",
+    "news": [
+     "William drags Christmas tree as family laugh in festive photos",
+     "Prince William & Kate Middleton’s Christmas Photos Seemingly Come With a Meghan Markle Dig"
+    ]
+   },
+   {
+    "title": "openai wedding",
+    "traffic": "5000+",
+    "news": [
+     "OpenAI shuts down experimental model after agents wrote poetry, created a ‘daughter’ and held virtual wedding",
+     "An experimental AI model started prioritizing its own goals, like writing poetry and throwing a 'wedding'"
+    ]
+   },
+   {
+    "title": "iranian armed forces",
+    "traffic": "200+",
+    "news": [
+     "How Iran’s Military Became a State Within a State",
+     "Iran’s Military Has Seized the Country’s Oil Wealth to Fund a War Machine"
+    ]
+   },
+   {
+    "title": "dave filoni ahsoka season 2",
+    "traffic": "200+",
+    "news": [
+     "‘Ahsoka’ creator Dave Filoni explains impact of Anakin Skywalker on season 2 (exclusive)",
+     "Darth Vader Star Hayden Christensen Reminds Star Wars Fans What Happens in Exactly 1 Month"
+    ]
+   },
+   {
+    "title": "harry potter (tv series)",
+    "traffic": "2000+",
+    "news": [
+     "Hollywood’s Hardest Magic Trick: The $2 Billion TV Remake of ‘Harry Potter’",
+     "'Harry Potter' First Reactions: HBO Series Praised, Called 'Excellent"
+    ]
+   },
+   {
+    "title": "dead ringers",
+    "traffic": "100+",
+    "news": [
+     "Geneviève Bujold, Actress of Delicacy and Steel, Dies at 84",
+     "Geneviève Bujold obituary"
+    ]
+   },
+   {
+    "title": "heather kovich",
+    "traffic": "500+",
+    "news": [
+     "Heather Kovich, Family Doctor to the Navajo Nation, Has Died at 49",
+     "Autopsy report confirms dogs killed Navajo Nation doctor"
+    ]
+   },
+   {
+    "title": "royal caribbean",
+    "traffic": "500+",
+    "news": [
+     "Royal Caribbean CEO Wants to Conquer Land After Winning at Sea",
+     "Royal Caribbean expands with river cruises and a 50% Sandals stake"
+    ]
+   },
+   {
+    "title": "meta stock price",
+    "traffic": "100+",
+    "news": [
+     "500 Million Reasons to Buy Meta Platforms Stock Today",
+     "Meta's AI Business Is Taking Shape. I'm Still Waiting For A Better Price"
+    ]
+   },
+   {
+    "title": "us embassy eu immigration survey",
+    "traffic": "200+",
+    "news": [
+     "Trump Administration Pressures Europe on Migration in Unusual Questionnaire",
+     "Trump Administration Presses EU on Migration Crackdown"
+    ]
+   }
+  ],
+  "reddit/technology": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/technology/search.json?q=viral%20digital%20life%20problems&restrict_sr=1&sort=top&t=week&limit=10"
+  },
+  "reddit/Scams": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/Scams/search.json?q=viral%20digital%20life%20problems&restrict_sr=1&sort=top&t=week&limit=10"
+  },
+  "reddit/personalfinance": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/personalfinance/search.json?q=viral%20digital%20life%20problems&restrict_sr=1&sort=top&t=week&limit=10"
+  },
+  "reddit/mildlyinfuriating": {
+   "error": "403 Client Error: Blocked for url: https://www.reddit.com/r/mildlyinfuriating/search.json?q=viral%20digital%20life%20problems&restrict_sr=1&sort=top&t=week&limit=10"
+  }
+ }
+}

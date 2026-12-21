@@ -30,3 +30,7 @@ videos/*/voice.raw.mp3
 # Remotion working media (rebuilt by scripts/remotion_short.py); the bundled font stays
 my-video/public/*/
 !my-video/public/fonts/
+
+# Dr. Byte Studio outputs and assets (large)
+dr-byte-studio/productions/*/_tmp/
+dr-byte-studio/assets/*/*
