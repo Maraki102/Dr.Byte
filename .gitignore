@@ -34,3 +34,4 @@ my-video/public/*/
 # Dr. Byte Studio outputs and assets (large)
 dr-byte-studio/productions/*/_tmp/
 dr-byte-studio/assets/*/*
+dr-byte-studio/productions/*/FILM_*.mp4
