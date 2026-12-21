@@ -41,3 +41,18 @@ Next steps (confirm the order with Maria)
 3. Connect real payments (TWINT/PayPal/Stripe or one provider) – keys only in her environment, never in git.
 4. Real product list, prices and photos from Sergio; legal pages (Impressum, AGB, Datenschutz) checked.
 5. Sergio's answer on the Seminar/Abo proposal.
+
+## Working method (token-saving)
+- Read `MAP.md` FIRST; then open ONLY the file/part that needs the change (Grep for the function, do not read all of `index.html`).
+- Never open images in the chat to check them; use file sizes, scripts or a gallery page for Maria.
+
+## Standard for NEW websites and e-shops (100% free stack, no monthly fees)
+This shop itself stays a single static file. Anything NEW (company sites, e-shops) is built like this:
+- Next.js + Tailwind CSS + `shadcn/ui`; premium look from the FREE components of Magic UI and Aceternity UI
+  (copy-paste components only; skip anything marked Pro/paid). Pin exact versions, new packages at least 14 days old.
+- Database, login, files: Supabase (RLS on every table; secret key only on the server, never `NEXT_PUBLIC_*`).
+- Payments (e-shops): Stripe Checkout, no monthly subscription, only per-payment fees. Enable TWINT (CHF, Switzerland)
+  plus card in Checkout. Test mode first; live keys are entered by Maria in the environment, never in chat or git.
+  Check the current Stripe fees and TWINT availability in her Stripe dashboard before going live.
+- Hosting: Netlify or Vercel free tier. Mobile-first (390 px), touch targets 44 px, Playwright check at 390x844 and 1440x900.
+- Shop rules still apply: Swiss legal pages (Impressum, AGB, Datenschutz), prices incl./excl. VAT, no fake reviews or urgency.
