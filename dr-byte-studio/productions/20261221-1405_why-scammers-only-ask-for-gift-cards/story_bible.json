@@ -1,0 +1,108 @@
+{
+  "title": "Why Scammers Only Ask for Gift Cards (Dr. Byte Diagnosis)",
+  "logline": "A composite patient pays a fake 'bank security team' in gift card codes, and Dr. Byte goes down the rabbit hole to find out why scammers almost never ask for a bank transfer, and why the code on the back of a card is the perfect tool for a crime that leaves no one to call.",
+  "topic": "Why scammers only ask for gift cards",
+  "case_file": "A composite patient, a night-shift nurse we will call the Shopper, gets a phone call from someone claiming to be from her bank's fraud team. Within forty minutes she has scratched the back of four gift cards and read the codes aloud. Nothing about the call looked like a scam to her, and that is the whole problem.",
+  "real_prescription": "Nobody legitimate asks you to pay with gift cards: not a bank, not a government office, not an employer, not a court. If a caller asks for card codes, hang up and call the organisation yourself on the number printed on its official website or on the back of your own card, never the number the caller gave you. If you already sent codes, contact the card issuer at once and ask whether the card can be frozen, then report it to your national fraud reporting service and your local police; speed is the only thing that sometimes helps, and results vary by issuer.",
+  "lore_links": [
+    "Like the 2 AM shopper, this patient is a composite whose trouble starts with a clock running down and a stranger telling them they have very little time left."
+  ],
+  "open_thread_for_next_film": "The clerk at the checkout counter stopped the fourth purchase with one question, and it worked where Dr. Byte's whole tech toolkit did not. Next film: why the people who sell gift cards are the only ones in the chain who can see the crime happening, and why most of them are never asked to look.",
+  "acts": [
+    {
+      "n": 1,
+      "minutes": 7.5,
+      "title": "The Patient With Four Scratched Cards",
+      "summary": "Dr. Byte opens the case file on a composite night-shift nurse who was told by a caller that her bank account had been compromised. The caller was calm, knew her name and the last four digits of an old card, and told her to buy gift cards to move her money to a 'safe holding account'. Dr. Byte's first diagnosis is that she was simply careless, and he is wrong about that within the first minute.",
+      "hook": "The caller said 'Don't hang up, this is the bank,' and then asked her to scratch the back of four gift cards, which is not something a bank has ever asked anyone to do.",
+      "turn": "Dr. Byte assumes the patient fell for an obvious trick, then learns she checked the caller's story twice and still paid, because the call came with a fake case number and a calm voice that never raised itself.",
+      "cliffhanger": "The Diagnosis Pen flags one detail: the caller knew the exact store where she had bought groceries that evening, and nobody outside her own phone should have known that.",
+      "open_loops": [
+        "Why gift cards and not a transfer, which any bank would have flagged?",
+        "How did the caller know the grocery store and the time of her last purchase?"
+      ],
+      "closes_loops": []
+    },
+    {
+      "n": 2,
+      "minutes": 7.5,
+      "title": "The Code Is the Money",
+      "summary": "Dr. Byte explains, on the Clinic of Bytes whiteboard, that a gift card code works like a bearer key: whoever reads it can usually spend the balance, and nothing in the code names the person who first bought the card. He tries to trace the four codes with the Scan Monocle and finds the scammer has no name to attach to them, only a balance that can be used in minutes. Patch rolls in with the receipts, and the timestamps show the codes were redeemed across three cities within the same hour.",
+      "hook": "Four cards, one code each, and every single code was spent before the patient had finished her tea.",
+      "turn": "Dr. Byte believes the card issuer can freeze any code the moment it is reported, and learns that freezing is only sometimes possible and only if the card has not already been used or resold, which leaves a window that scammers know exactly how to beat.",
+      "cliffhanger": "A second patient, in another city, sends a photo of a receipt with the same retail brand printed on it, bought three hours after the first call, and the caller's script has the same opening line.",
+      "open_loops": [
+        "Who is actually holding the balance once the codes are read out?",
+        "Is the same script being used on more than one patient?"
+      ],
+      "closes_loops": [
+        "Why gift cards and not a transfer, which any bank would have flagged?"
+      ]
+    },
+    {
+      "n": 3,
+      "minutes": 7.5,
+      "title": "The Four Levers: Urgency, Authority, Isolation, Shame",
+      "summary": "Dr. Byte dissects the call recording frame by frame and maps the four levers the caller used: urgency ('you have twenty minutes before the account locks'), authority (the fake fraud team name), isolation ('don't tell anyone, it may be an insider'), and shame ('you should have known better'). Each lever makes the next one easier, and the patient was not weak, she was simply handled by someone trained to keep her alone on the line. Dr. Byte has to admit that his own phone, lying on the couch, would have got the same treatment on a slower night.",
+      "hook": "The caller said 'Don't tell anyone, not even your husband,' and the patient did exactly what she was told, which is the most frightening sentence in the whole case.",
+      "turn": "Dr. Byte, sure he would spot a scam in a second, is caught by a fake 'refund confirmation' email on his own phone and nearly taps the link before Patch beeps a warning.",
+      "cliffhanger": "The recording ends with the caller saying 'Buy the cards from the store that's closest to you, the cashier will think it's a gift,' and Dr. Byte realises the script has already thought about the person who will be standing at the till.",
+      "open_loops": [
+        "Who is the cashier supposed to be, and why does the script plan for them?",
+        "What part of the phone call was actually rehearsed, and what was improvised?"
+      ],
+      "closes_loops": [
+        "How did the caller know the grocery store and the time of her last purchase?"
+      ]
+    },
+    {
+      "n": 4,
+      "minutes": 7.5,
+      "title": "The Script Library and the Till",
+      "summary": "Dr. Byte visits a composite investigation of the call script, which is passed around in groups as a set of lines, objections and replies, the same way a sales team would share a pitch. He finds that the scripts are built to answer every question a sensible person would ask, except one: who is this for? At the till the cashier is the only person in the whole chain who is allowed to look up from the screen, and the script treats that person as the obstacle to beat.",
+      "hook": "The script had a reply for every objection the patient could raise, except the one that starts with 'Who is that for?'",
+      "turn": "Dr. Byte assumes the cashier is just a formality, and realises the clerk is the one person trained to stop the crime, and that the scripts were written around the clerk's blind spot, the rushed customer who will not admit anything.",
+      "cliffhanger": "In a composite store, a cashier asks the patient one simple question at the fourth purchase, and the caller's script breaks down for the first time, which is exactly why Dr. Byte starts asking what made that question so effective.",
+      "open_loops": [
+        "Why did one simple question break a script that had an answer for everything else?",
+        "What does a good 'pause' look like in real life, and does it work on the caller too?"
+      ],
+      "closes_loops": [
+        "Who is the cashier supposed to be, and why does the script plan for them?"
+      ]
+    },
+    {
+      "n": 5,
+      "minutes": 7.5,
+      "title": "The Pause That Breaks the Spell",
+      "summary": "Dr. Byte tests the simple fixes with the patient and with his own trophy cabinet of cracked phones: hang up, call the official number yourself, use a family code word, and wait twenty-four hours before paying anything. He is wrong again about how long 'twenty-four hours' feels when a stranger is shouting in your ear, and he admits the pause only works when someone has already told you the pause is allowed. The patient's final card was not for a scam at all, but for a fake 'refund' that the caller promised would undo the first mistake, which shows how the scam feeds on the instinct to fix what already went wrong.",
+      "hook": "Dr. Byte says 'Wait twenty-four hours' and the patient laughs, because the caller had already told her she had twenty minutes.",
+      "turn": "Dr. Byte thought the hardest part would be spotting the lie, but the hardest part is the pause, and he is humbled when he tries the pause himself and still reaches for his wallet to 'fix' a fake charge.",
+      "cliffhanger": "The patient gets one more call, this time from a number that matches her bank's number exactly, and Dr. Byte has to decide whether to trust the number or the pause.",
+      "open_loops": [
+        "Can the number on the screen ever be trusted, or is the pause the only real defence?",
+        "Why do all of these calls end with the same sentence, 'Don't hang up'?"
+      ],
+      "closes_loops": [
+        "What does a good 'pause' look like in real life, and does it work on the caller too?"
+      ]
+    },
+    {
+      "n": 6,
+      "minutes": 7.5,
+      "title": "Diagnosis: Gift Cards",
+      "summary": "Dr. Byte closes the case by explaining the full answer: a gift card code is a bearer instrument with no name, no chargeback in most cases, and a balance that can be moved or resold in minutes, which makes it the closest thing to cash a scammer can ask for over the phone. Patch confirms the patient called the official number, the card issuer froze what could still be frozen, and the police report was filed before the end of the day. Dr. Byte gives the real prescription to the camera and then, with a small sly smile, reminds everyone that the one question worth asking is still 'Who is this for?'",
+      "hook": "The patient calls the bank's real number, the one printed on her own card, and the caller's voice finally sounds like what it was: a recording.",
+      "turn": "Dr. Byte admits his first diagnosis, 'she was careless', was wrong, and that the scam worked because it was built to make a careful person feel careless.",
+      "resolution": "All open loops are paid: the gift card is a bearer key with no name attached, the caller knew the store because the script was rehearsed around the cashier, the pause and the official number are the real fix, and the clerk's question is the one thing the script could not answer. Dr. Byte closes the file with the real prescription, the reminder that nobody legitimate asks for gift cards, and the signature line: 'That'll be fifty euros.'",
+      "open_loops": [],
+      "closes_loops": [
+        "Can the number on the screen ever be trusted, or is the pause the only real defence?",
+        "Why do all of these calls end with the same sentence, 'Don't hang up'?",
+        "Is the same script being used on more than one patient?",
+        "Who is actually holding the balance once the codes are read out?"
+      ]
+    }
+  ],
+  "tone": "dark cinematic documentary of digital mystery and psychological manipulation (Mindhunter / LEMMiNO feel), Dr. Byte deadpan inside it, one real fix, no fake numbers"
+}
