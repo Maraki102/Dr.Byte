@@ -1,42 +1,36 @@
 # YouTube package: Why Scammers Only Ask for Gift Cards
 
-<!-- NOTE: the thumbnail prompts contain the literal token [DR_BYTE_VISUAL_TAG]. This packaging step was limited to story_bible.json and state_summary.json, and the tag lives in dr_byte_canon.md, so it must be replaced with the canon's tag verbatim before use. -->
+## 1. Titles (best first; pick one, under 60 characters)
 
-## 1. Titles (best first)
-
-1. Why Scammers Only Ask for Gift Cards (Dr. Byte Diagnosis) (57 chars)
-2. Why Scammers Only Ask for Gift Cards? (37 chars)
+1. Why Scammers Only Ask for Gift Cards: The Playbook (51 chars)  <- recommended
+2. Why Scammers Only Ask for Gift Cards (37 chars)
 3. Gift Card Scam Call: Why Nobody Legit Asks for Codes (52 chars)
-4. Fake Bank Caller Asked for Gift Cards: Here's Why (49 chars)
-5. Why Gift Cards Are Cash With a Barcode (38 chars)
+4. Why Gift Cards Are Cash With a Barcode (38 chars)
 
-## 2. Description
+## 2. Description (final, ready to paste)
 
-Why do scammers only ask for gift cards? A composite patient pays a fake bank security team in card codes, and Dr. Byte explains why this scam works so well.
-Gift card scam warning: nobody legitimate asks you to pay with gift card codes. Here is the real prescription, step by step.
+Why do scammers only ask for gift cards? Dr. Byte takes apart one scam call, step by step: the fake bank voice, the four scratched cards, and the four levers (urgency, authority, isolation, shame) that keep people on the line.
+Gift card scam warning: nobody legitimate asks you to pay with gift card codes. Real prescription at the end: hang up, call back on the number on your own card.
 
-Some scenes are AI-generated.
+The patient in this film is a composite, not a real person. Dr. Byte is an AI-generated character; voice and narration are synthetic.
+B-roll: Pixabay (Pixabay Content License).
 
 Chapters:
 00:00 The Patient With Four Scratched Cards
-07:30 The Code Is the Money
-15:00 The Four Levers: Urgency, Authority, Isolation, Shame
-22:30 The Script Library and the Till
-30:00 The Pause That Breaks the Spell
-37:30 Diagnosis: Gift Cards
+07:24 The Code Is the Money
+15:08 The Four Levers: Urgency, Authority, Isolation, Shame
+22:27 The Script Library and the Till
+30:11 The Pause That Breaks the Spell
+37:32 Diagnosis: Gift Cards
 
-Hashtags: #giftcardscam #scamawareness #frauddetection #drbyte
+Hashtags: #giftcardscam #scamawareness #drbyte
 
-## 3. Thumbnail prompts (3)
+Upload settings: Private first. "Altered or synthetic content": yes (synthetic voice, AI character). Not made for kids. Category: Education.
 
-**Thumbnail A: the scratched card**
-[DR_BYTE_VISUAL_TAG]. Subject: a single gift card held between two fingers, its silver scratch-off panel half torn, a lone code glowing on the back. Lighting: a cold blue phone-screen glow from the left, the rest of the frame in deep shadow. High contrast, one central object (the card). Text: "NEVER PAY IN CARDS" (4 words, bold, top third).
+## 3. Thumbnail (final, rendered)
 
-**Thumbnail B: the wrong question**
-[DR_BYTE_VISUAL_TAG]. Subject: Dr. Byte's Diagnosis Pen lying capped on a clinic whiteboard, a single question mark drawn in marker beside it. Lighting: a warm neon sign from behind, casting a hard red edge on the pen. High contrast, one central object (the pen). Text: "WHO IS THIS FOR?" (4 words, bottom third).
-
-**Thumbnail C: the real number**
-[DR_BYTE_VISUAL_TAG]. Subject: a bank card held up close, its printed customer-service number under the thumb, the phone beside it dark. Lighting: one hard key light from the upper right, the background black. High contrast, one central object (the card). Text: "HANG UP. CALL BACK." (4 words, bottom third).
+`thumbnails/gift-cards-film-a.jpg` (1920x1080, under 2 MB). Text: "SCAMMERS WANT GIFT CARDS", tag "CASE FILE", sub "Hang up. Call back."
+Brief: `prompt-vault/gift-cards-film/thumbnail.md`. Dr. Byte from the canon reference picture; a darkened real stock frame (gift cards) behind. Matches the video, no fake claims.
 
 ## 4. Shorts teasers (3, from different acts)
 
