@@ -22,6 +22,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 W, H, FPS = 1920, 1080, 24
+TEMPO = 0.931  # slower, darker documentary pace: voice 41.9 -> ~45 min (pitch kept)
 
 
 def dur(p: Path) -> float:
@@ -79,13 +80,13 @@ def main() -> None:
     voices = {n: p for n, p in voices.items() if p}
     if not voices:
         sys.exit("No voice files in assets/voice/ (voiceover_01.mp3 ...)")
-    vlen = {n: dur(p) for n, p in voices.items()}
+    vlen = {n: dur(p) / TEMPO for n, p in voices.items()}
 
     # 1. one audio track: acts in order
     listing = tmp / "voices.txt"
     listing.write_text("".join(f"file '{p}'\n" for p in voices.values()), encoding="utf-8")
     voice_all = tmp / "voice_all.wav"
-    ff("-f", "concat", "-safe", "0", "-i", str(listing), "-ar", "48000", "-ac", "2", str(voice_all))
+    ff("-f", "concat", "-safe", "0", "-i", str(listing), "-af", f"atempo={TEMPO}", "-ar", "48000", "-ac", "2", str(voice_all))
     total = dur(voice_all)
 
     # 2. shots, each stretched/cut to its slot in film time (scaled to the real audio length)
@@ -123,13 +124,13 @@ def main() -> None:
     inputs = ["-i", str(video), "-i", str(voice_all)]
     if music:
         inputs += ["-stream_loop", "-1", "-i", str(music)]
-        af = ("[1:a]asplit=2[v][k];[2:a]volume=-22dB[m];[m][k]sidechaincompress=threshold=0.02:ratio=10:attack=20:release=500[d];"
-              "[v][d]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5[a]")
+        af = ("[1:a]asplit=2[vo][k];[2:a]volume=-22dB[m];[m][k]sidechaincompress=threshold=0.02:ratio=10:attack=20:release=500[d];"
+              "[vo][d]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5[a]")
     else:
         af = "[1:a]loudnorm=I=-16:TP=-1.5[a]"
     style = "FontName=DejaVu Sans,FontSize=22,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=3,Alignment=2,MarginV=60"
     logo = assets / "brand" / "logo.png"  # Dr. Byte logo, bottom right, whole film (replaces on-screen cards)
-    n_in = len(inputs) // 2
+    n_in = inputs.count("-i")
     inputs += ["-i", str(logo)]
     vf = (f"[0:v]subtitles={srt}:force_style='{style}'[s];[{n_in}:v]scale=240:-1,format=rgba,colorchannelmixer=aa=0.85[lg];"
           f"[s][lg]overlay=W-w-36:H-h-30[v]")
