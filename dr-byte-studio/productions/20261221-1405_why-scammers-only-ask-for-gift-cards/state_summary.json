@@ -1,22 +1,22 @@
 {
-  "after_act": 4,
-  "what_happened": "Dr. Byte reads the caller's script like a sales manual: every doubt is answered with proof that the danger is real (bank call, strange feeling, husband). He realises the cashier, whom he had dismissed as furniture, is the one person in the same room as the patient. The script is built on the patient's embarrassment and on the cashier's 8-second window (a joke number he admits he invented). In the fourth store, the cashier asks a short gentle question of five words that the script never covers, and the page for the answer is blank.",
-  "dr_byte_location_and_state": "Still at the whiteboard in the Clinic of Bytes with Patch and the Diagnosis Pen. He admits he was wrong again and is running low on being right. The pen went dark at the cashier's question. Patch turned green for the first time and keeps beeping.",
+  "after_act": 5,
+  "what_happened": "Dr. Byte tells the patient to wait 24 hours. Under a 20-minute deadline, that sounds useless. In the fourth store, the cashier's question 'Who is this gift for?' breaks the script, and the patient says 'It's not a gift.' Dr. Byte explains the pause and gives four rules: hang up, call back on your own number, agree a family code word, never pay in gift cards. A made-up 240-euro test shows he reacts on instinct too. The caller's 'second hook' (buy one more card for a refund) fails. The patient buys nothing more but sits 11 minutes in her car. Her phone shows her bank's real number, and a voice says 'Don't hang up.'",
+  "dr_byte_location_and_state": "Still in the Clinic of Bytes at night, at the whiteboard with Patch. The Diagnosis Pen is dark. Patch's light is still green. The bank's number is ringing, and it breaks his own first rule (hang up).",
   "open_mysteries": [
-    "What do the cashier's five words say, and will the patient answer honestly?",
-    "Who wrote the script and who holds the codes at the end of the chain?",
+    "Is the bank call real, or the caller's next trick?",
+    "Will the patient hang up, or keep listening?",
+    "Who wrote the script, and who holds the codes at the end of the chain?",
     "Which parts of the call were rehearsed, and which were improvised?"
   ],
   "closed_loops": [
-    "The cashier, earlier called furniture, is revealed as the third character who matters."
+    "The cashier's five-word question is answered: 'It's not a gift.'",
+    "The second hook (one more card for a refund) is refused: no fifth card."
   ],
   "running_gags_used": [
     "Patch beeps as a verdict",
-    "Diagnosis Pen flickers blue, then red, then dark",
-    "Joke number admitted as made up (eight seconds)",
-    "Patch: no hands, a propeller and a small crisis",
-    "Patch's light colour changes (green, new)",
-    "Neon sign buzzing (OPEN 24/7, NO REFUNDS)",
-    "Stay behind the couch"
+    "Diagnosis Pen flickers, then goes dark",
+    "Joke number admitted as made up (240 euros)",
+    "Patch: no hands, rams the elbow",
+    "Neon sign: OPEN 24/7, NO REFUNDS (honest for once)"
   ]
 }
