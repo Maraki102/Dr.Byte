@@ -1,22 +1,24 @@
 {
-  "after_act": 5,
-  "what_happened": "Dr. Byte tells the patient to wait 24 hours. Under a 20-minute deadline, that sounds useless. In the fourth store, the cashier's question 'Who is this gift for?' breaks the script, and the patient says 'It's not a gift.' Dr. Byte explains the pause and gives four rules: hang up, call back on your own number, agree a family code word, never pay in gift cards. A made-up 240-euro test shows he reacts on instinct too. The caller's 'second hook' (buy one more card for a refund) fails. The patient buys nothing more but sits 11 minutes in her car. Her phone shows her bank's real number, and a voice says 'Don't hang up.'",
-  "dr_byte_location_and_state": "Still in the Clinic of Bytes at night, at the whiteboard with Patch. The Diagnosis Pen is dark. Patch's light is still green. The bank's number is ringing, and it breaks his own first rule (hang up).",
+  "after_act": 6,
+  "what_happened": "The patient hangs up on the bank-looking call and dials the number printed on her own card. The real bank answers in under four minutes and has no record of any call tonight. Dr. Byte explains that caller ID is a label the caller sets, so the screen was part of the costume. The 'Don't hang up' line is the cage. The two calls share one script, copied and improved by people who never meet their victims. Dr. Byte names the diagnosis: a gift card code is a bearer key, so gift cards are cash with a barcode. He admits he was wrong to call her careless. The prescription has four steps: nobody legitimate asks for gift cards; hang up and call back on your own number; freeze the card and report it today; tell someone. The patient's family hears it all. Closing line: 'That'll be fifty euros.'",
+  "dr_byte_location_and_state": "Still in the Clinic of Bytes, at the whiteboard, neon sign humming. The Diagnosis Pen is capped. Patch's light is steady green. The case is closed; he has admitted he was wrong about her and says he is also a patient who bills by the hour.",
   "open_mysteries": [
-    "Is the bank call real, or the caller's next trick?",
-    "Will the patient hang up, or keep listening?",
-    "Who wrote the script, and who holds the codes at the end of the chain?",
-    "Which parts of the call were rehearsed, and which were improvised?"
+    "Exactly how the caller got the script (leak or lucky guess) is not known; Dr. Byte says so plainly."
   ],
   "closed_loops": [
-    "The cashier's five-word question is answered: 'It's not a gift.'",
-    "The second hook (one more card for a refund) is refused: no fifth card."
+    "Is the bank call real? No: the real bank has no record of it.",
+    "Will she hang up? Yes, and she dials her own card's number.",
+    "Who holds the codes? Whoever has the code (bearer key).",
+    "Rehearsed vs improvised: the opening and countdown were rehearsed; the grocery store detail was improvised.",
+    "Who wrote the script? Passed around and improved by strangers; the original author is not named."
   ],
   "running_gags_used": [
-    "Patch beeps as a verdict",
-    "Diagnosis Pen flickers, then goes dark",
-    "Joke number admitted as made up (240 euros)",
-    "Patch: no hands, rams the elbow",
-    "Neon sign: OPEN 24/7, NO REFUNDS (honest for once)"
+    "Patch beeps once as a verdict",
+    "Patch's light steady green",
+    "Diagnosis Pen capped, not flickering",
+    "Neon sign: OPEN 24/7, NO REFUNDS",
+    "'I am also a patient... I just bill by the hour.'",
+    "Crooked glasses, small sly smile",
+    "'That'll be fifty euros.'"
   ]
 }
