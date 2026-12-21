@@ -10,6 +10,9 @@
 - No fake numbers, fake reviews or fake urgency. A joke number in a script must be clearly made up.
 - No model names in commits.
 
+## Working method (token-saving)
+- Read `MAP.md` FIRST for every fix, then open ONLY the one file that needs changing. Never open images/videos in chat to check them.
+
 ## Dr. Byte
 - English Shorts channel (YouTube, Instagram, TikTok), deadpan roast "diagnosis" persona.
 - Voice and rules: `.claude/youtube/voice.md`; format: `shorts/FORMULA.md`;
