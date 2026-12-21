@@ -82,7 +82,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
 - **Self-improvement (`/review [period]`):** reads the channel's stats (Composio YouTube, read-only), finds what
   worked against the channel's own median, and saves lessons to the Memory MCP (`.mcp.json`) and
   `memory/insights.md`. `/autopilot`, `/analyze` and `prompt-architect` read `memory/insights.md` first.
-- **Voice:** free voice only, `scripts/voiceover.py` (edge-tts). Dr. Byte's voice is fixed: en-US-BrianMultilingualNeural, +4%, -6Hz (Maria's choice, 15.12.2026); scripts flow like speech, few full stops. No paid TTS APIs.
+- **Voice:** `scripts/voiceover.py`. Dr. Byte's voice: en-US-BrianMultilingualNeural, -6Hz (Maria's choice, 15.12.2026), now at **+15%** speed
+  for Shorts (Maria, 21.12.2026) with every pause cut out (gaps between words kept at 0.10 s, word timings re-synced).
+  If `ELEVENLABS_API_KEY` is set in the environment, ElevenLabs is used instead (free tier only, Maria sets the key herself;
+  any error falls back to edge-tts). No other paid TTS. Scripts flow like speech, few full stops.
 - **Upload:** `/autopilot` uploads the main video and the Shorts as **Private** (or scheduled), never public
   (exception: the daily Short under the standing OK above),
   through `youtube-uploader-mcp` when it is connected, otherwise through the Composio YouTube connection.
@@ -93,7 +96,24 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   agent and `scripts/competitors.py` (yt-dlp listing, Composio YouTube read tools for exact views). It finds
   outliers (views vs the channel's own median), studies hook, title psychology, pacing and emotion, and
   returns 5 original Dr. Byte ideas. Patterns only: never copy titles, lines, ideas or footage. Data in `competitors/`.
-- Tests: `python -m unittest scripts/test_autopilot.py`.
+- **Remotion (free):** `my-video/` holds the reusable Short template (`DrByteShort`, 1080x1920, 30 fps: Hormozi-style captions,
+  Ken Burns on every shot, shake on the hook, SFX on cuts). `python3 scripts/remotion_short.py videos/<slug>` renders it
+  from `words.json` + `broll.json`; renders locally with the pre-installed Chromium (about 2 min for 20 s).
+- Tests: `python -m unittest scripts/test_autopilot.py scripts/test_voice.py scripts/test_yt_upload.py`.
+
+## Rules for Shorts: scripts and visual prompts (Maria, 21.12.2026)
+- **Script:** strictly 18-25 seconds of finished voice. It starts IMMEDIATELY with a shocking or odd hook (0-2 s), no
+  greeting, no intro. It gives value fast with no filler words, opens its one loop in the first 3 s, closes it at the
+  end, and **ends with a seamless loop**: the last line flows straight back into the first line. Shorts get no
+  End-Screen Bridge and no goodbye (the bridge stays in the long episodes).
+- **Visual prompts and B-roll queries:** no generic or cliche AI prompts ("vibrant, 4k, masterpiece, ultra detailed" are
+  banned). Every visual prompt names (1) a specific subject that stops the scroll (a pattern interrupt, not a stock
+  scene), (2) dramatic lighting (say where it comes from), (3) high contrast, (4) one clean central object. Stock queries
+  follow the same idea: concrete object plus mood ("phone screen glowing hand", not "technology"). No readable faces
+  under captions, and real people in stock clips are never labelled as scammer or victim.
+- **Edit:** vertical 1080x1920 at 30 fps, a new shot about every 2 seconds, slow zoom/pan on every shot, light camera shake
+  on the hook, word-by-word captions with the spoken word in yellow, whoosh on every cut and pop on every label.
+  Built with the Remotion template (`my-video/src/short`, `scripts/remotion_short.py`), then `scripts/audio_mix.py`.
 
 ## Other projects (separate sessions, not in this branch)
 - Clement's Bar Academy: repo `Clements-Bar-Academy/academy` (its own CLAUDE.md). Recipe drafts (`ricette/`) and

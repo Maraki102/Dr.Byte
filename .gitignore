@@ -25,3 +25,8 @@ videos/*/*.png
 videos/*/clips/
 videos/*/broll-parts/
 videos/*/*.log
+videos/*/voice.raw.mp3
+
+# Remotion working media (rebuilt by scripts/remotion_short.py); the bundled font stays
+my-video/public/*/
+!my-video/public/fonts/

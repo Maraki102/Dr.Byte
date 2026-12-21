@@ -106,6 +106,15 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
    *Stars* mark the yellow word; 2-5 words; Dr. Byte comes from `shorts/ref/dr-byte-reference.jpg`;
    `--image <scene>` adds a background picture. Look at both and check they read at phone size.
 
+## Step C2 - Shorts with the Remotion template (preferred for Shorts)
+Follow the "Rules for Shorts" in `CLAUDE.md` (18-25 s, instant hook, seamless loop, no generic prompts).
+1. `python3 scripts/voiceover.py videos/<SLUG>/script.txt videos/<SLUG>/` (Brian +15%, pauses cut).
+2. Write `videos/<SLUG>/broll.json` (shots about 2 s long, aligned to phrases; per shot `query` + `"sources":["pixabay"]`, or
+   `card` / `image` for designed shots; optional `label`, `shake`), then `python3 scripts/broll.py build videos/<SLUG>/broll.json --out videos/<SLUG>/broll.mp4`.
+   Look at one frame per shot: swap any clip that shows a readable face under the captions or does not match the line.
+3. `python3 scripts/remotion_short.py videos/<SLUG> --keywords a,b,c` -> `final.mp4`, then
+   `python3 scripts/audio_mix.py videos/<SLUG>/final.mp4 --out videos/<SLUG>/final-mix.mp4` (bed + ducking + -14 LUFS; SFX are already in).
+
 ## Step D - Three vertical Shorts
 `python3 scripts/make_shorts.py videos/<SLUG>/final-mix.mp4 --words videos/<SLUG>/words.json --segments <a-b> <c-d> <e-f> --out shorts/<SLUG>/`
 Check one frame of each Short: captions readable, nothing important in the bottom 20% or right 15%.
