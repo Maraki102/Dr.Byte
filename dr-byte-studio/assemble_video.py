@@ -128,7 +128,12 @@ def main() -> None:
     else:
         af = "[1:a]loudnorm=I=-16:TP=-1.5[a]"
     style = "FontName=DejaVu Sans,FontSize=22,Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=3,Alignment=2,MarginV=60"
-    ff(*inputs, "-filter_complex", f"[0:v]subtitles={srt}:force_style='{style}'[v];{af}", "-map", "[v]", "-map", "[a]",
+    logo = assets / "brand" / "logo.png"  # Dr. Byte logo, bottom right, whole film (replaces on-screen cards)
+    n_in = len(inputs) // 2
+    inputs += ["-i", str(logo)]
+    vf = (f"[0:v]subtitles={srt}:force_style='{style}'[s];[{n_in}:v]scale=240:-1,format=rgba,colorchannelmixer=aa=0.85[lg];"
+          f"[s][lg]overlay=W-w-36:H-h-30[v]")
+    ff(*inputs, "-filter_complex", f"{vf};{af}", "-map", "[v]", "-map", "[a]",
        "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", str(out))
     print(f"film: {out}  ({total / 60:.1f} min)")
     if missing:

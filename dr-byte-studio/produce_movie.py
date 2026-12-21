@@ -128,7 +128,7 @@ def main() -> None:
         done += 1
         bar(done, total, label, started)
 
-    run.claude("01_showrunner.md", "sonnet", f'Topic of the film: "{topic}".', ["story_bible.json"])
+    run.claude("01_showrunner.md", "haiku", f'Topic of the film: "{topic}".', ["story_bible.json"])
     step("showrunner: story bible")
     for n in range(1, ACTS + 1):
         run.claude("02_screenwriter.md", "sonnet", f"Write act N={n}.", [f"act_{n:02d}.md"], act_check(n))

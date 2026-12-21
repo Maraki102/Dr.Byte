@@ -14,3 +14,5 @@ Craft rules:
 - Continuity: use `state_summary.json` only for who/where/what is open; do not repeat earlier scenes.
 - Facts real, joke numbers flagged as invented. Nothing medical or financial as a promise. Act 6 ends with the real prescription, then "That'll be fifty euros."
 Output the act file only.
+
+Style override for this film: dark documentary narration (Mindhunter / LEMMiNO): measured, atmospheric, short sentences, psychological analysis of the manipulator's playbook; Dr. Byte's deadpan stays but is dry and rare.
