@@ -125,7 +125,7 @@ def main() -> int:
     ap.add_argument("--tags", default="")
     ap.add_argument("--category", default="27")  # Education
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
-    ap.add_argument("--account", default=None, help="Composio account id; default = the default YouTube account")
+    ap.add_argument("--account", default="youtube_dazy-raad", help="Composio YouTube account (two are connected, so one must be named)")
     ap.add_argument("--publish-at", default=None)
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args()
