@@ -92,25 +92,28 @@ def voice_envelope(wav: Path, hop: float = 1 / 12):
 
 # --------------------------------------------------------------------------- shots
 def motion(variant: int, frames: int, shake: float):
-    """zoompan z / x / y expressions for 6 moves. on = output frame number; shake = pixel wobble."""
+    """Slow cinematic camera: dolly-in, dolly-out, slow pans. zoompan z / x / y; on = output frame; shake = tiny handheld breath."""
     n = max(frames, 1)
-    sx, sy = f"+{shake}*sin(on*0.85)", f"+{shake}*cos(on*1.15)"
+    sx, sy = f"+{shake}*sin(on*0.07)", f"+{shake}*cos(on*0.09)"   # slow breathing drift, no jitter
     centre_x, centre_y = "(iw-iw/zoom)/2", "(ih-ih/zoom)/2"
     moves = [
-        (f"min(1.0+0.24*on/{n},1.24)", centre_x, centre_y),                        # push in
-        (f"max(1.0,1.24-0.24*on/{n})", centre_x, centre_y),                        # pull back
-        ("1.18", f"(iw-iw/zoom)*on/{n}", centre_y),                                # pan right
-        ("1.18", f"(iw-iw/zoom)*(1-on/{n})", centre_y),                            # pan left
-        (f"min(1.0+0.22*on/{n},1.22)", "(iw-iw/zoom)*0.2", "(ih-ih/zoom)*0.2"),   # push to upper left
-        (f"min(1.0+0.22*on/{n},1.22)", "(iw-iw/zoom)*0.8", "(ih-ih/zoom)*0.8"),   # push to lower right
+        (f"1.0+0.10*on/{n}", centre_x, centre_y),                          # slow dolly-in
+        (f"1.10-0.10*on/{n}", centre_x, centre_y),                         # slow dolly-out
+        ("1.10", f"(iw-iw/zoom)*on/{n}", centre_y),                        # slow pan right
+        ("1.10", f"(iw-iw/zoom)*(1-on/{n})", centre_y),                    # slow pan left
+        (f"1.0+0.09*on/{n}", "(iw-iw/zoom)*0.3", "(ih-ih/zoom)*0.3"),      # dolly-in drifting up-left
+        (f"1.0+0.09*on/{n}", "(iw-iw/zoom)*0.7", "(ih-ih/zoom)*0.7"),      # dolly-in drifting down-right
     ]
     z, x, y = moves[variant % len(moves)]
     return z, x + sx, y + sy
 
 
-def look(grain: int = 9) -> str:
-    return (f"noise=alls={grain}:allf=t,eq=contrast=1.07:saturation=0.88:gamma=0.95,"
-            "colorbalance=bs=0.05:rm=0.03:bh=0.02,vignette=PI/5")
+def look(grain: int = 7) -> str:
+    """One colour grade for every picture: same camera, same film stock."""
+    return ("eq=contrast=1.12:saturation=0.88:brightness=-0.03,"
+            "colorbalance=bs=0.06:gs=0.02:rs=-0.03:bh=-0.02:gh=0.01:rh=0.04,"
+            "vignette=PI/4,"
+            f"noise=alls={grain}:allf=t+u")
 
 
 def render_shot(job: dict) -> Path:
