@@ -3,7 +3,7 @@ html,body{margin:0;width:1080px;height:1350px;background:radial-gradient(ellipse
 .stage{position:absolute;left:0;top:0;width:1080px;height:1350px;perspective:2200px;perspective-origin:50% 40%}
 .book{position:absolute;left:540px;top:620px;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-5deg) rotateY(-32deg)}
 .f{position:absolute;backface-visibility:hidden}
-:root{--w:560px;--h:817px;--t:130px}
+:root{--w:560px;--h:837px;--t:130px}
 .front{width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2);transform:translateZ(calc(var(--t)/2));background:url(book-cover-cropped.png) center/100% 100%;border-radius:3px 8px 8px 3px;box-shadow:inset 6px 0 10px #0008}
 .back{width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2);transform:rotateY(180deg) translateZ(calc(var(--t)/2));background:#0f0c09}
 .spine{width:var(--t);height:var(--h);left:calc(var(--t)/-2);top:calc(var(--h)/-2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:linear-gradient(90deg,#0b0907,#1d1610 45%,#0b0907);border:0}
@@ -17,7 +17,7 @@ html,body{margin:0;width:1080px;height:1350px;background:radial-gradient(ellipse
 </style></head><body>
 <div class="shadow"></div>
 <div class="stage"><div class="book">
-<div class="f back"></div><div class="f edge"></div><div class="f pages"></div><div class="f top"></div><div class="f bot"></div>
+<div class="f back"></div><div class="f pages"></div><div class="f top"></div><div class="f bot"></div>
 <div class="f spine"><i style="top:34px"></i><i style="top:52px"></i><i style="bottom:34px"></i><i style="bottom:52px"></i><span>THE GOLDEN BOOK OF COCKTAILS</span></div>
 <div class="f front"></div>
 </div></div></body></html>
