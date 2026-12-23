@@ -67,7 +67,7 @@ def slide_card(i,n):
     d.text((98,y+16),"BAR-TIPP",font=fb(28),fill=GOLD)
     for j,l in enumerate(ls): d.text((98,y+64+j*LH),l,font=fr(FS-2),fill='white')
     y+=bh; print(i,'end y',y); assert y<=H-100,(i,y)
-    center(d,"Clement's Bartender's Bible  ·  The Golden Book of Cocktails",H-82,fr(26),GOLD)
+    center(d,"Clement's Bartender's Bible",H-82,fr(26),GOLD)
     im.save(f'slide-{n}-{i}.png')
 ids=['neg','moj','psm','zom','ssl','mju']
 for n,i in enumerate(ids,2): slide_card(i,n)
