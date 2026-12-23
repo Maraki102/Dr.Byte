@@ -223,7 +223,16 @@ def make_brief(top: list[dict]) -> dict:
             return data
         last = "\n".join(errs)
         print(f"  attempt {attempt}: {len(errs)} problems: {errs[:3]}", flush=True)
-    sys.exit("Claude did not return 5 valid concepts - stopping (no made-up fallback). Check CLAUDE_CODE_OAUTH_TOKEN.")
+    saved = HERE / "viral_brief.json"
+    if saved.exists():
+        try:
+            old = json.loads(saved.read_text(encoding="utf-8"))
+            if not validate(old):
+                print("Claude unavailable (is CLAUDE_CODE_OAUTH_TOKEN set?) - using the saved, validated viral_brief.json", flush=True)
+                return old
+        except Exception:
+            pass
+    sys.exit("Claude did not return 5 valid concepts and there is no saved brief. Check CLAUDE_CODE_OAUTH_TOKEN.")
 
 
 def main() -> None:
@@ -254,7 +263,7 @@ def main() -> None:
     if a.no_claude:
         return
     brief = make_brief(top)
-    brief["generated"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
+    brief.setdefault("generated", datetime.now(timezone.utc).isoformat(timespec="seconds"))
     brief["source"] = "viral_topics.json"
     (HERE / "viral_brief.json").write_text(json.dumps(brief, indent=1, ensure_ascii=False), encoding="utf-8")
     print(f"5 concepts saved -> viral_brief.json: " + " | ".join(c["slug"] for c in brief["concepts"]), flush=True)
