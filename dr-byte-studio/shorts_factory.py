@@ -1,0 +1,370 @@
+#!/usr/bin/env python3
+"""Fast Shorts Factory: viral_brief.json -> 5 finished 9:16 Shorts (0 EUR, FFmpeg only, no GPU, no stock footage).
+
+    python3 dr-byte-studio/shorts_factory.py [--brief viral_brief.json] [--out dr-byte-studio/output] [--only 1,2]
+        [--images-per-short 12] [--image-budget-min 200] [--workers 8] [--offline]
+
+Per Short (24-28 s, 1080x1920, 30 fps):
+  voice   edge-tts en-US-AndrewMultilingualNeural, rate +6%, WordBoundary timings -> exact captions and cuts
+  images  12 AI images (Pollinations.ai, 1080x1920) downloaded IN PARALLEL (ThreadPoolExecutor) for all Shorts together
+  shots   one shot per script beat (about 1.8-2.2 s). Shot 1 (0-2 s) is ALWAYS shocking visual proof, never Dr. Byte's face.
+          Dr. Byte (white coat, red eye, robotic hand - from shorts/ref/dr-byte-reference.jpg, character lock) enters from shot 2
+          with a pulsing red glow behind him
+  edit    FFmpeg -preset veryfast: alternating zoom-in/out + pans, camera shake (stronger on the hook), film grain,
+          2-3 word captions in the centre (spoken word in yellow), whoosh on cuts, pop on Dr. Byte entries, music bed, -14 LUFS
+Writes  <out>/short_01.mp4 .. short_05.mp4, short_NN.json (title, description, tags, checks) and manifest.json.
+
+Pollinations' anonymous tier allows ONE image per ~45 s per network, so 60 images take about 45 minutes without a key
+(the script honours the API's "retry after"). With a free key (env POLLINATIONS_API_KEY) it is a few minutes.
+A Short is marked status "needs_review" (and the uploader skips it) when it fails a quality gate:
+fewer than 9 of its 12 images are real AI images, duration outside 22-30 s, a shot longer than 4 s, or no real voice timings.
+"""
+from __future__ import annotations
+
+import argparse
+import asyncio
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import threading
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+sys.path.insert(0, str(HERE))
+sys.path.insert(0, str(ROOT / "scripts"))
+from assemble_video import dur, ensure_logo, look, motion  # noqa: E402
+
+W, H, FPS = 1080, 1920, 30
+VOICE, RATE = "en-US-AndrewMultilingualNeural", "+6%"
+REF = ROOT / "shorts" / "ref" / "dr-byte-reference.jpg"
+UA = "dr-byte-studio/1.0 (open-source video pipeline)"
+STYLE = ("dark cinematic still, shallow depth of field, hard contrast, one clean central object, motivated dramatic light, "
+         "desaturated teal and amber grade, no text, no letters, no logos, no readable numbers, no real people")
+GLOW_ID = "glow.png"
+
+
+def ffmpeg(*a: str) -> None:
+    subprocess.run(["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", *a], check=True)
+
+
+# ------------------------------------------------------------------ voice
+async def _tts(text: str, voice_path: Path):
+    import edge_tts
+    c = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary",
+                             proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"))
+    audio, words = bytearray(), []
+    async for ch in c.stream():
+        if ch["type"] == "audio":
+            audio += ch["data"]
+        elif ch["type"] == "WordBoundary":
+            words.append({"t": ch["offset"] / 1e7, "d": ch["duration"] / 1e7, "w": ch["text"]})
+    voice_path.write_bytes(bytes(audio))
+    return words
+
+
+def make_voice(text: str, out: Path) -> list[dict]:
+    for attempt in range(1, 9):
+        try:
+            words = asyncio.run(_tts(text, out))
+            if words and out.stat().st_size > 4000:
+                return words
+        except Exception as exc:
+            print(f"    voice retry {attempt}: {str(exc)[:70]}", flush=True)
+        time.sleep(2 + attempt)
+    raise RuntimeError("edge-tts failed")
+
+
+def beat_times(beats: list[dict], words: list[dict]) -> list[float]:
+    """Start time of every beat = start of its first spoken word."""
+    counts = [len(b["line"].split()) for b in beats]
+    if len(words) == sum(counts):
+        starts, i = [], 0
+        for c in counts:
+            starts.append(words[i]["t"])
+            i += c
+        starts[0] = 0.0
+        return starts
+    total = words[-1]["t"] + words[-1]["d"]  # fallback: proportional to word count
+    acc, starts = 0, []
+    for c in counts:
+        starts.append(total * acc / sum(counts))
+        acc += c
+    return starts
+
+
+# ------------------------------------------------------------------ images (parallel, shared rate gate)
+class Gate:
+    """One shared clock so parallel workers respect Pollinations' 'retry after' together."""
+    def __init__(self, spacing: float):
+        self.lock, self.next_ok, self.spacing = threading.Lock(), 0.0, spacing
+
+    def wait(self) -> None:
+        while True:
+            with self.lock:
+                d = self.next_ok - time.time()
+                if d <= 0:
+                    self.next_ok = time.time() + self.spacing  # reserve a slot
+                    return
+            time.sleep(min(d, 5))
+
+    def penalty(self, seconds: float) -> None:
+        with self.lock:
+            self.next_ok = max(self.next_ok, time.time() + seconds)
+
+
+def fetch_image(prompt: str, seed: int, dest: Path, gate: Gate, key: str | None, deadline: float) -> bool:
+    url = (f"https://image.pollinations.ai/prompt/{urllib.parse.quote(prompt[:1400])}"
+           f"?width={W}&height={H}&nologo=true&model=flux&seed={seed}")
+    headers = {"User-Agent": UA}
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+    while time.time() < deadline:
+        gate.wait()
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=150) as r:
+                data = r.read()
+                if r.headers.get_content_type().startswith("image") and len(data) > 5000:
+                    dest.write_bytes(data)
+                    return True
+        except urllib.error.HTTPError as e:
+            body = e.read().decode("utf-8", "ignore")[:300]
+            m = re.search(r"[Rr]etry after (\d+)s", body)
+            gate.penalty(int(m.group(1)) + 2 if m else 30)
+            if e.code in (401, 403):
+                print(f"    Pollinations {e.code}: {body[:120]}", flush=True)
+        except Exception:
+            gate.penalty(15)
+    return False
+
+
+def placeholder(dest: Path, seed: int) -> None:
+    from generate_media import placeholder as ph
+    ph(dest, W, H, seed)
+
+
+# ------------------------------------------------------------------ captions (ASS)
+def ass_time(t: float) -> str:
+    return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
+
+
+def make_ass(words: list[dict], total: float, out: Path) -> None:
+    chunks, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) == 3 or (len(cur) == 2 and sum(len(x["w"]) for x in cur) > 11):
+            chunks.append(cur)
+            cur = []
+    if cur:
+        if chunks and len(cur) == 1:
+            chunks[-1].append(cur[0])
+        else:
+            chunks.append(cur)
+    head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
+            "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
+            "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
+            "Style: Cap,DejaVu Sans,98,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,70,70,0,1\n\n"
+            "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
+    lines = []
+    for ck in chunks:
+        for i, w in enumerate(ck):
+            start = w["t"]
+            end = ck[i + 1]["t"] if i + 1 < len(ck) else min(w["t"] + w["d"] + 0.12, total)
+            text = " ".join((f"{{\\c&H0000F0FF&}}{x['w'].upper()}{{\\c&H00FFFFFF&}}" if j == i else x["w"].upper())
+                            for j, x in enumerate(ck))
+            pop = "{\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}" if i == 0 else ""
+            lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(max(end, start + 0.06))},Cap,,0,0,0,,{pop}{text}")
+    out.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
+
+
+# ------------------------------------------------------------------ video
+def ensure_glow(path: Path) -> Path:
+    if path.exists():
+        return path
+    import numpy as np
+    from PIL import Image
+    gw, gh = 270, 480
+    yy, xx = np.mgrid[0:gh, 0:gw]
+    d = np.sqrt(((xx - gw / 2) / (gw * 0.95)) ** 2 + ((yy - gh * 0.27) / (gh * 0.38)) ** 2)
+    a = (np.clip(1 - d, 0, 1) ** 1.6 * 235).astype("uint8")
+    img = np.zeros((gh, gw, 4), dtype="uint8")
+    img[..., 0], img[..., 1], img[..., 2], img[..., 3] = 255, 20, 20, a
+    Image.fromarray(img, "RGBA").save(path)
+    return path
+
+
+def render_shot(job: dict) -> Path:
+    out: Path = job["out"]
+    if out.exists() and out.stat().st_size > 1000:
+        return out
+    frames = max(int(round(job["length"] * FPS)), 2)
+    z, x, y = motion(job["variant"], frames, 5.0 if job["hook"] else 2.6)
+    flip = "hflip," if job["variant"] % 2 else ""
+    bw, bh = int(W * 1.3), int(H * 1.3)
+    bg = (f"scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},{flip}"
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS},{look(10)}")
+    enc = ["-t", f"{job['length']:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+           "-pix_fmt", "yuv420p", "-threads", "2"]
+    if not job["dr_byte"]:
+        ffmpeg("-i", str(job["image"]), "-vf", bg, "-frames:v", str(frames), *enc, str(out))
+        return out
+    pulse = "(0.40+0.60*abs(sin(2*PI*1.15*T)))"  # red glow breathes about 1.1 times a second
+    fc = (f"[0:v]{bg}[b];"
+          f"[2:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='alpha(X,Y)*{pulse}',scale={W}:{H}[g];"
+          f"[b][g]overlay=0:0[bg2];"
+          f"[1:v]scale=-2:{int(H * 0.40)},format=rgba[c];"
+          f"[bg2][c]overlay=x=(W-w)/2:y={int(H * 0.075)}+10*sin(t*1.4)[v]")
+    ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(REF),
+           "-framerate", str(FPS), "-loop", "1", "-i", str(job["glow"]), "-filter_complex", fc, "-map", "[v]",
+           "-frames:v", str(frames), *enc, str(out))
+    return out
+
+
+def concept_meta(c: dict) -> dict:
+    beats = c["beats"]
+    toks = [t for t in re.split(r"-", c["slug"]) if len(t) >= 5][:2]
+    hashtags = ["#Shorts", "#DrByte"] + [f"#{t}" for t in toks] + ["#scamawareness"]
+    desc = (f"{beats[0]['line'].strip()} {beats[-1]['line'].strip()}\n\n"
+            f"Dr. Byte diagnoses how scams, phones and online habits really work - deadpan, in under 30 seconds.\n\n"
+            f"Some scenes are AI-generated.\n\n{' '.join(hashtags[:5])}")
+    tags = ["shorts", "dr byte", "scam awareness", "online safety"] + [t for t in c["slug"].split("-") if len(t) >= 4]
+    return {"title": c["title"][:100], "description": desc, "tags": list(dict.fromkeys(tags))[:12]}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--brief", default=str(HERE / "viral_brief.json"))
+    ap.add_argument("--out", default=str(HERE / "output"))
+    ap.add_argument("--only", help="comma list of Short numbers, e.g. 1,3")
+    ap.add_argument("--images-per-short", type=int, default=12)
+    ap.add_argument("--image-budget-min", type=float, default=200.0)
+    ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--offline", action="store_true", help="placeholder frames instead of AI images (tests only, never uploaded)")
+    a = ap.parse_args()
+    t_start = time.time()
+    brief = json.loads(Path(a.brief).read_text(encoding="utf-8"))
+    concepts = brief["concepts"][:5]
+    pick = {int(x) for x in a.only.split(",")} if a.only else set(range(1, len(concepts) + 1))
+    out = Path(a.out)
+    out.mkdir(parents=True, exist_ok=True)
+    work = out / "_work"
+    work.mkdir(exist_ok=True)
+    logo = ensure_logo(HERE / "assets" / "brand" / "logo.png")  # noqa: F841 (kept for parity with the film pipeline)
+    glow = ensure_glow(work / GLOW_ID)
+    items = [(n, c) for n, c in enumerate(concepts, 1) if n in pick]
+
+    # 1) voices (parallel)
+    def do_voice(nc):
+        n, c = nc
+        d = work / f"{n:02d}"
+        d.mkdir(exist_ok=True)
+        text = " ".join(b["line"].strip() for b in c["beats"])
+        words = make_voice(text, d / "voice.mp3")
+        return n, words
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        voices = dict(pool.map(do_voice, items))
+    print(f"voices done in {time.time() - t_start:.0f}s", flush=True)
+
+    # 2) images (parallel, one shared rate gate)
+    key = os.environ.get("POLLINATIONS_API_KEY") or None
+    gate = Gate(0.0 if key else 46.0)
+    deadline = time.time() + a.image_budget_min * 60
+    jobs = []
+    for n, c in items:
+        for k, b in enumerate(c["beats"][: a.images_per_short]):
+            suffix = ", empty scene, no people, no characters" if b.get("dr_byte") else ""
+            jobs.append((n, k, f"{b['visual'].strip()}{suffix}. {STYLE}", work / f"{n:02d}" / f"img_{k:02d}.jpg"))
+    real = {n: 0 for n, _ in items}
+
+    def do_image(j):
+        n, k, prompt, dest = j
+        if dest.exists() and dest.stat().st_size > 5000:
+            return n, True
+        if a.offline:
+            placeholder(dest, n * 100 + k)
+            return n, False
+        return n, fetch_image(prompt, 1000 * n + k, dest, gate, key, deadline)
+    print(f"images: {len(jobs)} to fetch ({'key' if key else 'anonymous: ~1 per 46 s'}), {a.workers} parallel workers", flush=True)
+    done = 0
+    with ThreadPoolExecutor(max_workers=a.workers) as pool:
+        for n, ok in pool.map(do_image, jobs):
+            real[n] += int(ok)
+            done += 1
+            if done % 6 == 0:
+                print(f"  images {done}/{len(jobs)}  ({(time.time() - t_start) / 60:.0f} min)", flush=True)
+
+    # 3) shots, captions, final edit
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import audio_mix
+    manifest = {"date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "shorts": []}
+    for n, c in items:
+        d = work / f"{n:02d}"
+        words = voices[n]
+        voice = d / "voice.mp3"
+        vlen = dur(voice)
+        total = vlen + 0.35
+        beats = c["beats"]
+        starts = beat_times(beats, words)
+        ends = starts[1:] + [total]
+        imgs = []
+        for k in range(len(beats)):
+            p = d / f"img_{k:02d}.jpg"
+            imgs.append(p if p.exists() and p.stat().st_size > 5000 else None)
+        have = [i for i, p in enumerate(imgs) if p]
+        problems = []
+        if not have:
+            for k in range(len(beats)):
+                placeholder(d / f"img_{k:02d}.jpg", n * 100 + k)
+                imgs[k] = d / f"img_{k:02d}.jpg"
+            have = list(range(len(beats)))
+        shots = []
+        for k, b in enumerate(beats):
+            src = imgs[k] or imgs[min(have, key=lambda h: abs(h - k))]
+            shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
+                          "dr_byte": bool(b.get("dr_byte")) and k > 0 and REF.exists(), "hook": k == 0,
+                          "out": d / f"shot_{k:02d}.mp4", "glow": glow})
+        with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
+            parts = list(pool.map(render_shot, shots))
+        (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
+        make_ass(words, total, d / "cap.ass")
+        raw = d / "raw.mp4"
+        ffmpeg("-f", "concat", "-safe", "0", "-i", str(d / "parts.txt"), "-i", str(voice),
+               "-vf", f"ass={d / 'cap.ass'}", "-af", "aresample=48000,apad", "-t", f"{total:.2f}",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
+        final = out / f"short_{n:02d}.mp4"
+        cuts = starts[1:]
+        pops = [starts[k] for k, s in enumerate(shots) if s["dr_byte"]]
+        audio_mix.mix(raw, final, None, cuts, pops, seed=n * 7)
+        length = dur(final)
+        n_real = real[n]
+        if not a.offline and n_real < 9:
+            problems.append(f"only {n_real}/{len(beats)} real AI images (needs 9)")
+        if a.offline:
+            problems.append("offline test run (placeholder images)")
+        if not 22 <= length <= 30:
+            problems.append(f"duration {length:.1f}s outside 22-30 s")
+        if max(s["length"] for s in shots) > 4.0:
+            problems.append("a shot is longer than 4 s")
+        if len(words) < 40:
+            problems.append("too few voice timings")
+        meta = concept_meta(c)
+        meta.update({"file": final.name, "slug": c["slug"], "duration": round(length, 1), "real_images": n_real,
+                     "status": "ok" if not problems else "needs_review", "problems": problems})
+        (out / f"short_{n:02d}.json").write_text(json.dumps(meta, indent=1, ensure_ascii=False), encoding="utf-8")
+        manifest["shorts"].append(meta)
+        print(f"short {n}: {final.name} {length:.1f}s {meta['status']} {problems or ''}", flush=True)
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"all done in {(time.time() - t_start) / 60:.1f} min", flush=True)
+
+
+if __name__ == "__main__":
+    main()

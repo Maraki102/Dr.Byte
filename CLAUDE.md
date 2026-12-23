@@ -107,6 +107,12 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   (edge-tts voice `en-US-AndrewMultilingualNeural` at Maria's request, Pollinations.ai AI images, no stock) and `assemble_video.py`
   (FFmpeg: zoom/pan, shake, grain, audio-reactive pulse on Dr. Byte, subtitles, logo bottom right) and attaches the mp4 as an Artifact.
   Free Pollinations tier = 1 image / 45 s, so shots share images (`--max-images`). Needs the workflow file on `main`.
+- **Daily viral Shorts (23.12.2026):** `.github/workflows/daily_viral_shorts.yml` (07:00 UTC + manual) runs `dr-byte-studio/viral_spy.py`
+  (yt-dlp over `competitors.txt` -> Top-15 by outlier score -> Claude haiku -> 5 original concepts in `viral_brief.json`),
+  `shorts_factory.py` (5 Shorts 24-28 s, Andrew +6%, 12 Pollinations images each, anti-swipe hook, FFmpeg) and `youtube_uploader.py`
+  (private + `publishAt` at +2/6/10/14/18 h; Shorts that fail a quality gate stay local). Secrets are set by Maria in GitHub.
+  **Note:** this is 5 scheduled Shorts/day by Maria's explicit request (23.12.2026) and overrides the old "1 public Short per day"
+  limit for this workflow only; it also overlaps with the 13:43 daily task, so keep only one of them active.
 - Tests: `python -m unittest scripts/test_autopilot.py scripts/test_voice.py scripts/test_yt_upload.py`.
 
 ## Rules for Shorts: scripts and visual prompts (Maria, 21.12.2026)

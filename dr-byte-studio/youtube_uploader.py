@@ -1,0 +1,107 @@
+#!/usr/bin/env python3
+"""YouTube Auto-Uploader: uploads the Shorts from shorts_factory.py as PRIVATE with a scheduled publishAt (official Google API).
+
+    python3 dr-byte-studio/youtube_uploader.py [--dir dr-byte-studio/output] [--offsets 2,6,10,14,18] [--dry-run] [--include-review]
+
+Login without a browser: env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (get the token once with get_yt_token.py).
+Each Short is uploaded with privacyStatus=private and publishAt = run time + 2h, 6h, 10h, 14h, 18h; YouTube makes it public at that
+moment. English title/description/audio language, "altered or synthetic content" = yes, not made for kids.
+Safety: Shorts whose status is "needs_review" (failed a quality gate) are NOT uploaded unless --include-review.
+Already uploaded files are remembered in uploaded.json (a re-run never uploads twice).
+Quota: one upload costs 1600 of the 10000 free daily API units, so 5 Shorts per day fit; do not add more.
+Exit codes: 0 ok, 2 missing credentials, 3 API error.
+"""
+from __future__ import annotations
+
+import argparse
+import datetime as dt
+import json
+import os
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+TOKEN_URI = "https://oauth2.googleapis.com/token"
+
+
+def publish_times(offsets: list[float], now: dt.datetime | None = None) -> list[str]:
+    now = now or dt.datetime.now(dt.timezone.utc)
+    return [(now + dt.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%S.000Z") for h in offsets]
+
+
+def body_for(meta: dict, publish_at: str) -> dict:
+    title = meta["title"][:100]
+    return {
+        "snippet": {"title": title, "description": meta["description"][:4900], "tags": meta.get("tags", [])[:15],
+                    "categoryId": "24", "defaultLanguage": "en", "defaultAudioLanguage": "en"},
+        "status": {"privacyStatus": "private", "publishAt": publish_at, "selfDeclaredMadeForKids": False,
+                   "containsSyntheticMedia": True},
+    }
+
+
+def service():
+    cid, sec, ref = (os.environ.get(k) for k in ("YT_CLIENT_ID", "YT_CLIENT_SECRET", "YT_REFRESH_TOKEN"))
+    if not (cid and sec and ref):
+        print("missing YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN (add them as GitHub secrets; get_yt_token.py makes the token)")
+        sys.exit(2)
+    from google.oauth2.credentials import Credentials
+    from googleapiclient.discovery import build
+    creds = Credentials(None, refresh_token=ref, client_id=cid, client_secret=sec, token_uri=TOKEN_URI,
+                        scopes=["https://www.googleapis.com/auth/youtube.upload"])
+    return build("youtube", "v3", credentials=creds, cache_discovery=False)
+
+
+def upload(yt, path: Path, body: dict) -> str:
+    from googleapiclient.http import MediaFileUpload
+    media = MediaFileUpload(str(path), mimetype="video/mp4", chunksize=8 * 1024 * 1024, resumable=True)
+    req = yt.videos().insert(part="snippet,status", body=body, media_body=media)
+    resp = None
+    while resp is None:
+        _, resp = req.next_chunk()
+    return resp["id"]
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--dir", default=str(HERE / "output"))
+    ap.add_argument("--offsets", default="2,6,10,14,18", help="hours after now for each Short")
+    ap.add_argument("--dry-run", action="store_true", help="print what would be uploaded, change nothing")
+    ap.add_argument("--include-review", action="store_true")
+    a = ap.parse_args()
+    d = Path(a.dir)
+    manifest = json.loads((d / "manifest.json").read_text(encoding="utf-8"))
+    log_path = d / "uploaded.json"
+    done = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else {}
+    offsets = [float(x) for x in a.offsets.split(",")]
+    times = publish_times(offsets)
+    shorts = manifest["shorts"]
+    todo = []
+    for i, m in enumerate(shorts):
+        if m["file"] in done:
+            print(f"skip {m['file']}: already uploaded ({done[m['file']]['id']})")
+        elif m["status"] != "ok" and not a.include_review:
+            print(f"skip {m['file']}: {m['status']} - {'; '.join(m['problems'])}")
+        elif i >= len(times):
+            print(f"skip {m['file']}: no free time slot")
+        else:
+            todo.append((m, times[i]))
+    if a.dry_run or not todo:
+        for m, t in todo:
+            print(f"DRY RUN: {m['file']}  '{m['title']}'  -> public at {t}")
+        print(f"{len(todo)} to upload")
+        return
+    yt = service()
+    from googleapiclient.errors import HttpError
+    for m, t in todo:
+        try:
+            vid = upload(yt, d / m["file"], body_for(m, t))
+        except HttpError as exc:
+            print(f"API error on {m['file']}: {exc}")
+            sys.exit(3)
+        done[m["file"]] = {"id": vid, "publishAt": t, "title": m["title"]}
+        log_path.write_text(json.dumps(done, indent=1), encoding="utf-8")
+        print(f"uploaded {m['file']} -> https://youtube.com/shorts/{vid}  (private, goes public {t})")
+
+
+if __name__ == "__main__":
+    main()

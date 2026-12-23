@@ -1,0 +1,13 @@
+# Competitor channels for viral_spy.py - one URL per line, "#" = comment.
+# Use the channel's /shorts link. If a channel has no Shorts tab, viral_spy automatically uses its /videos tab
+# (topics + titles only). Dead or misspelled handles are skipped with a warning, never a crash.
+# Corrected by the check on 23.12.2026: "@fern-tv" does not exist on YouTube (no Shorts tab) -> removed.
+https://www.youtube.com/@VisualVenture/shorts
+https://www.youtube.com/@DisruptTV/shorts
+https://www.youtube.com/@BarelySociable/shorts
+https://www.youtube.com/@Nexpo/shorts
+https://www.youtube.com/@Aperture/shorts
+https://www.youtube.com/@Kurzgesagt/shorts
+https://www.youtube.com/@Veritasium/shorts
+https://www.youtube.com/@Vox/shorts
+https://www.youtube.com/@LastWeekTonight/shorts
