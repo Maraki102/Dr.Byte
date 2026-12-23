@@ -1,0 +1,23 @@
+<!doctype html><html><head><meta charset=utf-8><style>
+html,body{margin:0;width:1080px;height:1350px;background:radial-gradient(ellipse at 50% 38%,#4a3820 0%,#1b140c 45%,#0b0907 80%);overflow:hidden;font-family:'DejaVu Serif',serif}
+.stage{position:absolute;left:0;top:0;width:1080px;height:1350px;perspective:2200px;perspective-origin:50% 40%}
+.book{position:absolute;left:540px;top:620px;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-5deg) rotateY(-32deg)}
+.f{position:absolute;backface-visibility:hidden}
+:root{--w:560px;--h:817px;--t:130px}
+.front{width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2);transform:translateZ(calc(var(--t)/2));background:url(book-cover-cropped.png) center/100% 100%;border-radius:3px 8px 8px 3px;box-shadow:inset 6px 0 10px #0008}
+.back{width:var(--w);height:var(--h);left:calc(var(--w)/-2);top:calc(var(--h)/-2);transform:rotateY(180deg) translateZ(calc(var(--t)/2));background:#0f0c09}
+.spine{width:var(--t);height:var(--h);left:calc(var(--t)/-2);top:calc(var(--h)/-2);transform:rotateY(-90deg) translateZ(calc(var(--w)/2));background:linear-gradient(90deg,#0b0907,#1d1610 45%,#0b0907);border:0}
+.spine i{position:absolute;left:0;right:0;height:5px;background:#d8b46a}
+.spine span{position:absolute;left:50%;top:50%;width:640px;text-align:center;transform:translate(-50%,-50%) rotate(90deg);color:#d8b46a;font-weight:bold;font-size:30px;letter-spacing:3px;white-space:nowrap}
+.pages{width:var(--t);height:calc(var(--h) - 22px);left:calc(var(--t)/-2);top:calc(var(--h)/-2 + 11px);transform:rotateY(90deg) translateZ(calc(var(--w)/2));background:repeating-linear-gradient(90deg,#eee3c8 0 2px,#d9cba8 2px 3px)}
+.edge{width:var(--t);height:var(--h);left:calc(var(--t)/-2);top:calc(var(--h)/-2);transform:rotateY(90deg) translateZ(calc(var(--w)/2 - 3px));background:#0d0a07}
+.top{width:calc(var(--w) - 16px);height:var(--t);left:calc(var(--w)/-2 + 8px);top:calc(var(--t)/-2);transform:rotateX(90deg) translateZ(calc(var(--h)/2 - 11px));background:repeating-linear-gradient(0deg,#eee3c8 0 2px,#d9cba8 2px 3px)}
+.bot{width:calc(var(--w) - 16px);height:var(--t);left:calc(var(--w)/-2 + 8px);top:calc(var(--t)/-2);transform:rotateX(-90deg) translateZ(calc(var(--h)/2 - 11px));background:#d9cba8}
+.shadow{position:absolute;left:150px;top:1010px;width:800px;height:150px;background:radial-gradient(ellipse,#000d 0%,#0000 70%);filter:blur(14px)}
+</style></head><body>
+<div class="shadow"></div>
+<div class="stage"><div class="book">
+<div class="f back"></div><div class="f edge"></div><div class="f pages"></div><div class="f top"></div><div class="f bot"></div>
+<div class="f spine"><i style="top:34px"></i><i style="top:52px"></i><i style="bottom:34px"></i><i style="bottom:52px"></i><span>THE GOLDEN BOOK OF COCKTAILS</span></div>
+<div class="f front"></div>
+</div></div></body></html>
