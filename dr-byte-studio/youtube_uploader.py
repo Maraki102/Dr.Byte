@@ -3,7 +3,12 @@
 
     python3 dr-byte-studio/youtube_uploader.py [--dir dr-byte-studio/output] [--offsets 2,6,10,14,18] [--dry-run] [--include-review]
 
-Login without a browser: env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (get the token once with get_yt_token.py).
+Two ways to log in, no browser either way:
+  1. Composio (default when COMPOSIO_USER_API_KEY is set): goes through scripts/composio_upload.py to the Dr. Byte channel
+     (the same path the daily task uses, so no Google Cloud project, no OAuth token and no 7-day expiry).
+     The "altered or synthetic content" switch is not available there, so the description carries "Some scenes are AI-generated."
+  2. Google API directly: env YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (get_yt_token.py). Note: Google projects made after
+     July 2020 that never passed Google's API audit can only upload as private, so scheduled publishing may not happen there.
 Each Short is uploaded with privacyStatus=private and publishAt = run time + 2h, 6h, 10h, 14h, 18h; YouTube makes it public at that
 moment. English title/description/audio language, "altered or synthetic content" = yes, not made for kids.
 Safety: Shorts whose status is "needs_review" (failed a quality gate) are NOT uploaded unless --include-review.
@@ -61,6 +66,28 @@ def upload(yt, path: Path, body: dict) -> str:
     return resp["id"]
 
 
+def upload_composio(path: Path, meta: dict, publish_at: str) -> str:
+    """Upload through scripts/composio_upload.py (private + YouTube publishes at publish_at). Returns the video id."""
+    import subprocess
+    import tempfile
+    script = HERE.parent / "scripts" / "composio_upload.py"
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as f:
+        f.write(meta["description"][:4900])
+        desc = f.name
+    try:
+        r = subprocess.run([sys.executable, str(script), "--file", str(path), "--title", meta["title"][:100],
+                            "--description-file", desc, "--tags", ",".join(meta.get("tags", [])[:15]),
+                            "--category", "24", "--publish-at", publish_at],
+                           capture_output=True, text=True, timeout=1800)
+    finally:
+        os.unlink(desc)
+    out = r.stdout + r.stderr
+    vid = next((l.split()[1] for l in out.splitlines() if l.startswith("VIDEO_ID ")), "")
+    if r.returncode not in (0,) or not vid:
+        raise RuntimeError(f"composio_upload exit {r.returncode} (5 = wrong channel, 6 = uploaded but not scheduled): {out[-500:]}")
+    return vid
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dir", default=str(HERE / "output"))
@@ -90,12 +117,21 @@ def main() -> None:
             print(f"DRY RUN: {m['file']}  '{m['title']}'  -> public at {t}")
         print(f"{len(todo)} to upload")
         return
-    yt = service()
-    from googleapiclient.errors import HttpError
+    use_composio = bool(os.environ.get("COMPOSIO_USER_API_KEY"))
+    if use_composio:
+        print("login: Composio (COMPOSIO_USER_API_KEY)")
+    else:
+        yt = service()
+        from googleapiclient.errors import HttpError
     for m, t in todo:
         try:
-            vid = upload(yt, d / m["file"], body_for(m, t))
-        except HttpError as exc:
+            vid = upload_composio(d / m["file"], m, t) if use_composio else upload(yt, d / m["file"], body_for(m, t))
+        except RuntimeError as exc:
+            print(f"Composio error on {m['file']}: {exc}")
+            sys.exit(3)
+        except Exception as exc:
+            if use_composio:
+                raise
             print(f"API error on {m['file']}: {exc}")
             sys.exit(3)
         done[m["file"]] = {"id": vid, "publishAt": t, "title": m["title"]}
