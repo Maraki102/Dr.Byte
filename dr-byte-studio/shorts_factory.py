@@ -53,7 +53,8 @@ UA = "dr-byte-studio/1.0 (open-source video pipeline)"
 CINE = ("Shot on ARRI Alexa Mini LF, Cooke Anamorphic lens, shallow depth of field f/1.4, moody chiaroscuro lighting, "
         "volumetric fog, desaturated teal and amber color palette, 35mm Kodak Vision3 film grain, hyper-realistic, "
         "dark thriller atmosphere")  # the API takes the frame size separately, so no "--ar 9:16" in the text
-GUARD = "no text, no letters, no logos, no readable numbers, no real people"
+GUARD = ("no text, no letters, no logos, no readable numbers, no people, no human figures, no mannequins, no faces, "
+         "no hands, no watermark")
 # lens rotation for the 12 shots (shot 1 = macro hook; 2, 6, 9, 12 carry Dr. Byte, so those frames are empty scenes for him to stand in)
 SHOTS = [
     "extreme close-up macro, tiny detail filling the frame, razor-thin focus",
@@ -249,6 +250,20 @@ def make_ass(words: list[dict], total: float, out: Path) -> None:
 
 
 # ------------------------------------------------------------------ video
+def ensure_shade(path: Path) -> Path:
+    """Black gradient over the lower 40 % of the frame: captions stay readable on bright shots, like a film's lower-third darkening."""
+    if path.exists():
+        return path
+    import numpy as np
+    from PIL import Image
+    yy = np.arange(H)[:, None].repeat(W, 1).astype("float32")
+    a = (np.clip((yy - H * 0.60) / (H * 0.40), 0, 1) ** 1.3 * 0.72 * 255).astype("uint8")
+    img = np.zeros((H, W, 4), dtype="uint8")
+    img[..., 3] = a
+    Image.fromarray(img, "RGBA").save(path)
+    return path
+
+
 def ensure_glow(path: Path) -> Path:
     if path.exists():
         return path
@@ -277,7 +292,9 @@ def render_shot(job: dict) -> Path:
     enc = ["-t", f"{job['length']:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-pix_fmt", "yuv420p", "-threads", "2"]
     if not job["dr_byte"]:
-        ffmpeg("-i", str(job["image"]), "-vf", f"{bg},{look(7)}", "-frames:v", str(frames), *enc, str(out))
+        fc0 = f"[0:v]{bg}[b];[b][1:v]overlay=0:0,{look(7)}[v]"
+        ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(job["shade"]), "-filter_complex", fc0,
+               "-map", "[v]", "-frames:v", str(frames), *enc, str(out))
         return out
     pulse = "(0.30+0.45*abs(sin(2*PI*1.15*T)))"  # red glow breathes about 1.1 times a second, behind him
     x0 = W - DR_W + 30                            # tucked to the right edge, robotic hand toward the centre
@@ -287,9 +304,10 @@ def render_shot(job: dict) -> Path:
           f"[b][g]overlay=0:0[bg2];"
           f"[1:v]format=rgba[c];"
           f"[bg2][c]overlay=x={x0}:y={y0}+8*sin(t*1.4)[o];"
-          f"[o]{look(7)}[v]")
+          f"[o][3:v]overlay=0:0,{look(7)}[v]")
     ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(job["dr"]),
-           "-framerate", str(FPS), "-loop", "1", "-i", str(job["glow"]), "-filter_complex", fc, "-map", "[v]",
+           "-framerate", str(FPS), "-loop", "1", "-i", str(job["glow"]),
+           "-framerate", str(FPS), "-loop", "1", "-i", str(job["shade"]), "-filter_complex", fc, "-map", "[v]",
            "-frames:v", str(frames), *enc, str(out))
     return out
 
@@ -320,10 +338,10 @@ def mix_cine(raw: Path, final: Path, total: float, cuts: list[float], twist_t: f
             "-i", str(sfx["soft_whoosh"])]
     # two-pass loudness: measure, then apply exactly -14 LUFS with a true-peak limit
     r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *base, "-filter_complex",
-                        f"{graph};{chain}loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[a]",
+                        f"{graph};{chain}loudnorm=I=-14:TP=-2.0:LRA=11:print_format=json[a]",
                         "-map", "[a]", "-t", f"{total:.2f}", "-f", "null", "-"], capture_output=True, text=True)
     m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S)
-    ln = "loudnorm=I=-14:TP=-1.5:LRA=11"
+    ln = "loudnorm=I=-14:TP=-2.0:LRA=11"
     if m:
         d = json.loads(m.group(0))
         ln += (f":measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}"
@@ -363,6 +381,7 @@ def main() -> None:
     work.mkdir(exist_ok=True)
     logo = ensure_logo(HERE / "assets" / "brand" / "logo.png")  # noqa: F841 (kept for parity with the film pipeline)
     glow = ensure_glow(work / GLOW_ID)
+    shade = ensure_shade(work / "shade.png")
     dr_png = make_dr_cine(work / DR_ID) if CUTOUT.exists() else None
     items = [(n, c) for n, c in enumerate(concepts, 1) if n in pick]
 
@@ -433,7 +452,7 @@ def main() -> None:
             src = imgs[k] or imgs[min(have, key=lambda h: abs(h - k))]
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
-                          "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png})
+                          "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
         with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
             parts = list(pool.map(render_shot, shots))
         (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
