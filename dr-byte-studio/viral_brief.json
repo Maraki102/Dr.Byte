@@ -1,346 +1,346 @@
 {
  "concepts": [
   {
-   "slug": "lock-screen-texts-who-can-read",
-   "title": "Locked Phone Texts: Who Can Read Them?",
-   "pattern": "Odd hook with proof on screen, privacy fear (self-relevance), curiosity gap: how can a locked phone leak? Loop: strangers read texts, closed by a one-setting fix.",
-   "inspired_by_pattern_of": "Veritasium",
-   "beats": [
-    {
-     "line": "Strangers can read your texts.",
-     "visual": "A phone propped on a bus seat, lock screen showing blurred grey notification bars, one cold light from the bus window on the left, high contrast, no readable text",
-     "dr_byte": false
-    },
-    {
-     "line": "Without ever unlocking the phone.",
-     "visual": "Extreme close-up of a thumb hovering above a dark phone, single hard rim light from the top left, high contrast, screen blank grey",
-     "dr_byte": false
-    },
-    {
-     "line": "The preview shows the first line.",
-     "visual": "Dr. Byte in a white coat leaning over a glowing phone on a steel bench, one red cybernetic eye reflecting the screen, hard key light from the left, deep black background",
-     "dr_byte": true
-    },
-    {
-     "line": "Login codes can pop up there.",
-     "visual": "A small grey notification card floating above a steel table, a single cold spotlight from above, high contrast, blurred bars instead of letters",
-     "dr_byte": false
-    },
-    {
-     "line": "Thieves love that silent little window.",
-     "visual": "A dark glass window shape in a black room, a thin cold blue light spilling in from the left, one phone lying face-up at its edge",
-     "dr_byte": false
-    },
-    {
-     "line": "Previews are on by default.",
-     "visual": "A chunky metal toggle switch glowing red in the on position, hard light from the right, black background, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Nobody thinks about the lock screen.",
-     "visual": "Dr. Byte with a stethoscope pressed against a locked phone, red cybernetic eye glowing, hard side light, black background",
-     "dr_byte": true
-    },
-    {
-     "line": "The lock screen is a doorway.",
-     "visual": "A dark wooden door cracked open onto a bright phone screen, single warm light from the gap, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Every setting here is a choice.",
-     "visual": "A row of steel switches on a black panel, only one lit, hard side light, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Open notification settings, choose Never.",
-     "visual": "Dr. Byte's robotic hand flipping a single switch to off on a black panel, one red cybernetic eye, hard light from above",
-     "dr_byte": true
-    },
-    {
-     "line": "Then they see only the lock.",
-     "visual": "A phone screen showing only a small padlock icon, deep black surround, a single cold light from the left, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Now nobody can read your texts.",
-     "visual": "Dr. Byte in a white coat, arms folded, a locked phone beside him, one warm lamp from the right, black background, high contrast",
-     "dr_byte": true
-    }
-   ]
-  },
-  {
-   "slug": "free-trial-auto-renew-trap",
-   "title": "Free Trial Auto-Renew: Why You Keep Paying",
-   "pattern": "Odd hook (a trapdoor), inertia and loss-aversion trigger, curiosity gap: how does a free trial turn into a charge? Loop: the trap opens in beat 1, the alert closes it, the last line flows back.",
+   "slug": "password-manager-refused-login",
+   "title": "Password manager not autofilling? It's warning you",
+   "pattern": "Odd-statement hook (the tool refused you), trust trigger (the software is always right), curiosity gap (why did it refuse?) closed by the twist that the refusal is the protection",
    "inspired_by_pattern_of": "Vox",
    "beats": [
     {
-     "line": "That free trial is a trapdoor.",
-     "visual": "A plastic payment card lying on a kitchen table, a single warm overhead lamp from above, high contrast, the card face blank with no letters",
+     "line": "Your password manager refused to help.",
+     "visual": "One phone face up on a black desk, its login screen showing an empty password box, cold blue screen glow as the only light, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "It asked for your card first.",
-     "visual": "A hand tapping a glowing sign-up button shape on a phone, a sharp spotlight from the left, deep black background, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Nothing is charged today, feels harmless.",
-     "visual": "A closed cardboard box on a grey floor under cold window light from the left, high contrast, empty and quiet",
-     "dr_byte": false
-    },
-    {
-     "line": "Then it quietly becomes a subscription.",
-     "visual": "A subscription card sliding out of a wallet, a hard warm rim light from the right, black background, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Your brain files it under finished.",
-     "visual": "A closed manila folder on a black desk, a hard overhead spotlight, high contrast, no writing on the folder",
-     "dr_byte": false
-    },
-    {
-     "line": "Cancelling hides behind extra screens.",
-     "visual": "Dr. Byte pointing a gloved hand down a long maze of white cards, one red cybernetic eye, warm light from the left, high contrast",
+     "line": "Diagnosis: the software did its job.",
+     "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of light onto a steel bench, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "They slow you down on purpose.",
-     "visual": "Dr. Byte turning an hourglass on a steel bench, red cybernetic eye glowing, hard light from above, black background",
+     "line": "It fills only exact web addresses.",
+     "visual": "Black glass slab, one small white padlock icon glowing from a hard side light on the left, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Fake sites use lookalike addresses.",
+     "visual": "Two near-identical wooden doors side by side in darkness, a hard warm light falling on the one with a warped frame, high contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "You type it, they keep it.",
+     "visual": "A blank password field on a dark phone screen, one white cursor blinking under a single cold light, high contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your manager matches the exact domain.",
+     "visual": "Empty dark laboratory, a single cold blue light strip along the far wall, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "The fix takes one quiet minute.",
-     "visual": "A bright red alarm bell on a black table, cold light from the left, high contrast, no numbers",
+     "line": "One letter off, that's the trick.",
+     "visual": "A single brass key with a filed notch, lying on black velvet, hard light from the upper right, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Put a reminder before the charge.",
-     "visual": "Dr. Byte's robotic hand pressing a red alarm button on a steel panel, hard light from above, black background, one red cybernetic eye",
+     "line": "It refuses. You stop. You look.",
+     "visual": "A phone on a dark desk, a red warning border glowing around an empty field, single red light from below, high contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The broken part is working perfectly.",
+     "visual": "Empty dark laboratory, one red lamp switching on at the far end of a long bench, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "Or find the cancel button now.",
-     "visual": "A closed door with a red handle, one hard light from the left, black background, high contrast",
+     "line": "Type the address yourself. Every time.",
+     "visual": "A blank black keycap with no letter printed, lying on dark wood, one hard light from the left, high contrast, one central object",
      "dr_byte": false
     },
     {
-     "line": "Then the trapdoor finally closes.",
-     "visual": "A trapdoor in a wooden floor swinging shut, a thin warm light line closing, a single lamp from above, high contrast",
+     "line": "Treat that refusal as a warning.",
+     "visual": "A closed white envelope on black velvet, single hard light from above, sharp shadow, no writing, high contrast, one central object",
      "dr_byte": false
     },
     {
-     "line": "Walk in knowing the trapdoor exists.",
-     "visual": "Dr. Byte standing beside an open trapdoor in a dark floor, red cybernetic eye glowing, a thin warm light from below, high contrast",
-     "dr_byte": true
-    }
-   ]
-  },
-  {
-   "slug": "qr-code-scam-parking-sticker",
-   "title": "QR Code Scam: Check the Link Before You Pay",
-   "pattern": "Odd hook (some codes are stickers), trust-by-familiar-object trigger, curiosity gap: which codes are fake? Loop: the sticker is named in beat 1 and spotted in the last beat.",
-   "inspired_by_pattern_of": "Nexpo",
-   "beats": [
-    {
-     "line": "Some parking QR codes are stickers.",
-     "visual": "A grey parking meter pole in low sun from the right, a bright paper QR-pattern sticker pasted over an older one, high contrast, no letters",
-     "dr_byte": false
-    },
-    {
-     "line": "Crooks stick over the real one.",
-     "visual": "Two QR-pattern stickers pressed on a steel pole, a hard light from the left, one peeling corner, black background",
-     "dr_byte": false
-    },
-    {
-     "line": "Your camera just reads the code.",
-     "visual": "A phone camera lens pointing at a QR square, a single cold light from above, high contrast, sharp focus",
-     "dr_byte": false
-    },
-    {
-     "line": "It is only a link.",
-     "visual": "A plain white link card on a black table, a single hard spotlight, high contrast, blank surface",
-     "dr_byte": false
-    },
-    {
-     "line": "It looks like an official sign.",
-     "visual": "Dr. Byte in a white coat peering at a QR sticker with a magnifying glass, red cybernetic eye, warm side light",
-     "dr_byte": true
-    },
-    {
-     "line": "Nobody reads links before tapping.",
-     "visual": "A hand hovering over a phone screen, a bright green button shape on black, hard light from the left",
-     "dr_byte": false
-    },
-    {
-     "line": "The payment page can look perfect.",
-     "visual": "A glowing payment screen shape on a phone, perfect rounded edges, cold light from above, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Then it asks for card details.",
-     "visual": "A credit card shape pressed against a metal reader, hard light from the right, black background",
-     "dr_byte": false
-    },
-    {
-     "line": "The fix is simple, and boring.",
-     "visual": "Dr. Byte's robotic hand flipping a plain grey switch, one red cybernetic eye, hard light from above, black background",
-     "dr_byte": true
-    },
-    {
-     "line": "Read the web address before paying.",
-     "visual": "A magnifying glass over a blank address bar shape on a phone, warm light from the left, high contrast",
-     "dr_byte": true
-    },
-    {
-     "line": "Or pay in your own app.",
-     "visual": "A single glowing blue app icon shape centred on a black table, hard light from above, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Now you can spot the sticker.",
-     "visual": "Dr. Byte beside a parking pole pointing at a sticker, red cybernetic eye, low sun from the right, high contrast",
+     "line": "So, your password manager was right.",
+     "visual": "Empty dark laboratory, a lamp switched off, one faint moonlight shaft across a steel bench, no people, high contrast",
      "dr_byte": true
     }
    ]
   },
   {
-   "slug": "reused-password-one-leak",
-   "title": "Reused Password: Why One Leak Opens Everything",
-   "pattern": "Fear hook with an odd object proof (identical keys), self-relevance trigger, curiosity gap: how does one leak reach every account? Loop: a leaked password opens everything in beat 1, a leak opens one door in the last beat.",
+   "slug": "lock-screen-codes-exposed",
+   "title": "Lock Screen Codes: Anyone Holding Your Phone Can Read Them",
+   "pattern": "Shocking-claim hook (your login code is on display), fear-of-exposure trigger, curiosity gap (how can anyone see it?) answered by the twist that the thief never needs your passcode",
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
     {
-     "line": "A leaked password can open everything.",
-     "visual": "A single brass key on a dark desk beside a row of identical brass keys, hard light from the left, high contrast",
+     "line": "Your login code is on display.",
+     "visual": "A locked phone face up on a black table, the lock screen showing a grey notification bubble with no legible text, one hard side light, high contrast, one central object",
      "dr_byte": false
     },
     {
-     "line": "Your email, bank, shop: same password.",
-     "visual": "A ring of identical brass keys on a black table, hard light from the right, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "Criminals test old leaks everywhere.",
-     "visual": "A pile of torn grey paper slips on a steel table, cold light from above, high contrast",
-     "dr_byte": false
-    },
-    {
-     "line": "It is called credential stuffing.",
-     "visual": "A magnifying glass resting on a grey card, a hard side light, black background",
-     "dr_byte": false
-    },
-    {
-     "line": "Bots try the same login everywhere.",
-     "visual": "Dr. Byte's robotic hand gripping a stack of identical keys, red cybernetic eye glowing, hard light from above",
+     "line": "Diagnosis: the notification is too helpful.",
+     "visual": "Empty dark laboratory, one brass lamp hanging over an empty steel bench, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "Matching pairs open doors automatically.",
-     "visual": "A single key sliding into one of many identical locks on a black wall, warm light from the left",
+     "line": "The preview shows the full text.",
+     "visual": "A phone seen edge-on, a pale card sliding out of its glowing top edge, one hard side light, high contrast, no text",
      "dr_byte": false
     },
     {
-     "line": "Nobody notices until the money moves.",
-     "visual": "A dark bank card lying on a table with one small coin on top, hard light from above, black background",
+     "line": "Codes on screens are not private.",
+     "visual": "A pair of reading glasses on a dark table, one lens reflecting a cold blue screen glow, single light source, high contrast, no text",
      "dr_byte": false
     },
     {
-     "line": "Each account needs its own password.",
-     "visual": "Two brass padlocks side by side, each with its own key, hard side light, high contrast",
+     "line": "Anyone holding it can read it.",
+     "visual": "A phone on a cafe table, screen lit from below with cold blue glow, no hands, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "That sounds impossible to remember.",
-     "visual": "Dr. Byte holding a single tangled key ring, red cybernetic eye glowing, dim warm light from the left",
+     "line": "Previews show before anyone unlocks.",
+     "visual": "Empty dark laboratory, a single white light strip on a far wall, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "A password manager remembers them.",
-     "visual": "Dr. Byte's robotic hand placing a steel safe box on a black table, hard light from the left",
-     "dr_byte": true
-    },
-    {
-     "line": "Turn on two-step checks too.",
-     "visual": "A small round switch next to a glowing cyan shield shape, cold light from above, high contrast",
+     "line": "Your lock screen faces the street.",
+     "visual": "A dark glass shop window at night, one phone displayed on a plain stand, a street lamp glare from the left, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Now a leak opens one door.",
-     "visual": "A single key in one lock on a dark door, warm light from the right, high contrast",
+     "line": "Strangers, flatmates, and coworkers see it.",
+     "visual": "A padlock lying open on a dark desk, hard light from the left, sharp shadow, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The thief never needs your passcode.",
+     "visual": "Empty dark laboratory, one red lamp at the far end of a long bench, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "Turn off lock screen previews.",
+     "visual": "A brass dimmer knob on a matte black panel, turned to off, hard light from the left, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your code now stays yours alone.",
+     "visual": "A closed padlock on black stone, one warm rim light from above, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Then the code is never displayed.",
+     "visual": "Empty dark laboratory, a single cold lamp switched off, faint light from a high window, no people, high contrast",
      "dr_byte": true
     }
    ]
   },
   {
-   "slug": "caller-id-spoofing-hang-up",
-   "title": "Caller ID Spoofing: Why You Should Hang Up",
-   "pattern": "Odd hook (a costume) with a visual of a theatre mask, trust-in-familiar-name trigger, curiosity gap: what is the costume? Loop: the costume is named in beat 1 and revealed as fake in the last beat.",
+   "slug": "fake-virus-popup-warning",
+   "title": "Fake virus pop-up? The warning is the trap.",
+   "pattern": "Odd-statement hook (that alarm cannot see your computer), fear trigger (a red virus alarm), curiosity gap (what is the alarm for?) answered by the twist that the alarm was bait to get you to call",
+   "inspired_by_pattern_of": "Nexpo",
+   "beats": [
+    {
+     "line": "That alarm cannot see your computer.",
+     "visual": "A dark laptop screen with a red pop-up window glowing in the center, no text, the only light from the screen, high contrast, one central object",
+     "dr_byte": false
+    },
+    {
+     "line": "Diagnosis: a very loud web page.",
+     "visual": "Empty dark laboratory, one overhead lamp throwing a hard cone of light onto a steel bench, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "A web page can only draw.",
+     "visual": "A flat cardboard cutout of a laptop standing on a black table, a hard light from the left, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "It cannot read your files.",
+     "visual": "A wooden drawer shut tight with a brass lock, hard light from above, sharp shadow, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The number only reaches a stranger.",
+     "visual": "A landline handset off the hook on a dark desk, one warm desk lamp from the right, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "They ask you to install something.",
+     "visual": "Empty dark laboratory, one lamp glowing on a far table, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "Then they see everything you type.",
+     "visual": "A black keyboard lying open on dark wood, keys lit from below by a cold screen glow, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Next, they ask for banking details.",
+     "visual": "A bank card lying on a black table, cold blue overhead light, card face blank, high contrast, one central object",
+     "dr_byte": false
+    },
+    {
+     "line": "The alarm was bait all along.",
+     "visual": "Empty dark laboratory, a red lamp flickering on at the far end, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "Close the tab. Ignore the number.",
+     "visual": "A computer mouse on a black mat, a single hard light from above, one button lit faintly red, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "That page is not your computer.",
+     "visual": "A closed laptop lid, sharp edge catching a hard side light, dark background, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "It was only drawing, never looking.",
+     "visual": "Empty dark laboratory, one hanging lamp switched off, faint blue light from a far doorway, no people, high contrast",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "screen-share-scam-trap",
+   "title": "Screen Share Scam: Why Saying Yes Is the Trap",
+   "pattern": "Shocking-claim hook (a stranger can see everything), intrusion trigger (someone inside your phone), curiosity gap (how did they get in?) closed by the twist that you pressed the button yourself",
+   "inspired_by_pattern_of": "BarelySociable",
+   "beats": [
+    {
+     "line": "A stranger can now see everything.",
+     "visual": "A phone face up on black marble, a pale screen glow, a thin red cable running off frame, one hard light from the left, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Diagnosis: you invited a visitor inside.",
+     "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of light onto an empty steel bench, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "The caller pretends to be support.",
+     "visual": "A plain black headset on a dark desk, hard light from above, high contrast, one central object, no logo, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "They say it's just a check.",
+     "visual": "A single blank clipboard form on a dark table, lit from the left by a hard lamp, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Every tap is visible to them.",
+     "visual": "A phone on a dark desk, a thin cold reflection sliding across its glass, one light source from the right, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Real support never asks to look.",
+     "visual": "Empty dark laboratory, a single white light strip along a far wall, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "Hang up. Open the app yourself.",
+     "visual": "A closed phone home screen, one grey tile unlit, lit from the upper right, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Then they ask for a transfer.",
+     "visual": "A single coin standing on its edge on black glass, hard light from the left, high contrast, one central object",
+     "dr_byte": false
+    },
+    {
+     "line": "They just watch you type it.",
+     "visual": "Empty dark laboratory, one red lamp switching on at the far end of a bench, no people, high contrast",
+     "dr_byte": true
+    },
+    {
+     "line": "Never share with an incoming caller.",
+     "visual": "A red lever switch in the off position on black metal, hard side light, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your screen is yours alone.",
+     "visual": "A closed phone face down on black wood, a single soft rim light, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Only because you pressed that button.",
+     "visual": "Empty dark laboratory, one lamp switched off, faint light from a high window, no people, high contrast",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "qr-sticker-parking-trap",
+   "title": "QR Code Scams: Why a Sticker Can Lie to You",
+   "pattern": "Odd-statement hook (someone pasted over the real code), trust trigger (a code looks official), curiosity gap (why would anyone cover it?) closed by the twist that your phone only reads the top layer",
    "inspired_by_pattern_of": "LastWeekTonight",
    "beats": [
     {
-     "line": "That caller ID is a costume.",
-     "visual": "A white theatre mask resting on a black table, cold blue light from below, high contrast, no text",
+     "line": "Someone pasted over the real code.",
+     "visual": "A parking meter at night, a small white square sticker half-peeled on its grey metal panel, one hard street lamp from above, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Scammers can fake the displayed number.",
-     "visual": "A dark phone face-up on a black table showing a blank incoming call panel, cold blue light from below",
-     "dr_byte": false
-    },
-    {
-     "line": "It is called caller ID spoofing.",
-     "visual": "Dr. Byte in a white coat holding a white mask up to the light, red cybernetic eye, cold blue side light",
+     "line": "Diagnosis: a sticker with bad intentions.",
+     "visual": "Empty dark laboratory, a single hanging lamp over an empty steel table, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "Your screen shows what they typed.",
-     "visual": "Two identical phones on a black table, one shows a blank name panel, hard light from above, high contrast",
+     "line": "A QR code is just a link.",
+     "visual": "A single printed square code with black modules on white paper, sharp side light, black background, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "A familiar name feels like proof.",
-     "visual": "A familiar wooden key on a black velvet cloth, warm light from the right, high contrast",
+     "line": "You cannot read where it leads.",
+     "visual": "A sealed brown cardboard parcel on black concrete, one hard light from the left, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Urgency does the rest of it.",
-     "visual": "A small hourglass on a black table, its sand falling, hard light from above",
+     "line": "It opens a fake payment page.",
+     "visual": "A card reader on a dark counter, a single cold screen light, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Your account is locked, act now.",
-     "visual": "A red warning triangle shape on a phone screen, hard light from the left, black background",
+     "line": "The sticker is pasted on top.",
+     "visual": "Empty dark laboratory, a warm lamp on a far bench, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "Real banks rarely rush you.",
-     "visual": "A closed paper folder with no writing on a white desk, soft top light, high contrast",
+     "line": "Check the address before you pay.",
+     "visual": "A phone screen showing a pale grey address bar shape, one hard white light from the left, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "So the calm move is simple.",
-     "visual": "Dr. Byte's robotic hand holding a plain white card, red cybernetic eye glowing, hard light from above",
+     "line": "Or type the site yourself.",
+     "visual": "A keyboard on dark glass, keys lit from below, high contrast, one central object, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "You were the target all along.",
+     "visual": "Empty dark laboratory, one red lamp at the far end of a long bench, no people, high contrast",
      "dr_byte": true
     },
     {
-     "line": "Hang up, however real it sounds.",
-     "visual": "A red phone receiver resting on a black cradle, cold blue light from below, high contrast",
+     "line": "Pay in the official parking app.",
+     "visual": "A small plastic parking ticket on black glass, lit from one side, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Then dial the printed number.",
-     "visual": "A plastic bank card lying face-up on a dark desk, warm light from the right, high contrast, blank face",
+     "line": "Scan nothing you did not expect.",
+     "visual": "A smartphone face down on a dark stone table, one hard light from the left, high contrast, one central object, no text",
      "dr_byte": false
     },
     {
-     "line": "Now you know it's a costume.",
-     "visual": "Dr. Byte beside the white mask on a black table, red cybernetic eye glowing, cold blue light from below",
+     "line": "It reads whatever is on top.",
+     "visual": "Empty dark laboratory, a single lamp switched on above an empty steel bench, no people, high contrast",
      "dr_byte": true
     }
    ]
   }
  ],
- "generated": "2026-12-23T09:17:38+00:00",
+ "generated": "2026-12-23T23:06:03+00:00",
  "source": "viral_topics.json"
 }

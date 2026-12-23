@@ -43,14 +43,38 @@ ROOT = HERE.parent
 sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "scripts"))
 from assemble_video import dur, ensure_logo, look, motion  # noqa: E402
+from cine_sfx import ensure_sfx  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 VOICE, RATE = "en-US-AndrewMultilingualNeural", "+6%"
 REF = ROOT / "shorts" / "ref" / "dr-byte-reference.jpg"
+DR_W = 1010  # Dr. Byte's width on the 1080 px frame
 UA = "dr-byte-studio/1.0 (open-source video pipeline)"
-STYLE = ("dark cinematic still, shallow depth of field, hard contrast, one clean central object, motivated dramatic light, "
-         "desaturated teal and amber grade, no text, no letters, no logos, no readable numbers, no real people")
+CINE = ("Shot on ARRI Alexa Mini LF, Cooke Anamorphic lens, shallow depth of field f/1.4, moody chiaroscuro lighting, "
+        "volumetric fog, desaturated teal and amber color palette, 35mm Kodak Vision3 film grain, hyper-realistic, "
+        "dark thriller atmosphere")  # the API takes the frame size separately, so no "--ar 9:16" in the text
+GUARD = "no text, no letters, no logos, no readable numbers, no real people"
+# lens rotation for the 12 shots (shot 1 = macro hook; 2, 6, 9, 12 carry Dr. Byte, so those frames are empty scenes for him to stand in)
+SHOTS = [
+    "extreme close-up macro, tiny detail filling the frame, razor-thin focus",
+    "low-angle shot of a dark laboratory, empty centre of the frame, light from a monitor bank behind",
+    "over-the-shoulder POV looking at a glowing screen, the screen is the only light",
+    "wide atmospheric establishing shot, small object in a huge dark space, fog layers",
+    "medium close-up of one object on a table, hard side light from a window slit",
+    "dutch-angle shot of a server room, empty centre, red and teal practical lights",
+    "high-angle top-down shot, one bright object on a dark surface",
+    "slow tracking POV down a dim corridor, a single light at the end",
+    "close dark laboratory background with a hard rim light from the left, empty centre",
+    "extreme close-up of a glowing screen edge, reflections in the glass",
+    "wide silhouette shot against a bright rectangle of light, deep shadows",
+    "medium shot in the dark laboratory, empty centre, a cold teal key light from the left",
+]
+DR_SHOTS = {2, 6, 9, 12}   # 1-based shots where Dr. Byte appears
+TWIST_SHOT = 9            # plot twist: sub drop
+CUTOUT = ROOT / "shorts" / "ref" / "dr-byte-cutout.png"
+
 GLOW_ID = "glow.png"
+DR_ID = "dr_cine.png"
 
 
 def ffmpeg(*a: str) -> None:
@@ -152,16 +176,57 @@ def placeholder(dest: Path, seed: int) -> None:
     ph(dest, W, H, seed)
 
 
+def shot_prompt(k: int, visual: str) -> str:
+    """Lens for shot k (0-based) + the beat's own subject + the cinema code, same camera on every frame."""
+    extra = ", empty scene, no people, no characters" if (k + 1) in DR_SHOTS else ""
+    return f"{SHOTS[k % len(SHOTS)]}. Subject: {visual.strip()}{extra}. {CINE}. {GUARD}"
+
+
+def make_dr_cine(dest: Path) -> Path:
+    """Dr. Byte (character lock, background removed) with real face shadows: dark on the left, teal-amber grade,
+    red eye kept glowing, bottom edge faded so he rises out of the dark. Pure PIL/numpy, no model needed."""
+    if dest.exists():
+        return dest
+    import numpy as np
+    from PIL import Image, ImageFilter
+    im = Image.open(CUTOUT).convert("RGBA")
+    scale = DR_W / im.width
+    im = im.resize((DR_W, int(im.height * scale)), Image.LANCZOS)
+    a = np.array(im).astype(np.float32)
+    rgb, al = a[..., :3], a[..., 3]
+    h, w = al.shape
+    yy, xx = np.mgrid[0:h, 0:w]
+    # key light from the right: left third falls into shadow, lower part darker
+    shade = 0.46 + 0.54 * np.clip((xx / w) * 1.35 - 0.05, 0, 1) ** 0.9
+    shade *= 1.0 - 0.28 * np.clip((yy / h - 0.55) / 0.45, 0, 1)
+    out = rgb * shade[..., None]
+    # teal in the shadows, amber in the highlights (same palette as the film grade)
+    lum = out.mean(-1, keepdims=True) / 255.0
+    out = out * (1 + 0.10 * (lum - 0.5)) + np.array([-6, 4, 10]) * (1 - lum) + np.array([10, 4, -8]) * lum
+    # keep the red cybernetic eye alive: pull the original pixels back where it is strongly red
+    red = (rgb[..., 0] > 190) & (rgb[..., 1] < 110) & (rgb[..., 2] < 110)
+    redm = np.array(Image.fromarray((red * 255).astype("uint8")).filter(ImageFilter.GaussianBlur(3))).astype(np.float32) / 255.0
+    out = out * (1 - redm[..., None]) + rgb * 1.08 * redm[..., None]
+    # fade the lower edge (the source is cropped there) and soften the very top
+    fade = np.clip((h - yy) / (h * 0.16), 0, 1)
+    al = al * fade
+    img = np.dstack([out.clip(0, 255), al.clip(0, 255)]).astype("uint8")
+    Image.fromarray(img, "RGBA").save(dest)
+    return dest
+
+
 # ------------------------------------------------------------------ captions (ASS)
 def ass_time(t: float) -> str:
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
 def make_ass(words: list[dict], total: float, out: Path) -> None:
+    """Clean white DejaVu Sans Bold cards of 2-3 words, Outline 1 + Shadow 2, low but above the Shorts UI
+    (bottom edge 330 px from the bottom), centred under Dr. Byte, never over his face."""
     chunks, cur = [], []
     for w in words:
         cur.append(w)
-        if len(cur) == 3 or (len(cur) == 2 and sum(len(x["w"]) for x in cur) > 11):
+        if len(cur) == 3 or (len(cur) == 2 and sum(len(x["w"]) for x in cur) > 12):
             chunks.append(cur)
             cur = []
     if cur:
@@ -172,17 +237,14 @@ def make_ass(words: list[dict], total: float, out: Path) -> None:
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
             "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            "Style: Cap,DejaVu Sans,98,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,-1,0,0,0,100,100,0,0,1,8,2,5,70,70,0,1\n\n"
+            "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     lines = []
-    for ck in chunks:
-        for i, w in enumerate(ck):
-            start = w["t"]
-            end = ck[i + 1]["t"] if i + 1 < len(ck) else min(w["t"] + w["d"] + 0.12, total)
-            text = " ".join((f"{{\\c&H0000F0FF&}}{x['w'].upper()}{{\\c&H00FFFFFF&}}" if j == i else x["w"].upper())
-                            for j, x in enumerate(ck))
-            pop = "{\\fscx88\\fscy88\\t(0,90,\\fscx100\\fscy100)}" if i == 0 else ""
-            lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(max(end, start + 0.06))},Cap,,0,0,0,,{pop}{text}")
+    for n, ck in enumerate(chunks):
+        start = ck[0]["t"]
+        end = chunks[n + 1][0]["t"] if n + 1 < len(chunks) else min(ck[-1]["t"] + ck[-1]["d"] + 0.15, total)
+        text = " ".join(x["w"].upper() for x in ck)
+        lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(max(end, start + 0.1))},Cap,,0,0,0,,{{\\fad(60,60)}}{text}")
     out.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -207,26 +269,67 @@ def render_shot(job: dict) -> Path:
     if out.exists() and out.stat().st_size > 1000:
         return out
     frames = max(int(round(job["length"] * FPS)), 2)
-    z, x, y = motion(job["variant"], frames, 5.0 if job["hook"] else 2.6)
+    z, x, y = motion(job["variant"], frames, 5.0 if job["hook"] else 2.6)   # slow dolly / pan, never an abrupt zoom
     flip = "hflip," if job["variant"] % 2 else ""
     bw, bh = int(W * 1.3), int(H * 1.3)
     bg = (f"scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},{flip}"
-          f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS},{look(10)}")
+          f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS}")
     enc = ["-t", f"{job['length']:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
            "-pix_fmt", "yuv420p", "-threads", "2"]
     if not job["dr_byte"]:
-        ffmpeg("-i", str(job["image"]), "-vf", bg, "-frames:v", str(frames), *enc, str(out))
+        ffmpeg("-i", str(job["image"]), "-vf", f"{bg},{look(7)}", "-frames:v", str(frames), *enc, str(out))
         return out
-    pulse = "(0.40+0.60*abs(sin(2*PI*1.15*T)))"  # red glow breathes about 1.1 times a second
+    pulse = "(0.30+0.45*abs(sin(2*PI*1.15*T)))"  # red glow breathes about 1.1 times a second, behind him
+    x0 = W - DR_W + 30                            # tucked to the right edge, robotic hand toward the centre
+    y0 = H - 330 - int(DR_W * 1.0) + 30
     fc = (f"[0:v]{bg}[b];"
           f"[2:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='alpha(X,Y)*{pulse}',scale={W}:{H}[g];"
           f"[b][g]overlay=0:0[bg2];"
-          f"[1:v]scale=-2:{int(H * 0.40)},format=rgba[c];"
-          f"[bg2][c]overlay=x=(W-w)/2:y={int(H * 0.075)}+10*sin(t*1.4)[v]")
-    ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(REF),
+          f"[1:v]format=rgba[c];"
+          f"[bg2][c]overlay=x={x0}:y={y0}+8*sin(t*1.4)[o];"
+          f"[o]{look(7)}[v]")
+    ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(job["dr"]),
            "-framerate", str(FPS), "-loop", "1", "-i", str(job["glow"]), "-filter_complex", fc, "-map", "[v]",
            "-frames:v", str(frames), *enc, str(out))
     return out
+
+
+def mix_cine(raw: Path, final: Path, total: float, cuts: list[float], twist_t: float | None) -> None:
+    """Sound design (all synthesised, 0 EUR): dark drone at -22 dB ducked under the voice, sub drop on the hook and on the
+    plot twist, soft whoosh on the other cuts, then -14 LUFS."""
+    sfx = ensure_sfx()
+    whoosh_at = [t for t in cuts if twist_t is None or abs(t - twist_t) > 0.15]
+    n = len(whoosh_at)
+    drops = [0.0] + ([twist_t] if twist_t else [])
+    f = ["[0:a]aresample=48000,asplit=2[v][vs]",
+         f"[1:a]aresample=48000,volume=-22dB,atrim=0:{total:.2f}[dr]",
+         "[dr][vs]sidechaincompress=threshold=0.04:ratio=7:attack=15:release=450[dd]"]
+    mix = ["[v]", "[dd]"]
+    f.append(f"[2:a]aresample=48000,volume=-7dB,asplit={len(drops)}" + "".join(f"[s{i}]" for i in range(len(drops))))
+    for i, t in enumerate(drops):
+        f.append(f"[s{i}]adelay={int(t * 1000)}|{int(t * 1000)}[sd{i}]")
+        mix.append(f"[sd{i}]")
+    if n:
+        f.append(f"[3:a]aresample=48000,volume=-14dB,asplit={n}" + "".join(f"[w{i}]" for i in range(n)))
+        for i, t in enumerate(whoosh_at):
+            f.append(f"[w{i}]adelay={int(max(t - 0.12, 0) * 1000)}|{int(max(t - 0.12, 0) * 1000)}[wd{i}]")
+            mix.append(f"[wd{i}]")
+    graph = ";".join(f)
+    chain = "".join(mix) + f"amix=inputs={len(mix)}:normalize=0:dropout_transition=0,alimiter=limit=0.55:attack=5:release=60:level=false,"
+    base = ["-i", str(raw), "-stream_loop", "-1", "-i", str(sfx["dark_drone"]), "-i", str(sfx["sub_drop"]),
+            "-i", str(sfx["soft_whoosh"])]
+    # two-pass loudness: measure, then apply exactly -14 LUFS with a true-peak limit
+    r = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *base, "-filter_complex",
+                        f"{graph};{chain}loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json[a]",
+                        "-map", "[a]", "-t", f"{total:.2f}", "-f", "null", "-"], capture_output=True, text=True)
+    m = re.search(r"\{[^{}]*\"input_i\"[^{}]*\}", r.stderr, re.S)
+    ln = "loudnorm=I=-14:TP=-1.5:LRA=11"
+    if m:
+        d = json.loads(m.group(0))
+        ln += (f":measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}"
+               f":measured_thresh={d['input_thresh']}:offset={d['target_offset']}:linear=true")
+    ffmpeg(*base, "-filter_complex", f"{graph};{chain}{ln},atrim=0:{total:.2f}[a]", "-map", "0:v", "-map", "[a]",
+           "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", str(final))
 
 
 def concept_meta(c: dict) -> dict:
@@ -260,6 +363,7 @@ def main() -> None:
     work.mkdir(exist_ok=True)
     logo = ensure_logo(HERE / "assets" / "brand" / "logo.png")  # noqa: F841 (kept for parity with the film pipeline)
     glow = ensure_glow(work / GLOW_ID)
+    dr_png = make_dr_cine(work / DR_ID) if CUTOUT.exists() else None
     items = [(n, c) for n, c in enumerate(concepts, 1) if n in pick]
 
     # 1) voices (parallel)
@@ -281,8 +385,7 @@ def main() -> None:
     jobs = []
     for n, c in items:
         for k, b in enumerate(c["beats"][: a.images_per_short]):
-            suffix = ", empty scene, no people, no characters" if b.get("dr_byte") else ""
-            jobs.append((n, k, f"{b['visual'].strip()}{suffix}. {STYLE}", work / f"{n:02d}" / f"img_{k:02d}.jpg"))
+            jobs.append((n, k, shot_prompt(k, b["visual"]), work / f"{n:02d}" / f"img_{k:02d}.jpg"))
     real = {n: 0 for n, _ in items}
 
     def do_image(j):
@@ -304,7 +407,6 @@ def main() -> None:
 
     # 3) shots, captions, final edit
     sys.path.insert(0, str(ROOT / "scripts"))
-    import audio_mix
     manifest = {"date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "shorts": []}
     for n, c in items:
         d = work / f"{n:02d}"
@@ -330,8 +432,8 @@ def main() -> None:
         for k, b in enumerate(beats):
             src = imgs[k] or imgs[min(have, key=lambda h: abs(h - k))]
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
-                          "dr_byte": bool(b.get("dr_byte")) and k > 0 and REF.exists(), "hook": k == 0,
-                          "out": d / f"shot_{k:02d}.mp4", "glow": glow})
+                          "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
+                          "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png})
         with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
             parts = list(pool.map(render_shot, shots))
         (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
@@ -342,8 +444,8 @@ def main() -> None:
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
-        pops = [starts[k] for k, s in enumerate(shots) if s["dr_byte"]]
-        audio_mix.mix(raw, final, None, cuts, pops, seed=n * 7)
+        twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
+        mix_cine(raw, final, total, cuts, twist_t)
         length = dur(final)
         n_real = real[n]
         if not a.offline and n_real < 9:

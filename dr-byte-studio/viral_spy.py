@@ -152,7 +152,9 @@ RULES FOR EVERY CONCEPT
   NO invented numbers or studies, NO real people, NO brand logos. Explain the mechanism and give one practical protective step.
 - Voice script: 12 beats, each a short spoken line of 5-6 words (the whole script 62-72 words, about 26 seconds). Deadpan, flowing speech.
 - Anti-swipe hook: beat 1 (0-2 s) opens with a shocking or odd statement and its picture shows shocking visual PROOF (a screen, a notice,
-  a object) and NEVER Dr. Byte's face. Dr. Byte may appear from beat 2 on (dr_byte true), not in every beat.
+  a object) and NEVER Dr. Byte's face. Dr. Byte appears in EXACTLY beats 2, 6, 9 and 12 (dr_byte true) and in no other beat;
+  beat 9 is the plot twist (the surprising turn of the explanation). For those four beats "visual" describes only the empty dark
+  laboratory or room he stands in, never a person.
 - One loop: opened in beat 1, answered in the last beat; the last line flows back into the first line so the Short replays.
 - Each beat "visual" = a specific image prompt of ONE central object, with the light source named, high contrast, a pattern interrupt
   (not a stock scene). No text, letters or readable numbers in the picture. Banned words: vibrant, 4k, masterpiece, ultra detailed.
@@ -193,8 +195,8 @@ def validate(data: dict) -> list[str]:
             errs.append(f"concept {n}: {len(beats)} beats instead of 12")
         if not 55 <= words <= 76:
             errs.append(f"concept {n}: {words} spoken words (need 62-72)")
-        if beats and beats[0].get("dr_byte"):
-            errs.append(f"concept {n}: beat 1 shows Dr. Byte (anti-swipe rule)")
+        if len(beats) == 12 and {k + 1 for k, b in enumerate(beats) if b.get("dr_byte")} != {2, 6, 9, 12}:
+            errs.append(f"concept {n}: dr_byte must be true in exactly beats 2, 6, 9, 12")
         if any(re.search(r"\d", b.get("line", "")) for b in beats):
             errs.append(f"concept {n}: digits in the script (no invented numbers)")
         if len(c.get("title", "")) > 70 or not c.get("title"):
