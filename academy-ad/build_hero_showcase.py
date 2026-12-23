@@ -1,5 +1,8 @@
 # Landing-style ad (layout idea only, own content): 6 full recipe cards on shelves + barman + book + buy button
+import sys
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from cards_lang import render_card
+LANG=sys.argv[1] if len(sys.argv)>1 else 'de'
 W,H=1080,1920; GOLD=(216,180,106); BG=(14,12,10)
 fb=lambda s:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",s)
 fr=lambda s:ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf",s)
@@ -8,12 +11,12 @@ for r in range(1100,0,-8):
     a=int(58*(1-r/1100)**1.6); d.ellipse([W/2-r,820-r,W/2+r,820+r],fill=(16+a,13+int(a*.72),10+int(a*.3)))
 def c(t,y,f,fill,st=0): d.text(((W-d.textlength(t,font=f))/2,y),t,font=f,fill=fill,stroke_width=st,stroke_fill='black')
 ids=[('neg',2),('moj',3),('psm',4),('zom',5),('ssl',6),('mju',7)]
-cw=246; ch=round(cw*1750/1080); gap=18; x0=(W-4*cw-3*gap)//2
+cw=246; ch=round(cw*1790/1080); gap=18; x0=(W-4*cw-3*gap)//2
 def shelf(y):
     d.rectangle([22,y,W-22,y+22],fill=(96,62,30)); d.rectangle([22,y,W-22,y+6],fill=(150,104,52)); d.rectangle([22,y+22,W-22,y+34],fill=(40,26,14))
 def put(i,n,x,y):
     global im,d
-    card=Image.open(f'slide-{n}-{i}.png').convert('RGB').crop((0,0,W,1750)).resize((cw,ch),Image.LANCZOS)
+    card=render_card(i,LANG).resize((cw,ch),Image.LANCZOS)
     sh=Image.new('RGBA',im.size,(0,0,0,0)); ImageDraw.Draw(sh).rectangle([x+8,y+14,x+cw+8,y+ch+14],fill=(0,0,0,200))
     im=Image.alpha_composite(im.convert('RGBA'),sh.filter(ImageFilter.GaussianBlur(12))).convert('RGB'); d=ImageDraw.Draw(im)
     d.rectangle([x-4,y-4,x+cw+4,y+ch+4],fill=GOLD); im.paste(card,(x,y))
@@ -37,5 +40,5 @@ g=Image.new('L',(1,H));
 for y in range(H): g.putpixel((0,y),int(max(0,min(235,(y-1600)/0.6))))
 im=Image.composite(Image.new('RGB',(W,H),(10,8,6)),im,g.resize((W,H))); d=ImageDraw.Draw(im)
 im=im.crop((0,215,W,1650))
-im.save('/home/user/academy/public/hero-showcase.png')
-im.convert('RGB').save('/home/user/academy/public/hero-showcase.webp',quality=90)
+im.save('/tmp/x.png')
+im.convert('RGB').save('/home/user/academy/public/hero-showcase-'+LANG+'.webp',quality=90)
