@@ -103,6 +103,10 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   `python3 dr-byte-studio/produce_movie.py --topic "..."` (agents in `agents/`, canon in `dr_byte_canon.md`, resumable with `--resume`,
   `--dry-run` shows the plan). It uses a lot of Claude usage (6 sonnet acts + haiku steps), so start it only after Maria says go and the
   topic passed the >8/10 score gate. `assemble_video.py` joins assets/ into a 1080p 24 fps film. Nothing is uploaded by it.
+- **Cloud build (iPad, 23.12.2026):** `.github/workflows/build_video.yml` (Actions -> Run workflow) runs `dr-byte-studio/generate_media.py`
+  (edge-tts voice `en-US-AndrewMultilingualNeural` at Maria's request, Pollinations.ai AI images, no stock) and `assemble_video.py`
+  (FFmpeg: zoom/pan, shake, grain, audio-reactive pulse on Dr. Byte, subtitles, logo bottom right) and attaches the mp4 as an Artifact.
+  Free Pollinations tier = 1 image / 45 s, so shots share images (`--max-images`). Needs the workflow file on `main`.
 - Tests: `python -m unittest scripts/test_autopilot.py scripts/test_voice.py scripts/test_yt_upload.py`.
 
 ## Rules for Shorts: scripts and visual prompts (Maria, 21.12.2026)

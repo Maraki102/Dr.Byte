@@ -1,0 +1,122 @@
+name: Build Dr. Byte video (cloud, 0 EUR)
+
+# One tap from the iPad: GitHub app / Safari -> Actions -> "Build Dr. Byte video" -> Run workflow.
+# Voice: edge-tts (free). Images: Pollinations.ai (free, AI, no stock footage). Motion: FFmpeg only (no GPU).
+# The finished .mp4 is attached to the run as an Artifact (Actions run page -> Artifacts -> download).
+# Note: GitHub lists a workflow_dispatch workflow only when this file is on the default branch (main).
+
+on:
+  workflow_dispatch:
+    inputs:
+      production:
+        description: "Folder name inside dr-byte-studio/productions/"
+        default: "20261221-1405_why-scammers-only-ask-for-gift-cards"
+        required: true
+        type: string
+      format:
+        description: "film = 1920x1080, short = 1080x1920"
+        default: film
+        type: choice
+        options: [film, short]
+      voice:
+        description: "edge-tts voice"
+        default: "en-US-AndrewMultilingualNeural"
+        type: string
+      max_images:
+        description: "Max AI images (free Pollinations tier = 1 image / 45 s, so 150 = about 2 h; shots share images)"
+        default: "150"
+        type: string
+      limit_shots:
+        description: "Test run: only the first N shots (0 = whole video)"
+        default: "0"
+        type: string
+      placeholders:
+        description: "Test only: dark placeholder frames instead of AI images (fast, not for release)"
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  media:
+    name: Voice and images
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet edge-tts numpy pillow
+      - name: Restore earlier media (resume)
+        uses: actions/cache/restore@v4
+        with:
+          path: dr-byte-studio/productions/${{ inputs.production }}/media
+          key: media-${{ inputs.production }}-${{ inputs.format }}-${{ github.run_id }}
+          restore-keys: |
+            media-${{ inputs.production }}-${{ inputs.format }}-
+      - name: Generate voice
+        run: python3 dr-byte-studio/generate_media.py "dr-byte-studio/productions/${{ inputs.production }}" --format "${{ inputs.format }}" --only voice --voice "${{ inputs.voice }}"
+      - name: Generate images
+        env:
+          POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+        run: |
+          EXTRA=""
+          if [ "${{ inputs.placeholders }}" = "true" ]; then EXTRA="--offline"; fi
+          python3 dr-byte-studio/generate_media.py "dr-byte-studio/productions/${{ inputs.production }}" --format "${{ inputs.format }}" --only images --max-images "${{ inputs.max_images }}" --time-budget-min 330 $EXTRA
+      - name: Save media for the next run
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: dr-byte-studio/productions/${{ inputs.production }}/media
+          key: media-${{ inputs.production }}-${{ inputs.format }}-${{ github.run_id }}
+      - name: Pass media to the build job
+        uses: actions/upload-artifact@v4
+        with:
+          name: media
+          path: dr-byte-studio/productions/${{ inputs.production }}/media
+          retention-days: 2
+          compression-level: 0
+
+  build:
+    name: Assemble video
+    needs: media
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
+          pip install --quiet edge-tts numpy pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: media
+          path: dr-byte-studio/productions/${{ inputs.production }}/media
+      - name: "Assemble with FFmpeg (zoom, pan, shake, grain, pulse, subtitles, logo, music)"
+        run: |
+          LIMIT=""
+          if [ "${{ inputs.limit_shots }}" != "0" ]; then LIMIT="--limit ${{ inputs.limit_shots }}"; fi
+          python3 dr-byte-studio/assemble_video.py "dr-byte-studio/productions/${{ inputs.production }}" --format "${{ inputs.format }}" --small $LIMIT
+      - name: Keep only the finished files
+        run: |
+          mkdir -p out
+          cp dr-byte-studio/productions/${{ inputs.production }}/*.mp4 out/
+          cp dr-byte-studio/productions/${{ inputs.production }}/subtitles.srt out/
+          ls -la out
+      - name: Upload the video (Artifact)
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ inputs.production }}-${{ inputs.format }}
+          path: out
+          retention-days: 7
+          compression-level: 0
