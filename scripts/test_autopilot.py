@@ -383,5 +383,57 @@ class CommentGapTests(unittest.TestCase):
         self.assertNotIn("block", [g["topic"] for g in gaps])
 
 
+
+class ComposioUploadChunks(unittest.TestCase):
+    def test_chunks_rebuild_file(self):
+        import base64
+        import composio_upload
+        data = bytes(range(256)) * 10_000
+        parts = list(composio_upload.chunks(data, 300_000))
+        self.assertEqual(parts[0][1], "wb")
+        self.assertTrue(all(m == "ab" for _, m, _ in parts[1:]))
+        self.assertEqual(b"".join(base64.b64decode(b) for _, _, b in parts), data)
+
+    def test_publish_time_zurich(self):
+        from datetime import datetime, timezone
+        import composio_upload
+        now = datetime(2026, 12, 16, 11, 0, tzinfo=timezone.utc)  # 12:00 in Zurich
+        self.assertEqual(composio_upload.publish_time("18:00", now), "2026-12-16T17:00:00Z")
+        late = datetime(2026, 12, 16, 17, 30, tzinfo=timezone.utc)  # 18:30 Zurich -> tomorrow
+        self.assertEqual(composio_upload.publish_time("18:00", late), "2026-12-17T17:00:00Z")
+        with self.assertRaises(ValueError):
+            composio_upload.publish_time("2026-12-16T10:00:00Z", now)
+
+    def test_marker(self):
+        import composio_upload
+        self.assertEqual(composio_upload.marker("x\nS3KEY abc/1\n", "S3KEY"), "abc/1")
+
+
+class PixabayAudioAndPhoneCheck(unittest.TestCase):
+    def test_only_pixabay_tracks_picked(self):
+        import pixabay_audio
+        with tempfile.TemporaryDirectory() as d:
+            lib = Path(d)
+            (lib / "music").mkdir()
+            for n in ("a.mp3", "b.mp3", "c.mp3"):
+                (lib / "music" / n).write_bytes(b"x")
+            (lib / "credits.json").write_text(json.dumps({
+                "music/a.mp3": {"url": "https://pixabay.com/music/a", "moods": ["dark"]},
+                "music/b.mp3": {"url": "https://example.com/b", "moods": ["dark"]},
+                "music/c.mp3": {"url": "https://pixabay.com/music/c", "moods": ["happy"]}}))
+            picked = [p.name for p, _ in pixabay_audio.candidates("music", "dark", lib)]
+            self.assertEqual(picked, ["a.mp3"])
+            self.assertEqual(pixabay_audio.candidates("sfx", "", lib), [])
+
+    def test_phone_times_from_words(self):
+        import phone_check
+        with tempfile.TemporaryDirectory() as d:
+            w = Path(d) / "words.json"
+            w.write_text(json.dumps([{"start": i, "end": i + 0.5} for i in range(20)]))
+            times = phone_check.pick_times(30.0, str(w))
+            self.assertEqual(len(times), 3)
+            self.assertTrue(times[0] < times[1] < times[2])
+        self.assertEqual(phone_check.pick_times(10.0, None), [1.5, 5.0, 8.5])
+
 if __name__ == "__main__":
     unittest.main()

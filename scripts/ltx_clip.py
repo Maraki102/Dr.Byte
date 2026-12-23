@@ -112,10 +112,14 @@ def main() -> None:
     ap.add_argument("--width", type=int, default=576, help="generation size (multiple of 32)")
     ap.add_argument("--height", type=int, default=1024)
     ap.add_argument("--seed", type=int, default=42)
+    ap.add_argument("--negative", help="negative prompt of the chosen prompt-vault variant (added to the default one)")
     ap.add_argument("--engine", choices=["auto", "wan", "ltx"], default="auto")
     ap.add_argument("--fit", help="final frame size, e.g. 1080x1920")
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
+    if args.negative:
+        global NEGATIVE
+        NEGATIVE = f"{NEGATIVE}, {args.negative.strip().rstrip(',')}"
     try:
         import gradio_client  # noqa: F401
     except ImportError:

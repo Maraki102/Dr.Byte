@@ -71,8 +71,15 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   the voice with the free LatentSync Space (`scripts/lipsync.py`); without GPU quota he moves without lip sync.
 - **Audio (mandatory in every edit):** every video, long and Short, gets a music bed with auto-ducking under the
   voice and subtle SFX: whoosh on scene cuts, soft pop on text pop-ins, never covering words. Done in FFmpeg with
-  `scripts/audio_mix.py` (original generated bed by default, or a track Maria owns / licence-free; never
-  copyrighted music), normalised to -14 LUFS. No video is uploaded without this pass.
+  `scripts/audio_mix.py` (music only from Pixabay via `scripts/pixabay_audio.py` and Maria's library `audio/library/`,
+  otherwise the original generated bed; SFX generated; never other music), normalised to -14 LUFS.
+  No video is uploaded without this pass.
+- **A/B packaging:** every video gets 3 title variants and 3 thumbnails (a/b/c) for YouTube "Test & Compare".
+- **Mobile check:** `scripts/phone_check.py` shows 3 caption frames at real iPhone size; must PASS and be looked at
+  before approval or upload.
+- **Prompts only (`/viral-prompt [idea + target]`):** 3 copy-ready prompts via `prompt-architect` for FLUX, Wan 2.2,
+  LTX-2.3, Veo, Sora, thumbnails or a 3D animated look; nothing is generated.
+  The autopilot's `prompt-architect` uses the same format for every generative prompt (3 variants, pick first).
 - **Topic score gate (> 8/10):** every idea for a video is scored with `scripts/topic_score.py`
   (Search Demand x2, Trend Velocity x2, Competition, Production Feasibility, CPM Value; /7) from free YouTube
   search data, and must answer a viewer gap found in competitors' comments (`scripts/comment_gaps.py`).
@@ -152,14 +159,12 @@ Done
 - Environment "Default" has PIXABAY_API_KEY and HF_TOKEN; setup script installs the pinned tools + Composio CLI.
 
 Next steps
-1. Unattended upload (in progress 16.12.2026): `scripts/yt_upload.py` (Google API, always Private) works with env
-   `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`; login was proven read-only (channel found). The Google project is in
-   Testing, so the refresh token expires every 7 days: renew with `scripts/yt_auth.py url` / `exchange <code>`. Maria prefers
-   waiting to see; the Composio key route (no expiry) is the alternative. No test video uploaded yet (needs her yes).
-   Older note: Unattended upload was NOT solved: Composio YouTube upload needs `COMPOSIO_USER_API_KEY` in the environment
-   (Maria adds it herself) or a fresh `composio login` to test. Then put the CLI path
-   `composio execute YOUTUBE_MULTIPART_UPLOAD_VIDEO --file ...` into autopilot Step E and both task prompts.
-   Until then the scheduled runs produce the videos but cannot upload them.
+1. Unattended upload (16.12): `scripts/composio_upload.py` uploads through the Composio MCP endpoint
+   (connect.composio.dev, allowed) with the `ck_` key in `COMPOSIO_USER_API_KEY`, to the default Composio YouTube
+   account (checked: it owns UC7ud3lkBWj_VaKBvpiAXVEg). `--publish-at 18:00` lets YouTube publish it (Maria confirmed
+   16.12: scheduled tasks go public automatically when all gates pass, Short 18:00, Saturday 19:00; failed gate = private).
+   Dry run passed; the first real upload is the daily run of 16.12 - check its log. The CLI does NOT accept the `ck_` key.
+   Alternative without Composio: `scripts/yt_upload.py` (Google API; env `YT_CLIENT_ID`, `YT_CLIENT_SECRET`, `YT_REFRESH_TOKEN`, renew with `scripts/yt_auth.py`).
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.
