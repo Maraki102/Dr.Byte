@@ -67,7 +67,7 @@ def slide_card(i,n):
     d.text((98,y+16),"BAR-TIPP",font=fb(28),fill=GOLD)
     for j,l in enumerate(ls): d.text((98,y+64+j*LH),l,font=fr(FS-2),fill='white')
     y+=bh; print(i,'end y',y); assert y<=H-100,(i,y)
-    center(d,"Clement's Bar  ·  The Golden Book of Cocktails",H-82,fr(26),GOLD)
+    center(d,"Clement's Bartender's Bible  ·  The Golden Book of Cocktails",H-82,fr(26),GOLD)
     im.save(f'slide-{n}-{i}.png')
 ids=['neg','moj','psm','zom','ssl','mju']
 for n,i in enumerate(ids,2): slide_card(i,n)
@@ -84,5 +84,5 @@ im=Image.open('book-3d.png').convert('RGB').resize((W,H)).crop((0,0,W,H)).resize
 im=im.resize((1080,1350)); full=Image.new('RGB',(W,H),(12,10,8)); full.paste(im,(0,120)); im=full; d=ImageDraw.Draw(im); frame(d)
 center(d,"Gefällt dir das?",90,fb(72),'white')
 center(d,"Alle 300 Cocktails im Buch",1500,fb(56),GOLD); center(d,"Mengen · Schritte · Bar-Tipps",1590,fr(38),'white')
-center(d,"Link in der Bio",1700,fb(64),'white'); center(d,"Clement's Bar",1815,fr(32),GOLD)
+center(d,"Link in der Bio",1700,fb(64),'white'); center(d,"Clement's Bartender's Bible",1815,fr(32),GOLD)
 im.save('slide-8-cta.png')
