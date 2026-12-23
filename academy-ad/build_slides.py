@@ -1,5 +1,5 @@
 import json
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W,H=1080,1920
 GOLD=(216,180,106); BG=(14,12,10); CARD=(28,24,20)
 FB="/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"; FR="/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"
@@ -16,41 +16,58 @@ def wrap(d,t,font,w):
     return out
 def center(d,t,y,font,fill,stroke=0):
     d.text(((W-d.textlength(t,font=font))/2,y),t,font=font,fill=fill,stroke_width=stroke,stroke_fill='black')
+def glow_bg():
+    im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
+    for r in range(900,0,-8):
+        a=int(46*(1-r/900)**1.7); d.ellipse([W/2-r,520-r,W/2+r,520+r],fill=(14+a,12+int(a*.72),10+int(a*.3)))
+    return im
+def frame(d):
+    d.rectangle([22,22,W-22,H-22],outline=GOLD,width=3); d.rectangle([36,36,W-36,H-36],outline=(120,98,56),width=1)
+def pill(d,x,y,w,k,v):
+    d.rounded_rectangle([x,y,x+w,y+100],16,fill=CARD,outline=(120,98,56),width=2)
+    d.text((x+20,y+12),k.upper(),font=fb(22),fill=GOLD)
+    ls=wrap(d,v,fr(26),w-40)[:2]
+    for j,l in enumerate(ls): d.text((x+20,y+42+j*32),l,font=fr(26),fill='white')
 def slide_card(i,n):
-    r=R[i]; im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
-    d.text((50,60),f"KARTE {r['no']}  ·  GRATIS",font=fb(30),fill=GOLD)
-    d.text((50,108),r['name']['de'],font=fb(70),fill='white')
-    d.text((50,196),r['sub']['de'],font=fr(32),fill=(200,190,170))
-    pw,ph_=420,525
+    r=R[i]; im=glow_bg(); d=ImageDraw.Draw(im); frame(d)
+    center(d,f"KARTE {r['no']}   ·   GRATIS",70,fb(28),GOLD)
+    center(d,r['name']['de'],115,fb(84),'white',3)
+    center(d,r['sub']['de'],222,fr(32),(210,198,172))
+    d.line([(W/2-90,282),(W/2+90,282)],fill=GOLD,width=3)
+    pw,ph_=400,500
     ph=Image.open(f'/home/user/academy/public/cards/{i}.webp').convert('RGB').resize((pw,ph_),Image.LANCZOS)
-    d.rectangle([46,256,50+pw+4,260+ph_+4],fill=GOLD); im.paste(ph,(50,260))
-    x=50+pw+40; y=256; d.text((x,y),"ZUTATEN",font=fb(32),fill=GOLD); y+=52
+    px=W-70-pw
+    glow=Image.new('RGBA',(W,H),(0,0,0,0)); ImageDraw.Draw(glow).rectangle([px-10,320,px+pw+10,320+ph_+10],fill=(216,180,106,110))
+    im.paste(Image.alpha_composite(im.convert('RGBA'),glow.filter(ImageFilter.GaussianBlur(30))).convert('RGB'))
+    d=ImageDraw.Draw(im)
+    d.rectangle([px-8,312,px+pw+8,320+ph_+8],fill=GOLD); d.rectangle([px-4,316,px+pw+4,320+ph_+4],fill=BG); im.paste(ph,(px,320))
+    x=70; y=320; d.text((x,y),"ZUTATEN",font=fb(34),fill=GOLD); y+=54
+    colw=px-x-30
     for a,t in r['ing']:
         amt=(f"{a} ml" if isinstance(a,(int,float)) else a['de'])
         d.text((x,y),amt,font=fb(FS-3),fill=GOLD)
-        ls=wrap(d,t['de'],fr(FS-3),W-x-150-30)
-        for k,l in enumerate(ls): d.text((x+150,y+k*LH),l,font=fr(FS-3),fill='white')
-        y+=LH*len(ls)+8
-    y=max(y,260+ph_)+36
-    for k,v in [("Glas",r['glass']['de']),("Eis",r['ice']['de']),("Technik",r['tech']['de']),("Garnitur",r['garn']['de'])]:
-        ls=wrap(d,v,fr(FS),W-100-190)
-        d.text((50,y),k,font=fb(FS),fill=GOLD)
-        for j,l in enumerate(ls): d.text((250,y+j*LH),l,font=fr(FS),fill='white')
-        y+=LH*len(ls)+10
-    y+=18; d.text((50,y),"ZUBEREITUNG",font=fb(34),fill=GOLD); y+=56
-    for k,s in enumerate(r['steps']['de'],1):
-        ls=wrap(d,s,fr(FS),W-100-55)
-        d.text((50,y),f"{k}.",font=fb(FS),fill=GOLD)
-        for j,l in enumerate(ls): d.text((105,y+j*LH),l,font=fr(FS),fill='white')
-        y+=LH*len(ls)+12
-    y+=14
-    ls=wrap(d,r['tip']['de'],fr(FS-2),W-100-44)
-    bh=LH*len(ls)+66
-    d.rounded_rectangle([50,y,W-50,y+bh],14,fill=CARD,outline=GOLD,width=3)
-    d.text((72,y+14),"BAR-TIPP",font=fb(28),fill=GOLD)
-    for j,l in enumerate(ls): d.text((72,y+58+j*LH),l,font=fr(FS-2),fill='white')
-    y+=bh; print(i,'end y',y); assert y<=H-110,(i,y)
-    center(d,"Clement's Bar Academy · The Golden Book of Cocktails",H-70,fr(26),GOLD)
+        ls=wrap(d,t['de'],fr(FS-4),colw-125)
+        for k,l in enumerate(ls): d.text((x+125,y+k*38),l,font=fr(FS-4),fill='white')
+        y+=38*len(ls)+9
+    y=max(y,320+ph_)+34
+    pw2=(W-140-24)//2
+    meta=[("Glas",r['glass']['de']),("Eis",r['ice']['de']),("Technik",r['tech']['de']),("Garnitur",r['garn']['de'])]
+    for k,(kk,v) in enumerate(meta): pill(d,70+(k%2)*(pw2+24),y+(k//2)*114,pw2,kk,v)
+    y+=214+22
+    d.text((70,y),"ZUBEREITUNG",font=fb(34),fill=GOLD); y+=60
+    for k,s_ in enumerate(r['steps']['de'],1):
+        ls=wrap(d,s_,fr(FS),W-140-80)
+        d.ellipse([70,y,70+50,y+50],fill=GOLD); d.text((70+25-d.textlength(str(k),font=fb(30))/2,y+6),str(k),font=fb(30),fill=BG)
+        for j,l in enumerate(ls): d.text((140,y+6+j*LH),l,font=fr(FS),fill='white')
+        y+=max(56,LH*len(ls)+8)+4
+    y+=10
+    ls=wrap(d,r['tip']['de'],fr(FS-2),W-140-60)
+    bh=LH*len(ls)+76
+    d.rounded_rectangle([70,y,W-70,y+bh],18,fill=(34,28,20),outline=GOLD,width=3)
+    d.text((98,y+16),"BAR-TIPP",font=fb(28),fill=GOLD)
+    for j,l in enumerate(ls): d.text((98,y+64+j*LH),l,font=fr(FS-2),fill='white')
+    y+=bh; print(i,'end y',y); assert y<=H-100,(i,y)
+    center(d,"Clement's Bar  ·  The Golden Book of Cocktails",H-82,fr(26),GOLD)
     im.save(f'slide-{n}-{i}.png')
 ids=['neg','moj','psm','zom','ssl','mju']
 for n,i in enumerate(ids,2): slide_card(i,n)
@@ -63,9 +80,9 @@ y=1130
 for i in ids: center(d,R[i]['name']['de'],y,fb(50),'white'); y+=76
 center(d,"Mit allen Mengen, Schritten und Tipps  →",1640,fr(34),GOLD)
 im.save('slide-1-hook.png')
-cv=Image.open('/home/user/academy/public/book-cover.webp').convert('RGB').resize((600,830),Image.LANCZOS)
-im=Image.new('RGB',(W,H),BG); d=ImageDraw.Draw(im)
-center(d,"Gefällt dir das?",100,fb(70),'white'); im.paste(cv,((W-600)//2,230))
-center(d,"Alle 300 Cocktails im Buch",1120,fb(54),GOLD); center(d,"Mengen · Schritte · Bar-Tipps",1210,fr(38),'white')
-center(d,"Link in der Bio",1360,fb(62),'white'); center(d,"Clement's Bar Academy",1500,fr(34),GOLD)
+im=Image.open('book-3d.png').convert('RGB').resize((W,H)).crop((0,0,W,H)).resize((W,H))
+im=im.resize((1080,1350)); full=Image.new('RGB',(W,H),(12,10,8)); full.paste(im,(0,120)); im=full; d=ImageDraw.Draw(im); frame(d)
+center(d,"Gefällt dir das?",90,fb(72),'white')
+center(d,"Alle 300 Cocktails im Buch",1500,fb(56),GOLD); center(d,"Mengen · Schritte · Bar-Tipps",1590,fr(38),'white')
+center(d,"Link in der Bio",1700,fb(64),'white'); center(d,"Clement's Bar",1815,fr(32),GOLD)
 im.save('slide-8-cta.png')
