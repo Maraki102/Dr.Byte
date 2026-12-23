@@ -28,6 +28,10 @@ def pill(d,x,y,w,k,v):
     d.text((x+20,y+12),k.upper(),font=fb(22),fill=GOLD)
     ls=wrap(d,v,fr(26),w-40)[:2]
     for j,l in enumerate(ls): d.text((x+20,y+42+j*32),l,font=fr(26),fill='white')
+def buy(d,y):
+    d.rounded_rectangle([70,y,W-70,y+92],46,fill=GOLD)
+    t="Alle 300 Rezepte im Buch  \u2192  Link in der Bio"; f=fb(32)
+    d.text(((W-d.textlength(t,font=f))/2,y+28),t,font=f,fill=BG)
 def slide_card(i,n):
     r=R[i]; im=glow_bg(); d=ImageDraw.Draw(im); frame(d)
     center(d,f"KARTE {r['no']}   ·   GRATIS",70,fb(28),GOLD)
@@ -66,8 +70,8 @@ def slide_card(i,n):
     d.rounded_rectangle([70,y,W-70,y+bh],18,fill=(34,28,20),outline=GOLD,width=3)
     d.text((98,y+16),"BAR-TIPP",font=fb(28),fill=GOLD)
     for j,l in enumerate(ls): d.text((98,y+64+j*LH),l,font=fr(FS-2),fill='white')
-    y+=bh; print(i,'end y',y); assert y<=H-100,(i,y)
-    center(d,"Clement's Bartender's Bible",H-82,fr(26),GOLD)
+    y+=bh; print(i,'end y',y); assert y<=1730,(i,y)
+    buy(d,1766)
     im.save(f'slide-{n}-{i}.png')
 ids=['neg','moj','psm','zom','ssl','mju']
 for n,i in enumerate(ids,2): slide_card(i,n)
@@ -78,11 +82,32 @@ im=Image.composite(Image.new('RGB',(W,H),(8,6,4)),bg,ov.resize((W,H))); d=ImageD
 center(d,"6 REZEPTKARTEN",110,fb(76),'white',4); center(d,"GRATIS ZUM ANSEHEN",210,fb(64),GOLD,4)
 y=1130
 for i in ids: center(d,R[i]['name']['de'],y,fb(50),'white'); y+=76
-center(d,"Mit allen Mengen, Schritten und Tipps  →",1640,fr(34),GOLD)
+center(d,"Mit allen Mengen, Schritten und Tipps",1640,fr(34),GOLD); buy(d,1730)
 im.save('slide-1-hook.png')
 im=Image.open('book-3d.png').convert('RGB').resize((W,H)).crop((0,0,W,H)).resize((W,H))
 im=im.resize((1080,1350)); full=Image.new('RGB',(W,H),(12,10,8)); full.paste(im,(0,120)); im=full; d=ImageDraw.Draw(im); frame(d)
 center(d,"Gefällt dir das?",90,fb(72),'white')
 center(d,"Alle 300 Cocktails im Buch",1500,fb(56),GOLD); center(d,"Mengen · Schritte · Bar-Tipps",1590,fr(38),'white')
-center(d,"Link in der Bio",1700,fb(64),'white'); center(d,"Clement's Bartender's Bible",1815,fr(32),GOLD)
+d.rounded_rectangle([140,1680,W-140,1780],50,fill=GOLD); center(d,"Buch kaufen \u2192 Link in der Bio",1707,fb(42),BG); center(d,"Clement's Bartender's Bible",1815,fr(32),GOLD)
 im.save('slide-8-cta.png')
+
+# feed collage 1080x1350: 6 cards + buy
+Wc,Hc=1080,1350
+im=Image.new('RGB',(Wc,Hc),BG); d=ImageDraw.Draw(im)
+for r in range(800,0,-8):
+    a=int(40*(1-r/800)**1.7); d.ellipse([Wc/2-r,420-r,Wc/2+r,420+r],fill=(14+a,12+int(a*.72),10+int(a*.3)))
+d.rectangle([22,22,Wc-22,Hc-22],outline=GOLD,width=3)
+def c2(t,y,f,fill,st=0): d.text(((Wc-d.textlength(t,font=f))/2,y),t,font=f,fill=fill,stroke_width=st,stroke_fill='black')
+c2("6 REZEPTKARTEN",58,fb(64),'white',3); c2("GRATIS ZUM ANSEHEN",132,fb(46),GOLD,3)
+cw,chh=300,375; gap=30; x0=(Wc-3*cw-2*gap)//2
+for k,i in enumerate(ids):
+    x=x0+(k%3)*(cw+gap); y=215+(k//3)*(chh+78)
+    ph=Image.open(f'/home/user/academy/public/cards/{i}.webp').convert('RGB').resize((cw,chh),Image.LANCZOS)
+    d.rectangle([x-5,y-5,x+cw+5,y+chh+5],fill=GOLD); im.paste(ph,(x,y))
+    n=R[i]['name']['de']; f=fb(28)
+    d.text((x+(cw-d.textlength(n,font=f))/2,y+chh+16),n,font=f,fill='white')
+d.rounded_rectangle([70,1105,Wc-70,1190],43,fill=GOLD)
+t="Mengen · Schritte · Bar-Tipps  \u2192  Link in der Bio"; f=fb(30)
+d.text(((Wc-d.textlength(t,font=f))/2,1131),t,font=f,fill=BG)
+c2("Alle 300 Cocktails im Buch",1215,fb(40),'white'); c2("Clement's Bartender's Bible",1280,fr(28),GOLD)
+im.save('ad-feed-6cards.png')
