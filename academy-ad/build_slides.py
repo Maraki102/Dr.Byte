@@ -75,13 +75,13 @@ def slide_card(i,n):
     im.save(f'slide-{n}-{i}.png')
 ids=['neg','moj','psm','zom','ssl','mju']
 for n,i in enumerate(ids,2): slide_card(i,n)
-bg=Image.open('barman2.png').convert('RGB').resize((W,H),Image.LANCZOS)
+bg=Image.open('barman3.png').convert('RGB').resize((W,H),Image.LANCZOS)
 ov=Image.new('L',(1,H))
-for y in range(H): ov.putpixel((0,y),int(max(0,min(240,(y-760)/4))))
+for y in range(H): ov.putpixel((0,y),int(max(0,min(240,(y-880)/4))))
 im=Image.composite(Image.new('RGB',(W,H),(8,6,4)),bg,ov.resize((W,H))); d=ImageDraw.Draw(im)
 center(d,"6 REZEPTKARTEN",110,fb(76),'white',4); center(d,"GRATIS ZUM ANSEHEN",210,fb(64),GOLD,4)
-y=1130
-for i in ids: center(d,R[i]['name']['de'],y,fb(50),'white'); y+=76
+y=1100
+for i in ids: center(d,R[i]['name']['de'],y,fb(50),'white'); y+=72
 center(d,"Mit allen Mengen, Schritten und Tipps",1640,fr(34),GOLD); buy(d,1730)
 im.save('slide-1-hook.png')
 im=Image.open('book-3d.png').convert('RGB').resize((W,H)).crop((0,0,W,H)).resize((W,H))
