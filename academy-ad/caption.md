@@ -1,5 +1,3 @@
-# Barman ad – text (en)
-Hook on screen: 6 cocktail cards. Free to open.
-Caption: Six full recipe cards, free to open: Negroni, Mojito, Pornstar Martini, Zombie, Singapore Sling, Mint Julep. Exact measures, steps and a tip on every card. The Golden Book has all 300. Link in bio.
-Hashtags: #cocktails #cocktailrecipes #homebar #bartender #mixology
-Note: character is AI-generated (not a real person). Photos are our own.
+# Barman image ad: 6 free cards (no speech, 5 languages)
+Files: barman-cards-{en,de,it,el,ru}.png (1080x1920). Cards = our own photos; Barman = AI-generated (not a real person).
+Post caption per language: short line + "Link in bio". Hashtags: #cocktails #homebar #bartender #mixology #cocktailrecipes
