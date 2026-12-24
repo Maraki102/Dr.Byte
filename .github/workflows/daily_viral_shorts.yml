@@ -1,6 +1,6 @@
 name: Daily viral Shorts (spy -> 5 Shorts -> scheduled upload)
 
-# Runs every day at 07:00 UTC and by hand (Actions -> this workflow -> Run workflow). Cost: 0 EUR.
+# Runs every day at 18:40 UTC and by hand (Actions -> this workflow -> Run workflow). Cost: 0 EUR.
 # Needs these repository secrets (Settings -> Secrets and variables -> Actions):
 #   CLAUDE_CODE_OAUTH_TOKEN  (from `claude setup-token`; Claude haiku writes the 5 concepts)
 #   COMPOSIO_USER_API_KEY    (the ck_... key from dashboard.composio.dev -> uploads to the Dr. Byte channel; no Google Cloud needed)
@@ -10,7 +10,7 @@ name: Daily viral Shorts (spy -> 5 Shorts -> scheduled upload)
 
 on:
   schedule:
-    - cron: "17 9 * * *"   # just after the YouTube API quota reset (midnight Pacific = 09:00 Zurich)
+    - cron: "40 18 * * *"   # 19:40 Zurich: makes the Shorts for TOMORROW (publish 10:00, 12:00, 14:00, 17:00, 19:00 Zurich)
   workflow_dispatch:
     inputs:
       upload:
@@ -59,8 +59,6 @@ jobs:
         run: |
           ONLY=""
           if [ -n "${{ inputs.only }}" ]; then ONLY="--only ${{ inputs.only }}"; fi
-          # the daily run makes 3 stronger Shorts, not 5 (new channels grow faster on quality, and it saves API quota)
-          if [ -z "$ONLY" ] && [ "${{ github.event_name }}" = "schedule" ]; then ONLY="--only 1,2,3"; fi
           python3 dr-byte-studio/shorts_factory.py $ONLY
       - name: 3. Upload (private + scheduled)
         if: ${{ github.event_name == 'schedule' || inputs.upload }}

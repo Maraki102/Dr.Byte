@@ -236,7 +236,7 @@ def make_brief(top: list[dict]) -> dict:
             pass
     # scheduled runs without a Claude token: one prepared brief per day (briefs/brief_01.json = 2026-12-25, _02 = 12-26, ...), never repeated
     queue = sorted((HERE / "briefs").glob("brief_*.json"))
-    idx = (datetime.now(timezone.utc).date() - date(2026, 12, 25)).days
+    idx = (datetime.now(timezone.utc).date() - date(2026, 12, 25)).days  # evening run of 12-25 -> brief_01
     if 0 <= idx < len(queue):
         try:
             data = json.loads(queue[idx].read_text(encoding="utf-8"))

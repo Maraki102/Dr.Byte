@@ -34,6 +34,22 @@ def publish_times(offsets: list[float], now: dt.datetime | None = None) -> list[
     return [(now + dt.timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%S.000Z") for h in offsets]
 
 
+def slot_times(slots: str, count: int, now: dt.datetime | None = None, margin_min: int = 45) -> list[str]:
+    """The next `count` clock-time slots in Europe/Zurich (e.g. '10:00,12:00,14:00,17:00,19:00'), at least margin_min from now."""
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo("Europe/Zurich")
+    now = (now or dt.datetime.now(dt.timezone.utc)).astimezone(tz)
+    hm = [tuple(int(x) for x in t.split(":")) for t in slots.split(",")]
+    out, day = [], now.date()
+    while len(out) < count:
+        for h, m in hm:
+            t = dt.datetime(day.year, day.month, day.day, h, m, tzinfo=tz)
+            if t > now + dt.timedelta(minutes=margin_min) and len(out) < count:
+                out.append(t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"))
+        day += dt.timedelta(days=1)
+    return out
+
+
 def body_for(meta: dict, publish_at: str) -> dict:
     title = meta["title"][:100]
     return {
@@ -94,7 +110,8 @@ def upload_composio(path: Path, meta: dict, publish_at: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--dir", default=str(HERE / "output"))
-    ap.add_argument("--offsets", default="2,6,10,14,18", help="hours after now for each Short")
+    ap.add_argument("--slots", default="10:00,12:00,14:00,17:00,19:00", help="daily publish times, Europe/Zurich")
+    ap.add_argument("--offsets", default="", help="alternative: hours after now for each Short (overrides --slots)")
     ap.add_argument("--dry-run", action="store_true", help="print what would be uploaded, change nothing")
     ap.add_argument("--include-review", action="store_true")
     a = ap.parse_args()
@@ -102,8 +119,10 @@ def main() -> None:
     manifest = json.loads((d / "manifest.json").read_text(encoding="utf-8"))
     log_path = d / "uploaded.json"
     done = json.loads(log_path.read_text(encoding="utf-8")) if log_path.exists() else {}
-    offsets = [float(x) for x in a.offsets.split(",")]
-    times = publish_times(offsets)
+    if a.offsets:
+        times = publish_times([float(x) for x in a.offsets.split(",")])
+    else:
+        times = slot_times(a.slots, len(manifest["shorts"]))
     shorts = manifest["shorts"]
     todo = []
     for i, m in enumerate(shorts):
