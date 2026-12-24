@@ -30,7 +30,7 @@ def pill(d,x,y,w,k,v):
     for j,l in enumerate(ls): d.text((x+20,y+42+j*32),l,font=fr(26),fill='white')
 LABELS={'de': ('KARTE', 'GRATIS', 'ZUTATEN', 'Glas', 'Eis', 'Technik', 'Garnitur', 'ZUBEREITUNG', 'BAR-TIPP'), 'it': ('SCHEDA', 'GRATIS', 'INGREDIENTI', 'Bicchiere', 'Ghiaccio', 'Tecnica', 'Guarnizione', 'PREPARAZIONE', 'CONSIGLIO'), 'en': ('CARD', 'FREE', 'INGREDIENTS', 'Glass', 'Ice', 'Technique', 'Garnish', 'METHOD', 'BAR TIP'), 'el': ('ΚΑΡΤΑ', 'ΔΩΡΕΑΝ', 'ΥΛΙΚΑ', 'Ποτήρι', 'Πάγος', 'Τεχνική', 'Γαρνιτούρα', 'ΠΡΟΕΤΟΙΜΑΣΙΑ', 'ΣΥΜΒΟΥΛΗ'), 'ru': ('КАРТА', 'БЕСПЛАТНО', 'ИНГРЕДИЕНТЫ', 'Бокал', 'Лёд', 'Техника', 'Гарнир', 'ПРИГОТОВЛЕНИЕ', 'СОВЕТ')}
 def render_card(i,lang):
-    LB=LABELS[lang]
+    LB=LABELS[lang]; lang=lang[:2]
     r=R[i]; im=glow_bg(); d=ImageDraw.Draw(im); frame(d)
     center(d,f"{LB[0]} {r['no']}   ·   {LB[1]}",70,fb(28),GOLD)
     center(d,r['name'][lang],115,fb(84),'white',3)
