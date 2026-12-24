@@ -50,6 +50,7 @@ jobs:
       - name: 1. Competitor viral analyzer
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          ALLOW_SAVED_BRIEF: ${{ github.event_name == 'workflow_dispatch' }}
           YTDLP_COOKIES: ${{ secrets.YTDLP_COOKIES }}
         run: python3 dr-byte-studio/viral_spy.py
       - name: 2. Shorts factory

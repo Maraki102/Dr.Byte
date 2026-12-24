@@ -226,7 +226,7 @@ def make_brief(top: list[dict]) -> dict:
         last = "\n".join(errs)
         print(f"  attempt {attempt}: {len(errs)} problems: {errs[:3]}", flush=True)
     saved = HERE / "viral_brief.json"
-    if saved.exists():
+    if saved.exists() and os.environ.get("ALLOW_SAVED_BRIEF") == "true":   # manual runs only: a daily cron must never repeat topics
         try:
             old = json.loads(saved.read_text(encoding="utf-8"))
             if not validate(old):
