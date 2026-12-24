@@ -83,6 +83,9 @@ def upload_composio(path: Path, meta: dict, publish_at: str) -> str:
         os.unlink(desc)
     out = r.stdout + r.stderr
     vid = next((l.split()[1] for l in out.splitlines() if l.startswith("VIDEO_ID ")), "")
+    if r.returncode == 6 and vid:
+        raise RuntimeError(f"UNSCHEDULED video https://youtube.com/shorts/{vid} is on the channel as PRIVATE without a publish time"
+                           f"{' (YouTube API daily quota used up)' if 'quotaExceeded' in out else ''}: {out[-300:]}")
     if r.returncode not in (0,) or not vid:
         raise RuntimeError(f"composio_upload exit {r.returncode} (5 = wrong channel, 6 = uploaded but not scheduled): {out[-500:]}")
     return vid
@@ -128,6 +131,9 @@ def main() -> None:
             vid = upload_composio(d / m["file"], m, t) if use_composio else upload(yt, d / m["file"], body_for(m, t))
         except RuntimeError as exc:
             print(f"Composio error on {m['file']}: {exc}")
+            if "quotaExceeded" in str(exc) or "UNSCHEDULED" in str(exc):
+                print("STOPPED: the YouTube API quota is used up (it resets at about 09:00 Zurich time). The remaining Shorts were NOT "
+                      "uploaded; they stay in the Artifact. Run the workflow again after the reset.")
             sys.exit(3)
         except Exception as exc:
             if use_composio:

@@ -1,0 +1,346 @@
+{
+ "concepts": [
+  {
+   "slug": "fake-giveaway-login-trap",
+   "title": "Fake Giveaway Scam: Why It Wants Your Login",
+   "pattern": "Contrarian hook + free-prize greed trigger + open question (who really wins?)",
+   "inspired_by_pattern_of": "Nexpo",
+   "beats": [
+    {
+     "line": "Nobody in that giveaway wins anything.",
+     "visual": "A gold gift box with a red ribbon resting on a cracked phone screen, one cold blue screen glow from the left, pure black background, hard contrast, no text, no letters, no numbers",
+     "dr_byte": false
+    },
+    {
+     "line": "Let me dissect this giveaway, slowly.",
+     "visual": "Empty dark laboratory, steel workbench in the centre, one cold blue light from the left, black walls, hard contrast, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Comment, tag friends, then log in.",
+     "visual": "A bright red comment bubble floating above a glowing phone, single warm lamp from the right, black background, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The log-in page is a copy.",
+     "visual": "Two identical glass screens side by side, one slightly tilted, hard light from the left, black background, no readable text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your password goes straight to strangers.",
+     "visual": "A brass key slipping through an open black envelope, hard single light from above, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Now look at the tagging part.",
+     "visual": "Empty dark laboratory, a single spotlight on an empty metal table, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Tags spread it to your contacts.",
+     "visual": "A chain of small paper speech bubbles spilling out of a phone, warm lamp from the right, black background, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your friends get the same post.",
+     "visual": "A stack of identical gold cards on a black table, hard light from above, no text, no letters, no numbers",
+     "dr_byte": false
+    },
+    {
+     "line": "The host account might be hijacked.",
+     "visual": "Empty dark laboratory, one lamp swinging over an empty chair, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Real giveaways never ask for passwords.",
+     "visual": "A red-tinted padlock with a shield, lit from the left by a hard spotlight, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Open the official site yourself.",
+     "visual": "A closed brass door handle in darkness, cold side light, black background, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The only prize is your login.",
+     "visual": "Empty dark laboratory, a single glowing glass jar on a steel shelf, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "romance-scam-shift-schedule",
+   "title": "Romance Scam: Why Your Soulmate Avoids Calls",
+   "pattern": "Odd hook + intimacy and urgency triggers + curiosity gap (why never a call?)",
+   "inspired_by_pattern_of": "Vox",
+   "beats": [
+    {
+     "line": "Your soulmate has a shift schedule.",
+     "visual": "A lone phone lying face-down on black velvet, hard light from the left, glossy case, no screen text, no letters, no numbers",
+     "dr_byte": false
+    },
+    {
+     "line": "Let me show you the pattern.",
+     "visual": "Empty dark laboratory, a single hard light beam across an empty desk, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "They mirror your words and rhythm.",
+     "visual": "A pair of mirror-image phone screens facing each other, cold blue glow from below, black background, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Then they ask to move apps.",
+     "visual": "A paper arrow leaving a glowing phone, warm lamp from the right, black background, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Fast intimacy skips the normal doubts.",
+     "visual": "A melting candle on black glass, hard light from the left, no text, no letters, no numbers",
+     "dr_byte": false
+    },
+    {
+     "line": "Then comes the sudden, urgent emergency.",
+     "visual": "A ringing phone on a black table, flashing red light from the left, no text, no letters",
+     "dr_byte": true
+    },
+    {
+     "line": "Or a can't-miss investment opportunity today.",
+     "visual": "A gold coin resting on a phone screen, hard light from above, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Notice the video call never happens.",
+     "visual": "A silent phone with a blank call screen on a black desk, cold light from the left, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "That photo was stolen from someone.",
+     "visual": "Empty dark laboratory, an empty gilt picture frame on a black wall, cold light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Run a reverse image search, now.",
+     "visual": "A magnifying glass resting on a glowing screen, hard light from above, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Never wire money to unmet people.",
+     "visual": "A closed wallet on a dark wooden table, single warm lamp from the right, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Your soulmate is a timed shift.",
+     "visual": "Empty dark laboratory, a single chain hanging under a spotlight from above, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "fake-online-shop-no-front-door",
+   "title": "Fake Online Shops: Why the Cheap Deal Is a Trap",
+   "pattern": "Impossible-object hook + bargain greed trigger + curiosity gap (where is the shop?)",
+   "inspired_by_pattern_of": "Kurzgesagt",
+   "beats": [
+    {
+     "line": "That shop has no front door.",
+     "visual": "A padlocked wooden shop door at night, a single cold streetlamp from above, hard shadows, a bare brass padlock at the centre, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Let me take you inside, carefully.",
+     "visual": "Empty dark laboratory, a blank glass display case on steel legs, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "The price is only bait.",
+     "visual": "A single gold price tag glowing on a black surface, hard light from the left, no readable text, no numbers",
+     "dr_byte": false
+    },
+    {
+     "line": "The checkout only takes bank transfers.",
+     "visual": "A plain grey envelope with a wire coil, hard light from the right, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Real shops offer protected payment options.",
+     "visual": "A shiny credit card in a red-lit spotlight on black, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Glowing reviews can be invented, too.",
+     "visual": "Empty dark laboratory, a single lit monitor on an empty desk, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "The domain is spelled almost right.",
+     "visual": "A bright green star badge on a dark counter, hard light from above, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "A swapped letter still looks perfect.",
+     "visual": "A blank wooden tile slightly out of line on black glass, hard side light, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The site is made to vanish.",
+     "visual": "Empty dark laboratory, a single empty shop shelf dissolving into shadow, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Search the shop name plus scam.",
+     "visual": "A magnifying glass on black glass, hard light from above, no readable text",
+     "dr_byte": false
+    },
+    {
+     "line": "Pay by card to dispute charges.",
+     "visual": "A plastic credit card beside a red-lit terminal, hard contrast, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The shop never had a door.",
+     "visual": "Empty dark laboratory, a single open wooden doorframe with no door, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "phone-battery-overnight-charging-myth",
+   "title": "Phone Battery Myths: Is Overnight Charging Bad?",
+   "pattern": "Reversal hook (the myth is wrong) + fear-of-damage trigger + curiosity gap (then what does kill it?)",
+   "inspired_by_pattern_of": "Veritasium",
+   "beats": [
+    {
+     "line": "Overnight charging isn't killing your phone.",
+     "visual": "A phone on a black nightstand with its charging cable glowing in one warm lamp light from the left, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Let me test the old legend.",
+     "visual": "Empty dark laboratory, a single cold light falling on an empty steel bench, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Old batteries needed full drains, once.",
+     "visual": "An old chunky battery cell with a thick brass rim on black velvet, hard light from above, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Modern lithium batteries don't need that.",
+     "visual": "A sleek battery cell glowing faintly blue on black, hard side light from the left, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Topping up at night is fine.",
+     "visual": "A phone on a white pillow under a single bedside lamp, hard contrast, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Now the real villain shows up.",
+     "visual": "Empty dark laboratory, a blank glass tube with a red column rising inside it, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Heat slowly ages the battery's chemistry.",
+     "visual": "A red glowing column rising in a glass tube on black, hard side light, no readable marks",
+     "dr_byte": false
+    },
+    {
+     "line": "Hot cars and sunlight speed it.",
+     "visual": "A phone on a car dashboard in harsh sunlight, hard light from the right, deep shadow, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The phone is also the heater.",
+     "visual": "Empty dark laboratory, a single heater coil glowing red on the empty bench, black walls, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Turn on optimized charging in settings.",
+     "visual": "A phone screen showing a single glowing toggle switch shape, cold light from the left, no readable text",
+     "dr_byte": false
+    },
+    {
+     "line": "Keep it out of hot places.",
+     "visual": "A phone resting in a cool metal tray, cold blue light from above, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Heat, not night, does the damage.",
+     "visual": "Empty dark laboratory, a steel oven door glowing faintly from within, black walls, no people, no text",
+     "dr_byte": true
+    }
+   ]
+  },
+  {
+   "slug": "dark-patterns-hidden-cancel-button",
+   "title": "Dark Patterns: Why Cancel Buttons Hide",
+   "pattern": "Accusatory hook + manipulation trigger (friction, default choices) + curiosity gap (where is the exit?)",
+   "inspired_by_pattern_of": "BarelySociable",
+   "beats": [
+    {
+     "line": "The exit button is deliberately hiding.",
+     "visual": "A large glossy green button on a black surface, a tiny grey smudge beneath it, hard spotlight from above, no legible text",
+     "dr_byte": false
+    },
+    {
+     "line": "Let me show you the design.",
+     "visual": "Empty dark laboratory, a blank glowing screen standing on an empty bench, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Big bright yes, tiny grey no.",
+     "visual": "A huge bright button on the left and a tiny grey dot on the right, hard light from above, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Pre-ticked boxes quietly agree for you.",
+     "visual": "A row of tiny square checkboxes, one already filled, hard light from the left, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Countdown timers push you to rush.",
+     "visual": "A glowing hourglass with a red sand stream, hard light from the right, black background, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Now comes the cancellation maze, slowly.",
+     "visual": "Empty dark laboratory, a maze of glass panels on an empty floor, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Many screens, all friendly, to leave.",
+     "visual": "A stack of identical glass menu panels fanning out on a black surface, hard light from above, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Cancel is hidden under manage plan.",
+     "visual": "A tiny grey link hidden under a large black card, hard side light, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Designers test which trick works best.",
+     "visual": "Empty dark laboratory, three identical buttons on an empty bench in slightly different shades, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    },
+    {
+     "line": "Check settings directly, not the pop-up.",
+     "visual": "A phone resting on black glass with a plain settings panel glow, hard light from the left, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "Pause before every big bright button.",
+     "visual": "A single red pause button floating above black glass, hard light from above, no text",
+     "dr_byte": false
+    },
+    {
+     "line": "The exit stays small and grey.",
+     "visual": "Empty dark laboratory, a single small grey door at the back of the room, cold blue light from the left, no people, no text",
+     "dr_byte": true
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-24T17:40:10+00:00",
+ "source": "viral_topics.json"
+}
