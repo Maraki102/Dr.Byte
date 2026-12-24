@@ -44,11 +44,13 @@ sys.path.insert(0, str(HERE))
 sys.path.insert(0, str(ROOT / "scripts"))
 from assemble_video import dur, ensure_logo, look, motion  # noqa: E402
 from cine_sfx import ensure_sfx  # noqa: E402
+import dr_alive  # noqa: E402
 
 W, H, FPS = 1080, 1920, 30
 VOICE, RATE = "en-US-AndrewMultilingualNeural", "+6%"
 REF = ROOT / "shorts" / "ref" / "dr-byte-reference.jpg"
-DR_W = 1010  # Dr. Byte's width on the 1080 px frame
+DR_W = 780
+DR_PAD = int(DR_W * 0.08)  # margin around the animated Dr. Byte clip (sparks, lean)  # Dr. Byte's width on the 1080 px frame
 UA = "dr-byte-studio/1.0 (open-source video pipeline)"
 CINE = ("Shot on ARRI Alexa Mini LF, Cooke Anamorphic lens, shallow depth of field f/1.4, moody chiaroscuro lighting, "
         "volumetric fog, desaturated teal and amber color palette, 35mm Kodak Vision3 film grain, hyper-realistic, "
@@ -57,7 +59,7 @@ GUARD = ("no text, no letters, no logos, no readable numbers, no people, no huma
          "no hands, no watermark")
 # lens rotation for the 12 shots (shot 1 = macro hook; 2, 6, 9, 12 carry Dr. Byte, so those frames are empty scenes for him to stand in)
 SHOTS = [
-    "extreme close-up macro, tiny detail filling the frame, razor-thin focus",
+    "sharp extreme close-up of one instantly recognisable object filling the frame, razor-sharp focus on it, high contrast, never blurry or abstract",
     "low-angle shot of a dark laboratory, empty centre of the frame, light from a monitor bank behind",
     "over-the-shoulder POV looking at a glowing screen, the screen is the only light",
     "wide atmospheric establishing shot, small object in a huge dark space, fog layers",
@@ -70,7 +72,7 @@ SHOTS = [
     "wide silhouette shot against a bright rectangle of light, deep shadows",
     "medium shot in the dark laboratory, empty centre, a cold teal key light from the left",
 ]
-DR_SHOTS = {2, 6, 9, 12}   # 1-based shots where Dr. Byte appears
+DR_SHOTS = {2, 6, 9, 12}   # 1-based shots whose scene stays empty for Dr. Byte (he glides in at shot 2 and stays to the end)
 TWIST_SHOT = 9            # plot twist: sub drop
 CUTOUT = ROOT / "shorts" / "ref" / "dr-byte-cutout.png"
 
@@ -107,6 +109,17 @@ def make_voice(text: str, out: Path) -> list[dict]:
             print(f"    voice retry {attempt}: {str(exc)[:70]}", flush=True)
         time.sleep(2 + attempt)
     raise RuntimeError("edge-tts failed")
+
+
+def trim_voice(path: Path, words: list[dict]) -> list[dict]:
+    """edge-tts starts with a little silence: cut it so the first word is heard on frame 0, and shift the word timings."""
+    lead = max(words[0]["t"] - 0.03, 0.0)
+    if lead < 0.02:
+        return words
+    tmp = path.with_name("voice_trim.mp3")
+    ffmpeg("-i", str(path), "-af", f"atrim=start={lead:.3f},asetpts=PTS-STARTPTS", "-c:a", "libmp3lame", "-q:a", "2", str(tmp))
+    tmp.replace(path)
+    return [{**w, "t": max(w["t"] - lead, 0.0)} for w in words]
 
 
 def beat_times(beats: list[dict], words: list[dict]) -> list[float]:
@@ -221,9 +234,11 @@ def ass_time(t: float) -> str:
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
-def make_ass(words: list[dict], total: float, out: Path) -> None:
+def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", hook_end: float = 0.0) -> None:
     """Clean white DejaVu Sans Bold cards of 2-3 words, Outline 1 + Shadow 2, low but above the Shorts UI
     (bottom edge 330 px from the bottom), centred under Dr. Byte, never over his face."""
+    if hook_text and hook_end > 0.3:
+        words = [w for w in words if w["t"] >= hook_end - 0.02]   # the hook line is shown once, big, instead of small cards
     chunks, cur = [], []
     for w in words:
         cur.append(w)
@@ -238,9 +253,12 @@ def make_ass(words: list[dict], total: float, out: Path) -> None:
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
             "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n\n"
+            "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n"
+            "Style: Hook,DejaVu Sans,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,3,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     lines = []
+    if hook_text and hook_end > 0.3:   # big hook title over the very first frame, in sync with the first spoken line
+        lines.append(f"Dialogue: 1,{ass_time(0.0)},{ass_time(hook_end)},Hook,,0,0,0,,{{\\an5\\pos(540,760)}}{hook_text.upper().replace(' ', chr(92) + 'N', 0)}")
     for n, ck in enumerate(chunks):
         start = ck[0]["t"]
         end = chunks[n + 1][0]["t"] if n + 1 < len(chunks) else min(ck[-1]["t"] + ck[-1]["d"] + 0.15, total)
@@ -280,36 +298,47 @@ def ensure_glow(path: Path) -> Path:
 
 
 def render_shot(job: dict) -> Path:
+    """One scene shot: slow dolly / pan on the picture only (Dr. Byte, grade and captions come later, once, on the whole film)."""
     out: Path = job["out"]
     if out.exists() and out.stat().st_size > 1000:
         return out
     frames = max(int(round(job["length"] * FPS)), 2)
-    z, x, y = motion(job["variant"], frames, 5.0 if job["hook"] else 2.6)   # slow dolly / pan, never an abrupt zoom
+    z, x, y = motion(job["variant"], frames, 3.0 if job["hook"] else 2.6)   # slow dolly / pan, never an abrupt zoom
     flip = "hflip," if job["variant"] % 2 else ""
     bw, bh = int(W * 1.3), int(H * 1.3)
     bg = (f"scale={bw}:{bh}:force_original_aspect_ratio=increase,crop={bw}:{bh},{flip}"
           f"zoompan=z='{z}':x='{x}':y='{y}':d={frames}:s={W}x{H}:fps={FPS}")
-    enc = ["-t", f"{job['length']:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "21",
+    enc = ["-t", f"{job['length']:.3f}", "-r", str(FPS), "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17",
            "-pix_fmt", "yuv420p", "-threads", "2"]
-    if not job["dr_byte"]:
-        fc0 = f"[0:v]{bg}[b];[b][1:v]overlay=0:0,{look(7)}[v]"
-        ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(job["shade"]), "-filter_complex", fc0,
-               "-map", "[v]", "-frames:v", str(frames), *enc, str(out))
-        return out
-    pulse = "(0.30+0.45*abs(sin(2*PI*1.15*T)))"  # red glow breathes about 1.1 times a second, behind him
-    x0 = W - DR_W + 30                            # tucked to the right edge, robotic hand toward the centre
-    y0 = H - 330 - int(DR_W * 1.0) + 30
-    fc = (f"[0:v]{bg}[b];"
-          f"[2:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='alpha(X,Y)*{pulse}',scale={W}:{H}[g];"
-          f"[b][g]overlay=0:0[bg2];"
-          f"[1:v]format=rgba[c];"
-          f"[bg2][c]overlay=x={x0}:y={y0}+8*sin(t*1.4)[o];"
-          f"[o][3:v]overlay=0:0,{look(7)}[v]")
-    ffmpeg("-i", str(job["image"]), "-framerate", str(FPS), "-loop", "1", "-i", str(job["dr"]),
-           "-framerate", str(FPS), "-loop", "1", "-i", str(job["glow"]),
-           "-framerate", str(FPS), "-loop", "1", "-i", str(job["shade"]), "-filter_complex", fc, "-map", "[v]",
-           "-frames:v", str(frames), *enc, str(out))
+    if job["hook"]:  # the opening frame must read instantly: brighter and punchier than the rest
+        bg += ",eq=brightness=0.08:contrast=1.18:gamma=1.2:saturation=1.1"
+    ffmpeg("-i", str(job["image"]), "-vf", bg, "-frames:v", str(frames), *enc, str(out))
     return out
+
+
+def compose_film(parts_txt: Path, voice: Path, dr: tuple[Path, Path] | None, glow: Path, shade: Path, ass: Path,
+                 enter_t: float, total: float, raw: Path) -> None:
+    """Concat of the scene shots + the ANIMATED Dr. Byte (glides in ONCE at enter_t and stays to the end, no pop-ups)
+    + red glow behind him + dark lower third + the cinema grade + captions, in one encode."""
+    e = f"{enter_t:.2f}"
+    ease = f"pow(clip(1-(t-{e})/0.55,0,1),2)"            # 1 -> 0 over 0.55 s, eased
+    glow_a = f"alpha(X,Y)*(0.30+0.45*abs(sin(2*PI*1.15*T)))*clip((T-{e})/0.6,0,1)"
+    ins = ["-f", "concat", "-safe", "0", "-i", str(parts_txt), "-i", str(voice),
+           "-framerate", str(FPS), "-loop", "1", "-i", str(glow), "-framerate", str(FPS), "-loop", "1", "-i", str(shade)]
+    parts = ["[0:v]format=yuv420p[b]"]
+    last = "b"
+    if dr is not None:
+        ins += ["-i", str(dr[0]), "-i", str(dr[1])]       # inputs 4 and 5: colour clip and its matte
+        parts += [f"[2:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='{glow_a}',scale={W}:{H}[g]",
+                  f"[{last}][g]overlay=0:0:enable='gte(t,{e})'[o1]",
+                  "[4:v][5:v]alphamerge,format=rgba[c]",
+                  f"[o1][c]overlay=x='{W - DR_W + 30 - DR_PAD}+520*{ease}':y='{H - 330 - DR_W + 30 - DR_PAD}+30*{ease}'"
+                  f":eval=frame:enable='gte(t,{e})':shortest=1[o2]"]
+        last = "o2"
+    parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}[v]"]
+    ffmpeg(*ins, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "1:a", "-af", "aresample=48000,apad",
+           "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
+           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
 
 
 def mix_cine(raw: Path, final: Path, total: float, cuts: list[float], twist_t: float | None) -> None:
@@ -392,6 +421,7 @@ def main() -> None:
         d.mkdir(exist_ok=True)
         text = " ".join(b["line"].strip() for b in c["beats"])
         words = make_voice(text, d / "voice.mp3")
+        words = trim_voice(d / "voice.mp3", words)
         return n, words
     with ThreadPoolExecutor(max_workers=3) as pool:
         voices = dict(pool.map(do_voice, items))
@@ -456,11 +486,17 @@ def main() -> None:
         with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
             parts = list(pool.map(render_shot, shots))
         (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
-        make_ass(words, total, d / "cap.ass")
+        make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
         raw = d / "raw.mp4"
-        ffmpeg("-f", "concat", "-safe", "0", "-i", str(d / "parts.txt"), "-i", str(voice),
-               "-vf", f"ass={d / 'cap.ass'}", "-af", "aresample=48000,apad", "-t", f"{total:.2f}",
-               "-c:v", "libx264", "-preset", "veryfast", "-crf", "23", "-maxrate", "6M", "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
+        enter_t = starts[1] if len(starts) > 1 else 1.0
+        dr_clip = None
+        if dr_png is not None:
+            c_mp4, a_mp4 = d / "dr_color.mp4", d / "dr_alpha.mp4"
+            if not (c_mp4.exists() and a_mp4.exists()):
+                print(f"  short {n}: animating Dr. Byte ({total:.0f} s) ...", flush=True)
+                dr_alive.render(dr_png, voice, total + 0.5, d / "dr", seed=n)
+            dr_clip = (c_mp4, a_mp4)
+        compose_film(d / "parts.txt", voice, dr_clip, glow, shade, d / "cap.ass", enter_t, total, raw)
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None

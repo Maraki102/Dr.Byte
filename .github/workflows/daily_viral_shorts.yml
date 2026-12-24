@@ -45,7 +45,7 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg fonts-dejavu-core
-          pip install --quiet yt-dlp edge-tts requests google-api-python-client google-auth numpy pillow
+          pip install --quiet yt-dlp edge-tts requests google-api-python-client google-auth numpy pillow opencv-python-headless
           npm install -g @anthropic-ai/claude-code
       - name: 1. Competitor viral analyzer
         env:
