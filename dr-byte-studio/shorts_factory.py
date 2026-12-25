@@ -449,8 +449,8 @@ def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shad
     last = "b"
     if dr is not None:
         ins += ["-framerate", str(FPS), "-loop", "1", "-i", str(dr)]            # input 4: the still, graded cut-out
-        parts += [f"[4:v]format=rgba,fade=t=in:st={e}:d=0.35:alpha=1[c]",
-                  f"[{last}][c]overlay=x={(dr_xy or (W - DR_W - 24, 170))[0]}:y={(dr_xy or (W - DR_W - 24, 170))[1]}:shortest=1{en}[o2]"]
+        parts += [f"[4:v]format=rgba,scale={vt.DR_SCREEN_W}:-1,fade=t=in:st={e}:d=0.35:alpha=1[c]",
+                  f"[{last}][c]overlay=x=W-w-{vt.DR_MARGIN_X}:y=H-h-{vt.DR_MARGIN_Y}:shortest=1{en}[o2]"]
         last = "o2"
     if card:
         parts += [f"[{last}]eq=contrast=1.04:saturation=1.06,vignette=PI/5,noise=alls=4:allf=t+u,ass={ass}:fontsdir={ANTON.parent}[v]"]
@@ -656,7 +656,7 @@ def main() -> None:
         if a.cards:
             make_ass(words, total, d / "cap.ass", card=True)
             enter_t = starts[1] if len(starts) > 1 else 3.0
-            dr_win = [(starts[k - 1], ends[k - 1]) for k in sorted(DR_SHOTS) if k <= len(beats)]
+            dr_win = None                             # Dr. Byte stays in the bottom-right corner from 3.0 s to the end
             from PIL import Image as _I
             drh = _I.open(dr_png).height if dr_png else 0
             compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw, card=True,
@@ -664,7 +664,7 @@ def main() -> None:
         else:
             make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
             enter_t = starts[1] if len(starts) > 1 else 3.0
-            dr_win = [(starts[k - 1], ends[k - 1]) for k in sorted(DR_SHOTS) if k <= len(beats)]
+            dr_win = None
             compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw, dr_windows=dr_win)
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
