@@ -48,7 +48,7 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   `[LOOP n opens/closes @ m:ss]`. Shorts (under 60 s) get one loop: opened in the first 3 seconds,
   closed in the last 3, and the last line flows back into the first for the replay.
 - **End-Screen Bridge:** no goodbye, no "thanks for watching", no "subscribe". After Dr. Byte's signature
-  "That'll be fifty euros.", the last 5-20 seconds hand the viewer to one specific Dr. Byte video from
+  "Case closed.", the last 5-20 seconds hand the viewer to one specific Dr. Byte video from
   `videos/CATALOG.md` with a reason to click: a new "patient" or an unanswered question that video solves
   ("...but the patient in this next file did something worse."). That video goes on the YouTube end screen.
   If no fitting video exists yet, bridge to the planned next episode and note in the log to update

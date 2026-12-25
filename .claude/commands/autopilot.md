@@ -36,7 +36,7 @@ that failed. Run `python3 -m unittest scripts/test_autopilot.py` once at the sta
 1. Write the spoken script for the main video (60-180 s unless Maria asked otherwise): hook in the first
    5 seconds, something new every 3-4 seconds, and **Open Loops**: a small open question at least every
    30-45 s, each paid off later, the next opened before the last closes (rules in `CLAUDE.md`).
-2. End with Dr. Byte's signature "That'll be fifty euros." and then the **End-Screen Bridge** (last 5-20 s):
+2. End with Dr. Byte's signature "Case closed." and then the **End-Screen Bridge** (last 5-20 s):
    read `videos/CATALOG.md` (refresh it as its header says if it looks stale), pick the one Dr. Byte video that best continues this topic and write the line that makes the viewer
    need it. No goodbye, no "subscribe". Save the words only in `videos/<SLUG>/script.txt` and the full shot
    plan in `videos/<SLUG>/plan.md`, with every `[LOOP n opens/closes @ m:ss]` and `[BRIDGE -> <video id>]` marked.

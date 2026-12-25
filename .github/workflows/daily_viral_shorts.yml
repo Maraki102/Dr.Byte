@@ -59,7 +59,7 @@ jobs:
         run: |
           ONLY=""
           if [ -n "${{ inputs.only }}" ]; then ONLY="--only ${{ inputs.only }}"; fi
-          python3 dr-byte-studio/shorts_factory.py $ONLY
+          python3 dr-byte-studio/shorts_factory.py --cards $ONLY
       - name: 3. Upload (private + scheduled)
         if: ${{ github.event_name == 'schedule' || inputs.upload }}
         env:

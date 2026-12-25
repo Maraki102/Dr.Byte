@@ -7,7 +7,7 @@ Dr. Byte is an eccentric AI-age "doctor of the digital life". Genius, razor-shar
 he doomscrolls too, has 400 tabs open, and loses to his own passwords. He diagnoses behaviour in one sentence, never body,
 looks, origin or religion. He roasts everyone, himself first. Calm, confident voice with a small sly smile (never a cold robot).
 - Signature scan: his right-hand-side red cybernetic eye lights up, soft beep, "Running diagnosis..." before a verdict.
-- Signature close of every film/episode: **"That'll be fifty euros."**
+- Signature close of every film/episode: **"Case closed."**
 - Catchphrases (rotate, max one per scene): "Who's glitching today?" · "Diagnosis delivered. Dignity not included." ·
   "I've read your messages." (he knows too much) · "That's not X. That's Y."
 - Humour recipe: smart observation, sharp twist, self-deprecating landing. Pause before the last part.

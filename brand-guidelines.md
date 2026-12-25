@@ -9,7 +9,7 @@ and always on the viewer's side (he has the same bad habits).
 
 ## Fixed elements (every video, every series)
 - **Scan:** the red eye lights up, a short "beep", "Running diagnosis..." before every verdict.
-- **Signature close:** "That'll be fifty euros." - then the End-Screen Bridge (no goodbye).
+- **Signature close:** "Case closed." - then the End-Screen Bridge (no goodbye).
 - **Look:** navy clinic, cyan rim light, red eye glow, yellow only for on-screen key words.
 - **Sound:** original ambient bed ducked under the voice, whoosh on cuts, soft pop on text (`scripts/audio_mix.py`).
 - **Never:** body or origin jokes, real people mocked by name, fake numbers presented as real,
@@ -24,7 +24,7 @@ and come back for the next episode. Title format and the series tag are fixed; t
   medical case file, ending with what it says about us today.
 - **Length:** Shorts 35-55 s; every 2 weeks a long compilation (8-12 min) of 10 files.
 - **Structure:** cold open on the strangest moment → "Case file #N" stamp → 3 beats of the story with
-  one open loop → the twist → Dr. Byte's diagnosis of the modern version → "That'll be fifty euros." → bridge
+  one open loop → the twist → Dr. Byte's diagnosis of the modern version → "Case closed." → bridge
   to the next file.
 - **Title pattern:** `He/She/They + unbelievable action... + consequence` (e.g. a con man sells a landmark twice).
 - **Rule:** facts must be checkable; sources noted in `videos/<slug>/plan.md`. No invented history.
@@ -44,7 +44,7 @@ and come back for the next episode. Title format and the series tag are fixed; t
   seven alarms, voice messages, 2 AM shopping carts). Continues the existing "Dr. Byte's Session 1-3".
 - **Length:** Shorts 30-50 s, one fixed day per week; a long "Sessions" compilation every month.
 - **Structure:** patient on the couch says one line → "Session N" title card → three symptoms, each
-  sharper → scan → diagnosis + prescription (a joke one, clearly a joke) → "That'll be fifty euros." →
+  sharper → scan → diagnosis + prescription (a joke one, clearly a joke) → "Case closed." →
   bridge: "Next session: <next patient>".
 - **Title pattern:** `Dr. Byte's Session N: The <habit> <Lie/Truth/Cure>!`
 - **Earns:** subscriptions (people follow to see the next session).

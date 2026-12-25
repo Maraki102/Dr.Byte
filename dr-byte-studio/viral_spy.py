@@ -136,7 +136,7 @@ def rank(results: list[dict], top: int) -> list[dict]:
 
 CANON = """Dr. Byte: deadpan roast "diagnosis" persona of an English Shorts channel about scams, phones, apps and online habits.
 Mad-scientist doctor: wild grey hair, white coat, ONE red cybernetic eye, robotic hand, stethoscope. Dry, calm, slightly savage.
-Signature closer in the long films: "That'll be fifty euros." Shorts have NO goodbye and no subscribe line."""
+Signature closer in the long films: "Case closed." Shorts have NO goodbye and no subscribe line."""
 
 PROMPT = """You are the story editor of the YouTube Shorts channel below. Study the viral list (titles + views + outlier score)
 and take apart the PATTERNS: hook type, psychological trigger, curiosity gap. Then write 5 brand-new, 100% original Shorts concepts.

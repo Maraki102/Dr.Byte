@@ -37,7 +37,7 @@ never name one, never put their words in Dr. Byte's mouth.
   "..." only for one deliberate beat.
 - A real, checkable fix (problem -> fix), sources noted in `plan.md`. No fake numbers, no medical/financial
   promises; a joke number must be obviously a joke.
-- "That'll be fifty euros." then the End-Screen Bridge to one video from `videos/CATALOG.md`. No goodbye, no
+- "Case closed." then the End-Screen Bridge to one video from `videos/CATALOG.md`. No goodbye, no
   "subscribe".
 - Original: never reuse a competitor's title, line, joke or story; patterns only.
 

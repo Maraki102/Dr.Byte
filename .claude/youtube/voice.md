@@ -45,7 +45,7 @@ makes people think "what did he just say?": "You're not single… you're on HOLD
 - The scan before every verdict: red eye, beep, "Running diagnosis…"
 - On-screen label: "DIAGNOSIS: …" and "POV: …"
 - Close, every video: "Diagnosis delivered. Dignity not included."
-- Bill: "That'll be fifty euros." / caption: "Session over. Fifty euros. Now. 🩺"
+- Bill: "Case closed." / caption: "Session over. Fifty euros. Now. 🩺"
 - "🩺 REAL PRESCRIPTION": one genuinely useful tip (2–3 s), never medical advice.
 - End card: "FOLLOW FOR MORE DIAGNOSES 🩺"
 

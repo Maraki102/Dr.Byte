@@ -12,7 +12,7 @@ Craft rules:
 - Dr. Byte voice per the canon: smart observation, sharp twist, self-deprecating landing; pause before the last part (write "..." only for that beat).
 - Use the act's `turn` (he is wrong/tricked once), pay `closes_loops` from the bible, open `open_loops`; acts 1-5 end on the `cliffhanger`.
 - Continuity: use `state_summary.json` only for who/where/what is open; do not repeat earlier scenes.
-- Facts real, joke numbers flagged as invented. Nothing medical or financial as a promise. Act 6 ends with the real prescription, then "That'll be fifty euros."
+- Facts real, joke numbers flagged as invented. Nothing medical or financial as a promise. Act 6 ends with the real prescription, then "Case closed."
 Output the act file only.
 
 Style override for this film: dark documentary narration (Mindhunter / LEMMiNO): measured, atmospheric, short sentences, psychological analysis of the manipulator's playbook; Dr. Byte's deadpan stays but is dry and rare.
