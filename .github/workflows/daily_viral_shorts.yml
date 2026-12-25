@@ -56,10 +56,15 @@ jobs:
       - name: 2. Shorts factory
         env:
           POLLINATIONS_API_KEY: ${{ secrets.POLLINATIONS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: |
           ONLY=""
           if [ -n "${{ inputs.only }}" ]; then ONLY="--only ${{ inputs.only }}"; fi
-          python3 dr-byte-studio/shorts_factory.py --cards $ONLY
+          # with the Pixabay secret: real footage between the red headline cards (locked template, shot 1 = extreme close-up proof); without it: cards only
+          MODE="--cards"
+          if [ -n "$PIXABAY_API_KEY" ]; then MODE="--cards --stock"; fi
+          echo "factory mode: $MODE"
+          python3 dr-byte-studio/shorts_factory.py $MODE $ONLY
       - name: 3. Upload (private + scheduled)
         if: ${{ github.event_name == 'schedule' || inputs.upload }}
         env:

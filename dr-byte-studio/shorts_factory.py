@@ -643,10 +643,10 @@ def main() -> None:
                     (d / f"shot_{k:02d}.punched").write_text("1")
                 if p is not None:
                     print(f"  beat {k + 1}: {sh.get('credit', '')[:110]}", flush=True)
-                if p is None and parts:
-                    print(f"  short {n} beat {k + 1}: no stock match for {sh['queries']} - reusing the previous shot", flush=True)
-                    p = d / f"shot_{k:02d}.mp4"
-                    ffmpeg("-y", "-i", str(parts[-1]), "-t", f"{shots[k]['length']:.3f}", "-vf", "hflip", "-an", "-c:v", "libx264", "-crf", "18", str(p))
+                if p is None:   # no usable stock clip (no match, no key, download failed): a headline card keeps the Short whole
+                    print(f"  short {n} beat {k + 1}: no stock match for {sh['queries']} - headline card instead", flush=True)
+                    png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
+                    p = card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"])
                 parts.append(p)
         else:
             with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
