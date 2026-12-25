@@ -603,7 +603,7 @@ def main() -> None:
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
                           "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
-        if a.cards:
+        if a.cards and not a.stock:
             parts = []
             for k, b in enumerate(beats):
                 png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
@@ -613,6 +613,10 @@ def main() -> None:
             cache.mkdir(exist_ok=True)
             parts = []
             for k, b in enumerate(beats):
+                if a.cards and (k + 1) in TWIST_BEATS:   # mixed style: red headline card on every twist beat, real footage between
+                    png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
+                    parts.append(card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"]))
+                    continue
                 sh = {"out": d / f"shot_{k:02d}.mp4", "length": shots[k]["length"], "queries": b.get("queries") or ([b["query"]] if b.get("query") else ["dark technology", "city night"]),
                       "used": used, "cache": cache}
                 p = None
