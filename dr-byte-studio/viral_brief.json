@@ -7,123 +7,123 @@
    "inspired_by_pattern_of": "Veritasium",
    "beats": [
     {
-     "line": "Your phone trusts names, not networks.",
+     "line": "Your phone will betray you voluntarily.",
      "visual": "A smartphone lying face-up on a cafe table, its screen glowing cold blue from below, a blurred white coffee cup beside it, hard light from a window on the left, dark background, high contrast",
      "dr_byte": false,
      "queries": [
-      "wifi router",
-      "router light",
+      "smartphone night",
+      "phone screen glow",
       "wifi signal"
      ]
     },
     {
-     "line": "Allow me to open the file.",
+     "line": "It remembers public networks by name.",
      "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, deep shadows, high contrast",
      "dr_byte": true,
      "queries": [
-      "laptop screen",
-      "file folder",
-      "computer screen"
+      "wifi router",
+      "wifi signal",
+      "router blinking"
      ]
     },
     {
-     "line": "Anyone can copy a network's name.",
+     "line": "But anyone can copy that name.",
      "visual": "A small black pocket router on a dark wooden table, one tiny blue standby light, hard key light from above, deep shadows, high contrast, single central object",
      "dr_byte": false,
      "queries": [
-      "wifi signal",
-      "coffee shop",
-      "router light"
+      "mirror reflection",
+      "two mirrors",
+      "identical twins"
      ]
     },
     {
-     "line": "Your phone remembers that name forever.",
+     "line": "A cheap hotspot can wear it.",
      "visual": "A brass key resting on dark velvet, spotlight from above, every edge sharp, black background",
      "dr_byte": false,
      "queries": [
-      "smartphone wifi",
+      "portable router",
+      "cheap router",
+      "hotspot router"
+     ]
+    },
+    {
+     "line": "Worse: your phone joins without asking.",
+     "visual": "A single open padlock with a bright brass sheen, hard side light from the left, black background",
+     "dr_byte": false,
+     "queries": [
+      "smartphone notification",
       "phone screen",
       "wifi icon"
      ]
     },
     {
-     "line": "It joins quietly, on its own.",
-     "visual": "A single open padlock with a bright brass sheen, hard side light from the left, black background",
-     "dr_byte": false,
-     "queries": [
-      "smartphone night",
-      "phone notification",
-      "wifi signal"
-     ]
-    },
-    {
-     "line": "The copy reads whatever you type.",
+     "line": "Open networks never demand any proof.",
      "visual": "Empty dark laboratory, a single cold light falling on a steel bench, nothing else in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "keyboard typing",
-      "laptop typing",
-      "typing keyboard"
+      "open door",
+      "unlocked door",
+      "open gate"
      ]
     },
     {
-     "line": "Logins and messages pass through it.",
+     "line": "But now a stranger carries everything.",
      "visual": "A clear glass funnel with a thin stream of amber liquid running through, backlit by a warm lamp, black background",
      "dr_byte": false,
      "queries": [
-      "network cables",
-      "server room",
-      "fiber optic"
+      "empty suitcase",
+      "dark corridor",
+      "laptop bag"
      ]
     },
     {
-     "line": "Forget the network after you leave.",
+     "line": "They can show fake login pages.",
      "visual": "A single key sliding out of a dark metal keyring, rim-lit from above, black background",
      "dr_byte": false,
      "queries": [
-      "street night",
-      "city street",
-      "night street"
+      "login screen",
+      "computer screen glow",
+      "laptop screen code"
      ]
     },
     {
-     "line": "Here's the twist: nobody hacked anything.",
+     "line": "The twist: you invited them yourself.",
      "visual": "Empty dark laboratory with one wooden chair turned away from the camera, a single overhead light, high contrast",
      "dr_byte": true,
      "queries": [
-      "dark corridor",
-      "empty room",
+      "doorway light",
+      "welcome mat",
       "open door"
      ]
     },
     {
-     "line": "Your phone did the betrayal itself.",
+     "line": "You tapped join once, long ago.",
      "visual": "A smartphone standing upright on a black table, one small red status light, rim light from behind",
      "dr_byte": false,
      "queries": [
-      "smartphone screen",
-      "phone glowing dark",
-      "phone notification"
+      "old clock",
+      "clock ticking",
+      "calendar pages"
      ]
     },
     {
-     "line": "Turn off auto-join for public networks.",
+     "line": "But you can still revoke it.",
      "visual": "Close-up of a metal toggle switch in the off position, one warm light from the left, black background",
      "dr_byte": false,
      "queries": [
-      "toggle switch",
-      "phone settings",
-      "wifi settings"
+      "padlock",
+      "door lock",
+      "key lock"
      ]
     },
     {
-     "line": "That's why your phone trusts names.",
+     "line": "Turn off auto-join, or else",
      "visual": "Empty dark laboratory, a steel bench under one hard overhead light, deep shadows, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "wifi router",
-      "router light",
-      "phone screen"
+      "toggle switch",
+      "light switch",
+      "settings switch"
      ]
     }
    ]
@@ -135,83 +135,83 @@
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
     {
-     "line": "That parcel text wants you scared.",
+     "line": "Your brain helps forge that text.",
      "visual": "A phone face-up on a dark table, a blank white notification bubble glowing on its screen, hard light from the left, high contrast",
      "dr_byte": false,
      "queries": [
-      "phone notification",
-      "smartphone night",
-      "dark phone"
+      "smartphone text",
+      "phone message",
+      "text message"
      ]
     },
     {
-     "line": "Right, let me examine it.",
+     "line": "Scammers copy your courier's familiar style.",
      "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "magnifying glass",
-      "magnifier lens",
-      "closeup lens"
+      "cardboard box",
+      "shipping box",
+      "parcel delivery"
      ]
     },
     {
-     "line": "Scammers copy the real courier's style.",
+     "line": "But then it demands a fee.",
      "visual": "A plain brown cardboard parcel with one torn strip of tape, lit by a single overhead spotlight, black background",
      "dr_byte": false,
      "queries": [
-      "cardboard box",
-      "parcel box",
-      "delivery box"
+      "credit card",
+      "wallet money",
+      "coins falling"
      ]
     },
     {
-     "line": "It says a fee is owed.",
+     "line": "A link offers to settle it.",
      "visual": "One dropped silver coin on dark wood, hard spotlight from above, glinting edge, black background",
      "dr_byte": false,
      "queries": [
-      "credit card",
-      "money coins",
-      "coins table"
+      "web browser",
+      "chain links",
+      "hyperlink screen"
      ]
     },
     {
-     "line": "Then a link, and a countdown.",
+     "line": "Worse, a countdown starts hurrying you.",
      "visual": "A sand hourglass lit by a red lamp from below, sand mid-fall, black background",
      "dr_byte": false,
      "queries": [
       "countdown timer",
-      "clock ticking",
-      "countdown clock"
+      "hourglass sand",
+      "clock ticking"
      ]
     },
     {
-     "line": "The timer is the whole trick.",
+     "line": "That timer is the whole trick.",
      "visual": "Empty dark laboratory with a single steel bench under a hard overhead light, no one in frame, deep shadows",
      "dr_byte": true,
      "queries": [
       "stopwatch",
-      "clock ticking",
-      "hourglass sand"
+      "pocket watch",
+      "timer clock"
      ]
     },
     {
-     "line": "Panic makes you skip the thinking.",
+     "line": "But panic switches your checking off.",
      "visual": "A red rubber stamp mid-strike on a dark desk, side light from the right, high contrast",
      "dr_byte": false,
      "queries": [
       "red light",
-      "dark corridor",
-      "storm clouds"
+      "warning light",
+      "alarm light"
      ]
     },
     {
-     "line": "The link opens a fake checkout.",
+     "line": "So the fake checkout looks reasonable.",
      "visual": "A fishing hook hanging over a dark still puddle, lit from below by a cold light",
      "dr_byte": false,
      "queries": [
       "shopping cart",
-      "checkout counter",
-      "online shopping"
+      "online checkout",
+      "checkout counter"
      ]
     },
     {
@@ -220,22 +220,22 @@
      "dr_byte": true,
      "queries": [
       "empty box",
-      "cardboard box",
+      "empty cardboard",
       "empty room"
      ]
     },
     {
-     "line": "Your card details are the package.",
+     "line": "Your card details were the delivery.",
      "visual": "A plastic payment card standing on edge on dark glass, cold blue edge light, no readable marks, black background",
      "dr_byte": false,
      "queries": [
       "credit card",
       "bank card",
-      "debit card"
+      "card closeup"
      ]
     },
     {
-     "line": "Open the courier's own app instead.",
+     "line": "But instead, open the courier's app.",
      "visual": "A single fingertip hovering over one blank glowing blue app icon on a black phone, rim light from behind",
      "dr_byte": false,
      "queries": [
@@ -245,13 +245,13 @@
      ]
     },
     {
-     "line": "Fear is all it sells.",
+     "line": "It feels real because, frankly,",
      "visual": "Empty dark laboratory, a steel bench under one hard overhead light, deep shadows, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "dark room",
-      "storm clouds",
-      "red light"
+      "cardboard parcel",
+      "package doorstep",
+      "parcel box"
      ]
     }
    ]
@@ -263,123 +263,123 @@
    "inspired_by_pattern_of": "Vox",
    "beats": [
     {
-     "line": "Your flashlight app wants your contacts.",
+     "line": "Your flashlight wants your friends.",
      "visual": "A small phone lying on dark slate, its flashlight beam blazing straight up into the dark, a blank pop-up card glowing beside it, hard light, high contrast",
      "dr_byte": false,
      "queries": [
-      "phone flashlight",
       "flashlight beam",
+      "flashlight dark",
       "torch light"
      ]
     },
     {
-     "line": "Right, into the lab it goes.",
+     "line": "Light needs no names or numbers.",
      "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "microscope",
-      "test tubes",
-      "laboratory glassware"
+      "light bulb",
+      "light beam",
+      "lamp dark"
      ]
     },
     {
-     "line": "A flashlight needs light, not contacts.",
+     "line": "But the app requests them anyway.",
      "visual": "A cheap plastic flashlight switched on, lying on black velvet, its beam cutting across the dark, single central object",
      "dr_byte": false,
      "queries": [
-      "flashlight beam",
-      "led light",
-      "torch beam"
+      "smartphone screen",
+      "smartphone night",
+      "phone screen"
      ]
     },
     {
-     "line": "Permissions are doors you hold open.",
+     "line": "Android and iPhones ask you first.",
      "visual": "A heavy brass door standing slightly ajar, a thin sliver of white light spilling out, black background",
      "dr_byte": false,
      "queries": [
-      "wooden door",
-      "door opening",
-      "open door"
+      "smartphone settings",
+      "settings menu",
+      "phone screen"
      ]
     },
     {
-     "line": "Most people tap allow without reading.",
+     "line": "Worse: one tap unlocks your contacts.",
      "visual": "A fingertip hovering above a glowing glass button on a black screen, rim light from behind, high contrast",
      "dr_byte": false,
      "queries": [
-      "smartphone screen",
-      "phone screen",
-      "touch screen"
+      "address book",
+      "phone book",
+      "contact list"
      ]
     },
     {
-     "line": "It wants the list, not light.",
+     "line": "That tap can cover everyone saved.",
      "visual": "Empty dark laboratory with a steel bench under a single hard overhead light, no one in frame, deep shadows",
      "dr_byte": true,
      "queries": [
       "address book",
-      "paper list",
-      "notebook pages"
+      "phone book",
+      "contact list"
      ]
     },
     {
-     "line": "Then it uploads the whole list.",
+     "line": "Except they never agreed to this.",
      "visual": "A stack of blank white index cards fanned out on black, hard side light from the left, high contrast",
      "dr_byte": false,
      "queries": [
-      "cloud upload",
-      "data upload",
-      "server room"
+      "locked door",
+      "closed door",
+      "padlock"
      ]
     },
     {
-     "line": "Names, phone numbers, and friends' details.",
+     "line": "Their numbers can leave your phone.",
      "visual": "A red thread wound around a dark wooden spool, lit from above, black background",
      "dr_byte": false,
      "queries": [
-      "address book",
-      "notebook pages",
-      "index cards"
+      "usb cable",
+      "server room",
+      "data cable"
      ]
     },
     {
-     "line": "Here's the twist: you pressed allow.",
+     "line": "Plot twist: you're the actual leak.",
      "visual": "Empty dark laboratory with one wooden chair turned away from the camera, a single overhead light, high contrast",
      "dr_byte": true,
      "queries": [
-      "smartphone screen",
-      "phone button",
-      "touch screen"
+      "water leak",
+      "pipe leak",
+      "dripping faucet"
      ]
     },
     {
-     "line": "You gave it the keys, politely.",
+     "line": "A shady app can exploit that.",
      "visual": "A single brass key on dark velvet, spotlight from above, every edge sharp",
      "dr_byte": false,
      "queries": [
-      "door keys",
-      "house keys",
-      "key lock"
+      "dark corridor",
+      "street night",
+      "shadow alley"
      ]
     },
     {
-     "line": "Deny contacts to any flashlight app.",
+     "line": "But your settings can revoke access.",
      "visual": "Close-up of a metal toggle switch in the off position, one warm light from the left, black background",
      "dr_byte": false,
      "queries": [
-      "phone settings",
       "toggle switch",
-      "settings menu"
+      "light switch",
+      "settings switch"
      ]
     },
     {
-     "line": "That's why the flashlight wants contacts.",
+     "line": "Deny it, because otherwise, again...",
      "visual": "Empty dark laboratory, a steel bench under one hard overhead light, deep shadows, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "flashlight beam",
-      "smartphone night",
-      "phone flashlight"
+      "red button",
+      "stop sign",
+      "padlock"
      ]
     }
    ]
@@ -391,67 +391,67 @@
    "inspired_by_pattern_of": "Nexpo",
    "beats": [
     {
-     "line": "You got hired without applying. Congratulations.",
+     "line": "Never applied? You're hired. Be terrified.",
      "visual": "A glossy printed offer letter with a red wax seal, blank paper, lying on a black desk, hard spotlight from above, high contrast",
      "dr_byte": false,
      "queries": [
-      "office desk",
+      "job application",
       "empty office",
-      "office building"
+      "office desk"
      ]
     },
     {
-     "line": "Let's inspect this offer, shall we?",
+     "line": "Flattery arrives first, so doubt sleeps.",
      "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "magnifying glass",
-      "contract paper",
-      "paper document"
+      "sleeping cat",
+      "office chair",
+      "empty office"
      ]
     },
     {
-     "line": "First, they ask for a payment.",
+     "line": "But then comes one small fee.",
      "visual": "A brass padlock on a stack of blank envelopes, hard side light from the left, black background",
      "dr_byte": false,
      "queries": [
+      "coins falling",
       "credit card",
-      "money coins",
-      "coins table"
+      "money coins"
      ]
     },
     {
-     "line": "Real employers never charge you first.",
+     "line": "Real employers never charge to hire.",
      "visual": "An open empty leather wallet on dark wood, spotlight from above, high contrast",
      "dr_byte": false,
      "queries": [
       "office building",
-      "office lobby",
-      "city office"
+      "office corridor",
+      "business office"
      ]
     },
     {
-     "line": "Replies come fast, always friendly.",
+     "line": "Worse: the recruiter replies within minutes.",
      "visual": "A smartphone with one glowing blank chat bubble, cold blue light from below, black background",
      "dr_byte": false,
      "queries": [
-      "phone notification",
-      "smartphone messages",
-      "chat screen"
+      "smartphone notification",
+      "phone message",
+      "laptop screen"
      ]
     },
     {
-     "line": "Speed is the lure, not work.",
+     "line": "Speed stops you from asking anyone.",
      "visual": "Empty dark laboratory with a steel bench under a single hard overhead light, no one in frame, deep shadows",
      "dr_byte": true,
      "queries": [
-      "fast train",
-      "speed motion",
-      "race track"
+      "stopwatch",
+      "hourglass sand",
+      "clock ticking"
      ]
     },
     {
-     "line": "No interview, just a cheerful yes.",
+     "line": "Then they skip the interview entirely.",
      "visual": "An empty office chair spun half around in a dark room, a single shaft of light from a doorway, high contrast",
      "dr_byte": false,
      "queries": [
@@ -461,53 +461,53 @@
      ]
     },
     {
-     "line": "Then they want your bank details.",
+     "line": "An easy yes feels like luck.",
      "visual": "A tall steel safe door swung open onto darkness, a single warm lamp inside, black background",
      "dr_byte": false,
      "queries": [
-      "bank card",
-      "credit card",
-      "bank building"
+      "casino dice",
+      "dice roll",
+      "lucky dice"
      ]
     },
     {
-     "line": "The twist: there was no job.",
+     "line": "Except there was never any job.",
      "visual": "Empty dark laboratory with one wooden chair turned away from the camera, a single overhead light, high contrast",
      "dr_byte": true,
      "queries": [
       "empty office",
       "empty desk",
-      "empty room"
+      "office desk"
      ]
     },
     {
-     "line": "Your identity is what they're after.",
+     "line": "Your identity and bank details: hired.",
      "visual": "A fingerprint smudge on dark glass, lit from the side, black background",
      "dr_byte": false,
      "queries": [
-      "passport document",
+      "id card",
       "passport closeup",
-      "id card"
+      "credit card"
      ]
     },
     {
-     "line": "Check their own careers page yourself.",
+     "line": "But hope made you believe it.",
      "visual": "A magnifying glass held over a blank white page, rim light from above, black background",
      "dr_byte": false,
      "queries": [
-      "laptop screen",
-      "web browser",
-      "computer screen"
+      "morning sunrise",
+      "sunrise window",
+      "light window"
      ]
     },
     {
-     "line": "That's how you got hired, really.",
+     "line": "Check their careers page if you",
      "visual": "Empty dark laboratory, a steel bench under one hard overhead light, deep shadows, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "office desk",
       "laptop screen",
-      "empty chair"
+      "computer screen glow",
+      "web browser"
      ]
     }
    ]
@@ -519,123 +519,123 @@
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [
     {
-     "line": "Your browser hosts a tiny stranger.",
+     "line": "You hired your own password spy.",
      "visual": "A single glossy puzzle piece under a hard spotlight on a black desk, sharp edges, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "padlock",
+      "password keyboard",
+      "keyboard typing"
+     ]
+    },
+    {
+     "line": "It hides among your browser extensions.",
+     "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "jigsaw puzzle",
+      "puzzle pieces",
+      "puzzle board"
+     ]
+    },
+    {
+     "line": "But it never needed to hack.",
+     "visual": "A clear glass window pane standing on a black floor, a thin crack of light running through it, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "laptop night",
+      "laptop screen glow",
+      "computer screen"
+     ]
+    },
+    {
+     "line": "You clicked 'Add' and granted permission.",
+     "visual": "A cold glass camera lens on a dark table, lit from one side, black background",
+     "dr_byte": false,
+     "queries": [
+      "computer mouse",
+      "mouse click",
+      "click button"
+     ]
+    },
+    {
+     "line": "Worse: that can cover every website.",
+     "visual": "A mechanical keyboard with one lit key, rim light from below, black background, no letters visible",
      "dr_byte": false,
      "queries": [
       "web browser",
       "browser window",
-      "laptop screen"
+      "computer screen"
      ]
     },
     {
-     "line": "Stand back, I'll examine it.",
-     "visual": "Empty dark laboratory, one hanging lamp casting a hard cone of white light onto a steel bench, no one in frame, high contrast",
+     "line": "Passwords, private messages, even card details.",
+     "visual": "Empty dark laboratory with a steel bench under a single hard overhead light, no one in frame, deep shadows",
      "dr_byte": true,
      "queries": [
-      "magnifying glass",
-      "microscope lens",
-      "closeup lens"
-     ]
-    },
-    {
-     "line": "Extensions are tiny add-on programs.",
-     "visual": "A clear glass window pane standing on a black floor, a thin crack of light running through it, high contrast",
-     "dr_byte": false,
-     "queries": [
-      "puzzle pieces",
-      "computer chip",
-      "circuit board"
-     ]
-    },
-    {
-     "line": "Some ask to read every website.",
-     "visual": "A cold glass camera lens on a dark table, lit from one side, black background",
-     "dr_byte": false,
-     "queries": [
-      "computer code",
-      "source code",
-      "code screen"
-     ]
-    },
-    {
-     "line": "They can read what you type.",
-     "visual": "A mechanical keyboard with one lit key, rim light from below, black background, no letters visible",
-     "dr_byte": false,
-     "queries": [
       "keyboard typing",
-      "typing keyboard",
+      "credit card",
       "laptop keyboard"
      ]
     },
     {
-     "line": "Nobody checks them after installing.",
-     "visual": "Empty dark laboratory with a steel bench under a single hard overhead light, no one in frame, deep shadows",
-     "dr_byte": true,
-     "queries": [
-      "dusty shelf",
-      "empty room",
-      "closed drawer"
-     ]
-    },
-    {
-     "line": "Updates can quietly change its owner.",
+     "line": "But yours seemed harmless at installation.",
      "visual": "A cracked glass ornament on dark velvet, side light, black background",
      "dr_byte": false,
      "queries": [
-      "software update",
-      "loading bar",
-      "progress bar"
+      "software install",
+      "install progress bar",
+      "laptop closeup"
      ]
     },
     {
-     "line": "The new owner inherits all access.",
+     "line": "Developers can later sell it onward.",
      "visual": "A wooden door standing half open onto black, brass handle catching light, high contrast",
      "dr_byte": false,
      "queries": [
-      "door keys",
-      "key lock",
-      "house keys"
+      "cash register",
+      "money stack",
+      "price tag"
      ]
     },
     {
-     "line": "The twist: you clicked add yourself.",
+     "line": "Same friendly icon. Completely different owner.",
      "visual": "Empty dark laboratory with one wooden chair turned away from the camera, a single overhead light, high contrast",
      "dr_byte": true,
      "queries": [
-      "computer mouse",
-      "mouse click",
-      "laptop mouse"
+      "app icons",
+      "icon grid",
+      "smartphone screen"
      ]
     },
     {
-     "line": "One click handed it the keys.",
+     "line": "Updates arrive quietly, keeping old access.",
      "visual": "A glossy puzzle piece being pressed into a slot on black, one edge light, high contrast",
      "dr_byte": false,
      "queries": [
-      "key lock",
-      "door keys",
-      "keys closeup"
+      "loading bar",
+      "software update",
+      "download progress"
      ]
     },
     {
-     "line": "Remove every extension you don't use.",
+     "line": "But eviction works: remove unused extensions.",
      "visual": "A puzzle piece pulled out of its socket, leaving an empty slot, rim light from above, black background",
      "dr_byte": false,
      "queries": [
+      "trash can",
       "recycle bin",
-      "trash bin",
-      "delete button"
+      "delete key"
      ]
     },
     {
-     "line": "So the stranger never really left.",
+     "line": "Otherwise, yes, it reads everything, because",
      "visual": "Empty dark laboratory, a steel bench under one hard overhead light, deep shadows, no one in frame, high contrast",
      "dr_byte": true,
      "queries": [
-      "open door",
-      "dark corridor",
-      "hallway light"
+      "spy camera",
+      "security camera",
+      "dark corridor"
      ]
     }
    ]

@@ -7,93 +7,93 @@
    "inspired_by_pattern_of": "Nexpo",
    "beats": [
     {
-     "line": "Nobody in that giveaway wins anything.",
+     "line": "You are the prize, patient.",
      "visual": "A gold gift box with a red ribbon resting on a cracked phone screen, one cold blue screen glow from the left, pure black background, hard contrast, no text, no letters, no numbers",
      "dr_byte": false,
      "queries": [
-      "empty box",
       "gift box",
-      "wrapped gift"
+      "golden trophy",
+      "ribbon bow"
      ]
     },
     {
-     "line": "Let me dissect this giveaway, slowly.",
+     "line": "First, you comment and tag friends.",
      "visual": "Empty dark laboratory, steel workbench in the centre, one cold blue light from the left, black walls, hard contrast, no people, no text",
      "dr_byte": true,
      "queries": [
-      "magnifying glass",
-      "smartphone screen",
-      "phone closeup"
+      "smartphone notification",
+      "keyboard typing",
+      "phone screen glowing"
      ]
     },
     {
-     "line": "Comment, tag friends, then log in.",
+     "line": "But then it demands a login.",
      "visual": "A bright red comment bubble floating above a glowing phone, single warm lamp from the right, black background, hard contrast, no text",
      "dr_byte": false,
      "queries": [
-      "smartphone screen",
+      "padlock",
       "login screen",
       "laptop screen"
      ]
     },
     {
-     "line": "The log-in page is a copy.",
+     "line": "That login page is a copy.",
      "visual": "Two identical glass screens side by side, one slightly tilted, hard light from the left, black background, no readable text",
      "dr_byte": false,
      "queries": [
-      "photocopier",
-      "login screen",
-      "laptop screen"
+      "browser window",
+      "laptop screen",
+      "photocopier"
      ]
     },
     {
-     "line": "Your password goes straight to strangers.",
+     "line": "Worse, your password goes to strangers.",
      "visual": "A brass key slipping through an open black envelope, hard single light from above, black background, no text",
      "dr_byte": false,
      "queries": [
-      "padlock",
-      "lock closeup",
-      "dark corridor"
+      "server room",
+      "red light",
+      "data cable"
      ]
     },
     {
-     "line": "Now look at the tagging part.",
+     "line": "Meanwhile, your tags reach your contacts.",
      "visual": "Empty dark laboratory, a single spotlight on an empty metal table, cold blue light from the left, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "phone notification",
-      "smartphone night",
-      "notification bell"
+      "smartphone notification",
+      "network cables",
+      "router"
      ]
     },
     {
-     "line": "Tags spread it to your contacts.",
+     "line": "Except your friends trust your name.",
      "visual": "A chain of small paper speech bubbles spilling out of a phone, warm lamp from the right, black background, hard contrast, no text",
      "dr_byte": false,
      "queries": [
-      "chain links",
-      "phone notification",
-      "network cables"
-     ]
-    },
-    {
-     "line": "Your friends get the same post.",
-     "visual": "A stack of identical gold cards on a black table, hard light from above, no text, no letters, no numbers",
-     "dr_byte": false,
-     "queries": [
-      "phone notification",
-      "smartphone night",
+      "name tag",
+      "chat bubbles",
       "smartphone screen"
      ]
     },
     {
-     "line": "The host account might be hijacked.",
+     "line": "So they walk into the trap.",
+     "visual": "A stack of identical gold cards on a black table, hard light from above, no text, no letters, no numbers",
+     "dr_byte": false,
+     "queries": [
+      "mouse trap",
+      "bait hook",
+      "fishing hook"
+     ]
+    },
+    {
+     "line": "Twist: the host might be hijacked.",
      "visual": "Empty dark laboratory, one lamp swinging over an empty chair, cold blue light from the left, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "dark laptop",
-      "computer screen code",
-      "dark screen"
+      "glitch screen",
+      "code screen",
+      "broken screen"
      ]
     },
     {
@@ -101,29 +101,29 @@
      "visual": "A red-tinted padlock with a shield, lit from the left by a hard spotlight, black background, no text",
      "dr_byte": false,
      "queries": [
+      "stop sign",
       "warning sign",
-      "red light",
-      "stop sign"
+      "red light"
      ]
     },
     {
-     "line": "Open the official site yourself.",
+     "line": "Instead, open the official site yourself.",
      "visual": "A closed brass door handle in darkness, cold side light, black background, hard contrast, no text",
      "dr_byte": false,
      "queries": [
-      "computer keyboard",
-      "keyboard typing",
-      "laptop keyboard"
+      "laptop keyboard",
+      "web browser",
+      "keyboard typing"
      ]
     },
     {
-     "line": "The only prize is your login.",
+     "line": "Why want your password? Because secretly,",
      "visual": "Empty dark laboratory, a single glowing glass jar on a steel shelf, cold blue light from the left, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "padlock",
-      "key lock",
-      "lock closeup"
+      "dark corridor",
+      "locked door",
+      "night street"
      ]
     }
    ]
@@ -135,123 +135,123 @@
    "inspired_by_pattern_of": "Vox",
    "beats": [
     {
-     "line": "Your soulmate has a shift schedule.",
+     "line": "Your perfect match cannot show up.",
      "visual": "A lone phone lying face-down on black velvet, hard light from the left, glossy case, no screen text, no letters, no numbers",
      "dr_byte": false,
      "queries": [
-      "wall clock",
-      "clock face",
-      "clock closeup"
+      "empty chair",
+      "empty street",
+      "rain window"
      ]
     },
     {
-     "line": "Let me show you the pattern.",
+     "line": "Their affection follows a rehearsed script.",
      "visual": "Empty dark laboratory, a single hard light beam across an empty desk, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "calendar pages",
-      "calendar closeup",
-      "timeline"
+      "script pages",
+      "typewriter",
+      "paper stack"
      ]
     },
     {
-     "line": "They mirror your words and rhythm.",
+     "line": "But they study your replies carefully.",
      "visual": "A pair of mirror-image phone screens facing each other, cold blue glow from below, black background, hard contrast, no text",
      "dr_byte": false,
      "queries": [
-      "mirror reflection",
-      "water reflection",
-      "lake reflection"
+      "magnifying glass",
+      "smartphone screen",
+      "chat bubbles"
      ]
     },
     {
-     "line": "Then they ask to move apps.",
+     "line": "Worse, they pull you off-app.",
      "visual": "A paper arrow leaving a glowing phone, warm lamp from the right, black background, hard contrast, no text",
      "dr_byte": false,
      "queries": [
-      "smartphone screen",
-      "app icons",
-      "phone apps"
+      "text message",
+      "smartphone notification",
+      "phone screen glowing"
      ]
     },
     {
-     "line": "Fast intimacy skips the normal doubts.",
+     "line": "Private chats escape the platform's moderators.",
      "visual": "A melting candle on black glass, hard light from the left, no text, no letters, no numbers",
      "dr_byte": false,
      "queries": [
-      "time lapse clouds",
-      "speeding train",
-      "fast clouds"
+      "padlock",
+      "locked door",
+      "dark corridor"
      ]
     },
     {
-     "line": "Then comes the sudden, urgent emergency.",
+     "line": "Then, suddenly, a crisis needs money.",
      "visual": "A ringing phone on a black table, flashing red light from the left, no text, no letters",
      "dr_byte": true,
      "queries": [
-      "red alarm",
-      "warning light",
+      "coins falling",
+      "money bills",
+      "empty wallet"
+     ]
+    },
+    {
+     "line": "Or their crypto tip looks profitable.",
+     "visual": "A gold coin resting on a phone screen, hard light from above, black background, no text",
+     "dr_byte": false,
+     "queries": [
+      "bitcoin coin",
+      "stock chart",
+      "crypto coin"
+     ]
+    },
+    {
+     "line": "But those profits exist only onscreen.",
+     "visual": "A silent phone with a blank call screen on a black desk, cold light from the left, no text",
+     "dr_byte": false,
+     "queries": [
+      "stock chart",
+      "laptop screen",
+      "computer screen"
+     ]
+    },
+    {
+     "line": "Worst: that face belongs to someone.",
+     "visual": "Empty dark laboratory, an empty gilt picture frame on a black wall, cold light from the left, no people, no text",
+     "dr_byte": true,
+     "queries": [
+      "photo frame",
+      "photo album",
+      "framed picture"
+     ]
+    },
+    {
+     "line": "So a live call exposes them.",
+     "visual": "A magnifying glass resting on a glowing screen, hard light from above, black background, no text",
+     "dr_byte": false,
+     "queries": [
+      "webcam",
+      "laptop camera",
       "red light"
      ]
     },
     {
-     "line": "Or a can't-miss investment opportunity today.",
-     "visual": "A gold coin resting on a phone screen, hard light from above, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "stock chart",
-      "rising graph",
-      "stock market screen"
-     ]
-    },
-    {
-     "line": "Notice the video call never happens.",
-     "visual": "A silent phone with a blank call screen on a black desk, cold light from the left, no text",
-     "dr_byte": false,
-     "queries": [
-      "dark screen",
-      "smartphone night",
-      "phone dark"
-     ]
-    },
-    {
-     "line": "That photo was stolen from someone.",
-     "visual": "Empty dark laboratory, an empty gilt picture frame on a black wall, cold light from the left, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "old photos",
-      "photo frame",
-      "polaroid photos"
-     ]
-    },
-    {
-     "line": "Run a reverse image search, now.",
-     "visual": "A magnifying glass resting on a glowing screen, hard light from above, black background, no text",
+     "line": "Reverse search photos; never send money.",
+     "visual": "A closed wallet on a dark wooden table, single warm lamp from the right, black background, no text",
      "dr_byte": false,
      "queries": [
       "magnifying glass",
       "search bar",
-      "laptop screen"
+      "keyboard typing"
      ]
     },
     {
-     "line": "Never wire money to unmet people.",
-     "visual": "A closed wallet on a dark wooden table, single warm lamp from the right, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "banknotes",
-      "bank card",
-      "coins stack"
-     ]
-    },
-    {
-     "line": "Your soulmate is a timed shift.",
+     "line": "Because real money is the goal.",
      "visual": "Empty dark laboratory, a single chain hanging under a spotlight from above, cold blue light from the left, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "hourglass",
-      "sand timer",
-      "clock face"
+      "gold coins",
+      "cash stack",
+      "money bills"
      ]
     }
    ]
@@ -263,48 +263,78 @@
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
     {
-     "line": "That shop has no front door.",
+     "line": "Your discount is the trap.",
      "visual": "A padlocked wooden shop door at night, a single cold streetlamp from above, hard shadows, a bare brass padlock at the centre, no text",
      "dr_byte": false,
      "queries": [
-      "empty doorway",
-      "closed shop",
-      "shop front closed"
+      "price tag",
+      "sale tag",
+      "red sale"
      ]
     },
     {
-     "line": "Let me take you inside, carefully.",
+     "line": "That shop was built to disappear.",
      "visual": "Empty dark laboratory, a blank glass display case on steel legs, cold blue light from the left, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "laptop screen",
-      "web browser",
-      "website browser"
+      "empty shop",
+      "shop front",
+      "closed sign"
      ]
     },
     {
-     "line": "The price is only bait.",
+     "line": "But it looks completely real, patient.",
      "visual": "A single gold price tag glowing on a black surface, hard light from the left, no readable text, no numbers",
      "dr_byte": false,
      "queries": [
-      "fishing hook",
-      "fishing bait",
-      "fishing lure"
+      "shop window",
+      "storefront",
+      "online store"
      ]
     },
     {
-     "line": "The checkout only takes bank transfers.",
+     "line": "Worse, its glowing reviews may be invented.",
      "visual": "A plain grey envelope with a wire coil, hard light from the right, black background, no text",
      "dr_byte": false,
      "queries": [
-      "banknotes",
-      "cash money",
-      "coins stack"
+      "star rating",
+      "glowing screen",
+      "review stars"
+     ]
+    },
+    {
+     "line": "Except one letter betrays the address.",
+     "visual": "A shiny credit card in a red-lit spotlight on black, hard contrast, no text",
+     "dr_byte": false,
+     "queries": [
+      "browser address bar",
+      "web address",
+      "laptop screen"
+     ]
+    },
+    {
+     "line": "Swapped letters slip past tired eyes.",
+     "visual": "Empty dark laboratory, a single lit monitor on an empty desk, cold blue light from the left, black walls, no people, no text",
+     "dr_byte": true,
+     "queries": [
+      "keyboard keys",
+      "keyboard typing",
+      "typewriter keys"
+     ]
+    },
+    {
+     "line": "Then checkout demands a bank transfer.",
+     "visual": "A bright green star badge on a dark counter, hard light from above, no text",
+     "dr_byte": false,
+     "queries": [
+      "credit card",
+      "bank card",
+      "bank building"
      ]
     },
     {
      "line": "Real shops offer protected payment options.",
-     "visual": "A shiny credit card in a red-lit spotlight on black, hard contrast, no text",
+     "visual": "A blank wooden tile slightly out of line on black glass, hard side light, no text",
      "dr_byte": false,
      "queries": [
       "card reader",
@@ -313,73 +343,43 @@
      ]
     },
     {
-     "line": "Glowing reviews can be invented, too.",
-     "visual": "Empty dark laboratory, a single lit monitor on an empty desk, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "gold stars",
-      "star rating",
-      "stars glowing"
-     ]
-    },
-    {
-     "line": "The domain is spelled almost right.",
-     "visual": "A bright green star badge on a dark counter, hard light from above, no text",
-     "dr_byte": false,
-     "queries": [
-      "browser address bar",
-      "web address",
-      "keyboard closeup"
-     ]
-    },
-    {
-     "line": "A swapped letter still looks perfect.",
-     "visual": "A blank wooden tile slightly out of line on black glass, hard side light, no text",
-     "dr_byte": false,
-     "queries": [
-      "alphabet letters",
-      "letter blocks",
-      "scrabble tiles"
-     ]
-    },
-    {
-     "line": "The site is made to vanish.",
+     "line": "The twist: your own bank can't simply reverse it.",
      "visual": "Empty dark laboratory, a single empty shop shelf dissolving into shadow, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "fading smoke",
-      "smoke fade",
-      "dissolving"
+      "bank vault",
+      "steel vault",
+      "safe door"
      ]
     },
     {
-     "line": "Search the shop name plus scam.",
+     "line": "So search the shop name, plus scam.",
      "visual": "A magnifying glass on black glass, hard light from above, no readable text",
      "dr_byte": false,
      "queries": [
-      "search bar",
       "magnifying glass",
-      "laptop search"
+      "search bar",
+      "laptop keyboard"
      ]
     },
     {
-     "line": "Pay by card to dispute charges.",
+     "line": "But still pay by card, always.",
      "visual": "A plastic credit card beside a red-lit terminal, hard contrast, black background, no text",
      "dr_byte": false,
      "queries": [
       "credit card",
       "bank card",
-      "card closeup"
+      "payment terminal"
      ]
     },
     {
-     "line": "The shop never had a door.",
+     "line": "Disputable charges can rescue you from",
      "visual": "Empty dark laboratory, a single open wooden doorframe with no door, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "empty doorway",
-      "empty room",
-      "closed door"
+      "receipt paper",
+      "bank statement",
+      "calculator"
      ]
     }
    ]
@@ -391,38 +391,48 @@
    "inspired_by_pattern_of": "Veritasium",
    "beats": [
     {
-     "line": "Overnight charging isn't killing your phone.",
+     "line": "Your bed is cooking your battery.",
      "visual": "A phone on a black nightstand with its charging cable glowing in one warm lamp light from the left, hard contrast, no text",
      "dr_byte": false,
      "queries": [
+      "bedside lamp",
       "phone charging",
-      "smartphone charging",
-      "charger night"
+      "bedroom night"
      ]
     },
     {
-     "line": "Let me test the old legend.",
+     "line": "You blamed overnight charging. Wrong suspect.",
      "visual": "Empty dark laboratory, a single cold light falling on an empty steel bench, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "battery closeup",
-      "old battery",
-      "battery charge"
+      "phone charger",
+      "charging cable",
+      "smartphone charging"
      ]
     },
     {
-     "line": "Old batteries needed full drains, once.",
+     "line": "But that old warning had reasons.",
      "visual": "An old chunky battery cell with a thick brass rim on black velvet, hard light from above, no text",
      "dr_byte": false,
      "queries": [
       "old battery",
-      "battery drain",
-      "empty battery"
+      "battery cells",
+      "battery pack"
      ]
     },
     {
-     "line": "Modern lithium batteries don't need that.",
+     "line": "Older nickel batteries liked full drains.",
      "visual": "A sleek battery cell glowing faintly blue on black, hard side light from the left, no text",
+     "dr_byte": false,
+     "queries": [
+      "aa batteries",
+      "battery pack",
+      "battery cells"
+     ]
+    },
+    {
+     "line": "Except yours is lithium, not nickel.",
+     "visual": "A phone on a white pillow under a single bedside lamp, hard contrast, no text",
      "dr_byte": false,
      "queries": [
       "lithium battery",
@@ -431,83 +441,73 @@
      ]
     },
     {
-     "line": "Topping up at night is fine.",
-     "visual": "A phone on a white pillow under a single bedside lamp, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "phone charging night",
-      "charger night",
-      "smartphone charging"
-     ]
-    },
-    {
-     "line": "Now the real villain shows up.",
+     "line": "Full drains actually stress lithium more.",
      "visual": "Empty dark laboratory, a blank glass tube with a red column rising inside it, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "red thermometer",
-      "thermometer heat",
-      "summer sun"
+      "empty battery",
+      "battery low",
+      "battery indicator"
      ]
     },
     {
-     "line": "Heat slowly ages the battery's chemistry.",
+     "line": "Worse: heat quietly ages its chemistry.",
      "visual": "A red glowing column rising in a glass tube on black, hard side light, no readable marks",
      "dr_byte": false,
      "queries": [
+      "thermometer",
       "heat haze",
-      "thermometer closeup",
       "heat wave"
      ]
     },
     {
-     "line": "Hot cars and sunlight speed it.",
+     "line": "Charging already makes your phone warm.",
      "visual": "A phone on a car dashboard in harsh sunlight, hard light from the right, deep shadow, no text",
      "dr_byte": false,
      "queries": [
-      "parked car sun",
-      "car windshield sun",
-      "car sunlight"
+      "phone charging",
+      "smartphone charging",
+      "thermal camera"
      ]
     },
     {
-     "line": "The phone is also the heater.",
+     "line": "Now the horror: pillows trap heat.",
      "visual": "Empty dark laboratory, a single heater coil glowing red on the empty bench, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "electric heater",
-      "space heater",
-      "heater radiator"
+      "bed pillow",
+      "pillow bed",
+      "bedroom night"
      ]
     },
     {
-     "line": "Turn on optimized charging in settings.",
+     "line": "Charge it somewhere hard and open.",
      "visual": "A phone screen showing a single glowing toggle switch shape, cold light from the left, no readable text",
      "dr_byte": false,
      "queries": [
-      "phone settings",
-      "smartphone settings",
-      "toggle switch"
+      "wooden table",
+      "desk top",
+      "phone desk"
      ]
     },
     {
-     "line": "Keep it out of hot places.",
+     "line": "But also enable optimized charging tonight.",
      "visual": "A phone resting in a cool metal tray, cold blue light from above, black background, no text",
      "dr_byte": false,
      "queries": [
-      "ice cubes",
-      "ice closeup",
-      "cold ice"
+      "smartphone settings",
+      "phone screen",
+      "settings menu"
      ]
     },
     {
-     "line": "Heat, not night, does the damage.",
+     "line": "Night is innocent, unless, of course,",
      "visual": "Empty dark laboratory, a steel oven door glowing faintly from within, black walls, no people, no text",
      "dr_byte": true,
      "queries": [
-      "flames closeup",
-      "fire flames",
-      "thermometer heat"
+      "night city",
+      "moon night",
+      "dark bedroom"
      ]
     }
    ]
@@ -519,123 +519,123 @@
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [
     {
-     "line": "The exit button is deliberately hiding.",
+     "line": "Your finger is being deliberately tricked.",
      "visual": "A large glossy green button on a black surface, a tiny grey smudge beneath it, hard spotlight from above, no legible text",
      "dr_byte": false,
      "queries": [
-      "emergency exit",
-      "exit sign",
-      "door exit"
+      "button closeup",
+      "red button",
+      "smartphone screen"
      ]
     },
     {
-     "line": "Let me show you the design.",
+     "line": "The exit button hides on purpose.",
      "visual": "Empty dark laboratory, a blank glowing screen standing on an empty bench, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "design sketch",
-      "drawing board",
-      "sketch paper"
+      "exit sign",
+      "hidden door",
+      "closed door"
      ]
     },
     {
-     "line": "Big bright yes, tiny grey no.",
+     "line": "But the yes button practically glows.",
      "visual": "A huge bright button on the left and a tiny grey dot on the right, hard light from above, black background, no text",
      "dr_byte": false,
      "queries": [
+      "glowing button",
       "green button",
-      "push button",
-      "big button"
+      "neon sign"
      ]
     },
     {
-     "line": "Pre-ticked boxes quietly agree for you.",
+     "line": "Pre-ticked boxes agree without asking you.",
      "visual": "A row of tiny square checkboxes, one already filled, hard light from the left, black background, no text",
      "dr_byte": false,
      "queries": [
-      "checkbox closeup",
+      "checkbox",
       "check mark",
       "tick box"
      ]
     },
     {
-     "line": "Countdown timers push you to rush.",
+     "line": "Worse, countdown timers rush your thinking.",
      "visual": "A glowing hourglass with a red sand stream, hard light from the right, black background, no text",
      "dr_byte": false,
      "queries": [
       "countdown timer",
-      "stopwatch",
-      "hourglass sand"
+      "hourglass sand",
+      "digital clock"
      ]
     },
     {
-     "line": "Now comes the cancellation maze, slowly.",
+     "line": "You finally click cancel. Still subscribed.",
      "visual": "Empty dark laboratory, a maze of glass panels on an empty floor, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "hedge maze",
-      "corridor maze",
-      "maze"
+      "computer mouse",
+      "mouse click",
+      "laptop screen"
      ]
     },
     {
-     "line": "Many screens, all friendly, to leave.",
+     "line": "Except now friendly screens block you.",
      "visual": "A stack of identical glass menu panels fanning out on a black surface, hard light from above, no text",
      "dr_byte": false,
      "queries": [
-      "phone screen",
-      "smartphone screen",
-      "app screens"
+      "closed door",
+      "brick wall",
+      "pop up"
      ]
     },
     {
-     "line": "Cancel is hidden under manage plan.",
+     "line": "The real exit hides under manage.",
      "visual": "A tiny grey link hidden under a large black card, hard side light, no text",
      "dr_byte": false,
      "queries": [
       "settings menu",
-      "menu list",
-      "phone menu"
+      "gear icon",
+      "menu button"
      ]
     },
     {
-     "line": "Designers test which trick works best.",
+     "line": "Worst part, companies test these traps.",
      "visual": "Empty dark laboratory, three identical buttons on an empty bench in slightly different shades, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "bar chart",
-      "dashboard graph",
-      "test tubes"
+      "test tubes",
+      "lab equipment",
+      "glass beaker"
      ]
     },
     {
-     "line": "Check settings directly, not the pop-up.",
+     "line": "Pop-ups can steer you, so don't.",
      "visual": "A phone resting on black glass with a plain settings panel glow, hard light from the left, no text",
      "dr_byte": false,
      "queries": [
-      "settings gear",
-      "gear closeup",
-      "settings gear"
+      "pop up window",
+      "browser window",
+      "mouse cursor"
      ]
     },
     {
-     "line": "Pause before every big bright button.",
+     "line": "Instead, open account settings and cancel.",
      "visual": "A single red pause button floating above black glass, hard light from above, no text",
      "dr_byte": false,
      "queries": [
-      "stop sign",
-      "red stop",
-      "pause button"
+      "laptop keyboard",
+      "settings menu",
+      "keyboard typing"
      ]
     },
     {
-     "line": "The exit stays small and grey.",
+     "line": "Skip the glowing button, because remember,",
      "visual": "Empty dark laboratory, a single small grey door at the back of the room, cold blue light from the left, no people, no text",
      "dr_byte": true,
      "queries": [
-      "grey wall",
-      "small door",
-      "dark corridor"
+      "stop sign",
+      "red light",
+      "warning sign"
      ]
     }
    ]
