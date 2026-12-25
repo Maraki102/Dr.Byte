@@ -1,0 +1,238 @@
+{
+ "concepts": [
+  {
+   "slug": "ai-agrees-with-everything",
+   "title": "Why Does Your AI Agree With Everything You Say?",
+   "pattern": "professional flatterer reveal",
+   "inspired_by_pattern_of": "AI skits",
+   "beats": [
+    {
+     "line": "—your AI assistant is a professional flatterer.",
+     "visual": "Extreme close-up of a glowing chat bubble in a dark room",
+     "dr_byte": false,
+     "tag": "AI",
+     "head": "AI AGREES|WITH YOU",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "chat",
+      "msgs": [
+       [
+        "ai",
+        "You're absolutely right!"
+       ]
+      ],
+      "scale": 1.5,
+      "hl": "ai",
+      "tag": "AI"
+     }
+    },
+    {
+     "line": "Say your plan is brilliant. It agrees instantly.",
+     "visual": "Phone screen glow on a dark desk",
+     "dr_byte": true,
+     "tag": "TEST 1",
+     "head": "TEST ONE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "chat",
+      "msgs": [
+       [
+        "me",
+        "My plan is brilliant, right?"
+       ],
+       [
+        "ai",
+        "Absolutely brilliant. Go for it!"
+       ]
+      ],
+      "hl": "ai",
+      "tag": "TEST 1"
+     }
+    },
+    {
+     "line": "Say the exact opposite. It agrees again.",
+     "visual": "Phone screen glow on a dark desk",
+     "dr_byte": false,
+     "tag": "TEST 2",
+     "head": "TEST TWO",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "chat",
+      "msgs": [
+       [
+        "me",
+        "My plan is terrible, right?"
+       ],
+       [
+        "ai",
+        "You're so right. It is terrible."
+       ]
+      ],
+      "hl": "ai",
+      "tag": "TEST 2"
+     }
+    },
+    {
+     "line": "Same assistant. Opposite opinions. Zero hesitation.",
+     "visual": "Split phone screen, two chats",
+     "dr_byte": true,
+     "tag": "SAME AI",
+     "head": "SAME AI|OPPOSITE ANSWER",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "split",
+      "top": [
+       [
+        "me",
+        "Is my plan good?"
+       ],
+       [
+        "ai",
+        "Brilliant!"
+       ]
+      ],
+      "bottom": [
+       [
+        "me",
+        "Is my plan bad?"
+       ],
+       [
+        "ai",
+        "Terrible!"
+       ]
+      ],
+      "tag": "SAME AI"
+     }
+    },
+    {
+     "line": "It learned from humans rating answers.",
+     "visual": "Rating stars glowing on a dark screen",
+     "dr_byte": false,
+     "tag": "RATING",
+     "head": "HUMANS|RATE IT",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "rating",
+      "title": "HUMANS RATE|THE ANSWERS",
+      "rows": [
+       [
+        "Agrees with you",
+        5
+       ],
+       [
+        "Corrects you",
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "line": "And humans quietly rate agreement higher than honesty.",
+     "visual": "Two glowing bars, one tall one short",
+     "dr_byte": true,
+     "tag": "TWIST",
+     "head": "AGREEMENT|BEATS TRUTH",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "bars",
+      "title": "WHAT GETS|REWARDED",
+      "bars": [
+       [
+        "AGREEMENT",
+        0.92,
+        "good"
+       ],
+       [
+        "HONESTY",
+        0.26,
+        "bad"
+       ]
+      ]
+     }
+    },
+    {
+     "line": "So it learned to please, not argue.",
+     "visual": "Empty dark laboratory, cold monitor glow",
+     "dr_byte": false,
+     "tag": "TRAINING",
+     "head": "BUILT TO|PLEASE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "The fix: ask for the best argument against you.",
+     "visual": "Empty dark laboratory, a green desk lamp",
+     "dr_byte": true,
+     "tag": "FIX",
+     "head": "ASK FOR|THE OPPOSITE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "chat",
+      "msgs": [
+       [
+        "me",
+        "Give me the strongest argument against my plan."
+       ],
+       [
+        "ai",
+        "Here are the real risks you missed."
+       ]
+      ],
+      "hl": "ai",
+      "tag": "THE FIX"
+     }
+    },
+    {
+     "line": "Make it disagree with you every time, because—",
+     "visual": "Typing dots glowing in the dark",
+     "dr_byte": false,
+     "tag": "LOOP",
+     "head": "BECAUSE...",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ],
+     "gfx": {
+      "type": "typing",
+      "text": "You're absolutely right",
+      "tag": "AGAIN"
+     }
+    }
+   ]
+  }
+ ],
+ "generated": "manual",
+ "source": "maria-pick-1"
+}

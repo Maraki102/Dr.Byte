@@ -45,6 +45,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from assemble_video import dur, ensure_logo, look, motion  # noqa: E402
 from cine_sfx import ensure_sfx  # noqa: E402
 import dr_alive  # noqa: E402
+import gfx_scenes  # noqa: E402  (own graphics: chat screens, bars, ratings)
 import viral_template as vt  # noqa: E402  (the locked Viral Template, Maria 25.12.2026)
 
 W, H, FPS = 1080, 1920, 30
@@ -608,13 +609,20 @@ def main() -> None:
         if a.cards and not a.stock:
             parts = []
             for k, b in enumerate(beats):
-                png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
+                if b.get("gfx"):   # own graphics for this beat (chat screen, bars, ratings) instead of a headline card
+                    png = gfx_scenes.render(b["gfx"], d / f"gfx_{k:02d}.png", k, n, red=(k + 1) in TWIST_BEATS)
+                else:
+                    png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
                 parts.append(card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"]))
         elif a.stock:
             used, cache = set(), work / "stock"
             cache.mkdir(exist_ok=True)
             parts = []
             for k, b in enumerate(beats):
+                if b.get("gfx"):   # own graphics beat: no stock footage needed
+                    png = gfx_scenes.render(b["gfx"], d / f"gfx_{k:02d}.png", k, n, red=(k + 1) in TWIST_BEATS)
+                    parts.append(card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"]))
+                    continue
                 if a.cards and (k + 1) in TWIST_BEATS:   # mixed style: red headline card on every twist beat, real footage between
                     png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
                     parts.append(card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"]))
