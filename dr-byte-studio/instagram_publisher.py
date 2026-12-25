@@ -89,10 +89,14 @@ def cmd_prepare(a) -> int:
         when = slots[i] if a.times else (yt.get(m["file"], {}).get("publishAt") or slots[i])
         if m["file"] + when in have:
             continue
-        try:
-            e = prepare(out / m["file"], m["description"], when)
-        except Exception as exc:
-            print(f"Instagram prepare failed for {m['file']}: {exc}")
+        e = None
+        for attempt in (1, 2, 3):
+            try:
+                e = prepare(out / m["file"], m["description"], when)
+                break
+            except Exception as exc:
+                print(f"Instagram prepare failed for {m['file']} (try {attempt}): {exc}")
+        if e is None:
             rc = 3
             continue
         q.append(e)
