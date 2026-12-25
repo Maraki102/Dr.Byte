@@ -254,7 +254,7 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
             "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
             "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n"
-            "Style: Hook,DejaVu Sans,118,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,3,5,70,70,0,1\n\n"
+            "Style: Hook,DejaVu Sans,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,-1,0,0,0,100,100,0,0,1,5,4,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     lines = []
     if hook_text and hook_end > 0.3:   # big hook title over the very first frame, in sync with the first spoken line
@@ -262,8 +262,13 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
     for n, ck in enumerate(chunks):
         start = ck[0]["t"]
         end = chunks[n + 1][0]["t"] if n + 1 < len(chunks) else min(ck[-1]["t"] + ck[-1]["d"] + 0.15, total)
-        text = " ".join(x["w"].upper() for x in ck)
-        lines.append(f"Dialogue: 0,{ass_time(start)},{ass_time(max(end, start + 0.1))},Cap,,0,0,0,,{{\\fad(60,60)}}{text}")
+        for i, x in enumerate(ck):   # the spoken word turns yellow and pops a little, the rest stays white
+            ws = x["t"]
+            we = ck[i + 1]["t"] if i + 1 < len(ck) else max(end, ws + 0.1)
+            text = " ".join((f"{{\\c&H00E5FF&\\fscx110\\fscy110}}{y['w'].upper()}{{\\c&HFFFFFF&\\fscx100\\fscy100}}" if j == i
+                             else y["w"].upper()) for j, y in enumerate(ck))
+            fade = "{\\fad(60,0)}" if i == 0 else ""
+            lines.append(f"Dialogue: 0,{ass_time(ws)},{ass_time(max(we, ws + 0.08))},Cap,,0,0,0,,{fade}{text}")
     out.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
 
