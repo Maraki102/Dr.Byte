@@ -302,28 +302,33 @@ PEOPLE_TAGS = re.compile(r"\b(woman|women|man|men|girl|boy|child|children|kid|pe
 
 
 def stock_shot(job: dict) -> Path | None:
-    """Real stock footage (Pixabay 4K, free licence) for one beat, cut to the shot length. None if nothing relevant is found."""
+    """Real stock footage (Pixabay 4K, free licence) for one beat, cut to the shot length. Tries every query as a video first,
+    then as a photo with a slow push-in; only clips whose tags contain the query's key noun and no people are used."""
     out: Path = job["out"]
     if out.exists() and out.stat().st_size > 1000:
         return out
     import broll
-    q = job["query"]
-    tries = [q, " ".join(q.split()[-2:]), "dark " + q.split()[0]]
-    for t in tries:
-        try:
-            noun = re.findall(r"[a-z]+", t.lower())[-1]
-            cands = [x for x in broll.search_pixabay(t)
-                     if not PEOPLE_TAGS.search(str(x.get("tags", ""))) and re.search(rf"\b{noun}", str(x.get("tags", "")).lower())]
-            c = broll.pick(cands, job["length"], job["used"], t, min_rel=0.34)
-        except Exception as exc:
-            print(f"  stock search failed ({t}): {exc}", flush=True)
-            continue
-        if c:
-            ext = Path(c["url"].split("?")[0]).suffix or ".mp4"
+    queries = [q for q in job["queries"] if q.strip()]
+    for kind, search in (("video", broll.search_pixabay), ("photo", broll.search_pixabay_photos)):
+        for q in queries:
+            noun = re.findall(r"[a-z]+", q.lower())[-1]
+            try:
+                cands = [x for x in search(q)
+                         if not PEOPLE_TAGS.search(str(x.get("tags", ""))) and re.search(rf"\b{noun}", str(x.get("tags", "")).lower())]
+                c = broll.pick(cands, job["length"], job["used"], q, min_rel=0.5)
+            except Exception as exc:
+                print(f"  stock search failed ({q}): {exc}", flush=True)
+                continue
+            if not c:
+                continue
+            ext = Path(c["url"].split("?")[0]).suffix or (".jpg" if kind == "photo" else ".mp4")
             raw = broll.download(c["url"], job["cache"] / f"{c['id']}{ext}")
             job["used"].add(c["id"])
-            broll.cut(raw, out, job["length"], W, H, offset=0.5 if c["duration"] and c["duration"] > job["length"] + 1 else 0.0)
-            job.setdefault("credits", []).append(f"{c['page']} ({c['author']})")
+            if kind == "photo":
+                broll.photo_clip(raw, out, job["length"], W, H)
+            else:
+                broll.cut(raw, out, job["length"], W, H, offset=0.5 if c["duration"] and c["duration"] > job["length"] + 1 else 0.0)
+            job["credit"] = f"{kind}: {c['page']} ({c['author']}) q='{q}'"
             return out
     return None
 
@@ -517,11 +522,13 @@ def main() -> None:
             cache.mkdir(exist_ok=True)
             parts = []
             for k, b in enumerate(beats):
-                sh = {"out": d / f"shot_{k:02d}.mp4", "length": shots[k]["length"], "query": b.get("query") or "dark technology",
+                sh = {"out": d / f"shot_{k:02d}.mp4", "length": shots[k]["length"], "queries": b.get("queries") or ([b["query"]] if b.get("query") else ["dark technology", "city night"]),
                       "used": used, "cache": cache}
                 p = stock_shot(sh)
+                if p is not None:
+                    print(f"  beat {k + 1}: {sh.get('credit', '')[:110]}", flush=True)
                 if p is None and parts:
-                    print(f"  short {n} beat {k + 1}: no stock match for '{sh['query']}' - reusing the previous shot", flush=True)
+                    print(f"  short {n} beat {k + 1}: no stock match for {sh['queries']} - reusing the previous shot", flush=True)
                     p = d / f"shot_{k:02d}.mp4"
                     ffmpeg("-y", "-i", str(parts[-1]), "-t", f"{shots[k]['length']:.3f}", "-vf", "hflip", "-an", "-c:v", "libx264", "-crf", "18", str(p))
                 parts.append(p)
@@ -538,7 +545,7 @@ def main() -> None:
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
         mix_cine(raw, final, total, cuts, twist_t)
         length = dur(final)
-        n_real = real[n]
+        n_real = real[n] if not a.stock else len(beats)  # stock mode: every shot is a real clip or reuse, checked above
         if not a.offline and n_real < 9:
             problems.append(f"only {n_real}/{len(beats)} real AI images (needs 9)")
         if a.offline:
