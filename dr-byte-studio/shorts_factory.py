@@ -297,6 +297,37 @@ def ensure_glow(path: Path) -> Path:
     return path
 
 
+PEOPLE_TAGS = re.compile(r"\b(woman|women|man|men|girl|boy|child|children|kid|person|people|portrait|face|faces|eyes?|selfie|couple|"
+                         r"family|baby|model|lady|guy|human|crowd|doctor|nurse|patient|student|worker|christmas|xmas)\b", re.I)
+
+
+def stock_shot(job: dict) -> Path | None:
+    """Real stock footage (Pixabay 4K, free licence) for one beat, cut to the shot length. None if nothing relevant is found."""
+    out: Path = job["out"]
+    if out.exists() and out.stat().st_size > 1000:
+        return out
+    import broll
+    q = job["query"]
+    tries = [q, " ".join(q.split()[-2:]), "dark " + q.split()[0]]
+    for t in tries:
+        try:
+            noun = re.findall(r"[a-z]+", t.lower())[-1]
+            cands = [x for x in broll.search_pixabay(t)
+                     if not PEOPLE_TAGS.search(str(x.get("tags", ""))) and re.search(rf"\b{noun}", str(x.get("tags", "")).lower())]
+            c = broll.pick(cands, job["length"], job["used"], t, min_rel=0.34)
+        except Exception as exc:
+            print(f"  stock search failed ({t}): {exc}", flush=True)
+            continue
+        if c:
+            ext = Path(c["url"].split("?")[0]).suffix or ".mp4"
+            raw = broll.download(c["url"], job["cache"] / f"{c['id']}{ext}")
+            job["used"].add(c["id"])
+            broll.cut(raw, out, job["length"], W, H, offset=0.5 if c["duration"] and c["duration"] > job["length"] + 1 else 0.0)
+            job.setdefault("credits", []).append(f"{c['page']} ({c['author']})")
+            return out
+    return None
+
+
 def render_shot(job: dict) -> Path:
     """One scene shot: slow dolly / pan on the picture only (Dr. Byte, grade and captions come later, once, on the whole film)."""
     out: Path = job["out"]
@@ -372,7 +403,7 @@ def mix_cine(raw: Path, final: Path, total: float, cuts: list[float], twist_t: f
         d = json.loads(m.group(0))
         ln += (f":measured_I={d['input_i']}:measured_TP={d['input_tp']}:measured_LRA={d['input_lra']}"
                f":measured_thresh={d['input_thresh']}:offset={d['target_offset']}:linear=true")
-    ffmpeg(*base, "-filter_complex", f"{graph};{chain}{ln},atrim=0:{total:.2f}[a]", "-map", "0:v", "-map", "[a]",
+    ffmpeg(*base, "-filter_complex", f"{graph};{chain}{ln},alimiter=limit=0.80:attack=2:release=40:level=false,atrim=0:{total:.2f}[a]", "-map", "0:v", "-map", "[a]",
            "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-t", f"{total:.2f}", str(final))
 
 
@@ -395,6 +426,7 @@ def main() -> None:
     ap.add_argument("--images-per-short", type=int, default=12)
     ap.add_argument("--image-budget-min", type=float, default=200.0)
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--stock", action="store_true", help="real Pixabay footage per beat (beat field \"query\") instead of AI images")
     ap.add_argument("--offline", action="store_true", help="placeholder frames instead of AI images (tests only, never uploaded)")
     a = ap.parse_args()
     t_start = time.time()
@@ -430,7 +462,7 @@ def main() -> None:
     deadline = time.time() + a.image_budget_min * 60
     jobs = []
     for n, c in items:
-        for k, b in enumerate(c["beats"][: a.images_per_short]):
+        for k, b in enumerate(c["beats"][: a.images_per_short] if not a.stock else []):
             jobs.append((n, k, shot_prompt(k, b["visual"]), work / f"{n:02d}" / f"img_{k:02d}.jpg"))
     real = {n: 0 for n, _ in items}
 
@@ -480,8 +512,22 @@ def main() -> None:
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
                           "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
-        with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
-            parts = list(pool.map(render_shot, shots))
+        if a.stock:
+            used, cache = set(), work / "stock"
+            cache.mkdir(exist_ok=True)
+            parts = []
+            for k, b in enumerate(beats):
+                sh = {"out": d / f"shot_{k:02d}.mp4", "length": shots[k]["length"], "query": b.get("query") or "dark technology",
+                      "used": used, "cache": cache}
+                p = stock_shot(sh)
+                if p is None and parts:
+                    print(f"  short {n} beat {k + 1}: no stock match for '{sh['query']}' - reusing the previous shot", flush=True)
+                    p = d / f"shot_{k:02d}.mp4"
+                    ffmpeg("-y", "-i", str(parts[-1]), "-t", f"{shots[k]['length']:.3f}", "-vf", "hflip", "-an", "-c:v", "libx264", "-crf", "18", str(p))
+                parts.append(p)
+        else:
+            with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
+                parts = list(pool.map(render_shot, shots))
         (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
         make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
         raw = d / "raw.mp4"
