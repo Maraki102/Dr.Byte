@@ -1,0 +1,45 @@
+name: Instagram backfill (Reels from an earlier Shorts run)
+
+# Takes the Shorts artifact of an earlier "Daily viral Shorts" run and queues them as Reels at the given UTC times.
+# The publisher (instagram_publish.yml) then posts them when their time comes.
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run id of the Daily viral Shorts run (artifact shorts-<id>)"
+        required: true
+      times:
+        description: "Comma list of UTC times, one per Short, e.g. 2026-12-25T11:00:00.000Z,2026-12-25T13:00:00.000Z"
+        required: true
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with:
+          name: shorts-${{ inputs.run_id }}
+          path: dr-byte-studio/output
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+      - name: Prepare Reels
+        env:
+          COMPOSIO_USER_API_KEY: ${{ secrets.COMPOSIO_USER_API_KEY }}
+        run: |
+          ls dr-byte-studio/output
+          python3 dr-byte-studio/instagram_publisher.py prepare --times "${{ inputs.times }}"
+          git config user.name "dr-byte-bot"; git config user.email "bot@users.noreply.github.com"
+          git add dr-byte-studio/ig_queue.json
+          git commit -m "Instagram queue: backfill from run ${{ inputs.run_id }}" || true
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break || sleep 5; done

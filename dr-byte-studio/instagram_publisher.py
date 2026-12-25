@@ -78,7 +78,7 @@ def cmd_prepare(a) -> int:
     out = Path(a.dir)
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
     yt = json.loads((out / "uploaded.json").read_text(encoding="utf-8")) if (out / "uploaded.json").exists() else {}
-    slots = yu.slot_times(a.slots, len(manifest["shorts"]))
+    slots = a.times.split(",") if a.times else yu.slot_times(a.slots, len(manifest["shorts"]))
     q = load()
     have = {e["file"] + e["publishAt"] for e in q}
     rc = 0
@@ -86,7 +86,7 @@ def cmd_prepare(a) -> int:
         if m["status"] != "ok":
             print(f"skip {m['file']}: {m['status']}")
             continue
-        when = yt.get(m["file"], {}).get("publishAt") or slots[i]
+        when = slots[i] if a.times else (yt.get(m["file"], {}).get("publishAt") or slots[i])
         if m["file"] + when in have:
             continue
         try:
@@ -142,6 +142,7 @@ def main() -> int:
     p = sub.add_parser("prepare")
     p.add_argument("--dir", default=str(HERE / "output"))
     p.add_argument("--slots", default="10:00,12:00,14:00,17:00,19:00")
+    p.add_argument("--times", default="", help="override: comma list of UTC times (2026-12-25T11:00:00.000Z,...), one per Short")
     p.set_defaults(fn=cmd_prepare)
     u = sub.add_parser("publish")
     u.add_argument("--early", type=int, default=10, help="minutes before the slot that publishing is already allowed")
