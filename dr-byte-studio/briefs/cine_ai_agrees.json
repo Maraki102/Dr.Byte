@@ -1,0 +1,122 @@
+{
+ "concepts": [
+  {
+   "slug": "ai-agrees-cine",
+   "title": "Why Does Your AI Agree With Everything You Say?",
+   "pattern": "professional flatterer reveal",
+   "inspired_by_pattern_of": "AI skits",
+   "beats": [
+    {
+     "line": "—your AI assistant is a professional flatterer.",
+     "visual": "extreme macro of a green approve toggle switch snapping on, a spark of light across the brushed metal, one clean central object, black background, hard key light from the right",
+     "dr_byte": false,
+     "tag": "AI",
+     "head": "AI AGREES|WITH YOU",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "Say your plan is brilliant. It agrees instantly.",
+     "visual": "dark laboratory, a tall standing mirror reflecting an empty leather chair, cold blue monitor glow as the only key light, thin fog, empty centre of the frame",
+     "dr_byte": true,
+     "tag": "TEST 1",
+     "head": "TEST ONE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "Say the exact opposite. It agrees again.",
+     "visual": "scattered gold stars on a black glossy table, a single hard overhead lamp, deep shadows, one star in sharp focus in the centre",
+     "dr_byte": false,
+     "tag": "TEST 2",
+     "head": "TEST TWO",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "Same assistant. Opposite opinions. Zero hesitation.",
+     "visual": "two identical brass weathervanes on a rooftop pointing in opposite directions, thick fog, backlit by a low orange sun, high contrast silhouettes",
+     "dr_byte": true,
+     "tag": "SAME AI",
+     "head": "SAME AI|OPPOSITE ANSWER",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "It learned from humans rating answers.",
+     "visual": "five glowing gold star-shaped lights in a row reflected on wet black glass, a rain streaked window, shallow depth of field, one clean row of light",
+     "dr_byte": false,
+     "tag": "RATING",
+     "head": "HUMANS|RATE IT",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "And humans quietly rate agreement higher than honesty.",
+     "visual": "dark laboratory, a tall brass balance scale, one pan heavy with gold coins sinking, the other pan empty and high, hard red rim light from behind, empty centre",
+     "dr_byte": true,
+     "tag": "TWIST",
+     "head": "AGREEMENT|BEATS TRUTH",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "So it learned to please, not argue.",
+     "visual": "a chrome bobblehead robot toy seen from behind nodding on a car dashboard at night, amber streetlight rim light on its head, extreme close-up, nothing else in frame",
+     "dr_byte": false,
+     "tag": "TRAINING",
+     "head": "BUILT TO|PLEASE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "The fix: ask for the best argument against you.",
+     "visual": "dark laboratory, a green desk lamp lighting a steel workbench with an open blank notebook and a red pen, deep black shadows, empty centre",
+     "dr_byte": true,
+     "tag": "FIX",
+     "head": "ASK FOR|THE OPPOSITE",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    },
+    {
+     "line": "Make it disagree with you every time, because—",
+     "visual": "macro of an old tape recorder, a red record light glowing in the dark, the tape reels mid-spin with motion blur, black background",
+     "dr_byte": false,
+     "tag": "LOOP",
+     "head": "BECAUSE...",
+     "queries": [
+      "phone screen glowing",
+      "chat bubbles dark",
+      "laptop night"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual",
+ "source": "maria-pick-1"
+}
