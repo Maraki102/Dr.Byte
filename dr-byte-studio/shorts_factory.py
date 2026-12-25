@@ -49,7 +49,7 @@ import dr_alive  # noqa: E402
 W, H, FPS = 1080, 1920, 30
 VOICE, RATE = "en-US-AndrewMultilingualNeural", "+6%"
 REF = ROOT / "shorts" / "ref" / "dr-byte-reference.jpg"
-DR_W = 780
+DR_W = 400  # Dr. Byte is small and perfectly still (Maria, 25.12.2026: no moving mouth), parked in the top-right corner
 DR_PAD = int(DR_W * 0.08)  # margin around the animated Dr. Byte clip (sparks, lean)  # Dr. Byte's width on the 1080 px frame
 UA = "dr-byte-studio/1.0 (open-source video pipeline)"
 CINE = ("Shot on ARRI Alexa Mini LF, Cooke Anamorphic lens, shallow depth of field f/1.4, moody chiaroscuro lighting, "
@@ -316,10 +316,10 @@ def render_shot(job: dict) -> Path:
     return out
 
 
-def compose_film(parts_txt: Path, voice: Path, dr: tuple[Path, Path] | None, glow: Path, shade: Path, ass: Path,
+def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shade: Path, ass: Path,
                  enter_t: float, total: float, raw: Path) -> None:
-    """Concat of the scene shots + the ANIMATED Dr. Byte (glides in ONCE at enter_t and stays to the end, no pop-ups)
-    + red glow behind him + dark lower third + the cinema grade + captions, in one encode."""
+    """Concat of the scene shots + a small STILL Dr. Byte in the top-right corner (fades in ONCE at enter_t, never moves)
+    + dark lower third + the cinema grade + captions, in one encode."""
     e = f"{enter_t:.2f}"
     ease = f"pow(clip(1-(t-{e})/0.55,0,1),2)"            # 1 -> 0 over 0.55 s, eased
     glow_a = f"alpha(X,Y)*(0.30+0.45*abs(sin(2*PI*1.15*T)))*clip((T-{e})/0.6,0,1)"
@@ -328,12 +328,9 @@ def compose_film(parts_txt: Path, voice: Path, dr: tuple[Path, Path] | None, glo
     parts = ["[0:v]format=yuv420p[b]"]
     last = "b"
     if dr is not None:
-        ins += ["-i", str(dr[0]), "-i", str(dr[1])]       # inputs 4 and 5: colour clip and its matte
-        parts += [f"[2:v]format=rgba,geq=r='r(X,Y)':g='g(X,Y)':b='b(X,Y)':a='{glow_a}',scale={W}:{H}[g]",
-                  f"[{last}][g]overlay=0:0:enable='gte(t,{e})'[o1]",
-                  "[4:v][5:v]alphamerge,format=rgba[c]",
-                  f"[o1][c]overlay=x='{W - DR_W + 30 - DR_PAD}+520*{ease}':y='{H - 330 - DR_W + 30 - DR_PAD}+30*{ease}'"
-                  f":eval=frame:enable='gte(t,{e})':shortest=1[o2]"]
+        ins += ["-framerate", str(FPS), "-loop", "1", "-i", str(dr)]            # input 4: the still, graded cut-out
+        parts += [f"[4:v]format=rgba,fade=t=in:st={e}:d=0.35:alpha=1[c]",
+                  f"[{last}][c]overlay=x={W - DR_W - 24}:y=170:shortest=1[o2]"]
         last = "o2"
     parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}[v]"]
     ffmpeg(*ins, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "1:a", "-af", "aresample=48000,apad",
@@ -489,14 +486,7 @@ def main() -> None:
         make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
         raw = d / "raw.mp4"
         enter_t = starts[1] if len(starts) > 1 else 1.0
-        dr_clip = None
-        if dr_png is not None:
-            c_mp4, a_mp4 = d / "dr_color.mp4", d / "dr_alpha.mp4"
-            if not (c_mp4.exists() and a_mp4.exists()):
-                print(f"  short {n}: animating Dr. Byte ({total:.0f} s) ...", flush=True)
-                dr_alive.render(dr_png, voice, total + 0.5, d / "dr", seed=n)
-            dr_clip = (c_mp4, a_mp4)
-        compose_film(d / "parts.txt", voice, dr_clip, glow, shade, d / "cap.ass", enter_t, total, raw)
+        compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw)
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
