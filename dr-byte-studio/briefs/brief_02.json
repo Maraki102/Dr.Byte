@@ -1,646 +1,766 @@
 {
  "concepts": [
   {
-   "slug": "fake-giveaway-login-trap",
-   "title": "Why Does a 'Free Giveaway' Need Your Password?",
-   "pattern": "Contrarian hook + free-prize greed trigger + open question (who really wins?)",
-   "inspired_by_pattern_of": "Nexpo",
-   "beats": [
-    {
-     "line": "You are the prize, patient.",
-     "visual": "A gold gift box with a red ribbon resting on a cracked phone screen, one cold blue screen glow from the left, pure black background, hard contrast, no text, no letters, no numbers",
-     "dr_byte": false,
-     "queries": [
-      "gift box",
-      "golden trophy",
-      "ribbon bow"
-     ]
-    },
-    {
-     "line": "First, you comment and tag friends.",
-     "visual": "Empty dark laboratory, steel workbench in the centre, one cold blue light from the left, black walls, hard contrast, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "smartphone notification",
-      "keyboard typing",
-      "phone screen glowing"
-     ]
-    },
-    {
-     "line": "But then it demands a login.",
-     "visual": "A bright red comment bubble floating above a glowing phone, single warm lamp from the right, black background, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "padlock",
-      "login screen",
-      "laptop screen"
-     ]
-    },
-    {
-     "line": "That login page is a copy.",
-     "visual": "Two identical glass screens side by side, one slightly tilted, hard light from the left, black background, no readable text",
-     "dr_byte": false,
-     "queries": [
-      "browser window",
-      "laptop screen",
-      "photocopier"
-     ]
-    },
-    {
-     "line": "Worse, your password goes to strangers.",
-     "visual": "A brass key slipping through an open black envelope, hard single light from above, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "server room",
-      "red light",
-      "data cable"
-     ]
-    },
-    {
-     "line": "Meanwhile, your tags reach your contacts.",
-     "visual": "Empty dark laboratory, a single spotlight on an empty metal table, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "smartphone notification",
-      "network cables",
-      "router"
-     ]
-    },
-    {
-     "line": "Except your friends trust your name.",
-     "visual": "A chain of small paper speech bubbles spilling out of a phone, warm lamp from the right, black background, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "name tag",
-      "chat bubbles",
-      "smartphone screen"
-     ]
-    },
-    {
-     "line": "So they walk into the trap.",
-     "visual": "A stack of identical gold cards on a black table, hard light from above, no text, no letters, no numbers",
-     "dr_byte": false,
-     "queries": [
-      "mouse trap",
-      "bait hook",
-      "fishing hook"
-     ]
-    },
-    {
-     "line": "Twist: the host might be hijacked.",
-     "visual": "Empty dark laboratory, one lamp swinging over an empty chair, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "glitch screen",
-      "code screen",
-      "broken screen"
-     ]
-    },
-    {
-     "line": "Real giveaways never ask for passwords.",
-     "visual": "A red-tinted padlock with a shield, lit from the left by a hard spotlight, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "stop sign",
-      "warning sign",
-      "red light"
-     ]
-    },
-    {
-     "line": "Instead, open the official site yourself.",
-     "visual": "A closed brass door handle in darkness, cold side light, black background, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "laptop keyboard",
-      "web browser",
-      "keyboard typing"
-     ]
-    },
-    {
-     "line": "Why want your password? Because secretly,",
-     "visual": "Empty dark laboratory, a single glowing glass jar on a steel shelf, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "dark corridor",
-      "locked door",
-      "night street"
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "romance-scam-shift-schedule",
-   "title": "Why Is Your Perfect Online Match Never Free to Video Call?",
-   "pattern": "Odd hook + intimacy and urgency triggers + curiosity gap (why never a call?)",
-   "inspired_by_pattern_of": "Vox",
-   "beats": [
-    {
-     "line": "Your perfect match cannot show up.",
-     "visual": "A lone phone lying face-down on black velvet, hard light from the left, glossy case, no screen text, no letters, no numbers",
-     "dr_byte": false,
-     "queries": [
-      "empty chair",
-      "empty street",
-      "rain window"
-     ]
-    },
-    {
-     "line": "Their affection follows a rehearsed script.",
-     "visual": "Empty dark laboratory, a single hard light beam across an empty desk, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "script pages",
-      "typewriter",
-      "paper stack"
-     ]
-    },
-    {
-     "line": "But they study your replies carefully.",
-     "visual": "A pair of mirror-image phone screens facing each other, cold blue glow from below, black background, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "magnifying glass",
-      "smartphone screen",
-      "chat bubbles"
-     ]
-    },
-    {
-     "line": "Worse, they pull you off-app.",
-     "visual": "A paper arrow leaving a glowing phone, warm lamp from the right, black background, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "text message",
-      "smartphone notification",
-      "phone screen glowing"
-     ]
-    },
-    {
-     "line": "Private chats escape the platform's moderators.",
-     "visual": "A melting candle on black glass, hard light from the left, no text, no letters, no numbers",
-     "dr_byte": false,
-     "queries": [
-      "padlock",
-      "locked door",
-      "dark corridor"
-     ]
-    },
-    {
-     "line": "Then, suddenly, a crisis needs money.",
-     "visual": "A ringing phone on a black table, flashing red light from the left, no text, no letters",
-     "dr_byte": true,
-     "queries": [
-      "coins falling",
-      "money bills",
-      "empty wallet"
-     ]
-    },
-    {
-     "line": "Or their crypto tip looks profitable.",
-     "visual": "A gold coin resting on a phone screen, hard light from above, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "bitcoin coin",
-      "stock chart",
-      "crypto coin"
-     ]
-    },
-    {
-     "line": "But those profits exist only onscreen.",
-     "visual": "A silent phone with a blank call screen on a black desk, cold light from the left, no text",
-     "dr_byte": false,
-     "queries": [
-      "stock chart",
-      "laptop screen",
-      "computer screen"
-     ]
-    },
-    {
-     "line": "Worst: that face belongs to someone.",
-     "visual": "Empty dark laboratory, an empty gilt picture frame on a black wall, cold light from the left, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "photo frame",
-      "photo album",
-      "framed picture"
-     ]
-    },
-    {
-     "line": "So a live call exposes them.",
-     "visual": "A magnifying glass resting on a glowing screen, hard light from above, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "webcam",
-      "laptop camera",
-      "red light"
-     ]
-    },
-    {
-     "line": "Reverse search photos; never send money.",
-     "visual": "A closed wallet on a dark wooden table, single warm lamp from the right, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "magnifying glass",
-      "search bar",
-      "keyboard typing"
-     ]
-    },
-    {
-     "line": "Because real money is the goal.",
-     "visual": "Empty dark laboratory, a single chain hanging under a spotlight from above, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "gold coins",
-      "cash stack",
-      "money bills"
-     ]
-    }
-   ]
-  },
-  {
-   "slug": "fake-online-shop-no-front-door",
-   "title": "How Can You Spot a Fake Online Shop in 10 Seconds?",
-   "pattern": "Impossible-object hook + bargain greed trigger + curiosity gap (where is the shop?)",
+   "slug": "free-app-is-billing-you",
+   "title": "Free Apps: What Are You Really Paying With?",
+   "pattern": "accusation aimed at the viewer + hidden cost trigger + curiosity gap about an invisible bill",
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
     {
-     "line": "Your discount is the trap.",
-     "visual": "A padlocked wooden shop door at night, a single cold streetlamp from above, hard shadows, a bare brass padlock at the centre, no text",
+     "line": "Your free app is billing you.",
+     "visual": "Long blank paper receipt pouring out of a dark smartphone screen, lit only by the cold white screen glow, deep black background, high contrast, single central object",
      "dr_byte": false,
      "queries": [
-      "price tag",
-      "sale tag",
-      "red sale"
-     ]
+      "smartphone night",
+      "phone screen",
+      "price tag"
+     ],
+     "tag": "APPS",
+     "head": "FREE APP|IS BILLING YOU"
     },
     {
-     "line": "That shop was built to disappear.",
-     "visual": "Empty dark laboratory, a blank glass display case on steel legs, cold blue light from the left, black walls, no people, no text",
+     "line": "Not in money. In you.",
+     "visual": "Empty dark laboratory, a single red warning lamp casting hard light across a bare steel table, deep shadows",
      "dr_byte": true,
      "queries": [
-      "empty shop",
-      "shop front",
-      "closed sign"
-     ]
+      "dark corridor",
+      "smartphone night",
+      "glowing screen"
+     ],
+     "tag": "PRIVACY",
+     "head": "NOT IN MONEY|IN YOU"
     },
     {
-     "line": "But it looks completely real, patient.",
-     "visual": "A single gold price tag glowing on a black surface, hard light from the left, no readable text, no numbers",
+     "line": "But you never saw a receipt.",
+     "visual": "Empty receipt spike on a black table, lit by a narrow desk lamp from the side, sharp shadow, high contrast",
      "dr_byte": false,
-     "queries": [
-      "shop window",
-      "storefront",
-      "online store"
-     ]
-    },
-    {
-     "line": "Worse, its glowing reviews may be invented.",
-     "visual": "A plain grey envelope with a wire coil, hard light from the right, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "star rating",
-      "glowing screen",
-      "review stars"
-     ]
-    },
-    {
-     "line": "Except one letter betrays the address.",
-     "visual": "A shiny credit card in a red-lit spotlight on black, hard contrast, no text",
-     "dr_byte": false,
-     "queries": [
-      "browser address bar",
-      "web address",
-      "laptop screen"
-     ]
-    },
-    {
-     "line": "Swapped letters slip past tired eyes.",
-     "visual": "Empty dark laboratory, a single lit monitor on an empty desk, cold blue light from the left, black walls, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "keyboard keys",
-      "keyboard typing",
-      "typewriter keys"
-     ]
-    },
-    {
-     "line": "Then checkout demands a bank transfer.",
-     "visual": "A bright green star badge on a dark counter, hard light from above, no text",
-     "dr_byte": false,
-     "queries": [
-      "credit card",
-      "bank card",
-      "bank building"
-     ]
-    },
-    {
-     "line": "Real shops offer protected payment options.",
-     "visual": "A blank wooden tile slightly out of line on black glass, hard side light, no text",
-     "dr_byte": false,
-     "queries": [
-      "card reader",
-      "payment terminal",
-      "credit card"
-     ]
-    },
-    {
-     "line": "The twist: your own bank can't simply reverse it.",
-     "visual": "Empty dark laboratory, a single empty shop shelf dissolving into shadow, cold blue light from the left, no people, no text",
-     "dr_byte": true,
-     "queries": [
-      "bank vault",
-      "steel vault",
-      "safe door"
-     ]
-    },
-    {
-     "line": "So search the shop name, plus scam.",
-     "visual": "A magnifying glass on black glass, hard light from above, no readable text",
-     "dr_byte": false,
-     "queries": [
-      "magnifying glass",
-      "search bar",
-      "laptop keyboard"
-     ]
-    },
-    {
-     "line": "But still pay by card, always.",
-     "visual": "A plastic credit card beside a red-lit terminal, hard contrast, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "credit card",
-      "bank card",
-      "payment terminal"
-     ]
-    },
-    {
-     "line": "Disputable charges can rescue you from",
-     "visual": "Empty dark laboratory, a single open wooden doorframe with no door, cold blue light from the left, no people, no text",
-     "dr_byte": true,
      "queries": [
       "receipt paper",
-      "bank statement",
-      "calculator"
-     ]
+      "paper receipt",
+      "empty wallet"
+     ],
+     "tag": "ACCOUNT",
+     "head": "NO RECEIPT|EVER SEEN"
+    },
+    {
+     "line": "It watches what you tap.",
+     "visual": "Phone glass covered in glowing fingerprints, raked by a low blue side light on black, macro view",
+     "dr_byte": false,
+     "queries": [
+      "touchscreen closeup",
+      "phone screen",
+      "smartphone night"
+     ],
+     "tag": "PRIVACY",
+     "head": "WATCHES|EVERY TAP"
+    },
+    {
+     "line": "Worse: it notes where you linger.",
+     "visual": "Brass stopwatch resting on a dark phone, lit from below by the screen, amber rim on the metal, black surroundings",
+     "dr_byte": false,
+     "queries": [
+      "map pin",
+      "street map",
+      "city map"
+     ],
+     "tag": "LOCATION",
+     "head": "WORSE>NOTES|WHERE YOU|LINGER"
+    },
+    {
+     "line": "That builds a profile of you.",
+     "visual": "Empty dark laboratory with a tall filing cabinet, one drawer open and glowing from inside, black room around it",
+     "dr_byte": true,
+     "queries": [
+      "server room",
+      "data server",
+      "binary code"
+     ],
+     "tag": "PROFILE",
+     "head": "BUILDS A|PROFILE OF YOU"
+    },
+    {
+     "line": "Except the profile isn't for you.",
+     "visual": "Thick sealed folder with a plain padlock under a single overhead spotlight, black velvet surface",
+     "dr_byte": false,
+     "queries": [
+      "file folders",
+      "filing cabinet",
+      "office files"
+     ],
+     "tag": "PRIVACY",
+     "head": "PROFILE IS NOT|FOR YOU"
+    },
+    {
+     "line": "Advertisers pay to reach it.",
+     "visual": "Wooden auction gavel striking a smartphone, one hard spotlight from above, dust in the beam, black background",
+     "dr_byte": false,
+     "queries": [
+      "billboard night",
+      "ad billboard",
+      "city lights"
+     ],
+     "tag": "ADS",
+     "head": "ADVERTISERS|PAY TO REACH"
+    },
+    {
+     "line": "So you were never the customer.",
+     "visual": "Empty dark laboratory, a lone spotlight falling on an empty chair, long sharp shadow",
+     "dr_byte": true,
+     "queries": [
+      "shopping cart",
+      "empty store",
+      "price tag"
+     ],
+     "tag": "ADS",
+     "head": "YOU WERE NEVER|THE CUSTOMER"
+    },
+    {
+     "line": "You are the thing being sold.",
+     "visual": "Small blank price tag tied to a paper human silhouette, lit by one warm bulb overhead, black backdrop",
+     "dr_byte": false,
+     "queries": [
+      "barcode closeup",
+      "product shelf",
+      "barcode scanner"
+     ],
+     "tag": "ADS",
+     "head": "YOU ARE THE|THING SOLD"
+    },
+    {
+     "line": "Here's what nobody checks: app permissions.",
+     "visual": "Large metal toggle switch glowing green from within, standing alone on a black surface, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "phone settings",
+      "settings menu",
+      "smartphone night"
+     ],
+     "tag": "PERMISSIONS",
+     "head": "NOBODY CHECKS|APP ACCESS"
+    },
+    {
+     "line": "Deny extras, or keep paying, because",
+     "visual": "Empty dark laboratory, a red lamp dimming over a single switched off phone on a steel table",
+     "dr_byte": true,
+     "queries": [
+      "toggle switch",
+      "padlock",
+      "red light"
+     ],
+     "tag": "ACCOUNT",
+     "head": "DENY EXTRAS|OR KEEP PAYING"
     }
    ]
   },
   {
-   "slug": "phone-battery-overnight-charging-myth",
-   "title": "Does Charging Overnight Really Ruin Your Battery?",
-   "pattern": "Reversal hook (the myth is wrong) + fear-of-damage trigger + curiosity gap (then what does kill it?)",
-   "inspired_by_pattern_of": "Veritasium",
+   "slug": "apps-working-behind-your-back",
+   "title": "Background Apps: Which One Never Really Rests?",
+   "pattern": "creepy accusation about the viewer's own phone + surveillance unease + unnamed culprit revealed by the viewer's own settings",
+   "inspired_by_pattern_of": "Nexpo",
    "beats": [
     {
-     "line": "Your bed is cooking your battery.",
-     "visual": "A phone on a black nightstand with its charging cable glowing in one warm lamp light from the left, hard contrast, no text",
+     "line": "Your phone works behind your back.",
+     "visual": "Dark smartphone lying face down, fierce blue light leaking from under its edges onto a black bedside table",
      "dr_byte": false,
      "queries": [
-      "bedside lamp",
-      "phone charging",
-      "bedroom night"
-     ]
+      "phone standby",
+      "night desk",
+      "smartphone night"
+     ],
+     "tag": "PHONE",
+     "head": "PHONE|WORKS BEHIND|YOUR BACK"
     },
     {
-     "line": "You blamed overnight charging. Wrong suspect.",
-     "visual": "Empty dark laboratory, a single cold light falling on an empty steel bench, black walls, no people, no text",
+     "line": "And one app works hardest.",
+     "visual": "Empty dark laboratory, many dead monitors and one glowing red, its light spilling over the bench",
      "dr_byte": true,
      "queries": [
-      "phone charger",
-      "charging cable",
-      "smartphone charging"
-     ]
+      "battery charging",
+      "battery closeup",
+      "power meter"
+     ],
+     "tag": "APPS",
+     "head": "ONE APP|WORKS HARDEST"
     },
     {
-     "line": "But that old warning had reasons.",
-     "visual": "An old chunky battery cell with a thick brass rim on black velvet, hard light from above, no text",
+     "line": "But it isn't always obvious.",
+     "visual": "Row of identical black masks with one faintly lit from behind, hard contrast, black background",
      "dr_byte": false,
      "queries": [
-      "old battery",
-      "battery cells",
-      "battery pack"
-     ]
+      "fog window",
+      "dark corridor",
+      "blurred lights"
+     ],
+     "tag": "HIDDEN",
+     "head": "NOT ALWAYS|OBVIOUS"
     },
     {
-     "line": "Older nickel batteries liked full drains.",
-     "visual": "A sleek battery cell glowing faintly blue on black, hard side light from the left, no text",
+     "line": "Closed screens don't stop background work.",
+     "visual": "Exposed clockwork gears spinning inside a dark phone shell, lit by a warm side lamp, macro view",
      "dr_byte": false,
      "queries": [
-      "aa batteries",
-      "battery pack",
-      "battery cells"
-     ]
+      "closed laptop",
+      "dark screen",
+      "server room"
+     ],
+     "tag": "BACKGROUND",
+     "head": "SCREEN OFF|STILL WORKING"
     },
     {
-     "line": "Except yours is lithium, not nickel.",
-     "visual": "A phone on a white pillow under a single bedside lamp, hard contrast, no text",
+     "line": "Worse: some keep checking your location.",
+     "visual": "Single red map pin stabbed into a dark phone screen, lit by a tight spotlight from above",
      "dr_byte": false,
      "queries": [
-      "lithium battery",
-      "battery cell",
-      "battery closeup"
-     ]
+      "gps map",
+      "map pin",
+      "satellite earth"
+     ],
+     "tag": "LOCATION",
+     "head": "WORSE|KEEP TRACKING|YOUR LOCATION"
     },
     {
-     "line": "Full drains actually stress lithium more.",
-     "visual": "Empty dark laboratory, a blank glass tube with a red column rising inside it, cold blue light from the left, no people, no text",
+     "line": "Others sync photos while you sleep.",
+     "visual": "Empty dark laboratory at night, pale moonlight through a high window, a small glowing cable on the bench",
      "dr_byte": true,
      "queries": [
-      "empty battery",
-      "battery low",
-      "battery indicator"
-     ]
+      "cloud sync",
+      "night bedroom",
+      "cloud computing"
+     ],
+     "tag": "SYNC",
+     "head": "SYNCING PHOTOS|WHILE YOU|SLEEP"
     },
     {
-     "line": "Worse: heat quietly ages its chemistry.",
-     "visual": "A red glowing column rising in a glass tube on black, hard side light, no readable marks",
+     "line": "Except you only blame the battery.",
+     "visual": "Cracked glass battery with a last red sliver of liquid glowing from inside, black background",
      "dr_byte": false,
      "queries": [
-      "thermometer",
-      "heat haze",
-      "heat wave"
-     ]
+      "battery charging",
+      "battery closeup",
+      "low battery"
+     ],
+     "tag": "BATTERY",
+     "head": "YOU BLAME|THE BATTERY"
     },
     {
-     "line": "Charging already makes your phone warm.",
-     "visual": "A phone on a car dashboard in harsh sunlight, hard light from the right, deep shadow, no text",
+     "line": "Messages, feeds, and trackers refresh quietly.",
+     "visual": "Glass hourglass filled with tiny glowing blue sparks, lit from the base, pitch black surroundings",
      "dr_byte": false,
      "queries": [
-      "phone charging",
-      "smartphone charging",
-      "thermal camera"
-     ]
+      "notification icon",
+      "smartphone notification",
+      "message bubbles"
+     ],
+     "tag": "FEEDS",
+     "head": "MESSAGES FEEDS|TRACKERS|SILENT REFRESH"
     },
     {
-     "line": "Now the horror: pillows trap heat.",
-     "visual": "Empty dark laboratory, a single heater coil glowing red on the empty bench, black walls, no people, no text",
+     "line": "And the guilty app differs everywhere.",
+     "visual": "Empty dark laboratory, a swinging overhead lamp lighting an empty evidence table, stark shadows",
      "dr_byte": true,
      "queries": [
-      "bed pillow",
-      "pillow bed",
-      "bedroom night"
-     ]
+      "app icons",
+      "phone home screen",
+      "app grid"
+     ],
+     "tag": "CULPRIT",
+     "head": "GUILTY APP|DIFFERS|BY PHONE"
     },
     {
-     "line": "Charge it somewhere hard and open.",
-     "visual": "A phone screen showing a single glowing toggle switch shape, cold light from the left, no readable text",
+     "line": "But your phone keeps a confession.",
+     "visual": "Old reel tape recorder growing out of a smartphone, one amber lamp from the left, black room",
      "dr_byte": false,
      "queries": [
-      "wooden table",
-      "desk top",
-      "phone desk"
-     ]
+      "usage chart",
+      "bar chart",
+      "phone screen"
+     ],
+     "tag": "PROOF",
+     "head": "PHONE KEEPS|A CONFESSION"
     },
     {
-     "line": "But also enable optimized charging tonight.",
-     "visual": "A phone resting in a cool metal tray, cold blue light from above, black background, no text",
+     "line": "Open battery settings. Read the list.",
+     "visual": "Large magnifying glass over a glowing phone screen showing plain colored bars, screen light only, black background",
      "dr_byte": false,
      "queries": [
-      "smartphone settings",
-      "phone screen",
-      "settings menu"
-     ]
+      "settings menu",
+      "phone settings",
+      "spreadsheet screen"
+     ],
+     "tag": "BATTERY",
+     "head": "OPEN BATTERY|READ THE LIST"
     },
     {
-     "line": "Night is innocent, unless, of course,",
-     "visual": "Empty dark laboratory, a steel oven door glowing faintly from within, black walls, no people, no text",
+     "line": "Restrict the top suspect, because tonight",
+     "visual": "Empty dark laboratory, a single steel cage on the table holding a glowing phone, red light from above",
      "dr_byte": true,
      "queries": [
-      "night city",
-      "moon night",
-      "dark bedroom"
-     ]
+      "red light",
+      "toggle switch",
+      "padlock"
+     ],
+     "tag": "FIX",
+     "head": "RESTRICT TOP|SUSPECT|TONIGHT"
     }
    ]
   },
   {
-   "slug": "dark-patterns-hidden-cancel-button",
-   "title": "Why Is the Cancel Button Always So Hard to Find?",
-   "pattern": "Accusatory hook + manipulation trigger (friction, default choices) + curiosity gap (where is the exit?)",
+   "slug": "incognito-is-not-invisible",
+   "title": "Incognito Mode: Who Can Still See You?",
+   "pattern": "forbidden-sounding contradiction + false sense of safety + escalating list of watchers",
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [
     {
-     "line": "Your finger is being deliberately tricked.",
-     "visual": "A large glossy green button on a black surface, a tiny grey smudge beneath it, hard spotlight from above, no legible text",
+     "line": "Incognito mode does not hide you.",
+     "visual": "Black disguise glasses with fake nose sitting on a glowing laptop, bathed in a harsh red spotlight, black background",
      "dr_byte": false,
      "queries": [
-      "button closeup",
-      "red button",
-      "smartphone screen"
-     ]
+      "security camera",
+      "padlock",
+      "dark corridor"
+     ],
+     "tag": "PRIVACY",
+     "head": "INCOGNITO|DOES NOT|HIDE YOU"
     },
     {
-     "line": "The exit button hides on purpose.",
-     "visual": "Empty dark laboratory, a blank glowing screen standing on an empty bench, cold blue light from the left, no people, no text",
+     "line": "It mostly hides you from yourself.",
+     "visual": "Empty dark laboratory with a covered mirror, a thin white beam from the doorway across the floor",
      "dr_byte": true,
+     "queries": [
+      "dark mirror",
+      "empty room",
+      "mirror dark"
+     ],
+     "tag": "PRIVACY",
+     "head": "MOSTLY HIDES|YOU FROM|YOURSELF"
+    },
+    {
+     "line": "But your history really does vanish.",
+     "visual": "Trail of glowing footprints dissolving into smoke on a black floor, lit from within",
+     "dr_byte": false,
+     "queries": [
+      "browser window",
+      "blank page",
+      "web browser"
+     ],
+     "tag": "BROWSING",
+     "head": "YOUR HISTORY|VANISHES"
+    },
+    {
+     "line": "From this device, that is.",
+     "visual": "Single laptop on a black table with a tight circle of lamp light around it, darkness beyond",
+     "dr_byte": false,
+     "queries": [
+      "laptop screen",
+      "desk laptop",
+      "laptop closed"
+     ],
+     "tag": "DEVICE",
+     "head": "THIS DEVICE|ONLY"
+    },
+    {
+     "line": "Except the website still sees you.",
+     "visual": "Huge mechanical eye lens emerging from a dark monitor, cold blue rim light, black background",
+     "dr_byte": false,
+     "queries": [
+      "website screen",
+      "web browser",
+      "server room"
+     ],
+     "tag": "WEBSITE",
+     "head": "WEBSITE|STILL SEE YOU"
+    },
+    {
+     "line": "Your network address still arrives there.",
+     "visual": "Empty dark laboratory, a taut glowing cable running across the room into the wall, lit only by itself",
+     "dr_byte": true,
+     "queries": [
+      "wifi router",
+      "router",
+      "network cable"
+     ],
+     "tag": "NETWORK",
+     "head": "IP ADDRESS|STILL ARRIVES"
+    },
+    {
+     "line": "Worse: your provider sees the connection.",
+     "visual": "Glowing fiber cable clamped by a metal claw, orange light bursting from the pinch point, black backdrop",
+     "dr_byte": false,
+     "queries": [
+      "fiber optic",
+      "server rack",
+      "internet cable"
+     ],
+     "tag": "ISP",
+     "head": "WORSE|PROVIDER SEES|THE CONNECTION"
+    },
+    {
+     "line": "Work and school networks can too.",
+     "visual": "Security camera dome hanging over a lone desk chair, lit by one fluorescent tube, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "network switch",
+      "office network",
+      "server room"
+     ],
+     "tag": "WIFI",
+     "head": "WORK & SCHOOL|NETWORKS TOO"
+    },
+    {
+     "line": "Sign in, and you introduce yourself.",
+     "visual": "Empty dark laboratory, a bright interrogation lamp aimed at an empty stool, black walls",
+     "dr_byte": true,
+     "queries": [
+      "login screen",
+      "padlock",
+      "password keyboard"
+     ],
+     "tag": "ACCOUNT",
+     "head": "SIGN IN|YOU INTRODUCE|YOURSELF"
+    },
+    {
+     "line": "But downloads stay behind as evidence.",
+     "visual": "Clear evidence bag holding a glowing memory card, lit from underneath by a light table",
+     "dr_byte": false,
+     "queries": [
+      "file folder",
+      "download folder",
+      "computer files"
+     ],
+     "tag": "DOWNLOADS",
+     "head": "DOWNLOADS|STAY BEHIND|AS EVIDENCE"
+    },
+    {
+     "line": "So use it for shared devices.",
+     "visual": "Single keyboard being wiped by a white cloth, hard side light from a window, dark room",
+     "dr_byte": false,
+     "queries": [
+      "shared computer",
+      "laptop desk",
+      "computer desk"
+     ],
+     "tag": "SHARED",
+     "head": "USE IT FOR|SHARED DEVICES"
+    },
+    {
+     "line": "Never for disappearing, because, once again,",
+     "visual": "Empty dark laboratory, a white sheet draped over a chair, still clearly visible under a red lamp",
+     "dr_byte": true,
+     "queries": [
+      "red light",
+      "dark corridor",
+      "padlock"
+     ],
+     "tag": "PRIVACY",
+     "head": "NEVER FOR|DISAPPEARING"
+    }
+   ]
+  },
+  {
+   "slug": "deleting-app-keeps-account",
+   "title": "Delete an App: Does Your Account Survive?",
+   "pattern": "impossible-sounding contradiction + loss of control + trail of what stays behind",
+   "inspired_by_pattern_of": "Vox",
+   "beats": [
+    {
+     "line": "Deleting an app doesn't erase you.",
+     "visual": "Glowing human-shaped imprint left inside an open trash bin, green light rising from inside, black background",
+     "dr_byte": false,
+     "queries": [
+      "trash bin",
+      "app icon",
+      "delete button"
+     ],
+     "tag": "ACCOUNT",
+     "head": "APP DELETED|YOU REMAIN"
+    },
+    {
+     "line": "You only removed the front door.",
+     "visual": "Empty dark laboratory with a freestanding door frame missing its door, warm light pouring through",
+     "dr_byte": true,
+     "queries": [
+      "front door",
+      "door closeup",
+      "wooden door"
+     ],
+     "tag": "APPS",
+     "head": "ONLY REMOVED|THE FRONT DOOR"
+    },
+    {
+     "line": "But your account is still inside.",
+     "visual": "Locked glass box holding a small glowing key card, lit by a single spotlight from above, black surface",
+     "dr_byte": false,
+     "queries": [
+      "server room",
+      "data center",
+      "locked door"
+     ],
+     "tag": "ACCOUNT",
+     "head": "ACCOUNT STILL|INSIDE"
+    },
+    {
+     "line": "On their servers, not your phone.",
+     "visual": "Single tall server cabinet with blinking blue lights in a pitch black hall, light from the cabinet only",
+     "dr_byte": false,
+     "queries": [
+      "server rack",
+      "data center",
+      "server room"
+     ],
+     "tag": "PRIVACY",
+     "head": "THEIR SERVERS|NOT YOUR PHONE"
+    },
+    {
+     "line": "Worse: your data can wait there.",
+     "visual": "Glass specimen jar with a tiny glowing smartphone suspended in liquid, lit from below, black shelf",
+     "dr_byte": false,
+     "queries": [
+      "hard drive",
+      "server rack",
+      "cloud computing"
+     ],
+     "tag": "PRIVACY",
+     "head": "WORSE DATA|CAN WAIT THERE"
+    },
+    {
+     "line": "Old photos, messages, addresses, payment details.",
+     "visual": "Empty dark laboratory, an open archive drawer spilling soft white light onto the floor",
+     "dr_byte": true,
+     "queries": [
+      "photo album",
+      "credit card",
+      "old photos"
+     ],
+     "tag": "PRIVACY",
+     "head": "OLD PHOTOS|MESSAGES|ADDRESSES|PAYMENTS"
+    },
+    {
+     "line": "Except some subscriptions keep charging too.",
+     "visual": "Coins dripping steadily from a phone's charging port into darkness, hard golden side light",
+     "dr_byte": false,
+     "queries": [
+      "credit card",
+      "bank card",
+      "price tag"
+     ],
+     "tag": "BILLING",
+     "head": "SUBSCRIPTIONS|KEEP CHARGING"
+    },
+    {
+     "line": "The icon left. The billing stayed.",
+     "visual": "Old taxi fare meter still running on a black table, its red glow the only light, blank dial",
+     "dr_byte": false,
+     "queries": [
+      "receipt paper",
+      "app icon",
+      "credit card"
+     ],
+     "tag": "BILLING",
+     "head": "ICON LEFT|BILLING STAYED"
+    },
+    {
+     "line": "Worst: breaches reach accounts you forgot.",
+     "visual": "Empty dark laboratory, a cracked safe leaking cold light, its door hanging open",
+     "dr_byte": true,
+     "queries": [
+      "data breach",
+      "binary code",
+      "dark corridor"
+     ],
+     "tag": "SECURITY",
+     "head": "WORST BREACH|HITS FORGOTTEN"
+    },
+    {
+     "line": "But there is a proper exit.",
+     "visual": "Narrow door ajar in a black wall, a blade of white light cutting across the floor",
+     "dr_byte": false,
      "queries": [
       "exit sign",
-      "hidden door",
-      "closed door"
-     ]
+      "open door",
+      "exit sign"
+     ],
+     "tag": "DELETE",
+     "head": "THERE IS|A PROPER EXIT"
     },
     {
-     "line": "But the yes button practically glows.",
-     "visual": "A huge bright button on the left and a tiny grey dot on the right, hard light from above, black background, no text",
+     "line": "Cancel payments. Then delete the account.",
+     "visual": "Sharp scissors cutting a glowing cord attached to a plain bank card, one overhead spotlight, black backdrop",
      "dr_byte": false,
      "queries": [
-      "glowing button",
-      "green button",
-      "neon sign"
-     ]
+      "toggle switch",
+      "delete button",
+      "credit card"
+     ],
+     "tag": "DELETE",
+     "head": "STOP PAYMENTS|> DELETE"
     },
     {
-     "line": "Pre-ticked boxes agree without asking you.",
-     "visual": "A row of tiny square checkboxes, one already filled, hard light from the left, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "checkbox",
-      "check mark",
-      "tick box"
-     ]
-    },
-    {
-     "line": "Worse, countdown timers rush your thinking.",
-     "visual": "A glowing hourglass with a red sand stream, hard light from the right, black background, no text",
-     "dr_byte": false,
-     "queries": [
-      "countdown timer",
-      "hourglass sand",
-      "digital clock"
-     ]
-    },
-    {
-     "line": "You finally click cancel. Still subscribed.",
-     "visual": "Empty dark laboratory, a maze of glass panels on an empty floor, cold blue light from the left, no people, no text",
+     "line": "Remove the icon last, because alone,",
+     "visual": "Empty dark laboratory, a single phone on a steel table under a red lamp, its glow refusing to fade",
      "dr_byte": true,
      "queries": [
-      "computer mouse",
-      "mouse click",
-      "laptop screen"
-     ]
-    },
+      "trash bin",
+      "app icons",
+      "phone home screen"
+     ],
+     "tag": "APPS",
+     "head": "ICON LAST|BECAUSE ALONE"
+    }
+   ]
+  },
+  {
+   "slug": "phone-slow-after-update",
+   "title": "Slow Phone After Update: What Is It Doing?",
+   "pattern": "suspicious claim about a finished event + frustration everyone knows + benign cause followed by an uncomfortable one",
+   "inspired_by_pattern_of": "Veritasium",
+   "beats": [
     {
-     "line": "Except now friendly screens block you.",
-     "visual": "A stack of identical glass menu panels fanning out on a black surface, hard light from above, no text",
+     "line": "Your phone is still updating. Secretly.",
+     "visual": "Smartphone split open with a glowing construction crane working inside it, orange work light, black background",
      "dr_byte": false,
      "queries": [
-      "closed door",
-      "brick wall",
-      "pop up"
-     ]
+      "progress bar",
+      "phone update",
+      "loading circle"
+     ],
+     "tag": "UPDATE",
+     "head": "SECRETLY|STILL UPDATING"
     },
     {
-     "line": "The real exit hides under manage.",
-     "visual": "A tiny grey link hidden under a large black card, hard side light, no text",
-     "dr_byte": false,
-     "queries": [
-      "settings menu",
-      "gear icon",
-      "menu button"
-     ]
-    },
-    {
-     "line": "Worst part, companies test these traps.",
-     "visual": "Empty dark laboratory, three identical buttons on an empty bench in slightly different shades, cold blue light from the left, no people, no text",
+     "line": "The progress bar only ended politely.",
+     "visual": "Empty dark laboratory, a theater curtain half closed with busy light flickering behind it",
      "dr_byte": true,
      "queries": [
-      "test tubes",
-      "lab equipment",
-      "glass beaker"
-     ]
+      "progress bar",
+      "loading circle",
+      "phone screen"
+     ],
+     "tag": "PROGRESS",
+     "head": "PROGRESS BAR|ENDED POLITELY"
     },
     {
-     "line": "Pop-ups can steer you, so don't.",
-     "visual": "A phone resting on black glass with a plain settings panel glow, hard light from the left, no text",
+     "line": "But behind it, chores continue.",
+     "visual": "Tiny broom and bucket beside a phone's open circuit board, lit by a single inspection lamp",
      "dr_byte": false,
      "queries": [
-      "pop up window",
-      "browser window",
-      "mouse cursor"
-     ]
+      "gears turning",
+      "machine gears",
+      "clock gears"
+     ],
+     "tag": "BACKGROUND",
+     "head": "BEHIND IT|CHORES GO ON"
     },
     {
-     "line": "Instead, open account settings and cancel.",
-     "visual": "A single red pause button floating above black glass, hard light from above, no text",
+     "line": "It rebuilds its search index again.",
+     "visual": "Old library card drawer exploding with blank glowing cards, one warm lamp from the side, black room",
      "dr_byte": false,
      "queries": [
-      "laptop keyboard",
-      "settings menu",
-      "keyboard typing"
-     ]
+      "library shelves",
+      "card catalog",
+      "index cards"
+     ],
+     "tag": "SEARCH",
+     "head": "REBUILDS AGAIN|SEARCH INDEX"
     },
     {
-     "line": "Skip the glowing button, because remember,",
-     "visual": "Empty dark laboratory, a single small grey door at the back of the room, cold blue light from the left, no people, no text",
+     "line": "Worse: your apps start updating too.",
+     "visual": "Stack of dark phones toppling like dominoes, each edge lit by a hard blue side light",
+     "dr_byte": false,
+     "queries": [
+      "app store",
+      "app icons",
+      "phone home screen"
+     ],
+     "tag": "APPS",
+     "head": "APPS START|UPDATING TOO"
+    },
+    {
+     "line": "That means heat and battery drain.",
+     "visual": "Empty dark laboratory, a smartphone glowing red hot on a steel tray, thin smoke in the light",
      "dr_byte": true,
      "queries": [
-      "stop sign",
-      "red light",
-      "warning sign"
-     ]
+      "battery closeup",
+      "battery charging",
+      "heat haze"
+     ],
+     "tag": "BATTERY",
+     "head": "HEAT AND|BATTERY DRAIN"
+    },
+    {
+     "line": "Except this slowness often fades away.",
+     "visual": "Melting ice cube on a warm phone screen, lit from the screen below, black surroundings",
+     "dr_byte": false,
+     "queries": [
+      "hourglass",
+      "fading light",
+      "sunset window"
+     ],
+     "tag": "SPEED",
+     "head": "SLOWNESS OFTEN|FADES AWAY"
+    },
+    {
+     "line": "But sometimes it simply does not.",
+     "visual": "Snail made of chrome crawling across a dark phone, sharp white spotlight from above",
+     "dr_byte": false,
+     "queries": [
+      "old computer",
+      "old laptop",
+      "broken screen"
+     ],
+     "tag": "SPEED",
+     "head": "BUT SOMETIMES|IT DOES NOT"
+    },
+    {
+     "line": "New features can outgrow old hardware.",
+     "visual": "Empty dark laboratory, a massive glowing engine block crushing a small wooden table under one lamp",
+     "dr_byte": true,
+     "queries": [
+      "old smartphone",
+      "circuit board",
+      "computer chip"
+     ],
+     "tag": "HARDWARE",
+     "head": "NEW FEATURES|OUTGROW OLD|HARDWARE"
+    },
+    {
+     "line": "And full storage makes it worse.",
+     "visual": "Overstuffed suitcase bursting with glowing photographs seen from behind, hard side light, black floor",
+     "dr_byte": false,
+     "queries": [
+      "hard drive",
+      "full storage",
+      "storage boxes"
+     ],
+     "tag": "STORAGE",
+     "head": "FULL STORAGE|MAKES IT WORSE"
+    },
+    {
+     "line": "So free space, restart, then wait.",
+     "visual": "Large illuminated red restart button on a black console, the button the only light source",
+     "dr_byte": false,
+     "queries": [
+      "power button",
+      "trash bin",
+      "hourglass"
+     ],
+     "tag": "FIX",
+     "head": "FREE SPACE|RESTART|THEN WAIT"
+    },
+    {
+     "line": "Judge it days later, because quietly,",
+     "visual": "Empty dark laboratory, a covered phone on the bench with light still pulsing under the cloth",
+     "dr_byte": true,
+     "queries": [
+      "calendar page",
+      "wall calendar",
+      "dark corridor"
+     ],
+     "tag": "VERDICT",
+     "head": "JUDGE IT DAYS|LATER, QUIETLY"
     }
    ]
   }
  ],
- "generated": "2026-12-24T17:40:10+00:00",
- "source": "viral_topics.json"
+ "generated": "2026-12-25T17:35:34+00:00",
+ "source": "viral directions 2+3"
 }

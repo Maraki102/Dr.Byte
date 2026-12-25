@@ -1,0 +1,766 @@
+{
+ "concepts": [
+  {
+   "slug": "phantom-night-check",
+   "title": "Why Do You Check a Phone That Never Buzzed?",
+   "pattern": "accusation hook + self-recognition + hidden habit mechanism, answered when the last line predicts the next check",
+   "inspired_by_pattern_of": "Kurzgesagt",
+   "beats": [
+    {
+     "line": "Nobody texted. You still checked.",
+     "visual": "A blank glowing phone screen in a pitch black bedroom, its cold light the only source, throwing a huge claw-like hand shadow on the wall, extreme contrast",
+     "dr_byte": false,
+     "queries": [
+      "smartphone night",
+      "phone bedside night",
+      "phone screen glow"
+     ],
+     "tag": "PHONE",
+     "head": "NOBODY TEXTED|YOU CHECKED"
+    },
+    {
+     "line": "Your brain summoned you, not them.",
+     "visual": "Empty dark laboratory, a single green lamp glowing over a steel table, deep shadows, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "smartphone notification",
+      "blank screen",
+      "dark screen"
+     ],
+     "tag": "BRAIN",
+     "head": "BRAIN SUMMONS|YOU, NOT THEM"
+    },
+    {
+     "line": "But it remembers one good surprise.",
+     "visual": "One golden gift box glowing from inside on a black bedsheet, light spilling from the lid, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "gift box",
+      "fireworks night",
+      "confetti"
+     ],
+     "tag": "MEMORY",
+     "head": "IT REMEMBERS|ONE SURPRISE"
+    },
+    {
+     "line": "Sometimes the screen held something wonderful.",
+     "visual": "A single warm firefly trapped under an upturned glass on a dark nightstand, the firefly as the only light, high contrast",
+     "dr_byte": false,
+     "queries": [
+      "sparkler",
+      "fireworks night",
+      "glitter light"
+     ],
+     "tag": "REWARD",
+     "head": "SOMETIMES|SCREEN HELD|WONDERFUL"
+    },
+    {
+     "line": "Worse: usually it holds absolutely nothing.",
+     "visual": "An open empty jewel box on black velvet under a hard white overhead spotlight, stark shadows",
+     "dr_byte": false,
+     "queries": [
+      "empty room",
+      "empty street night",
+      "blank screen"
+     ],
+     "tag": "EMPTY",
+     "head": "WORSE: USUALLY|NOTHING"
+    },
+    {
+     "line": "That uncertainty is exactly the hook.",
+     "visual": "Empty dark laboratory, a red warning lamp lighting bare cables and glass jars, deep black corners",
+     "dr_byte": true,
+     "queries": [
+      "slot machine",
+      "dice roll",
+      "red light"
+     ],
+     "tag": "PSYCHOLOGY",
+     "head": "UNCERTAINTY|IS THE HOOK"
+    },
+    {
+     "line": "Predictable rewards bore you quite quickly.",
+     "visual": "A gumball machine holding only identical grey balls, lit by a flat cold side lamp against black",
+     "dr_byte": false,
+     "queries": [
+      "wall clock",
+      "clock ticking",
+      "hourglass"
+     ],
+     "tag": "REWARDS",
+     "head": "PREDICTABLE|BORES YOU"
+    },
+    {
+     "line": "Random ones keep you pulling, constantly.",
+     "visual": "A lone slot machine lever with a glowing red knob, lit by a harsh neon strip from the side, black void behind",
+     "dr_byte": false,
+     "queries": [
+      "slot machine",
+      "casino lights",
+      "dice roll"
+     ],
+     "tag": "REWARDS",
+     "head": "RANDOM KEEPS|YOU PULLING"
+    },
+    {
+     "line": "Here's the twist: empty checks train.",
+     "visual": "Empty dark laboratory, a blue monitor glow falling on an abandoned exercise wheel on the bench, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "dog treat",
+      "vending machine",
+      "slot machine"
+     ],
+     "tag": "HABIT",
+     "head": "EMPTY CHECKS|TRAIN YOU"
+    },
+    {
+     "line": "Every glance rehearses the next one.",
+     "visual": "A deep circular groove worn into a dark wooden table by a marble, raked by low amber light",
+     "dr_byte": false,
+     "queries": [
+      "spinning record",
+      "loop tunnel",
+      "phone glow night"
+     ],
+     "tag": "HABIT",
+     "head": "EVERY GLANCE|REHEARSES NEXT"
+    },
+    {
+     "line": "So exile the charger from bed.",
+     "visual": "A charger cable coiled alone outside a closed bedroom door, lit by a thin blade of light from under the door",
+     "dr_byte": false,
+     "queries": [
+      "phone charger",
+      "charging cable",
+      "bedside table"
+     ],
+     "tag": "SLEEP",
+     "head": "EXILE CHARGER|FROM BED"
+    },
+    {
+     "line": "Because nobody texted. You'll check anyway.",
+     "visual": "Empty dark laboratory, one dim green lamp flickering over an empty chair, long shadows",
+     "dr_byte": true,
+     "queries": [
+      "phone face down",
+      "dark bedroom",
+      "smartphone night"
+     ],
+     "tag": "PHONE",
+     "head": "NOBODY TEXTED|CHECK ANYWAY"
+    }
+   ]
+  },
+  {
+   "slug": "feed-heard-you",
+   "title": "Why Did That Video Appear After You Mentioned It?",
+   "pattern": "contradiction of a popular belief + mild paranoia + the true explanation is stranger than listening",
+   "inspired_by_pattern_of": "Veritasium",
+   "beats": [
+    {
+     "line": "Your phone didn't need to listen.",
+     "visual": "A microphone sealed in a solid block of ice beside a brightly glowing phone, hard white backlight, black background",
+     "dr_byte": false,
+     "queries": [
+      "smartphone microphone",
+      "phone table",
+      "smartphone screen"
+     ],
+     "tag": "PRIVACY",
+     "head": "NEVER NEEDED|TO LISTEN"
+    },
+    {
+     "line": "It has quieter ways of knowing.",
+     "visual": "Empty dark laboratory, a single violet lamp lighting a wall of tangled wires, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "server room",
+      "data server",
+      "binary code"
+     ],
+     "tag": "TRACKING",
+     "head": "QUIETER WAYS|OF KNOWING"
+    },
+    {
+     "line": "Maybe your friend searched it first.",
+     "visual": "A lone magnifying glass glowing on a black table, lit from beneath, casting a sharp ring of light",
+     "dr_byte": false,
+     "queries": [
+      "search bar",
+      "laptop screen",
+      "search engine"
+     ],
+     "tag": "SEARCH",
+     "head": "MAYBE A FRIEND|SEARCHED FIRST"
+    },
+    {
+     "line": "Apps can notice you're often together.",
+     "visual": "Two phones lying side by side joined by one glowing red thread, lit by the thread itself, black surface",
+     "dr_byte": false,
+     "queries": [
+      "two smartphones",
+      "location pin",
+      "phones table"
+     ],
+     "tag": "APPS",
+     "head": "APPS NOTICE|OFTEN TOGETHER"
+    },
+    {
+     "line": "Worse: same network, same rough place.",
+     "visual": "A single home router with a ghostly blue dome of light swallowing the darkness around it",
+     "dr_byte": false,
+     "queries": [
+      "wifi router",
+      "router blinking",
+      "city map"
+     ],
+     "tag": "LOCATION",
+     "head": "SAME NETWORK|SAME AREA"
+    },
+    {
+     "line": "Their interest can become your suggestion.",
+     "visual": "Empty dark laboratory, two glass flasks connected by a tube glowing orange, the only light source",
+     "dr_byte": true,
+     "queries": [
+      "video feed",
+      "phone feed",
+      "streaming screen"
+     ],
+     "tag": "ADS",
+     "head": "THEIR INTEREST|BECOMES YOURS"
+    },
+    {
+     "line": "And you may have seen it.",
+     "visual": "A forgotten paper snapshot with a blurred blank image on a dark floor, lit by a narrow torch beam",
+     "dr_byte": false,
+     "queries": [
+      "video thumbnail",
+      "thumbnail grid",
+      "video grid"
+     ],
+     "tag": "ADS",
+     "head": "YOU MAY HAVE|SEEN IT"
+    },
+    {
+     "line": "You scrolled past without noticing, earlier.",
+     "visual": "A phone screen smeared into a long streak of motion light, lit only by its own glow in total darkness",
+     "dr_byte": false,
+     "queries": [
+      "scrolling phone",
+      "phone scroll",
+      "fast scroll"
+     ],
+     "tag": "SCROLLING",
+     "head": "EARLIER YOU|SCROLLED PAST|UNNOTICED"
+    },
+    {
+     "line": "Then talking made your brain notice.",
+     "visual": "Empty dark laboratory, one sharp spotlight snapping onto a single red sphere among grey ones on the bench",
+     "dr_byte": true,
+     "queries": [
+      "sound waves",
+      "audio waveform",
+      "sound wave"
+     ],
+     "tag": "VOICE",
+     "head": "THEN TALK|MADE YOU|NOTICE"
+    },
+    {
+     "line": "Suddenly the coincidence feels like surveillance.",
+     "visual": "A giant glass eyeball resting beside a tiny phone, lit by a red lamp from the left, black backdrop",
+     "dr_byte": false,
+     "queries": [
+      "security camera",
+      "cctv camera",
+      "surveillance camera"
+     ],
+     "tag": "TRACKING",
+     "head": "COINCIDENCE|FEELS LIKE|SURVEILLANCE"
+    },
+    {
+     "line": "Check your ad settings. Limit tracking.",
+     "visual": "A heavy steel toggle switch thrown to off, lit by a crisp green side light, deep black around it",
+     "dr_byte": false,
+     "queries": [
+      "toggle switch",
+      "privacy settings",
+      "settings screen"
+     ],
+     "tag": "SETTINGS",
+     "head": "CHECK ADS|LIMIT TRACKING"
+    },
+    {
+     "line": "Microphone off? It still knows enough.",
+     "visual": "Empty dark laboratory, a small standby light glowing on an unattended console, everything else black",
+     "dr_byte": true,
+     "queries": [
+      "microphone closeup",
+      "microphone stand",
+      "dark room"
+     ],
+     "tag": "MICROPHONE",
+     "head": "MIC OFF? STILL|KNOWS ENOUGH"
+    }
+   ]
+  },
+  {
+   "slug": "overnight-charging-care",
+   "title": "Why Is Charging Overnight Not Real Battery Care?",
+   "pattern": "denial of a comforting habit + loss aversion + the hidden cost of full and hot",
+   "inspired_by_pattern_of": "Vox",
+   "beats": [
+    {
+     "line": "Charging all night isn't battery care.",
+     "visual": "A phone under a white pillow glowing furnace orange from beneath, the glow as the only light, black room",
+     "dr_byte": false,
+     "queries": [
+      "phone charging night",
+      "charging cable",
+      "battery charging"
+     ],
+     "tag": "BATTERY",
+     "head": "NIGHT CHARGE|IS NOT CARE"
+    },
+    {
+     "line": "Your phone says charging. Very reassuring.",
+     "visual": "Empty dark laboratory, a soft green indicator lamp glowing over a bare workbench, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "smartphone charging",
+      "charging phone",
+      "battery charging"
+     ],
+     "tag": "PHONE",
+     "head": "SAYS CHARGING|VERY|REASSURING"
+    },
+    {
+     "line": "But full is stressful for batteries.",
+     "visual": "A glass filled to a trembling brim with glowing liquid, lit from below, black background",
+     "dr_byte": false,
+     "queries": [
+      "battery full",
+      "battery level",
+      "lithium battery"
+     ],
+     "tag": "BATTERY",
+     "head": "FULL IS|STRESSFUL FOR|BATTERIES"
+    },
+    {
+     "line": "Modern phones do stop the flow.",
+     "visual": "A brass tap shut tight with one bright suspended drop, hard side light against darkness",
+     "dr_byte": false,
+     "queries": [
+      "power plug",
+      "electric plug",
+      "wall socket"
+     ],
+     "tag": "CHARGING",
+     "head": "MODERN PHONES|STOP THE FLOW"
+    },
+    {
+     "line": "Except they may top up again.",
+     "visual": "A single glowing blue droplet falling into an already full glass, backlit, black surroundings",
+     "dr_byte": false,
+     "queries": [
+      "battery indicator",
+      "water refill",
+      "fuel gauge"
+     ],
+     "tag": "CHARGING",
+     "head": "EXCEPT THEY|TOP UP AGAIN"
+    },
+    {
+     "line": "Holding full slowly ages the cell.",
+     "visual": "Empty dark laboratory, an amber lamp lighting an hourglass alone on the steel table",
+     "dr_byte": true,
+     "queries": [
+      "battery cell",
+      "lithium battery",
+      "battery closeup"
+     ],
+     "tag": "BATTERY",
+     "head": "HOLDING FULL|AGES THE CELL"
+    },
+    {
+     "line": "Worse: your pillow traps the heat.",
+     "visual": "A thick pillow cut open with red heat glowing inside its stuffing, the heat as the light source",
+     "dr_byte": false,
+     "queries": [
+      "bed pillow",
+      "phone on bed",
+      "bedroom night"
+     ],
+     "tag": "HEAT",
+     "head": "WORSE: PILLOW|TRAPS THE HEAT"
+    },
+    {
+     "line": "Heat speeds that aging up considerably.",
+     "visual": "A bare battery cell cracked like dry earth on black stone, lit by a fierce red lamp from the side",
+     "dr_byte": false,
+     "queries": [
+      "thermometer",
+      "heat haze",
+      "hot metal"
+     ],
+     "tag": "HEAT",
+     "head": "HEAT SPEEDS UP|THE AGING"
+    },
+    {
+     "line": "Twist: good care means waiting, unfinished.",
+     "visual": "Empty dark laboratory, a cold blue light on a half filled flask that sits perfectly still",
+     "dr_byte": true,
+     "queries": [
+      "hourglass",
+      "sand timer",
+      "slow clock"
+     ],
+     "tag": "CHARGING",
+     "head": "GOOD CARE =|WAITING|UNFINISHED"
+    },
+    {
+     "line": "It pauses short, then finishes later.",
+     "visual": "An antique alarm clock holding back a small glowing valve, lit by pale dawn light from one window slit",
+     "dr_byte": false,
+     "queries": [
+      "pause button",
+      "countdown timer",
+      "clock timer"
+     ],
+     "tag": "CHARGING",
+     "head": "PAUSE, THEN|FINISH LATER"
+    },
+    {
+     "line": "Enable it. Keep it uncovered, cool.",
+     "visual": "A phone resting alone on bare dark marble in a clean shaft of cool moonlight",
+     "dr_byte": false,
+     "queries": [
+      "toggle switch",
+      "desk fan",
+      "cooling fan"
+     ],
+     "tag": "BATTERY",
+     "head": "ENABLE IT|UNCOVERED>COOL"
+    },
+    {
+     "line": "Plugged in is not looked after.",
+     "visual": "Empty dark laboratory, one dim orange lamp beside a loose cable on the floor, deep shadows",
+     "dr_byte": true,
+     "queries": [
+      "charging station",
+      "charging dock",
+      "phone charging"
+     ],
+     "tag": "BATTERY",
+     "head": "PLUGGED IN|NOT CARED FOR"
+    }
+   ]
+  },
+  {
+   "slug": "smart-tv-memory",
+   "title": "What Does Your Smart TV Remember About You?",
+   "pattern": "creepy reversal hook + privacy unease + hidden setting reveal",
+   "inspired_by_pattern_of": "Nexpo",
+   "beats": [
+    {
+     "line": "Your television may be watching back.",
+     "visual": "A dark living room television with one enormous realistic eye glowing on its screen, the screen as the only light",
+     "dr_byte": false,
+     "queries": [
+      "television dark room",
+      "tv screen",
+      "living room night"
+     ],
+     "tag": "TV",
+     "head": "YOUR TV MAY|WATCH YOU BACK"
+    },
+    {
+     "line": "Not with a camera. Something quieter.",
+     "visual": "Empty dark laboratory, a flickering screen glow washing over an empty workbench, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "smart tv",
+      "tv remote",
+      "tv screen"
+     ],
+     "tag": "PRIVACY",
+     "head": "NO CAMERA|SOMETHING|QUIETER"
+    },
+    {
+     "line": "Instead, it fingerprints your actual screen.",
+     "visual": "A luminous blue fingerprint pressed onto black glass, lit from within, razor sharp contrast",
+     "dr_byte": false,
+     "queries": [
+      "fingerprint scanner",
+      "smudged glass",
+      "tv screen glow"
+     ],
+     "tag": "SCREEN",
+     "head": "INSTEAD IT|FINGERPRINTS|YOUR SCREEN"
+    },
+    {
+     "line": "Those fingerprints get matched to shows.",
+     "visual": "One glowing puzzle piece locking into a dark slab, light bursting from the seam",
+     "dr_byte": false,
+     "queries": [
+      "data server",
+      "server room",
+      "binary code"
+     ],
+     "tag": "SHOWS",
+     "head": "MATCHED TO|SHOWS"
+    },
+    {
+     "line": "Worse: plugged-in devices can count too.",
+     "visual": "A single cable end glowing hot white as it enters the back of a black television, the glow as light source",
+     "dr_byte": false,
+     "queries": [
+      "hdmi cable",
+      "power plug",
+      "usb cable"
+     ],
+     "tag": "DEVICES",
+     "head": "WORSE>|PLUGGED-IN|DEVICES COUNT"
+    },
+    {
+     "line": "This is called automatic content recognition.",
+     "visual": "Empty dark laboratory, a green scanner beam sweeping across a bare table, everything else black",
+     "dr_byte": true,
+     "queries": [
+      "qr code",
+      "barcode scanner",
+      "scanner light"
+     ],
+     "tag": "TRACKING",
+     "head": "AUTOMATIC|CONTENT|RECOGNITION"
+    },
+    {
+     "line": "But you probably agreed to it.",
+     "visual": "A rubber stamp glowing red on a dark desk, lit by a low lamp from the right",
+     "dr_byte": false,
+     "queries": [
+      "contract paper",
+      "fountain pen",
+      "document signing"
+     ],
+     "tag": "CONSENT",
+     "head": "YOU PROBABLY|AGREED TO IT"
+    },
+    {
+     "line": "During setup, somewhere between cheerful buttons.",
+     "visual": "A lone remote control with one button shining like a jewel, hard overhead light, black velvet",
+     "dr_byte": false,
+     "queries": [
+      "button closeup",
+      "keypad buttons",
+      "remote control"
+     ],
+     "tag": "SETUP",
+     "head": "DURING SETUP>|BETWEEN|CHEERFUL|BUTTONS"
+    },
+    {
+     "line": "Twist: ads can follow other devices.",
+     "visual": "Empty dark laboratory, a red light trail running from a dead screen across the floor, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "multiple screens",
+      "smart home",
+      "tablet laptop"
+     ],
+     "tag": "ADS",
+     "head": "TWIST>|ADS FOLLOW|OTHER DEVICES"
+    },
+    {
+     "line": "Your sofa became a research lab.",
+     "visual": "A single armchair under a harsh examination lamp in a black void, a specimen tag hanging from its arm",
+     "dr_byte": false,
+     "queries": [
+      "empty sofa",
+      "living room night",
+      "sofa lamp"
+     ],
+     "tag": "DATA",
+     "head": "SOFA BECAME|A RESEARCH LAB"
+    },
+    {
+     "line": "Find viewing data settings. Switch off.",
+     "visual": "A thick mechanical lever pulled down beside a fading screen, lit by a last thin blue glow",
+     "dr_byte": false,
+     "queries": [
+      "toggle switch",
+      "settings menu",
+      "light switch"
+     ],
+     "tag": "SETTINGS",
+     "head": "FIND VIEWING|DATA>OFF"
+    },
+    {
+     "line": "Otherwise, enjoy the show. It will.",
+     "visual": "Empty dark laboratory, a lone television glow pulsing faintly on the wall, long shadows",
+     "dr_byte": true,
+     "queries": [
+      "television night",
+      "tv screen glow",
+      "movie night"
+     ],
+     "tag": "SHOW",
+     "head": "OTHERWISE>|ENJOY THE SHOW|IT WILL"
+    }
+   ]
+  },
+  {
+   "slug": "while-using-location",
+   "title": "What Can 'While Using' Location Reveal About You?",
+   "pattern": "small action with big consequence + escalating dot pattern + practical switch",
+   "inspired_by_pattern_of": "BarelySociable",
+   "beats": [
+    {
+     "line": "One tap can reveal your routine.",
+     "visual": "A bare city map with a glowing red thread tracing a repeated loop, the thread as the only light, no lettering",
+     "dr_byte": false,
+     "queries": [
+      "location pin",
+      "map pin",
+      "city map"
+     ],
+     "tag": "LOCATION",
+     "head": "ONE TAP|EXPOSES|YOUR ROUTINE"
+    },
+    {
+     "line": "You chose 'while using'. Very sensible.",
+     "visual": "Empty dark laboratory, a calm green lamp over a clean steel table, high contrast",
+     "dr_byte": true,
+     "queries": [
+      "settings toggle",
+      "toggle switch",
+      "phone settings"
+     ],
+     "tag": "LOCATION",
+     "head": "WHILE USING|VERY SENSIBLE"
+    },
+    {
+     "line": "But each visit can leave dots.",
+     "visual": "A single glowing footprint on black wet pavement, lit from within",
+     "dr_byte": false,
+     "queries": [
+      "city map",
+      "map dots",
+      "map pins"
+     ],
+     "tag": "LOCATION",
+     "head": "EACH VISIT|LEAVES DOTS"
+    },
+    {
+     "line": "Morning dots suggest where you sleep.",
+     "visual": "A tiny model house with one lit window in total darkness, a red pin piercing its roof",
+     "dr_byte": false,
+     "queries": [
+      "bedroom window",
+      "morning light",
+      "empty bedroom"
+     ],
+     "tag": "LOCATION",
+     "head": "MORNING DOTS|HINT WHERE|YOU SLEEP"
+    },
+    {
+     "line": "Worse: weekday dots suggest your work.",
+     "visual": "A lone office chair under a sharp red spotlight in a black void",
+     "dr_byte": false,
+     "queries": [
+      "office building",
+      "office window",
+      "city street"
+     ],
+     "tag": "LOCATION",
+     "head": "WORSE|WEEKDAY DOTS|HINT WORK"
+    },
+    {
+     "line": "Patterns speak louder than single places.",
+     "visual": "Empty dark laboratory, red strings stretched across a bare wall, lit by one low lamp",
+     "dr_byte": true,
+     "queries": [
+      "route map",
+      "map lines",
+      "road map"
+     ],
+     "tag": "PATTERNS",
+     "head": "LOUDER THAN|SINGLE PLACES"
+    },
+    {
+     "line": "Except navigation can continue, screen dark.",
+     "visual": "A black phone face down leaking a bright blue ring of light from its edges",
+     "dr_byte": false,
+     "queries": [
+      "gps navigation",
+      "dark screen",
+      "car dashboard"
+     ],
+     "tag": "NAVIGATION",
+     "head": "CAN CONTINUE|SCREEN DARK"
+    },
+    {
+     "line": "Precise location is a separate switch.",
+     "visual": "A brass switch under a needle sharp beam of light, a tiny target ring glowing beside it",
+     "dr_byte": false,
+     "queries": [
+      "gps satellite",
+      "toggle switch",
+      "satellite dish"
+     ],
+     "tag": "PRECISE",
+     "head": "A SEPARATE|SWITCH"
+    },
+    {
+     "line": "Places reveal what you never typed.",
+     "visual": "Empty dark laboratory, a violet light falling on a locked diary lying open at its broken clasp on the bench",
+     "dr_byte": true,
+     "queries": [
+      "map pin",
+      "city lights",
+      "street map"
+     ],
+     "tag": "LOCATION",
+     "head": "PLACES REVEAL|NEVER TYPED"
+    },
+    {
+     "line": "Gyms, clinics, shops. Quite a biography.",
+     "visual": "A thick blank-covered book with glowing map pins bursting from its pages, lit by the pins, black backdrop",
+     "dr_byte": false,
+     "queries": [
+      "gym weights",
+      "shop front",
+      "store window"
+     ],
+     "tag": "PRIVACY",
+     "head": "GYMS|CLINICS|SHOPS>BIOGRAPHY"
+    },
+    {
+     "line": "Turn off precise when unnecessary.",
+     "visual": "A sharp glowing dot dissolving into a wide soft halo of light on a dark glass table",
+     "dr_byte": false,
+     "queries": [
+      "light switch",
+      "toggle switch",
+      "switch off"
+     ],
+     "tag": "SETTINGS",
+     "head": "PRECISE OFF|IF NOT NEEDED"
+    },
+    {
+     "line": "Remember, it started with one tap.",
+     "visual": "Empty dark laboratory, a single ripple of light spreading across a dark tray of water on the bench",
+     "dr_byte": true,
+     "queries": [
+      "phone screen",
+      "touch screen",
+      "smartphone night"
+     ],
+     "tag": "LOCATION",
+     "head": "IT STARTED|WITH ONE TAP"
+    }
+   ]
+  }
+ ],
+ "generated": "2026-12-25T17:37:13+00:00",
+ "source": "viral directions 2+3"
+}

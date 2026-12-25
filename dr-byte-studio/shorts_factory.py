@@ -234,7 +234,7 @@ def ass_time(t: float) -> str:
     return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 
-def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", hook_end: float = 0.0) -> None:
+def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", hook_end: float = 0.0, card: bool = False) -> None:
     """Clean white DejaVu Sans Bold cards of 2-3 words, Outline 1 + Shadow 2, low but above the Shorts UI
     (bottom edge 330 px from the bottom), centred under Dr. Byte, never over his face."""
     if hook_text and hook_end > 0.3:
@@ -256,8 +256,11 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
             "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n"
             "Style: Hook,DejaVu Sans,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,-1,0,0,0,100,100,0,0,1,5,4,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
+    if card:   # Anton, mid-lower third, thick black outline (like the headline cards)
+        head = head.replace("Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1",
+                            "Style: Cap,Anton,176,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,9,4,2,50,50,770,1")
     lines = []
-    if hook_text and hook_end > 0.3:   # big hook title over the very first frame, in sync with the first spoken line
+    if hook_text and hook_end > 0.3 and not card:   # big hook title over the very first frame, in sync with the first spoken line
         lines.append(f"Dialogue: 1,{ass_time(0.0)},{ass_time(hook_end)},Hook,,0,0,0,,{{\\an5\\pos(540,760)}}{hook_text.upper().replace(' ', chr(92) + 'N', 0)}")
     for n, ck in enumerate(chunks):
         start = ck[0]["t"]
@@ -327,12 +330,17 @@ def stock_shot(job: dict) -> Path | None:
             if not c:
                 continue
             ext = Path(c["url"].split("?")[0]).suffix or (".jpg" if kind == "photo" else ".mp4")
-            raw = broll.download(c["url"], job["cache"] / f"{c['id']}{ext}")
             job["used"].add(c["id"])
-            if kind == "photo":
-                broll.photo_clip(raw, out, job["length"], W, H)
-            else:
-                broll.cut(raw, out, job["length"], W, H, offset=0.5 if c["duration"] and c["duration"] > job["length"] + 1 else 0.0)
+            try:
+                raw = broll.download(c["url"], job["cache"] / f"{c['id']}{ext}")
+                if kind == "photo":
+                    broll.photo_clip(raw, out, job["length"], W, H)
+                else:
+                    broll.cut(raw, out, job["length"], W, H, offset=0.5 if c["duration"] and c["duration"] > job["length"] + 1 else 0.0)
+            except Exception as exc:   # one bad clip must never sink the whole Short: try the next candidate
+                print(f"  stock clip failed ({q}): {str(exc)[:90]}", flush=True)
+                out.unlink(missing_ok=True)
+                continue
             job["credit"] = f"{kind}: {c['page']} ({c['author']}) q='{q}'"
             return out
     return None
@@ -344,6 +352,67 @@ def punch(src: Path, dst: Path) -> Path:
            f"scale=w='trunc({W}*(1+0.08*max(0,1-t/0.22))/2)*2':h='trunc({H}*(1+0.08*max(0,1-t/0.22))/2)*2':eval=frame,crop={W}:{H}",
            "-an", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(dst))
     return dst
+
+
+# ------------------------------------------------------------------ card style (Anton, yellow headline on a navy card)
+ANTON = ROOT / "my-video" / "public" / "fonts" / "Anton-Regular.ttf"
+PALETTES = [((12, 30, 122), (3, 6, 40)), ((46, 14, 108), (8, 3, 32)), ((6, 74, 104), (2, 12, 36)), ((104, 14, 46), (28, 3, 14))]
+TWIST_BEATS = {3, 5, 7, 9, 11}   # 1-based beats that turn the story: they get the red palette
+
+
+def make_card(dest: Path, tag: str, head: str, k: int, n: int) -> Path:
+    """1080x1920 card: radial navy gradient, yellow sticker with the topic word (top left, slightly tilted), big yellow Anton headline."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFont
+    inner, outer = PALETTES[3] if (k + 1) in TWIST_BEATS else PALETTES[(k + n) % 3]
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    r = np.sqrt(((xx - W * 0.5) / (W * 0.75)) ** 2 + ((yy - H * 0.40) / (H * 0.55)) ** 2).clip(0, 1)[..., None]
+    arr = np.array(inner, np.float32) * (1 - r) + np.array(outer, np.float32) * r
+    arr += np.random.default_rng(k + 31 * n).normal(0, 2.2, arr.shape)
+    im = Image.fromarray(arr.clip(0, 255).astype("uint8"), "RGB").convert("RGBA")
+    lines = [x.strip() for x in head.split("|") if x.strip()][:3] or [head]
+    size = 230
+    while size > 90:
+        f = ImageFont.truetype(str(ANTON), size)
+        if max(f.getlength(x) for x in lines) <= 940:
+            break
+        size -= 6
+    f = ImageFont.truetype(str(ANTON), size)
+    lh = int(size * 1.12)
+    y0 = 650 - lh * len(lines) // 2
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0))
+    d1, d2 = ImageDraw.Draw(sh), ImageDraw.Draw(im)
+    for i, ln in enumerate(lines):
+        x = (W - f.getlength(ln)) / 2
+        d1.text((x + 8, y0 + i * lh + 10), ln, font=f, fill=(0, 0, 0, 170))
+        d2.text((x, y0 + i * lh), ln, font=f, fill=(255, 230, 0, 255))
+    from PIL import ImageFilter
+    im = Image.alpha_composite(Image.alpha_composite(im, sh.filter(ImageFilter.GaussianBlur(5))), Image.new("RGBA", im.size, (0, 0, 0, 0)))
+    d2 = ImageDraw.Draw(im)
+    for i, ln in enumerate(lines):
+        d2.text(((W - f.getlength(ln)) / 2, y0 + i * lh), ln, font=f, fill=(255, 230, 0, 255))
+    # topic sticker
+    tf = ImageFont.truetype(str(ANTON), 104)
+    tw = int(tf.getlength(tag)) + 56
+    st = Image.new("RGBA", (tw, 150), (0, 0, 0, 0))
+    ds = ImageDraw.Draw(st)
+    ds.rectangle((0, 0, tw - 1, 149), fill=(255, 230, 0, 255))
+    ds.text((28, 6), tag, font=tf, fill=(10, 10, 10, 255))
+    st = st.rotate(3, expand=True, resample=Image.BICUBIC)
+    shd = Image.new("RGBA", st.size, (0, 0, 0, 0))
+    shd.paste((0, 0, 0, 160), mask=st.split()[3])
+    im.alpha_composite(shd.filter(ImageFilter.GaussianBlur(8)), (46, 196))
+    im.alpha_composite(st, (36, 180))
+    im.convert("RGB").save(dest, quality=95)
+    return dest
+
+
+def card_clip(png: Path, out: Path, length: float) -> Path:
+    """Static card -> clip with a hard punch-in at the cut (108 % -> 100 % in 0.22 s) and a slow push for the rest."""
+    ffmpeg("-framerate", str(FPS), "-loop", "1", "-t", f"{length:.3f}", "-i", str(png), "-vf",
+           f"scale=w='trunc({W}*(1+0.08*max(0,1-t/0.22)+0.04*t/{length:.3f})/2)*2':h='trunc({H}*(1+0.08*max(0,1-t/0.22)+0.04*t/{length:.3f})/2)*2':eval=frame,"
+           f"crop={W}:{H},fps={FPS},format=yuv420p", "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", str(out))
+    return out
 
 
 def render_shot(job: dict) -> Path:
@@ -366,7 +435,7 @@ def render_shot(job: dict) -> Path:
 
 
 def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shade: Path, ass: Path,
-                 enter_t: float, total: float, raw: Path) -> None:
+                 enter_t: float, total: float, raw: Path, card: bool = False, dr_xy: tuple | None = None) -> None:
     """Concat of the scene shots + a small STILL Dr. Byte in the top-right corner (fades in ONCE at enter_t, never moves)
     + dark lower third + the cinema grade + captions, in one encode."""
     e = f"{enter_t:.2f}"
@@ -379,9 +448,12 @@ def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shad
     if dr is not None:
         ins += ["-framerate", str(FPS), "-loop", "1", "-i", str(dr)]            # input 4: the still, graded cut-out
         parts += [f"[4:v]format=rgba,fade=t=in:st={e}:d=0.35:alpha=1[c]",
-                  f"[{last}][c]overlay=x={W - DR_W - 24}:y=170:shortest=1[o2]"]
+                  f"[{last}][c]overlay=x={(dr_xy or (W - DR_W - 24, 170))[0]}:y={(dr_xy or (W - DR_W - 24, 170))[1]}:shortest=1[o2]"]
         last = "o2"
-    parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}[v]"]
+    if card:
+        parts += [f"[{last}]eq=contrast=1.04:saturation=1.06,vignette=PI/5,noise=alls=4:allf=t+u,ass={ass}:fontsdir={ANTON.parent}[v]"]
+    else:
+        parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}[v]"]
     ffmpeg(*ins, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "1:a", "-af", "aresample=48000,apad",
            "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
@@ -445,6 +517,7 @@ def main() -> None:
     ap.add_argument("--image-budget-min", type=float, default=200.0)
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--stock", action="store_true", help="real Pixabay footage per beat (beat field \"query\") instead of AI images")
+    ap.add_argument("--cards", action="store_true", help="typographic card style: Anton headline cards (beat fields tag + head), Dr. Byte only at the end")
     ap.add_argument("--offline", action="store_true", help="placeholder frames instead of AI images (tests only, never uploaded)")
     a = ap.parse_args()
     t_start = time.time()
@@ -480,7 +553,7 @@ def main() -> None:
     deadline = time.time() + a.image_budget_min * 60
     jobs = []
     for n, c in items:
-        for k, b in enumerate(c["beats"][: a.images_per_short] if not a.stock else []):
+        for k, b in enumerate(c["beats"][: a.images_per_short] if not (a.stock or a.cards) else []):
             jobs.append((n, k, shot_prompt(k, b["visual"]), work / f"{n:02d}" / f"img_{k:02d}.jpg"))
     real = {n: 0 for n, _ in items}
 
@@ -530,7 +603,12 @@ def main() -> None:
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
                           "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
-        if a.stock:
+        if a.cards:
+            parts = []
+            for k, b in enumerate(beats):
+                png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
+                parts.append(card_clip(png, d / f"shot_{k:02d}.mp4", shots[k]["length"]))
+        elif a.stock:
             used, cache = set(), work / "stock"
             cache.mkdir(exist_ok=True)
             parts = []
@@ -568,16 +646,24 @@ def main() -> None:
             with ThreadPoolExecutor(max_workers=os.cpu_count() or 2) as pool:
                 parts = list(pool.map(render_shot, shots))
         (d / "parts.txt").write_text("".join(f"file '{p}'\n" for p in parts), encoding="utf-8")
-        make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
         raw = d / "raw.mp4"
-        enter_t = starts[1] if len(starts) > 1 else 1.0
-        compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw)
+        if a.cards:
+            make_ass(words, total, d / "cap.ass", card=True)
+            enter_t = starts[-1]                      # Dr. Byte only appears in the last beat
+            from PIL import Image as _I
+            drh = _I.open(dr_png).height if dr_png else 0
+            compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw, card=True,
+                         dr_xy=(W - DR_W - 40, 1240))
+        else:
+            make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
+            enter_t = starts[1] if len(starts) > 1 else 1.0
+            compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw)
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
         mix_cine(raw, final, total, cuts, twist_t)
         length = dur(final)
-        n_real = real[n] if not a.stock else len(beats)  # stock mode: every shot is a real clip or reuse, checked above
+        n_real = real[n] if not (a.stock or a.cards) else len(beats)  # stock mode: every shot is a real clip or reuse, checked above
         if not a.offline and n_real < 9:
             problems.append(f"only {n_real}/{len(beats)} real AI images (needs 9)")
         if a.offline:
