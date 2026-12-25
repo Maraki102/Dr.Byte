@@ -2,7 +2,7 @@
  "concepts": [
   {
    "slug": "scam-email-deadline-trap",
-   "title": "Scam emails with deadlines: why they rush you",
+   "title": "Why Do Scam Emails Always Say 'Within 24 Hours'?",
    "pattern": "shock opener + urgency as the trigger + curiosity gap (why is the clock there?)",
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
@@ -70,7 +70,7 @@
   },
   {
    "slug": "sim-swap-number-theft",
-   "title": "SIM swap: how your number can leave your phone",
+   "title": "How Can Someone Steal Your Phone Number Without Your Phone?",
    "pattern": "odd impossible-sounding hook + trusted object turned against you + curiosity gap (how does a number move?)",
    "inspired_by_pattern_of": "Veritasium",
    "beats": [
@@ -138,7 +138,7 @@
   },
   {
    "slug": "public-usb-charging-risk",
-   "title": "Public USB charging: is free power risky?",
+   "title": "Is That Free USB Charger Charging Your Phone or Reading It?",
    "pattern": "odd hook that flips a convenience into a danger + explained-style mechanism + curiosity gap (what else travels in that cable?)",
    "inspired_by_pattern_of": "Vox",
    "beats": [
@@ -206,7 +206,7 @@
   },
   {
    "slug": "smart-speaker-listening-switch",
-   "title": "Do smart speakers listen to you? Check this switch",
+   "title": "Is Your Smart Speaker Really Only Listening When You Ask?",
    "pattern": "direct question hook + the object at home turned into suspect + curiosity gap (what does it really hear?)",
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [
@@ -274,7 +274,7 @@
   },
   {
    "slug": "red-badge-dot-pull",
-   "title": "Red notification dot: why it's so hard to ignore",
+   "title": "Why Can't You Ignore That Little Red Dot?",
    "pattern": "odd hook that reframes a tiny icon + psychological trigger (unfinished business) + curiosity gap (who is it for?)",
    "inspired_by_pattern_of": "Nexpo",
    "beats": [

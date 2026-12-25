@@ -159,6 +159,7 @@ RULES FOR EVERY CONCEPT
 - Each beat "visual" = a specific image prompt of ONE central object, with the light source named, high contrast, a pattern interrupt
   (not a stock scene). No text, letters or readable numbers in the picture. Banned words: vibrant, 4k, masterpiece, ultra detailed.
 - Title: under 60 characters, search phrase first, curiosity gap, no fake urgency, no clickbait lie.
+- The "title" MUST be one question (ends with "?", max 70 characters, no fake numbers) that the viewer cannot answer yet and must watch to the end to learn, e.g. "Why Does a Free Giveaway Need Your Password?".
 - Every concept names the patterns it borrows ("pattern") and the competitor title it was inspired by only as a pattern ("inspired_by_pattern_of").
 
 Reply with ONLY one JSON object, no markdown fence:
@@ -199,6 +200,8 @@ def validate(data: dict) -> list[str]:
             errs.append(f"concept {n}: dr_byte must be true in exactly beats 2, 6, 9, 12")
         if any(re.search(r"\d", b.get("line", "")) for b in beats):
             errs.append(f"concept {n}: digits in the script (no invented numbers)")
+        if not c.get("title", "").rstrip().endswith("?"):
+            errs.append(f"concept {n}: the title must be a question the viewer has to see answered")
         if len(c.get("title", "")) > 70 or not c.get("title"):
             errs.append(f"concept {n}: bad title")
         if any(w in b.get("visual", "").lower() for b in beats for w in BANNED):

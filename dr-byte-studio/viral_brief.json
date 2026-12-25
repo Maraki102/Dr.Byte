@@ -2,7 +2,7 @@
  "concepts": [
   {
    "slug": "public-wifi-evil-twin",
-   "title": "Public Wi-Fi: Why Your Phone Trusts Fake Names",
+   "title": "Why Does Your Phone Trust a Wi-Fi Name It Has Never Met?",
    "pattern": "Odd-statement hook (0-2 s) + unease trigger (your own phone is the weak point) + open 'why does it trust names?' loop answered in the last beat",
    "inspired_by_pattern_of": "Veritasium",
    "beats": [
@@ -70,7 +70,7 @@
   },
   {
    "slug": "fake-delivery-text-scam",
-   "title": "Fake Delivery Text Scam: Why It Feels Real",
+   "title": "Why Does a Fake Delivery Text Feel So Real?",
    "pattern": "Shocking-statement hook + fear and urgency trigger (a fee and a countdown) + curiosity gap on the 'parcel' that never existed",
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
@@ -138,7 +138,7 @@
   },
   {
    "slug": "app-permissions-flashlight",
-   "title": "App Permissions: Why a Flashlight Wants Contacts",
+   "title": "Why Would a Flashlight App Ask for Your Contacts?",
    "pattern": "Odd-statement hook + quiet-violation trigger (a tap you never read) + loop 'why does a flashlight want contacts?' closed in the last beat",
    "inspired_by_pattern_of": "Vox",
    "beats": [
@@ -206,7 +206,7 @@
   },
   {
    "slug": "fake-job-offer-scam",
-   "title": "Fake Job Offer Scam: Why It Feels So Easy",
+   "title": "Why Is a Fake Job Offer So Easy to Believe?",
    "pattern": "Odd-statement hook + flattery and relief trigger (you were chosen) + curiosity gap on who really gets hired, closed in the last beat",
    "inspired_by_pattern_of": "Nexpo",
    "beats": [
@@ -274,7 +274,7 @@
   },
   {
    "slug": "browser-extension-stranger",
-   "title": "Browser Extensions Can Read What You Type",
+   "title": "Can a Browser Extension Really Read Everything You Type?",
    "pattern": "Odd-statement hook (a stranger living in your browser) + invasion trigger (it sees what you type) + open 'why is it still there?' loop closed in the last beat",
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [

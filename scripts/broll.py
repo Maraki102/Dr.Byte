@@ -32,6 +32,7 @@ import re
 import subprocess
 import sys
 import urllib.parse
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -53,7 +54,7 @@ def load_env(path: Path = ROOT / ".env") -> None:
         if line and not line.startswith("#") and "=" in line:
             k, v = line.split("=", 1)
             os.environ.setdefault(k.strip(), v.strip().strip('"').strip("'"))
-UA = "dr-byte-broll/1.0"
+UA = "dr-byte-studio/1.0"
 STOP = set("""a an the and or but if then so to of in on at for with from by as is are was were be been being am
 i you he she it we they me him her them my your his its our their this that these those there here what which who
 whom whose when where why how not no yes do does did done have has had just only very really too also again
@@ -234,10 +235,27 @@ def pick(cands: list[dict], need: float, used: set[str], query: str = "", min_re
 def download(url: str, dest: Path) -> Path:
     if dest.exists() and dest.stat().st_size > 0:
         return dest
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
-        while chunk := r.read(1 << 20):
-            f.write(chunk)
+    import shutil
+    import time
+    if shutil.which("curl") and "pixabay.com" in url:   # the Pixabay CDN refuses Python's HTTP client; curl with our honest UA works
+        for attempt in range(4):
+            r = subprocess.run(["curl", "-sSL", "--fail", "-A", UA, "--max-time", "300", "-o", str(dest), url], capture_output=True)
+            if r.returncode == 0 and dest.exists() and dest.stat().st_size > 0:
+                return dest
+            time.sleep(6 * (attempt + 1))
+        dest.unlink(missing_ok=True)
+        raise RuntimeError(f"download failed: {url}")
+    for attempt in range(4):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r, open(dest, "wb") as f:
+                while chunk := r.read(1 << 20):
+                    f.write(chunk)
+            return dest
+        except urllib.error.HTTPError as exc:
+            if exc.code not in (429, 503) or attempt == 3:
+                raise
+            time.sleep(8 * (attempt + 1))
     return dest
 
 

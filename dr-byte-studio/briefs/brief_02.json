@@ -2,7 +2,7 @@
  "concepts": [
   {
    "slug": "fake-giveaway-login-trap",
-   "title": "Fake Giveaway Scam: Why It Wants Your Login",
+   "title": "Why Does a 'Free Giveaway' Need Your Password?",
    "pattern": "Contrarian hook + free-prize greed trigger + open question (who really wins?)",
    "inspired_by_pattern_of": "Nexpo",
    "beats": [
@@ -70,7 +70,7 @@
   },
   {
    "slug": "romance-scam-shift-schedule",
-   "title": "Romance Scam: Why Your Soulmate Avoids Calls",
+   "title": "Why Is Your Perfect Online Match Never Free to Video Call?",
    "pattern": "Odd hook + intimacy and urgency triggers + curiosity gap (why never a call?)",
    "inspired_by_pattern_of": "Vox",
    "beats": [
@@ -138,7 +138,7 @@
   },
   {
    "slug": "fake-online-shop-no-front-door",
-   "title": "Fake Online Shops: Why the Cheap Deal Is a Trap",
+   "title": "How Can You Spot a Fake Online Shop in 10 Seconds?",
    "pattern": "Impossible-object hook + bargain greed trigger + curiosity gap (where is the shop?)",
    "inspired_by_pattern_of": "Kurzgesagt",
    "beats": [
@@ -206,7 +206,7 @@
   },
   {
    "slug": "phone-battery-overnight-charging-myth",
-   "title": "Phone Battery Myths: Is Overnight Charging Bad?",
+   "title": "Does Charging Overnight Really Ruin Your Battery?",
    "pattern": "Reversal hook (the myth is wrong) + fear-of-damage trigger + curiosity gap (then what does kill it?)",
    "inspired_by_pattern_of": "Veritasium",
    "beats": [
@@ -274,7 +274,7 @@
   },
   {
    "slug": "dark-patterns-hidden-cancel-button",
-   "title": "Dark Patterns: Why Cancel Buttons Hide",
+   "title": "Why Is the Cancel Button Always So Hard to Find?",
    "pattern": "Accusatory hook + manipulation trigger (friction, default choices) + curiosity gap (where is the exit?)",
    "inspired_by_pattern_of": "BarelySociable",
    "beats": [
