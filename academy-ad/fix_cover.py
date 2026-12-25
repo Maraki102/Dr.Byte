@@ -88,7 +88,7 @@ def flat_y(img_x, img_y):
 centred("COCKTAIL RECIPE BOOK", FR, 15, flat_y(268, 80) , GOLD, track=3)
 centred("Clement's", FB, 50, flat_y(270, 560), CREAM)
 centred("Bartender's Bible", FB, 36, flat_y(270, 612), GOLD)
-centred("300 COCKTAILS", FR, 13, flat_y(250, 662), GOLD, track=2.6)
+centred("317 COCKTAILS", FR, 13, flat_y(250, 662), GOLD, track=2.6)
 centred("DE · IT · EN · EL · RU", FR, 13, flat_y(250, 724), GOLD, track=3.2)
 
 # PIL wants the map from output pixel to source pixel

@@ -42,6 +42,6 @@ im=Image.composite(Image.new('RGB',(W,H),(10,8,6)),im,g.resize((W,H))); d=ImageD
 d.rectangle([22,22,W-22,H-22],outline=GOLD,width=3)
 c("6 Rezeptkarten gratis zum Ansehen",1640,fb(38),GOLD,2)
 d.rounded_rectangle([70,1715,W-70,1815],50,fill=GOLD)
-t="Alle 300 Cocktails im Buch  \u2192  Link in der Bio"; f=fb(34); d.text(((W-d.textlength(t,font=f))/2,1749),t,font=f,fill=BG)
+t="Alle 317 Cocktails im Buch  \u2192  Link in der Bio"; f=fb(34); d.text(((W-d.textlength(t,font=f))/2,1749),t,font=f,fill=BG)
 c("Clement's Bartender's Bible",1846,fr(24),GOLD)
 im.save('ad-landing-style.png')
