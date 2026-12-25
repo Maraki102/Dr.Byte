@@ -338,6 +338,14 @@ def stock_shot(job: dict) -> Path | None:
     return None
 
 
+def punch(src: Path, dst: Path) -> Path:
+    """A quick punch-in at every cut (zoom 108 % -> 100 % in 0.22 s): the picture hits the viewer on every new beat."""
+    ffmpeg("-i", str(src), "-vf",
+           f"scale=w='trunc({W}*(1+0.08*max(0,1-t/0.22))/2)*2':h='trunc({H}*(1+0.08*max(0,1-t/0.22))/2)*2':eval=frame,crop={W}:{H}",
+           "-an", "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(dst))
+    return dst
+
+
 def render_shot(job: dict) -> Path:
     """One scene shot: slow dolly / pan on the picture only (Dr. Byte, grade and captions come later, once, on the whole film)."""
     out: Path = job["out"]
@@ -529,7 +537,26 @@ def main() -> None:
             for k, b in enumerate(beats):
                 sh = {"out": d / f"shot_{k:02d}.mp4", "length": shots[k]["length"], "queries": b.get("queries") or ([b["query"]] if b.get("query") else ["dark technology", "city night"]),
                       "used": used, "cache": cache}
-                p = stock_shot(sh)
+                p = None
+                if k == 0 and sh["length"] > 1.8 and len(sh["queries"]) >= 2:
+                    # the hook is TWO fast shots (the first 3 seconds must already move twice)
+                    half = sh["length"] / 2
+                    parts2 = []
+                    for q2, ln, tag in ((sh["queries"][:1] + sh["queries"][2:], half, "a"), (sh["queries"][1:2] + sh["queries"][2:], sh["length"] - half, "b")):
+                        pp = stock_shot({"out": d / f"shot_00{tag}.mp4", "length": ln, "queries": q2, "used": used, "cache": cache})
+                        if pp is not None:
+                            parts2.append(pp)
+                    p = None
+                    if len(parts2) == 2:
+                        (d / "hook.txt").write_text("".join(f"file '{x}'\n" for x in parts2), encoding="utf-8")
+                        ffmpeg("-f", "concat", "-safe", "0", "-i", str(d / "hook.txt"), "-c", "copy", str(sh["out"]))
+                        p = sh["out"]
+                if p is None:
+                    p = stock_shot(sh)
+                if p is not None and not (d / f"shot_{k:02d}.punched").exists():
+                    tmp = punch(p, d / f"shot_{k:02d}_p.mp4")
+                    tmp.replace(p)
+                    (d / f"shot_{k:02d}.punched").write_text("1")
                 if p is not None:
                     print(f"  beat {k + 1}: {sh.get('credit', '')[:110]}", flush=True)
                 if p is None and parts:

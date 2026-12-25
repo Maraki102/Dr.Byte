@@ -151,10 +151,14 @@ RULES FOR EVERY CONCEPT
 - Topic: how scams, tech, phones, apps or online psychology really work. Only TRUE, well-known facts. NO statistics, NO digits,
   NO invented numbers or studies, NO real people, NO brand logos. Explain the mechanism and give one practical protective step.
 - Voice script: 12 beats, each a short spoken line of 5-6 words (the whole script 62-72 words, about 26 seconds). Deadpan, flowing speech.
-- Anti-swipe hook: beat 1 (0-2 s) opens with a shocking or odd statement and its picture shows shocking visual PROOF (a screen, a notice,
-  a object) and NEVER Dr. Byte's face. Dr. Byte appears in EXACTLY beats 2, 6, 9 and 12 (dr_byte true) and in no other beat;
-  beat 9 is the plot twist (the surprising turn of the explanation). For those four beats "visual" describes only the empty dark
-  laboratory or room he stands in, never a person.
+- HOOK (beat 1, the first 3 seconds, decides everything): at most 7 words. A shocking claim, a forbidden-sounding fact, an accusation
+  aimed at the viewer or an impossible-sounding contradiction ("This text can empty your account."). Never a greeting, never a definition,
+  never a mild question. It plants an itch that only the last beat scratches. Its picture shows shocking visual PROOF (a screen, a
+  notice, an object) and NEVER Dr. Byte's face. Dr. Byte (a small corner presenter) appears in beats 2, 6, 9 and 12 (dr_byte true);
+  for those beats "visual" describes only the empty dark laboratory or room, never a person.
+- TURN EVERY 3 SECONDS: beats 3, 5, 7, 9 and 11 are each a turn: a reversal, an escalation or a new reveal ("But...", "Worse:",
+  "Except it wasn't...", "Here is what nobody checks."). Every beat adds a NEW fact; no filler, no repeating. Beat 9 is the biggest twist
+  of the whole explanation. A viewer who leaves at any 3-second mark must feel they are missing the next turn.
 - One loop: opened in beat 1, answered in the last beat; the last line flows back into the first line so the Short replays.
 - Each beat "visual" = a specific image prompt of ONE central object, with the light source named, high contrast, a pattern interrupt
   (not a stock scene). No text, letters or readable numbers in the picture. Banned words: vibrant, 4k, masterpiece, ultra detailed.
@@ -202,6 +206,8 @@ def validate(data: dict) -> list[str]:
             errs.append(f"concept {n}: digits in the script (no invented numbers)")
         if not c.get("title", "").rstrip().endswith("?"):
             errs.append(f"concept {n}: the title must be a question the viewer has to see answered")
+        if beats and len(beats[0].get("line", "").split()) > 8:
+            errs.append(f"concept {n}: the hook (beat 1) must be 8 words or fewer")
         if len(c.get("title", "")) > 70 or not c.get("title"):
             errs.append(f"concept {n}: bad title")
         if any(w in b.get("visual", "").lower() for b in beats for w in BANNED):
