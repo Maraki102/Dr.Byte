@@ -16,3 +16,9 @@ Craft rules:
 Output the act file only.
 
 Style override for this film: dark documentary narration (Mindhunter / LEMMiNO): measured, atmospheric, short sentences, psychological analysis of the manipulator's playbook; Dr. Byte's deadpan stays but is dry and rare.
+
+## SHORTS (locked Viral Template - overrides the film rules above whenever the task is a Short)
+Read the LOCKED VIRAL TEMPLATE in `dr_byte_canon.md`. A Short has exactly 9 beats of about 3.0 s (6-9 spoken words each, 54-78 words total, no digits).
+Beat 1 = shock hook (max 8 words, no greeting). Every beat brings a NEW reveal or reversal; beat 6 is the biggest. Dr. Byte speaks/appears in beats 2, 4, 6, 8.
+Seamless loop: the last line has no full stop and ends on a dash "—" mid-sentence, the first line starts with "—" and a lowercase word that completes it.
+Never "subscribe", "follow" or "thanks for watching". The title is a curiosity question, at most 52 characters, ending with "?".

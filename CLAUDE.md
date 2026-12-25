@@ -168,3 +168,10 @@ Next steps
 2. Check `logs/` after the first daily run and the first Saturday run (19.12); fix what failed.
 3. LatentSync lip sync (`scripts/lipsync.py`) untested – free ZeroGPU quota was used up.
 4. Re-score "Mom, it's me" with other search phrasings before dropping it.
+
+## LOCKED VIRAL TEMPLATE for every Short (Maria, 25.12.2026 - permanent, overrides older Shorts rules above)
+Full text in `dr-byte-studio/dr_byte_canon.md`, numbers and checks in `dr-byte-studio/viral_template.py`: (1) shock hook 0.0-1.5 s, extreme close-up proof, never Dr. Byte's face,
+`sub_drop.wav` + fast zoom, first line max 8 words; (2) 9 blocks of 3.0 s, each with a new reveal + new angle + whoosh/sub_drop, Dr. Byte from 3.0 s (beats 2, 4, 6, 8);
+(3) seamless loop: last line no full stop, ends on a dash, first line continues it; never subscribe/follow/thanks; (4) title = curiosity question, "?" and max 52 characters
+(hard check in `youtube_uploader.py`); (5) fixed ARRI/Cooke/teal-amber/35mm/chiaroscuro `--ar 9:16` prompt suffix, captions 2-3 words white bold black shadow at Y = 68 %.
+Shorts have no catchphrase ("Case closed." stays in the long films). A Short that breaks a rule gets status `needs_review` and is not uploaded.

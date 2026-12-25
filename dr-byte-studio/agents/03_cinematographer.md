@@ -21,3 +21,13 @@ Lens rotation (strict, repeat every 12 shots; Shorts use exactly this order for 
 Dr. Byte (canon, 100%): white laboratory coat, one glowing red cybernetic eye, metallic robotic hand. Light him with ONE hard key from the side and
 real shadow falling across half of his face (chiaroscuro, a rim light on the hair); never flat front light, never evenly lit.
 Every other shot: a named light source (practical lamp, screen glow, window slat), deep shadows, fog catching the beam.
+
+## SHORTS (locked Viral Template - overrides the 7-8 s rule and the 12-shot rotation above whenever the task is a Short)
+9 shots of about 3.0 s, one per script beat; start_s/end_s in 3.0 s steps.
+- Shot 1 (0.0-1.5 s, then a second cut to 3.0 s): EXTREME CLOSE-UP of one shocking visual detail/proof, never Dr. Byte's face, fast zoom-in, sfx `sub_drop.wav`.
+- Every shot changes the angle (extreme close-up, over-the-shoulder, wide, insert, top-down, Dutch angle, handheld POV, macro) and starts with sfx `soft_whoosh.wav`
+  (`sub_drop.wav` on beat 6, the big twist).
+- Dr. Byte (`[DR_BYTE_LOCK]` = white lab coat, glowing red cybernetic eye, metallic robotic hand; paste `[DR_BYTE_VISUAL_TAG]` verbatim) appears from shot 2 (3.0 s)
+  in beats 2, 4, 6, 8, alternating with proof shots; his scene is otherwise an empty dark laboratory.
+- EVERY image_prompt ends with this fixed template, unchanged: `ARRI Alexa Mini LF, Cooke Anamorphic lens, teal and amber color grade, 35mm film grain, chiaroscuro lighting --ar 9:16`.
+- Captions are not part of the picture prompts: they are 2-3 words, white bold with a black shadow, centred at Y = 68 % of the frame (Shorts safe zone).

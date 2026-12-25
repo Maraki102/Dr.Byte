@@ -3,760 +3,581 @@
   {
    "slug": "phone-knows-you-sleep",
    "title": "How Does Your Phone Know You're Asleep?",
-   "pattern": "Accusation hook aimed at the viewer + feeling of being watched + curiosity gap: how it knows without watching",
-   "inspired_by_pattern_of": "Veritasium",
+   "pattern": "Accusing hook, clue-by-clue reveals, a twist that undercuts the evidence, one privacy step, then a mid-sentence loop into the hook",
+   "inspired_by_pattern_of": "Current Dr. Byte concept: everyday device behaviour diagnosed as a case file",
    "beats": [
     {
-     "line": "Your phone knows when you sleep.",
-     "visual": "A smartphone on a black pillow, its blank screen showing a glowing closed-eye shape, lit only by its own cold blue glow, hard shadows, high contrast, extreme close-up",
+     "line": "—your phone can tell when you fall asleep.",
+     "visual": "Extreme close-up of a phone screen fading to black on a dark pillow, a thin blue rim light from the left, high contrast, one central object",
      "dr_byte": false,
+     "tag": "EXPOSED",
+     "head": "IT KNOWS|YOU SLEEP",
      "queries": [
-      "smartphone night",
-      "phone dark bedroom",
-      "phone screen glow"
-     ],
-     "tag": "PRIVACY",
-     "head": "PHONE KNOWS|WHEN YOU SLEEP"
+      "phone screen dark pillow",
+      "glowing phone night bed",
+      "black screen blue light"
+     ]
     },
     {
-     "line": "No, it is not watching you.",
-     "visual": "Empty dark laboratory, a single green desk lamp lighting a steel workbench, deep black shadows",
+     "line": "No camera needed, which is somehow not comforting.",
+     "visual": "Empty dark laboratory, a single cold overhead lamp on a bare steel table, deep shadows, no person",
      "dr_byte": true,
+     "tag": "DIAGNOSIS",
+     "head": "NO CAMERA|NEEDED",
      "queries": [
-      "camera lens",
-      "security camera",
-      "red light"
-     ],
-     "tag": "PRIVACY",
-     "head": "NOT WATCHING|YOU"
+      "dark laboratory empty",
+      "cold lamp steel table",
+      "shadowy lab night"
+     ]
     },
     {
-     "line": "But the screen suddenly goes quiet.",
-     "visual": "A dead black phone screen on a nightstand, one thin blade of streetlight cutting across the glass, high contrast",
+     "line": "But first, your screen suddenly goes very quiet.",
+     "visual": "A lone phone on a black nightstand, its screen glow dying, lit by one narrow amber lamp from the right, high contrast",
      "dr_byte": false,
+     "tag": "CLUE",
+     "head": "SCREEN|GOES QUIET",
      "queries": [
-      "dark screen",
-      "smartphone black",
-      "screen off"
-     ],
-     "tag": "SCREEN",
-     "head": "SCREEN GOES|SUDDENLY QUIET"
+      "phone screen turning off",
+      "dark nightstand phone",
+      "fading screen glow night"
+     ]
     },
     {
-     "line": "Then the charger clicks in place.",
-     "visual": "Macro of a charging plug entering a phone port, a sharp amber spark of light from the port, black background",
-     "dr_byte": false,
-     "queries": [
-      "phone charger",
-      "usb cable",
-      "charging cable"
-     ],
-     "tag": "CHARGER",
-     "head": "CHARGER CLICKS|IN PLACE"
-    },
-    {
-     "line": "Worse: the motion sensor feels nothing.",
-     "visual": "A phone frozen inside a block of clear ice, lit from underneath by white light, black surroundings",
-     "dr_byte": false,
-     "queries": [
-      "circuit board",
-      "smartphone table",
-      "microchip"
-     ],
-     "tag": "MOTION",
-     "head": "MOTION SENSOR|FEELS NOTHING"
-    },
-    {
-     "line": "A very still phone is suspicious.",
-     "visual": "Empty dark laboratory, a red warning bulb casting a hard glow over a bare examination table",
+     "line": "Then the charger clicks in, like a confession.",
+     "visual": "Empty dark laboratory, one hard green instrument light raking across a bare workbench with a coiled cable, no person",
      "dr_byte": true,
+     "tag": "EVIDENCE",
+     "head": "CHARGER|CONFESSES",
      "queries": [
-      "phone table",
-      "night table",
-      "dark room"
-     ],
-     "tag": "PHONE",
-     "head": "STILL PHONE|IS SUSPICIOUS"
+      "dark lab workbench cable",
+      "green instrument light dark",
+      "empty laboratory shadows"
+     ]
     },
     {
-     "line": "Except stillness alone could mean anything.",
-     "visual": "A phone abandoned on an empty park bench at night, lit by one overhead lamp, pitch black around it",
+     "line": "Worse: the motion sensor feels absolutely nothing move.",
+     "visual": "A phone lying perfectly still on dark slate, a single white side light casting a long sharp shadow, high contrast",
      "dr_byte": false,
+     "tag": "WORSE",
+     "head": "ZERO|MOVEMENT",
      "queries": [
-      "empty room",
-      "dark corridor",
-      "fog window"
-     ],
-     "tag": "SIGNALS",
-     "head": "ALONE COULD|MEAN ANYTHING"
+      "phone lying still dark",
+      "motionless smartphone table shadow",
+      "smartphone side light black"
+     ]
     },
     {
-     "line": "So your alarm fills the gap.",
-     "visual": "A brass alarm clock bell vibrating, lit by a hard orange side light, black background, motion blur on the hammer",
-     "dr_byte": false,
+     "line": "Except a forgotten phone on a table looks identical.",
+     "visual": "Empty dark laboratory, a red warning lamp glowing above one abandoned phone on a metal table, no person",
+     "dr_byte": true,
+     "tag": "TWIST",
+     "head": "ASLEEP OR|JUST LEFT?",
      "queries": [
-      "alarm clock",
-      "clock bedside",
-      "alarm clock night"
-     ],
+      "abandoned phone metal table",
+      "red warning light dark",
+      "empty lab red glow"
+     ]
+    },
+    {
+     "line": "So your alarm helps guess where the night ends.",
+     "visual": "A small alarm clock beside a dark phone, first orange dawn light slicing through blinds, one bright object against black",
+     "dr_byte": false,
      "tag": "ALARM",
-     "head": "ALARM FILLS|THE GAP"
+     "head": "ALARM FILLS|THE GAP",
+     "queries": [
+      "alarm clock dawn light",
+      "phone alarm dark bedroom",
+      "sunrise blinds nightstand clock"
+     ]
     },
     {
-     "line": "The twist: you never told it.",
-     "visual": "Empty dark laboratory, a cold blue monitor glow spilling over a lone rolling chair, long shadows",
+     "line": "Night after night, your silence becomes a pattern.",
+     "visual": "Empty dark laboratory, repeating bands of blue monitor light across a bare wall and table, no person",
      "dr_byte": true,
+     "tag": "PATTERN",
+     "head": "SILENCE|LEAVES TRACKS",
      "queries": [
-      "closed door",
-      "dark hallway",
-      "wooden door"
-     ],
-     "tag": "PRIVACY",
-     "head": "THE TWIST|NEVER TOLD IT"
+      "blue monitor glow dark",
+      "light stripes dark wall",
+      "empty lab blue light"
+     ]
     },
     {
-     "line": "Night after night, a pattern forms.",
-     "visual": "A long row of identical glowing crescent moons made of glass, receding into darkness, lit from inside",
+     "line": "Check which apps read motion, or keep wondering how—",
+     "visual": "A phone with a plain glowing toggle shape on black glass, one focused white light from above, high contrast, no lettering",
      "dr_byte": false,
+     "tag": "FIX",
+     "head": "CHECK MOTION|ACCESS",
      "queries": [
-      "moon night",
-      "clock night",
-      "calendar page"
-     ],
-     "tag": "PRIVACY",
-     "head": "NIGHT AFTER|NIGHT PATTERN"
-    },
-    {
-     "line": "But you can limit who reads.",
-     "visual": "A heavy steel padlock snapping shut around a smartphone, single white spotlight from above, black background",
-     "dr_byte": false,
-     "queries": [
-      "padlock",
-      "toggle switch",
-      "privacy lock"
-     ],
-     "tag": "APPS",
-     "head": "LIMIT ACCESS|WHO CAN READ"
-    },
-    {
-     "line": "Check motion permissions. Your silence talks.",
-     "visual": "Empty dark laboratory, one flickering ceiling tube lighting a switched-off monitor, deep contrast",
-     "dr_byte": true,
-     "queries": [
-      "toggle switch",
-      "smartphone settings",
-      "settings menu"
-     ],
-     "tag": "MOTION",
-     "head": "SILENCE TALKS|CHECK MOTION"
+      "phone glowing on black glass",
+      "smartphone spotlight dark surface",
+      "single switch light dark"
+     ]
     }
    ]
   },
   {
    "slug": "ads-know-your-thoughts",
    "title": "Why Do Ads Know What You Only Thought About?",
-   "pattern": "Denial of the popular belief + worse explanation + curiosity gap: if not the microphone, then what",
-   "inspired_by_pattern_of": "Kurzgesagt",
+   "pattern": "Accusation hook that clears the obvious suspect, stacked reveals about data trails, biggest twist at beat six, one protective step, seamless sentence loop",
+   "inspired_by_pattern_of": "Myth-reversal privacy explainers: deny the popular suspect, then reveal a quieter and larger cause (structure only, original wording and visuals)",
    "beats": [
     {
-     "line": "Your phone isn't listening. It's worse.",
-     "visual": "A microphone wrapped in chains while a smartphone beside it glows bright red from its own screen, black background, high contrast",
+     "line": "—your microphone. You're the one snitching.",
+     "visual": "Extreme close-up of a phone microphone pinhole with a thick trail of glowing fingerprint smudges leading away from it to the screen edge, one hard red side light from the left, black background, high contrast",
      "dr_byte": false,
+     "tag": "SNITCH",
+     "head": "IT WAS|YOU",
      "queries": [
-      "microphone",
-      "microphone closeup",
-      "dark room"
-     ],
-     "tag": "PRIVACY",
-     "head": "NOT LISTENING|IT'S WORSE"
+      "phone microphone hole macro dark",
+      "fingerprint smudges glowing phone screen",
+      "red light smartphone edge closeup"
+     ]
     },
     {
-     "line": "The microphone is mostly not guilty.",
-     "visual": "Empty dark laboratory, a single white spotlight on an empty witness stool, black walls",
+     "line": "Your searches confess things you barely remember.",
+     "visual": "Empty dark laboratory, a single magnifying glass standing on a steel table, one narrow cold overhead spotlight, deep black shadows, no person",
      "dr_byte": true,
+     "tag": "SEARCHES",
+     "head": "SEARCHES|CONFESS",
      "queries": [
-      "microphone stand",
-      "empty studio",
-      "microphone dark"
-     ],
-     "tag": "MICROPHONE",
-     "head": "MIC IS MOSTLY|NOT GUILTY"
+      "magnifying glass dark table spotlight",
+      "empty dark laboratory cold light",
+      "blinking cursor dim screen macro"
+     ]
     },
     {
-     "line": "But your searches confess almost everything.",
-     "visual": "A giant magnifying glass standing upright on a black table, a hot white beam focused through it",
+     "line": "But your location quietly adds the scene.",
+     "visual": "A single red map pin stabbed into a blank unlabelled paper map, low warm desk lamp from the right throwing a very long shadow, high contrast",
      "dr_byte": false,
-     "queries": [
-      "search bar",
-      "keyboard typing",
-      "laptop screen"
-     ],
-     "tag": "SEARCH",
-     "head": "YOUR SEARCHES|CONFESS ALMOST|EVERYTHING"
-    },
-    {
-     "line": "Then your location adds the scene.",
-     "visual": "A red map pin stabbed into crumpled dark paper, lit by a low side lamp, long sharp shadow",
-     "dr_byte": false,
-     "queries": [
-      "city map",
-      "map pin",
-      "street map"
-     ],
      "tag": "LOCATION",
-     "head": "LOCATION|ADDS THE SCENE"
+     "head": "LOCATION|ADDS IT",
+     "queries": [
+      "red pin blank map shadow",
+      "glowing location dot dark screen",
+      "city map lights night aerial"
+     ]
     },
     {
-     "line": "Worse: friends leak hints about you.",
-     "visual": "A dripping tin can telephone with a taut string, the drops glowing under a cold blue top light, black background",
-     "dr_byte": false,
-     "queries": [
-      "smartphone messages",
-      "chat bubbles",
-      "phone notification"
-     ],
+     "line": "Worse: your friends can leak hints about you.",
+     "visual": "Empty dark laboratory, a cracked glass beaker leaking a glowing blue liquid across a black bench, lit from underneath, no person",
+     "dr_byte": true,
      "tag": "FRIENDS",
-     "head": "FRIENDS LEAK|HINTS ABOUT|YOU"
+     "head": "FRIENDS|LEAK",
+     "queries": [
+      "cracked glass leaking glowing liquid",
+      "dark laboratory bench blue glow",
+      "water drops spreading black surface"
+     ]
     },
     {
-     "line": "Same sofa, same internet, similar ads.",
-     "visual": "Empty dark laboratory, a worn leather sofa lit by the flicker of an unseen screen, deep shadows",
+     "line": "Same sofa, same internet, suspiciously similar ads.",
+     "visual": "A lone wifi router on an empty sofa cushion, its green lights the sharpest point in the dark, a thin shaft of streetlight from a window on the left",
+     "dr_byte": false,
+     "tag": "WIFI",
+     "head": "SAME SOFA|SAME ADS",
+     "queries": [
+      "wifi router blinking lights dark",
+      "empty sofa night window light",
+      "network cable glowing green dark"
+     ]
+    },
+    {
+     "line": "Except strangers, called data brokers, can sell your trail.",
+     "visual": "Empty dark laboratory, a sealed glass specimen jar holding a tangled glowing thread, one harsh white spotlight from above, black surroundings, no person",
      "dr_byte": true,
-     "queries": [
-      "sofa living room",
-      "living room night",
-      "wifi router"
-     ],
-     "tag": "ADS",
-     "head": "SOFA AND WIFI|SIMILAR ADS"
-    },
-    {
-     "line": "Except strangers also sell your trail.",
-     "visual": "A trail of glowing footprints leading into an open black briefcase, light rising from inside the case",
-     "dr_byte": false,
-     "queries": [
-      "data center",
-      "server room",
-      "server racks"
-     ],
-     "tag": "DATA",
-     "head": "STRANGERS|ALSO SELL|YOUR TRAIL"
-    },
-    {
-     "line": "They are politely called data brokers.",
-     "visual": "An auction gavel striking a glowing glass cube, single hard spotlight, black backdrop",
-     "dr_byte": false,
-     "queries": [
-      "server room",
-      "data center",
-      "fiber cables"
-     ],
      "tag": "BROKERS",
-     "head": "DATA BROKERS|POLITELY NAMED"
-    },
-    {
-     "line": "The twist: you were simply predictable.",
-     "visual": "Empty dark laboratory, a green lamp lighting a row of dominoes already falling on the workbench",
-     "dr_byte": true,
+     "head": "DATA|BROKERS",
      "queries": [
-      "dice rolling",
-      "dominoes falling",
-      "chess pieces"
-     ],
-     "tag": "PREDICTABLE",
-     "head": "THE TWIST|YOU WERE|PREDICTABLE"
+      "glowing thread glass jar dark",
+      "server room blinking lights corridor",
+      "fiber optic strands glowing black"
+     ]
     },
     {
-     "line": "People like you wanted it first.",
-     "visual": "Identical paper silhouettes in a chain, backlit by a harsh orange lamp, one edge glowing",
+     "line": "But you may simply be embarrassingly predictable.",
+     "visual": "A single row of black dominoes mid-fall, the last one still standing and glowing under a tight amber spotlight from the right, black background",
      "dr_byte": false,
+     "tag": "PATTERN",
+     "head": "YOU ARE|PREDICTABLE",
      "queries": [
-      "shopping cart",
-      "online shopping",
-      "price tag"
-     ],
-     "tag": "TARGETING",
-     "head": "YOUR TYPE|WANTED IT|FIRST"
+      "dominoes falling dark spotlight",
+      "pendulum swinging black background",
+      "dice on black table light"
+     ]
     },
     {
-     "line": "But ad settings can be restricted.",
-     "visual": "A large metal toggle lever being pulled down by a gloved hand, sparks as the only light, black background",
-     "dr_byte": false,
-     "queries": [
-      "toggle switch",
-      "smartphone settings",
-      "privacy lock"
-     ],
-     "tag": "ADS",
-     "head": "AD SETTINGS|CAN BE|RESTRICTED"
-    },
-    {
-     "line": "Limit ad personalization. Nobody needed ears.",
-     "visual": "Empty dark laboratory, a lone red standby light reflecting on glass flasks, high contrast",
+     "line": "Open your ad settings. Yes, they actually exist.",
+     "visual": "Empty dark laboratory, one large metal toggle switch mounted on a black panel, a green indicator lamp as the only light, no person",
      "dr_byte": true,
-     "queries": [
-      "dark room",
-      "phone settings",
-      "toggle switch"
-     ],
      "tag": "SETTINGS",
-     "head": "LIMIT ADS|NO EARS NEEDED"
+     "head": "CHECK|AD SETTINGS",
+     "queries": [
+      "metal toggle switch dark green",
+      "control panel switch closeup night",
+      "empty laboratory green indicator light"
+     ]
+    },
+    {
+     "line": "So limit ad personalization, and stop blaming—",
+     "visual": "A tiny studio microphone alone on a black table inside a sharp circle of white overhead light, like a cleared suspect, high contrast",
+     "dr_byte": false,
+     "tag": "INNOCENT",
+     "head": "STOP|BLAMING",
+     "queries": [
+      "small microphone black table spotlight",
+      "single object interrogation lamp dark",
+      "microphone silhouette dramatic light"
+     ]
     }
    ]
   },
   {
+   "location-history-knows-your-bed": null,
    "slug": "location-history-knows-your-bed",
-   "title": "What Does Your Location History Say About You?",
-   "pattern": "Intimate, creepy claim + exposure fear + curiosity gap: how it found home without being told",
-   "inspired_by_pattern_of": "BarelySociable",
+   "title": "How Does Your Phone Know Where You Sleep?",
+   "pattern": "Accusation hook, escalating reveals, identity twist, protective step, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "Original Dr. Byte concept: What Does Your Location History Say About You?",
    "beats": [
     {
-     "line": "Your phone knows which bed's yours.",
-     "visual": "An empty unmade bed in total darkness with a huge glowing red map pin stuck into the pillow, the pin is the only light",
+     "line": "—your phone already knows which bed is yours.",
+     "visual": "Extreme close-up of a red location pin model stabbed into a white pillow, hard side light from a bedside lamp, black background, high contrast",
      "dr_byte": false,
+     "tag": "EXPOSED",
+     "head": "IT KNOWS|YOUR BED",
      "queries": [
-      "bedroom night",
-      "empty bed",
-      "bed pillow"
-     ],
-     "tag": "PRIVACY",
-     "head": "YOUR PHONE|KNOWS YOUR BED"
+      "phone glowing on pillow dark",
+      "red map pin macro shadow",
+      "rumpled bed lamp light night"
+     ]
     },
     {
-     "line": "You never gave it the address.",
-     "visual": "Empty dark laboratory, a desk lamp lighting a blank sealed envelope on a steel table",
+     "line": "But you never actually gave it your address.",
+     "visual": "Empty dark laboratory, a blank envelope on a steel table under one cold overhead surgical lamp, deep black shadows, no person",
      "dr_byte": true,
+     "tag": "SUSPICIOUS",
+     "head": "YOU NEVER|TOLD IT",
      "queries": [
-      "house exterior",
-      "front door",
-      "house night"
-     ],
-     "tag": "LOCATION",
-     "head": "NEVER GAVE IT|THE ADDRESS"
+      "blank envelope dark table",
+      "empty laboratory cold light",
+      "sealed letter spotlight shadow"
+     ]
     },
     {
-     "line": "But nights keep ending somewhere familiar.",
-     "visual": "A single lit window in a pitch black miniature house, warm light spilling out, high contrast",
+     "line": "Except your nights keep ending in one place.",
+     "visual": "A single lit house window seen at night, warm light from inside, surrounding building completely black, tight centered framing",
      "dr_byte": false,
+     "tag": "PATTERN",
+     "head": "SAME SPOT|EVERY NIGHT",
      "queries": [
-      "street night",
-      "city lights",
-      "house night"
-     ],
-     "tag": "LOCATION",
-     "head": "NIGHTS END|SAME SPOT"
+      "single lit window night",
+      "porch light dark house",
+      "bedside lamp switching off"
+     ]
     },
     {
-     "line": "That spot gets quietly called home.",
-     "visual": "A tiny model house trapped under a glass dome, lit by a cold spotlight from above, black background",
-     "dr_byte": false,
-     "queries": [
-      "house window night",
-      "cozy house",
-      "house exterior"
-     ],
-     "tag": "LOCATION",
-     "head": "SPOT GETS|LABELED HOME"
-    },
-    {
-     "line": "Worse: weekday mornings reveal your job.",
-     "visual": "An office chair alone under a harsh fluorescent tube, everything else black, a glowing ring on the floor around it",
-     "dr_byte": false,
-     "queries": [
-      "morning commute",
-      "train station",
-      "office building"
-     ],
-     "tag": "WORK",
-     "head": "WEEKDAYS|SHOW YOUR JOB"
-    },
-    {
-     "line": "Commuting is basically a signed confession.",
-     "visual": "Empty dark laboratory, a swinging bare bulb lighting an old fountain pen on the workbench",
+     "line": "With location history on, that becomes Home.",
+     "visual": "Empty dark laboratory, a small glowing model house alone inside a glass specimen jar, lit from directly below, no person",
      "dr_byte": true,
+     "tag": "DIAGNOSIS",
+     "head": "IT GETS|LABELLED HOME",
      "queries": [
-      "train platform",
-      "subway station",
-      "bus stop"
-     ],
-     "tag": "LOCATION",
-     "head": "COMMUTING IS|A CONFESSION"
+      "miniature house glowing dark",
+      "glass jar backlit laboratory",
+      "toy house spotlight black"
+     ]
     },
     {
-     "line": "Except the map notices detours too.",
-     "visual": "A glowing red thread twisting wildly between pins on a black board, lit by the thread itself",
+     "line": "Worse: your weekday mornings quietly reveal your job.",
+     "visual": "A lone office access badge with a blank face on a black desk, one sharp shaft of morning light from window blinds, high contrast",
      "dr_byte": false,
+     "tag": "WORSE",
+     "head": "YOUR JOB|SHOWS TOO",
      "queries": [
-      "city map",
-      "road map",
-      "gps map"
-     ],
-     "tag": "LOCATION",
-     "head": "MAPS NOTICE|EVEN DETOURS"
+      "blank keycard dark desk",
+      "coffee cup sunrise blinds shadow",
+      "office tower window dawn"
+     ]
     },
     {
-     "line": "The gym, the clinic, that bakery.",
-     "visual": "A dumbbell wearing a hospital wristband with a croissant balanced on top, single hard spotlight, black background",
-     "dr_byte": false,
-     "queries": [
-      "bakery shop",
-      "gym weights",
-      "shop window"
-     ],
-     "tag": "LOCATION",
-     "head": "GYM, CLINIC,|THAT BAKERY"
-    },
-    {
-     "line": "The twist: no name is needed.",
-     "visual": "Empty dark laboratory, blue monitor light falling across an empty specimen label holder and jars",
+     "line": "The twist: those two spots can identify you.",
+     "visual": "Empty dark laboratory, two glowing red pins joined by a taut red thread on a black board, a narrow spotlight from above casting a fingerprint-shaped shadow, no person",
      "dr_byte": true,
+     "tag": "TWIST",
+     "head": "NO NAME|NEEDED",
      "queries": [
-      "map pin",
-      "location pin",
-      "gps pin"
-     ],
-     "tag": "PRIVACY",
-     "head": "THE TWIST:|NO NAME NEEDED"
+      "red string pins dark board",
+      "fingerprint glowing glass macro",
+      "two map pins shadow"
+     ]
     },
     {
-     "line": "Home and work can identify you.",
-     "visual": "A giant fingerprint pressed in glowing light across a dark surface, raking side illumination",
+     "line": "But your gym and clinic can appear too.",
+     "visual": "A single stethoscope coiled around a small dumbbell on black stone, hard white light from the left, deep shadows",
      "dr_byte": false,
+     "tag": "DETOURS",
+     "head": "EVEN YOUR|SIDE TRIPS",
      "queries": [
-      "city aerial",
-      "street map",
-      "house roof"
-     ],
-     "tag": "PRIVACY",
-     "head": "HOME & WORK|IDENTIFY YOU"
+      "stethoscope dark table light",
+      "dumbbell spotlight black floor",
+      "clinic corridor light night"
+     ]
     },
     {
-     "line": "But history has an off switch.",
-     "visual": "A chunky red wall switch being flipped off, lit by one narrow beam, black wall",
-     "dr_byte": false,
-     "queries": [
-      "toggle switch",
-      "light switch",
-      "power button"
-     ],
-     "tag": "SETTINGS",
-     "head": "HISTORY HAS|AN OFF SWITCH"
-    },
-    {
-     "line": "Pause location history, before beds talk.",
-     "visual": "Empty dark laboratory, moonlight through a high window onto a bare metal cot, deep shadows",
+     "line": "Thankfully, there is an off switch in settings.",
+     "visual": "Empty dark laboratory, one large metal lever switch on a concrete wall, lit by a single green indicator lamp beside it, no person",
      "dr_byte": true,
+     "tag": "TREATMENT",
+     "head": "FIND THE|OFF SWITCH",
      "queries": [
-      "gps map",
-      "phone map",
-      "location pin"
-     ],
-     "tag": "SETTINGS",
-     "head": "PAUSE HISTORY|BEFORE BEDS"
+      "metal lever switch dark",
+      "finger free toggle switch macro",
+      "green indicator lamp panel"
+     ]
+    },
+    {
+     "line": "Pause it, delete the old entries, because—",
+     "visual": "A smartphone lying face up with a blank glowing screen, its light the only source in a black room, a red map pin tipped over beside it",
+     "dr_byte": false,
+     "tag": "PRESCRIPTION",
+     "head": "PAUSE IT|AND DELETE",
+     "queries": [
+      "phone screen glowing black room",
+      "fallen map pin macro",
+      "phone dimming on nightstand"
+     ]
     }
    ]
   },
   {
    "slug": "router-remembers-guests",
    "title": "What Does Your Router Remember About Your Guests?",
-   "pattern": "Personified household object + hidden record + curiosity gap: who is on the list",
-   "inspired_by_pattern_of": "Nexpo",
+   "pattern": "Accusatory hook about a household object, a new reveal every beat, a reversal at beat six, one protective step, seamless sentence loop",
+   "inspired_by_pattern_of": "Hidden-memory reveals about everyday tech",
    "beats": [
     {
-     "line": "Your router remembers your old guests.",
-     "visual": "A home router in a black room projecting a crowd of ghostly glowing phone shapes from its antennas, green light from its own lamps",
+     "line": "—your router may be keeping guest names.",
+     "visual": "Extreme close-up of a router's green status light blinking beside a blank guest tag, hard side light from the diode, black background, high contrast",
      "dr_byte": false,
+     "tag": "EXPOSED",
+     "head": "GUEST NAMES|SAVED?",
      "queries": [
-      "wifi router",
-      "router blinking",
-      "router lights"
-     ],
-     "tag": "WIFI",
-     "head": "YOUR ROUTER|REMEMBERS|OLD GUESTS"
+      "router light blinking dark",
+      "network device glowing close up",
+      "green led flashing shadow"
+     ]
     },
     {
-     "line": "That blinking box often keeps lists.",
-     "visual": "Empty dark laboratory, tiny green indicator lights glowing on a lone shelf, black surroundings",
+     "line": "But that blinking box often keeps lists.",
+     "visual": "Empty dark laboratory, a lone router on a steel table under one cold overhead lamp, deep shadows, high contrast",
      "dr_byte": true,
+     "tag": "LISTS",
+     "head": "IT KEEPS|LISTS",
      "queries": [
-      "router blinking",
-      "network switch",
-      "router lights"
-     ],
-     "tag": "ROUTER",
-     "head": "BLINKING BOX|KEEPS LISTS"
+      "dark laboratory empty table",
+      "steel table single lamp",
+      "router antenna dark room"
+     ]
     },
     {
-     "line": "But not just your own devices.",
-     "visual": "A pile of unfamiliar old phones and tablets under a single interrogation lamp, black background",
+     "line": "Not just your gadgets, visiting phones too.",
+     "visual": "A single unfamiliar phone face down on a doormat, its edge glowing, warm hallway light slicing from a half-open door",
      "dr_byte": false,
+     "tag": "VISITORS",
+     "head": "VISITORS|TOO",
      "queries": [
-      "laptop desk",
-      "devices table",
-      "electronics desk"
-     ],
-     "tag": "DEVICES",
-     "head": "NOT JUST|YOUR DEVICES"
+      "phone glowing doormat night",
+      "smartphone lit dark floor",
+      "door light slicing hallway"
+     ]
     },
     {
-     "line": "Visiting phones often leave their names.",
-     "visual": "A blank luggage tag tied to a smartphone, lit by a sharp amber side light, black table",
-     "dr_byte": false,
-     "queries": [
-      "name badge",
-      "smartphone table",
-      "phone desk"
-     ],
-     "tag": "PHONES",
-     "head": "VISITOR PHONES|LEAVE NAMES"
-    },
-    {
-     "line": "Worse: many names include the owner.",
-     "visual": "A theatre mask slipping off a smartphone, harsh white light from below, black backdrop",
-     "dr_byte": false,
-     "queries": [
-      "name badge",
-      "guest list",
-      "paper list"
-     ],
+     "line": "Worse: some device names include the owner.",
+     "visual": "Empty dark laboratory, one blank luggage tag hanging from a router antenna, narrow red light from the left, black background",
+     "dr_byte": true,
      "tag": "NAMES",
-     "head": "NAMES OFTEN|INCLUDE OWNER"
+     "head": "NAMES CAN|EXPOSE OWNERS",
+     "queries": [
+      "blank tag hanging dark",
+      "red light empty laboratory",
+      "antenna silhouette red glow"
+     ]
     },
     {
-     "line": "Subtle hiding was never an option.",
-     "visual": "Empty dark laboratory, a searchlight beam sweeping across a bare coat stand",
+     "line": "Except newer phones often disguise their address.",
+     "visual": "A single phone wearing a small black masquerade mask, lit by a tight white spotlight from above, black backdrop",
+     "dr_byte": false,
+     "tag": "DISGUISE",
+     "head": "DISGUISED|ADDRESSES",
+     "queries": [
+      "black mask spotlight table",
+      "phone shadow dramatic light",
+      "masquerade mask dark surface"
+     ]
+    },
+    {
+     "line": "Twist: that mystery stranger might be you.",
+     "visual": "Empty dark laboratory, a tall mirror reflecting only a glowing phone on a stool, single blue light from below",
      "dr_byte": true,
+     "tag": "TWIST",
+     "head": "THE STRANGER|MAY BE YOU",
      "queries": [
-      "dark corridor",
-      "closed door",
-      "locked door"
-     ],
-     "tag": "PRIVACY",
-     "head": "SUBTLE HIDING|NO OPTION"
+      "mirror reflection dark room",
+      "phone on stool glowing",
+      "blue light mirror shadow"
+     ]
     },
     {
-     "line": "Except each device carries an address.",
-     "visual": "Macro of a circuit chip with a tiny glowing house door on its surface, lit from inside the door",
+     "line": "Still, anyone with your password can join.",
+     "visual": "A single brass key lying across a router, a hard amber beam from the right, long black shadow",
      "dr_byte": false,
+     "tag": "ACCESS",
+     "head": "PASSWORD|LETS THEM IN",
      "queries": [
-      "circuit board",
-      "network cable",
-      "ethernet cable"
-     ],
-     "tag": "ADDRESS",
-     "head": "EACH DEVICE|HAS AN ADDRESS"
+      "brass key dark table",
+      "key shadow amber light",
+      "router cables close up night"
+     ]
     },
     {
-     "line": "Newer phones often disguise that address.",
-     "visual": "A smartphone wearing fake glasses and a paper moustache, single hard spotlight, black background",
-     "dr_byte": false,
-     "queries": [
-      "phone screen",
-      "smartphone dark",
-      "smartphone night"
-     ],
-     "tag": "PRIVACY",
-     "head": "NEWER PHONES|DISGUISE|THE ADDRESS"
-    },
-    {
-     "line": "The twist: strangers may be listed.",
-     "visual": "Empty dark laboratory, light leaking from a slightly open door onto the dark floor",
+     "line": "So open your router's device list tonight.",
+     "visual": "Empty dark laboratory, one blank glowing tablet on a metal desk, its screen the only light source, high contrast",
      "dr_byte": true,
+     "tag": "CHECK",
+     "head": "CHECK THE|DEVICE LIST",
      "queries": [
-      "guest list",
-      "clipboard list",
-      "router screen"
-     ],
-     "tag": "PRIVACY",
-     "head": "THE TWIST|STRANGERS|LISTED"
+      "tablet glowing dark desk",
+      "empty laboratory screen glow",
+      "metal desk night light"
+     ]
     },
     {
-     "line": "Anyone with your password can join.",
-     "visual": "A glowing golden key hovering in front of an open black doorway, the key is the light source",
+     "line": "Strangers listed? Change the password, remembering that—",
+     "visual": "A heavy padlock snapped shut around a router cable, one crisp white light from the left, black background",
      "dr_byte": false,
+     "tag": "LOCK",
+     "head": "NEW PASSWORD|FOR STRANGERS",
      "queries": [
-      "wifi password",
-      "padlock",
-      "keyboard typing"
-     ],
-     "tag": "PASSWORD",
-     "head": "YOUR PASSWORD|LETS ANYONE IN"
-    },
-    {
-     "line": "So open the router's device page.",
-     "visual": "A thick dusty guest book falling open, a bright beam rising from its blank pages, black background",
-     "dr_byte": false,
-     "queries": [
-      "laptop screen",
-      "router settings",
-      "network settings"
-     ],
-     "tag": "ROUTER",
-     "head": "OPEN ROUTER|DEVICE PAGE"
-    },
-    {
-     "line": "Strangers there? New password. Routers remember.",
-     "visual": "Empty dark laboratory, one red bulb reflecting on a steel cabinet, high contrast",
-     "dr_byte": true,
-     "queries": [
-      "padlock",
-      "router settings",
-      "wifi router"
-     ],
-     "tag": "WIFI",
-     "head": "STRANGERS|NEW PASSWORD"
+      "padlock closing dark background",
+      "lock on network cable",
+      "ethernet cable spotlight shadow"
+     ]
     }
    ]
   },
   {
    "slug": "hidden-advertising-id",
    "title": "What Is the Hidden Advertising ID on Your Phone?",
-   "pattern": "Impossible-sounding hidden object + being followed + curiosity gap: what the tag is and who reads it",
-   "inspired_by_pattern_of": "Vox",
+   "pattern": "Impossible contradiction hook, escalating reveals, location twist, protective fix, seamless mid-sentence loop",
+   "inspired_by_pattern_of": "Generic hidden-phone-setting reveal Shorts; structure only, no copied lines or footage",
    "beats": [
     {
-     "line": "Your phone wears a name tag.",
-     "visual": "A smartphone with a morgue-style blank toe tag tied around it, the tag glowing red under a single overhead surgical lamp, black background",
+     "line": "—your apps can know you without your name.",
+     "visual": "Extreme close-up of a blank metal tag clipped to the edge of a dark smartphone, hard red light from the left, black background, the tag filling the frame",
      "dr_byte": false,
+     "tag": "EXPOSED",
+     "head": "NO NAME|NEEDED",
      "queries": [
-      "name badge",
-      "name tag",
-      "id card"
-     ],
-     "tag": "TRACKING",
-     "head": "PHONE WEARS|A NAME TAG"
+      "smartphone extreme close up red light",
+      "blank metal tag dark dramatic",
+      "phone camera lens macro black"
+     ]
     },
     {
-     "line": "You never see it. Apps might.",
-     "visual": "Empty dark laboratory, a violet ultraviolet lamp glowing over a bare steel tray",
+     "line": "They use a code called an advertising ID.",
+     "visual": "Empty dark laboratory, a single cold white lamp from above on a bare steel table, deep shadows, thin haze",
      "dr_byte": true,
+     "tag": "IDENTIFIER",
+     "head": "ONE SECRET|CODE",
      "queries": [
-      "dark room",
-      "phone screen",
-      "smartphone night"
-     ],
-     "tag": "APPS",
-     "head": "NEVER SEE IT|APPS MIGHT"
+      "dark laboratory empty steel table",
+      "cold lamp over lab bench",
+      "abstract code light dark room"
+     ]
     },
     {
-     "line": "But it isn't your actual name.",
-     "visual": "A blank name badge dissolving into glowing dust, lit by a hard side light, black background",
+     "line": "But you never picked it; your phone did.",
+     "visual": "A single glowing circuit chip on a black surface, sharp blue light raking from the right, one clean central object, high contrast",
      "dr_byte": false,
+     "tag": "ASSIGNED",
+     "head": "YOU NEVER|PICKED IT",
      "queries": [
-      "blank label",
-      "name badge",
-      "paper label"
-     ],
-     "tag": "NAME",
-     "head": "NOT YOUR|REAL NAME"
+      "glowing microchip macro dark",
+      "circuit board blue light close up",
+      "processor chip black background"
+     ]
     },
     {
-     "line": "It is called an advertising identifier.",
-     "visual": "A glowing blank barcode-like band of light wrapped around a black glass phone, the band is the only light",
-     "dr_byte": false,
-     "queries": [
-      "barcode closeup",
-      "id card",
-      "serial number"
-     ],
-     "tag": "ADS",
-     "head": "ADVERTISING|IDENTIFIER"
-    },
-    {
-     "line": "Worse: different apps can compare it.",
-     "visual": "Two identical puzzle pieces snapping together, a burst of white light at the joint, black surface",
-     "dr_byte": false,
-     "queries": [
-      "two smartphones",
-      "smartphone apps",
-      "phone screen"
-     ],
-     "tag": "APPS",
-     "head": "WORSE: APPS|CAN COMPARE"
-    },
-    {
-     "line": "Your game gossips with your shopping.",
-     "visual": "Empty dark laboratory, a desk lamp lighting a game controller beside a tiny shopping cart, nothing else",
+     "line": "Worse: different apps can read the very same one.",
+     "visual": "Empty dark laboratory, several glass tubes lit green from below, all joined by one bright cable, black background",
      "dr_byte": true,
+     "tag": "SHARED",
+     "head": "SAME CODE|MANY APPS",
      "queries": [
-      "video game",
-      "shopping cart",
-      "game controller"
-     ],
-     "tag": "GAMES",
-     "head": "GAME GOSSIPS|WITH SHOPPING"
+      "green lit glass tubes laboratory",
+      "connected cables glowing dark",
+      "dark science lab green glow"
+     ]
     },
     {
-     "line": "Except neither app needs your name.",
-     "visual": "A faceless white mannequin head with a glowing tag clipped to it, lit from below, black background",
+     "line": "So your game can gossip with your shopping.",
+     "visual": "A tiny metal shopping cart joined to a game controller by a glowing red thread, one hard spotlight from above, black table",
      "dr_byte": false,
+     "tag": "LINKED",
+     "head": "APPS CAN|COMPARE",
      "queries": [
-      "smartphone apps",
-      "app icons",
-      "phone screen"
-     ],
-     "tag": "NAME",
-     "head": "NEITHER NEEDS|YOUR NAME"
+      "game controller neon dark",
+      "miniature shopping cart spotlight",
+      "red thread tied objects dark"
+     ]
     },
     {
-     "line": "The tag links the habits together.",
-     "visual": "A luminous thread stitching together a shoe, a key and a coffee cup into one knot, the thread lights the scene",
-     "dr_byte": false,
-     "queries": [
-      "chain links",
-      "connected chain",
-      "puzzle pieces"
-     ],
-     "tag": "TRACKING",
-     "head": "TAG LINKS|THE HABITS"
-    },
-    {
-     "line": "The twist: brokers can collect it.",
-     "visual": "Empty dark laboratory, a cold spotlight on a large glass jar filled with blank paper tags",
+     "line": "The twist: brokers can collect it with your location.",
+     "visual": "Empty dark laboratory, a red map pin standing alone under a narrow spotlight from above, long sharp shadow",
      "dr_byte": true,
+     "tag": "COLLECTED",
+     "head": "BROKERS AND|LOCATION",
      "queries": [
-      "server room",
-      "data center",
-      "server racks"
-     ],
-     "tag": "BROKERS",
-     "head": "TWIST: BROKERS|COLLECT IT"
+      "red map pin dark spotlight",
+      "server room red light",
+      "city lights map night aerial"
+     ]
     },
     {
-     "line": "Add location, and anonymity gets thin.",
-     "visual": "A paper mask burning through at the center where a red map pin pierces it, ember light, black background",
+     "line": "And where you sleep can point to you.",
+     "visual": "A miniature house with one lit window on a black surface, a thin red beam from above landing on its roof",
      "dr_byte": false,
+     "tag": "TRACED",
+     "head": "WHERE YOU|SLEEP",
      "queries": [
-      "map pin",
-      "city map",
-      "gps map"
-     ],
-     "tag": "LOCATION",
-     "head": "ADD LOCATION|ANONYMITY THIN"
+      "single lit window house night",
+      "miniature house dark spotlight",
+      "bedroom lamp glowing dark empty"
+     ]
     },
     {
-     "line": "But settings let you refuse tracking.",
-     "visual": "A raised steel barrier slamming down in front of a smartphone, hard white light from the side",
-     "dr_byte": false,
-     "queries": [
-      "toggle switch",
-      "privacy settings",
-      "settings menu"
-     ],
-     "tag": "SETTINGS",
-     "head": "OPT OUT OF|TRACKING"
-    },
-    {
-     "line": "Delete or deny that name tag.",
-     "visual": "Empty dark laboratory, a pair of scissors gleaming under one narrow lamp on the workbench",
+     "line": "But iPhone can refuse tracking; Android can delete.",
+     "visual": "Empty dark laboratory, one large metal toggle switch on a steel panel, warm side light from the left, high contrast",
      "dr_byte": true,
+     "tag": "DEFENSE",
+     "head": "REFUSE OR|DELETE",
      "queries": [
-      "name badge",
-      "trash bin",
-      "toggle switch"
-     ],
-     "tag": "RESET",
-     "head": "DELETE OR DENY|NAME TAG"
+      "metal toggle switch close up",
+      "switch off dark dramatic light",
+      "steel control panel lab"
+     ]
+    },
+    {
+     "line": "So check your privacy settings tonight, because—",
+     "visual": "A closed steel padlock resting on a dark smartphone, one white light from the upper right, black background",
+     "dr_byte": false,
+     "tag": "PROTECT",
+     "head": "CHECK YOUR|SETTINGS",
+     "queries": [
+      "padlock on smartphone dark",
+      "phone glowing night table",
+      "steel lock close up spotlight"
+     ]
     }
    ]
   }

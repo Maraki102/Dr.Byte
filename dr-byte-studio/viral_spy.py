@@ -31,6 +31,8 @@ from datetime import datetime, timezone, date
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
+sys.path.insert(0, str(HERE))
+import viral_template as vt  # noqa: E402  (the locked Viral Template)
 UA_NOTE = "dr-byte-studio/1.0"
 
 
@@ -147,28 +149,31 @@ CHANNEL
 VIRAL LIST (patterns only; never reuse a title, line, idea or scene from it)
 {viral}
 
-RULES FOR EVERY CONCEPT
+LOCKED VIRAL TEMPLATE (every rule is checked by code; a concept that breaks one is rejected)
 - Topic: how scams, tech, phones, apps or online psychology really work. Only TRUE, well-known facts. NO statistics, NO digits,
   NO invented numbers or studies, NO real people, NO brand logos. Explain the mechanism and give one practical protective step.
-- Voice script: 12 beats, each a short spoken line of 5-6 words (the whole script 62-72 words, about 26 seconds). Deadpan, flowing speech.
-- HOOK (beat 1, the first 3 seconds, decides everything): at most 7 words. A shocking claim, a forbidden-sounding fact, an accusation
-  aimed at the viewer or an impossible-sounding contradiction ("This text can empty your account."). Never a greeting, never a definition,
-  never a mild question. It plants an itch that only the last beat scratches. Its picture shows shocking visual PROOF (a screen, a
-  notice, an object) and NEVER Dr. Byte's face. Dr. Byte (a small corner presenter) appears in beats 2, 6, 9 and 12 (dr_byte true);
-  for those beats "visual" describes only the empty dark laboratory or room, never a person.
-- TURN EVERY 3 SECONDS: beats 3, 5, 7, 9 and 11 are each a turn: a reversal, an escalation or a new reveal ("But...", "Worse:",
-  "Except it wasn't...", "Here is what nobody checks."). Every beat adds a NEW fact; no filler, no repeating. Beat 9 is the biggest twist
-  of the whole explanation. A viewer who leaves at any 3-second mark must feel they are missing the next turn.
-- One loop: opened in beat 1, answered in the last beat; the last line flows back into the first line so the Short replays.
-- Each beat "visual" = a specific image prompt of ONE central object, with the light source named, high contrast, a pattern interrupt
-  (not a stock scene). No text, letters or readable numbers in the picture. Banned words: vibrant, 4k, masterpiece, ultra detailed.
-- Title: under 60 characters, search phrase first, curiosity gap, no fake urgency, no clickbait lie.
-- The "title" MUST be one question (ends with "?", max 70 characters, no fake numbers) that the viewer cannot answer yet and must watch to the end to learn, e.g. "Why Does a Free Giveaway Need Your Password?".
+- 9 beats = nine blocks of about 3.0 seconds (the whole script 54-78 words, 25-27 seconds). Each beat is ONE spoken line of 6-9 words.
+- SHOCK HOOK (beat 1, 0.0-1.5 s decides everything): at most 8 words, a shocking claim, a forbidden-sounding fact, an accusation aimed at the
+  viewer or an impossible-sounding contradiction. Never a greeting, a definition or a mild question. Its picture is an EXTREME CLOSE-UP of
+  shocking visual PROOF (a screen, a notice, an object) and NEVER Dr. Byte's face.
+- MICRO-TWIST EVERY 3 SECONDS: every one of the 9 beats brings a NEW reveal or reversal ("But...", "Worse:", "Except it wasn't...",
+  "Here is what nobody checks."), never filler, never a repeat. Beat 6 is the biggest twist of the explanation.
+- Dr. Byte ([DR_BYTE_LOCK]: white lab coat, red cybernetic eye, metallic robotic hand) is on screen in beats 2, 4, 6 and 8 (dr_byte true;
+  first time at 3.0 s) and alternates with proof shots; for those beats "visual" describes only the empty dark laboratory, never a person.
+- SEAMLESS LOOP: the last line has NO full stop and ends on a dash "—" in the middle of a sentence, and the FIRST line starts with a dash
+  and a lowercase word that completes it. Example: last "...and the only reason they hid it was because—" / first "—this one setting can empty your account."
+  So the first line must work as the opening of the Short AND as the end of that sentence. Never "subscribe", "follow", "thanks for watching".
+- Each beat "visual" = a specific image prompt of ONE central object, the light source named, high contrast, a pattern interrupt.
+  No text, letters or readable numbers in the picture. Banned words: vibrant, 4k, masterpiece, ultra detailed.
+- Each beat also has "tag" (ONE uppercase word, a sticker label), "head" (2-5 uppercase words for a headline card, "|" marks a line break,
+  at most 15 characters per line) and "queries" (3 stock-footage search phrases: concrete object plus mood, no people, e.g. "phone screen glowing").
+- "title": ONE curiosity question that ends with "?", at most 52 characters, no fake numbers, answered only by watching to the end,
+  e.g. "Why Does a Free Giveaway Need Your Password?".
 - Every concept names the patterns it borrows ("pattern") and the competitor title it was inspired by only as a pattern ("inspired_by_pattern_of").
 
 Reply with ONLY one JSON object, no markdown fence:
 {{"concepts":[{{"slug":"kebab-case","title":"...","pattern":"hook + trigger + curiosity gap used","inspired_by_pattern_of":"channel name",
-"beats":[{{"line":"5-6 spoken words","visual":"image prompt","dr_byte":false}}, ... 12 beats ...]}}, ... 5 concepts ...]}}"""
+"beats":[{{"line":"6-9 spoken words","visual":"image prompt","dr_byte":false,"tag":"WORD","head":"TWO|LINES","queries":["a","b","c"]}}, ... 9 beats ...]}}, ... 5 concepts ...]}}"""
 
 BANNED = ("vibrant", "4k", "masterpiece", "ultra detailed")
 
@@ -189,28 +194,14 @@ def parse_json(text: str) -> dict:
 
 
 def validate(data: dict) -> list[str]:
+    """Locked Viral Template (viral_template.py) + brief-level checks."""
     errs = []
     cs = data.get("concepts") or []
     if len(cs) != 5:
         errs.append(f"expected 5 concepts, got {len(cs)}")
     for n, c in enumerate(cs, 1):
-        beats = c.get("beats") or []
-        words = sum(len(b.get("line", "").split()) for b in beats)
-        if len(beats) != 12:
-            errs.append(f"concept {n}: {len(beats)} beats instead of 12")
-        if not 55 <= words <= 76:
-            errs.append(f"concept {n}: {words} spoken words (need 62-72)")
-        if len(beats) == 12 and {k + 1 for k, b in enumerate(beats) if b.get("dr_byte")} != {2, 6, 9, 12}:
-            errs.append(f"concept {n}: dr_byte must be true in exactly beats 2, 6, 9, 12")
-        if any(re.search(r"\d", b.get("line", "")) for b in beats):
-            errs.append(f"concept {n}: digits in the script (no invented numbers)")
-        if not c.get("title", "").rstrip().endswith("?"):
-            errs.append(f"concept {n}: the title must be a question the viewer has to see answered")
-        if beats and len(beats[0].get("line", "").split()) > 8:
-            errs.append(f"concept {n}: the hook (beat 1) must be 8 words or fewer")
-        if len(c.get("title", "")) > 70 or not c.get("title"):
-            errs.append(f"concept {n}: bad title")
-        if any(w in b.get("visual", "").lower() for b in beats for w in BANNED):
+        errs += [f"concept {n}: {e}" for e in vt.check_concept(c)]
+        if any(w in b.get("visual", "").lower() for b in c.get("beats") or [] for w in BANNED):
             errs.append(f"concept {n}: banned prompt word")
         if not re.fullmatch(r"[a-z0-9-]{3,60}", c.get("slug", "")):
             errs.append(f"concept {n}: bad slug")

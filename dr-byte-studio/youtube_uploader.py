@@ -25,6 +25,9 @@ import os
 import sys
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import viral_template as vt  # noqa: E402  (locked Viral Template: title hard check)
+
 HERE = Path(__file__).resolve().parent
 TOKEN_URI = "https://oauth2.googleapis.com/token"
 
@@ -51,6 +54,7 @@ def slot_times(slots: str, count: int, now: dt.datetime | None = None, margin_mi
 
 
 def body_for(meta: dict, publish_at: str) -> dict:
+    vt.assert_title(meta["title"])   # locked template: every title is a curiosity question, max 52 characters
     title = meta["title"][:100]
     return {
         "snippet": {"title": title, "description": meta["description"][:4900], "tags": meta.get("tags", [])[:15],
@@ -126,6 +130,8 @@ def main() -> None:
     shorts = manifest["shorts"]
     todo = []
     for i, m in enumerate(shorts):
+        if m["file"] not in done and (m["status"] == "ok" or a.include_review):
+            vt.assert_title(m["title"])   # hard stop before anything is uploaded
         if m["file"] in done:
             print(f"skip {m['file']}: already uploaded ({done[m['file']]['id']})")
         elif m["status"] != "ok" and not a.include_review:

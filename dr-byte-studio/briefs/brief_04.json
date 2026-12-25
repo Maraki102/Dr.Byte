@@ -2,512 +2,464 @@
  "concepts": [
   {
    "slug": "scam-email-deadline-trap",
-   "title": "Why Do Scam Emails Always Say 'Within 24 Hours'?",
-   "pattern": "shock opener + urgency as the trigger + curiosity gap (why is the clock there?)",
-   "inspired_by_pattern_of": "Kurzgesagt",
+   "title": "Why Do Scam Emails Always Rush You?",
+   "pattern": "Accusing hook, escalating reveals, invented-deadline twist, protective step, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "Generic scam-warning explainer Shorts; no specific creator or video copied",
    "beats": [
     {
-     "line": "Your panic is their password.",
-     "visual": "A wristwatch with its hands frozen one minute before midnight on a black slate table, one hard warm light from the left, deep sharp shadows, pure black background, no text or numbers on the dial",
+     "line": "—your panic is how they steal your password.",
+     "visual": "Extreme close-up of a steel fishing hook piercing a glowing phone screen, cracks spreading from the point, hard red side light from the left, black background",
      "dr_byte": false,
+     "tag": "PANIC",
+     "head": "PANIC IS|THE BAIT",
      "queries": [
-      "password keyboard",
-      "padlock",
-      "laptop night"
+      "fishing hook dark red light",
+      "cracked phone screen glowing dark",
+      "sharp metal hook macro shadow"
      ]
     },
     {
-     "line": "Scammers need you rushed, not fooled.",
-     "visual": "An empty dark laboratory with a steel examination table under a single cold overhead lamp, no person in frame, high contrast",
+     "line": "Worse: it can look exactly like your bank.",
+     "visual": "Empty dark laboratory, two identical blank envelopes under a single cold overhead lamp, deep shadows, no person",
      "dr_byte": true,
+     "tag": "DISGUISE",
+     "head": "LOOKS LIKE|YOUR BANK",
      "queries": [
-      "hourglass sand",
-      "clock ticking",
-      "alarm clock"
+      "dark laboratory single lamp",
+      "identical envelopes dramatic shadow",
+      "empty lab cold light"
      ]
     },
     {
-     "line": "But hurry is deliberately built in.",
-     "visual": "A cracked egg on a white ceramic plate under a hard overhead spotlight, black surroundings, sharp highlights on the yolk",
+     "line": "Even the logo proves nothing. Copying is easy.",
+     "visual": "One blank golden seal beside its perfect duplicate on black glass, narrow white spotlight from above, sharp reflections",
      "dr_byte": false,
+     "tag": "COPIED",
+     "head": "LOGOS ARE|EASY TO COPY",
      "queries": [
-      "stopwatch",
-      "countdown clock",
-      "clock hands"
+      "rubber stamp dark spotlight",
+      "photocopier light beam dark",
+      "wax seal macro black background"
      ]
     },
     {
-     "line": "Your brain skips checking under pressure.",
-     "visual": "A red toggle switch pushed down on a dark metal panel, lit from a narrow side beam, sharp edges, black background",
-     "dr_byte": false,
-     "queries": [
-      "brain neurons",
-      "maze",
-      "dark corridor"
-     ]
-    },
-    {
-     "line": "Worse: the email looks like yours.",
-     "visual": "A folded white paper letter with a blank crest, lit by a sharp side light from the right, deep shadow falling across half of it",
-     "dr_byte": false,
-     "queries": [
-      "email envelope",
-      "laptop email",
-      "mail inbox"
-     ]
-    },
-    {
-     "line": "Logos and layouts are easily copied.",
-     "visual": "An empty dark laboratory with a glass workbench and one hard white lamp at the far end, no person in frame, black surroundings",
+     "line": "Except the link quietly goes somewhere else.",
+     "visual": "Empty dark laboratory, a single blue cable leaving a workbench and vanishing into a black hole in the wall, lit by a green monitor glow, no person",
      "dr_byte": true,
+     "tag": "DETOUR",
+     "head": "LINK GOES|ELSEWHERE",
      "queries": [
-      "photocopier",
-      "copy machine",
-      "printer paper"
+      "blue cable disappearing into darkness",
+      "network cable green glow",
+      "dark tunnel single light"
      ]
     },
     {
-     "line": "Except the link goes somewhere else.",
-     "visual": "A computer keyboard with a single key glowing red in the dark, the rest of the keys in black, lit from below",
+     "line": "And that fake page politely asks for everything.",
+     "visual": "A blank glowing laptop screen standing inside an open steel trap on a black table, hard white light from the screen itself",
      "dr_byte": false,
+     "tag": "TRAP",
+     "head": "FAKE PAGE|REAL TRAP",
      "queries": [
-      "hyperlink",
-      "road signpost",
-      "computer mouse"
+      "laptop glowing dark room",
+      "steel animal trap shadow",
+      "blank screen light in darkness"
      ]
     },
     {
-     "line": "It opens a convincing fake page.",
-     "visual": "A brass hourglass with the sand frozen mid-fall, dark background, a single hard rim light from behind",
-     "dr_byte": false,
-     "queries": [
-      "browser window",
-      "laptop screen",
-      "magnifying glass"
-     ]
-    },
-    {
-     "line": "Worst twist: that deadline is invented.",
-     "visual": "An empty dark laboratory with a bare wooden desk, a single cold blue light from above, no person in frame, deep black corners",
+     "line": "Worst twist: the deadline is often pure fiction.",
+     "visual": "Empty dark laboratory, a blank-faced clock with loose hands falling off, one amber lamp from the right, long shadows, no person",
      "dr_byte": true,
+     "tag": "INVENTED",
+     "head": "DEADLINE|MADE UP",
      "queries": [
-      "calendar pages",
-      "blank calendar",
-      "calendar date"
+      "broken clock dark amber light",
+      "clock hands macro shadow",
+      "hourglass shattered black background"
      ]
     },
     {
-     "line": "Real banks let you verify first.",
-     "visual": "A smartphone lying face down on a dark wooden table, a warm lamp light from the left casting a long sharp shadow",
+     "line": "But a real bank lets you check first.",
+     "visual": "A heavy bank vault wheel standing still in a warm shaft of light from above, high contrast, black surroundings",
      "dr_byte": false,
+     "tag": "VERIFY",
+     "head": "REAL BANKS|LET YOU CHECK",
      "queries": [
-      "bank building",
-      "security shield",
-      "checkmark"
+      "bank vault door warm light",
+      "vault wheel close up shadow",
+      "magnifying glass on dark desk"
      ]
     },
     {
-     "line": "So close it. Call your bank.",
-     "visual": "A plastic bank card lying on black velvet, a hard warm spotlight from above catching its edge, high contrast, no readable text",
-     "dr_byte": false,
-     "queries": [
-      "office telephone",
-      "landline phone",
-      "phone handset"
-     ]
-    },
-    {
-     "line": "Use the card's number, because otherwise",
-     "visual": "An empty dark laboratory with a single round wall clock removed, bare pale wall, one cold overhead light, no person in frame, high contrast",
+     "line": "So close the email and touch nothing inside.",
+     "visual": "Empty dark laboratory, a closed laptop on a steel bench with a thin line of white light fading at its edge, no person",
      "dr_byte": true,
+     "tag": "CLOSE",
+     "head": "CLOSE IT|TOUCH NOTHING",
      "queries": [
-      "credit card",
-      "bank card",
-      "plastic card"
+      "closed laptop dark desk",
+      "laptop lid light fading",
+      "steel table single beam"
+     ]
+    },
+    {
+     "line": "Dial the number on your card, because—",
+     "visual": "A plain unmarked bank card lying beside a lit phone on black slate, one crisp white light from the left, the card as the central object",
+     "dr_byte": false,
+     "tag": "CALL",
+     "head": "CALL THE|CARD NUMBER",
+     "queries": [
+      "blank bank card dark table",
+      "phone ringing glow dark desk",
+      "credit card macro side light"
      ]
     }
    ]
   },
   {
    "slug": "sim-swap-number-theft",
-   "title": "How Can Someone Steal Your Phone Number Without Your Phone?",
-   "pattern": "odd impossible-sounding hook + trusted object turned against you + curiosity gap (how does a number move?)",
-   "inspired_by_pattern_of": "Veritasium",
+   "title": "Can Someone Steal Your Number Without Your Phone?",
+   "pattern": "Impossible contradiction hook, escalating reversals, warning sign, protective fix, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "Original Dr. Byte deadpan diagnosis format with a looping cold open",
    "beats": [
     {
-     "line": "Your phone stays. Your number leaves.",
-     "visual": "A plastic SIM card snapped in two on a black reflective surface, a cold blue rim light from the right, sharp focus on the gold contacts",
+     "line": "—a stranger takes your number without your phone.",
+     "visual": "Extreme close-up of a tiny SIM card snapped cleanly in half on black glass, a hard red side light from the left raking across the gold contacts, deep black shadows, one central object, no lettering",
      "dr_byte": false,
+     "tag": "STOLEN",
+     "head": "YOUR NUMBER|IS GONE",
      "queries": [
-      "sim card",
-      "smartphone table",
-      "phone on desk"
+      "sim card macro red light",
+      "broken sim chip dark",
+      "gold chip contacts closeup shadow"
      ]
     },
     {
-     "line": "That number unlocks your code-protected accounts.",
-     "visual": "An empty dark laboratory with a steel table and one cold blue light from above, no person in frame, deep black shadows",
+     "line": "But your phone never leaves your own pocket.",
+     "visual": "Empty dark laboratory, no person, a single dark smartphone sealed under a glass dome on a steel table, one cold white lamp from directly above, high contrast",
      "dr_byte": true,
+     "tag": "IMPOSSIBLE",
+     "head": "PHONE STAYS|NUMBER LEAVES",
      "queries": [
-      "keypad lock",
-      "padlock",
-      "smartphone code"
+      "smartphone on dark table spotlight",
+      "phone under glass dome",
+      "dark laboratory steel table lamp"
      ]
     },
     {
-     "line": "But thieves simply call your carrier.",
-     "visual": "A metal keypad with blank keys, lit from below by a single cold light, black background, sharp reflections on each key",
+     "line": "Except the thief simply calls your mobile carrier.",
+     "visual": "An old black telephone handset lifted off its cradle on a bare desk, a single amber desk lamp from the right, long hard shadow, black background, no lettering",
      "dr_byte": false,
+     "tag": "CALL",
+     "head": "ONE SIMPLE|PHONE CALL",
      "queries": [
-      "cell tower",
-      "mobile tower",
-      "telephone booth"
+      "telephone handset off hook dark",
+      "vintage phone amber lamp",
+      "coiled phone cord shadow"
      ]
     },
     {
-     "line": "They pretend to be you, convincingly.",
-     "visual": "A telephone handset dropped on a dark desk, a cold rim light from behind, sharp focus on the cord",
-     "dr_byte": false,
-     "queries": [
-      "stage curtain",
-      "stage spotlight",
-      "dark corridor"
-     ]
-    },
-    {
-     "line": "Worse: your number moves to them.",
-     "visual": "A small phone in a dark trouser pocket with only its edge lit by a cold blue light, high contrast, deep shadows",
-     "dr_byte": false,
-     "queries": [
-      "conveyor belt",
-      "moving boxes",
-      "phone transfer"
-     ]
-    },
-    {
-     "line": "Their screen now receives your codes.",
-     "visual": "An empty dark laboratory with a glass cabinet, a single cold light from the ceiling, no person in frame, black corners",
+     "line": "They pretend to be you, with leaked details.",
+     "visual": "Empty dark laboratory, no person, one plain white theatrical mask resting on a steel table, a narrow green monitor glow from the left, high contrast, deep black surroundings",
      "dr_byte": true,
+     "tag": "IMPOSTOR",
+     "head": "THEY BECOME|YOU",
      "queries": [
-      "laptop screen",
-      "text message",
-      "smartphone notification"
+      "white mask dark table",
+      "blank mask green glow",
+      "mask in shadow laboratory"
      ]
     },
     {
-     "line": "Except your phone suddenly goes silent.",
-     "visual": "A dark smartphone standing upright on a black table, its screen dead and reflective, one hard side light grazing its edge",
+     "line": "Worse: your number moves onto their SIM card.",
+     "visual": "A single fresh SIM card sliding into an open metal phone tray, a thin blue light from below catching the edges, black background, one central object, no lettering",
      "dr_byte": false,
+     "tag": "SWAPPED",
+     "head": "NEW SIM|NEW OWNER",
      "queries": [
-      "smartphone dark",
-      "phone screen dark",
-      "phone silent"
+      "sim tray insert macro",
+      "sim card blue light",
+      "phone sim slot dark closeup"
      ]
     },
     {
-     "line": "No signal? You blame bad coverage.",
-     "visual": "An open wooden drawer half pulled out, empty inside, a single warm lamp light from the left, sharp shadows",
-     "dr_byte": false,
-     "queries": [
-      "no signal",
-      "phone signal",
-      "cell tower"
-     ]
-    },
-    {
-     "line": "Real twist: your email falls next.",
-     "visual": "An empty dark laboratory with a heavy steel door ajar, a single cold light spilling from the gap, no person in frame, high contrast",
+     "line": "Twist: your text message codes now serve them.",
+     "visual": "Empty dark laboratory, no person, one heavy brass key standing upright in a phone-shaped block of black glass, a sharp white spotlight from above, red rim light behind, high contrast",
      "dr_byte": true,
+     "tag": "TWIST",
+     "head": "YOUR SECURITY|WORKS FOR|THEM",
      "queries": [
-      "dominoes falling",
-      "email envelope",
-      "falling dominoes"
+      "brass key spotlight black background",
+      "key on glowing phone screen",
+      "padlock open red light"
      ]
     },
     {
-     "line": "Move codes to an authenticator app.",
-     "visual": "A closed brass padlock on a black surface, a hard warm light from above catching its shackle, deep shadows around it",
+     "line": "But sudden lost signal? Call your carrier, fast.",
+     "visual": "A lone radio antenna mast with its single red warning light dying against a pitch black storm sky, lit by one flash of cold lightning, one central object",
      "dr_byte": false,
+     "tag": "WARNING",
+     "head": "NO SIGNAL?|CALL FAST",
      "queries": [
-      "smartphone app",
-      "app icons",
-      "phone app"
+      "cell tower night storm",
+      "antenna mast red light dark",
+      "phone glowing no service dark"
      ]
     },
     {
-     "line": "But lock the door: carrier PIN.",
-     "visual": "A smartphone on a dark table with a single lit button glowing green in the dark, a cool side light, sharp focus",
-     "dr_byte": false,
-     "queries": [
-      "door lock",
-      "keypad lock",
-      "padlock"
-     ]
-    },
-    {
-     "line": "Set it now, or discover how",
-     "visual": "An empty dark laboratory with a wall-mounted steel safe door closed, one cold overhead light, no person in frame, high contrast",
+     "line": "Move your codes into an authenticator app, patient.",
+     "visual": "Empty dark laboratory, no person, a single smartphone inside a small open steel vault, soft green light spilling from inside the vault, black room around it, high contrast, no lettering",
      "dr_byte": true,
+     "tag": "TREATMENT",
+     "head": "USE AN|AUTHENTICATOR",
      "queries": [
-      "clock ticking",
-      "alarm clock",
-      "red warning light"
+      "steel safe green light",
+      "smartphone inside vault dark",
+      "phone lock screen glow dark"
+     ]
+    },
+    {
+     "line": "Add a carrier PIN today, before discovering how—",
+     "visual": "One massive steel padlock clamped shut through a SIM card sized metal plate, a single warm spotlight from the upper right, black background, razor sharp highlights, no lettering",
+     "dr_byte": false,
+     "tag": "LOCK",
+     "head": "SET A|CARRIER PIN",
+     "queries": [
+      "steel padlock closing dark",
+      "padlock spotlight black background",
+      "metal lock macro warm light"
      ]
     }
    ]
   },
   {
    "slug": "public-usb-charging-risk",
-   "title": "Is That Free USB Charger Charging Your Phone or Reading It?",
-   "pattern": "odd hook that flips a convenience into a danger + explained-style mechanism + curiosity gap (what else travels in that cable?)",
-   "inspired_by_pattern_of": "Vox",
+   "title": "Is That Free USB Port Charging or Reading You?",
+   "pattern": "Everyday convenience secretly turns on you, then one simple defence, looping back into the accusation",
+   "inspired_by_pattern_of": "Hidden-threat-in-an-ordinary-object security Shorts (structure only, no copied lines or footage)",
    "beats": [
     {
-     "line": "You may be plugging into strangers.",
-     "visual": "A single USB cable hanging loose from a dark wall socket, one hard white light from above, sharp focus on the metal plug",
+     "line": "—that free charger might be reading you.",
+     "visual": "Extreme close-up of a USB plug entering a dark public charging port, tiny contact pins glinting, a single hard red light from inside the socket, black background, high contrast",
      "dr_byte": false,
+     "tag": "EXPOSED",
+     "head": "FREE CHARGER|READING YOU",
      "queries": [
-      "airport charging",
-      "charging station",
-      "phone charging"
+      "usb plug port macro red light",
+      "charging socket dark close up",
+      "metal usb connector glowing shadow"
      ]
     },
     {
-     "line": "That public port looks perfectly innocent.",
-     "visual": "An empty dark laboratory with a steel table holding a magnifying lens, a single cold blue light from above, no person in frame",
+     "line": "But USB can carry data, not only power.",
+     "visual": "Empty dark laboratory, one cold overhead lamp on a bare steel bench with a coiled USB cable, deep black shadows, no person",
      "dr_byte": true,
+     "tag": "DIAGNOSIS",
+     "head": "POWER|AND DATA",
      "queries": [
-      "usb port",
-      "usb socket",
-      "charging port"
+      "usb cable steel table dark",
+      "empty laboratory single lamp night",
+      "coiled cable hard shadow"
      ]
     },
     {
-     "line": "But USB carries power and data.",
-     "visual": "A close-up of a USB plug's four metal contacts, lit from the side by a hard cold light, black background, sharp metal highlights",
+     "line": "So a tampered port can start talking.",
+     "visual": "One opened wall charging port showing a small extra circuit board behind the socket, lit by a narrow white work light from the left, black surroundings",
      "dr_byte": false,
+     "tag": "TAMPERED",
+     "head": "THE PORT|CAN TALK",
      "queries": [
-      "usb cable",
-      "usb plug",
-      "data cable"
+      "circuit board macro dark light",
+      "opened wall socket electronics shadow",
+      "microchip close up side light"
      ]
     },
     {
-     "line": "So a tampered port can talk.",
-     "visual": "A USB plug with a bent metal tongue, lit from the side by a cold lamp, deep shadow on the other side",
-     "dr_byte": false,
-     "queries": [
-      "circuit board",
-      "usb connector",
-      "electronic chip"
-     ]
-    },
-    {
-     "line": "Worse: the tampering can stay hidden.",
-     "visual": "A dark smartphone lying on a table, its screen a blank white glow, a single warm light from the left, sharp edges",
-     "dr_byte": false,
-     "queries": [
-      "dark corridor",
-      "hidden wires",
-      "cable tangle"
-     ]
-    },
-    {
-     "line": "Your screen may request data access.",
-     "visual": "An empty dark laboratory with a row of steel shelves, one cold overhead lamp, no person in frame, high contrast",
+     "line": "Worse: the tampering may be completely invisible.",
+     "visual": "Empty dark laboratory, a spotless closed charging port panel alone on a stand under a single ceiling spotlight, sharp black shadow, no person",
      "dr_byte": true,
+     "tag": "HIDDEN",
+     "head": "LOOKS TOTALLY|NORMAL",
      "queries": [
-      "smartphone screen",
-      "phone notification",
-      "smartphone popup"
+      "metal panel spotlight dark room",
+      "clean charging outlet night shadow",
+      "empty dark lab spotlight"
      ]
     },
     {
-     "line": "But low battery makes people careless.",
-     "visual": "A white power bank on a dark wooden table, a hard warm light from the left, a sharp shadow stretching behind it",
+     "line": "Then your screen may ask for data access.",
+     "visual": "One phone lying on black glass, its screen showing a blank glowing pop-up box with no letters, the screen as the only light source, high contrast",
      "dr_byte": false,
+     "tag": "WARNING",
+     "head": "A DATA|REQUEST",
      "queries": [
-      "low battery",
-      "phone battery",
-      "battery red"
+      "phone screen glowing dark table",
+      "smartphone notification light black background",
+      "phone charging cable screen glow"
      ]
     },
     {
-     "line": "One careless tap can expose photos.",
-     "visual": "A phone with an empty battery shell lying on black glass, a single cold rim light, high contrast, sharp reflection",
-     "dr_byte": false,
-     "queries": [
-      "photo gallery",
-      "photo album",
-      "smartphone tap"
-     ]
-    },
-    {
-     "line": "Twist: charging never needed that permission.",
-     "visual": "An empty dark laboratory with a wall socket behind glass, one cold blue light from above, no person in frame, deep black corners",
+     "line": "Except charging never needed that permission at all.",
+     "visual": "Empty dark laboratory, a single loose power plug resting on a black pedestal under a harsh white beam from above, no person",
      "dr_byte": true,
+     "tag": "TWIST",
+     "head": "CHARGING NEEDS|NO PERMISSION",
      "queries": [
-      "warning sign",
-      "phone permission",
-      "padlock"
+      "power plug black background spotlight",
+      "charger adapter dark pedestal",
+      "single plug dramatic light"
      ]
     },
     {
-     "line": "So refuse any surprise data request.",
-     "visual": "A black wall charger and a coiled white cable on a dark slate surface, a hard warm light from the upper left, sharp shadows",
+     "line": "One careless tap could hand over your photos.",
+     "visual": "One stack of blank instant photo prints sliding toward a cable end on a black surface, lit by a low amber lamp from the right, high contrast",
      "dr_byte": false,
+     "tag": "LEAKED",
+     "head": "ONE TAP|YOUR PHOTOS",
      "queries": [
-      "stop sign",
-      "red warning light",
-      "traffic stop"
+      "instant photos dark table lamp",
+      "printed pictures scattered shadow",
+      "usb cable beside photos night"
      ]
     },
     {
-     "line": "Safer still: your charger, wall socket.",
-     "visual": "A short black USB cable with a small plastic cap on one end, on a black surface, a hard side light, sharp focus",
-     "dr_byte": false,
-     "queries": [
-      "wall socket",
-      "electric outlet",
-      "power adapter"
-     ]
-    },
-    {
-     "line": "Otherwise it might read you, because",
-     "visual": "An empty dark laboratory with a single closed steel cabinet, one cold overhead light, no person in frame, high contrast",
+     "line": "So refuse any surprise request for data access.",
+     "visual": "Empty dark laboratory, one phone on a steel bench with its screen dimming, unplugged cable beside it, cool side light from a desk lamp, no person",
      "dr_byte": true,
+     "tag": "TREATMENT",
+     "head": "TAP|DONT ALLOW",
      "queries": [
-      "usb flash drive",
-      "computer circuit",
-      "server room"
+      "unplugged cable phone dark desk",
+      "phone on metal table side light",
+      "cable disconnected close up shadow"
+     ]
+    },
+    {
+     "line": "Safer: your own charger and wall socket, because—",
+     "visual": "One white charger plugged firmly into a plain wall socket, warm window light from the left, dark wall around it, high contrast",
+     "dr_byte": false,
+     "tag": "SAFER",
+     "head": "YOUR CHARGER|WALL SOCKET",
+     "queries": [
+      "charger plugged wall socket night",
+      "power adapter wall warm light",
+      "white charger outlet shadow"
      ]
     }
    ]
   },
   {
    "slug": "smart-speaker-listening-switch",
-   "title": "Is Your Smart Speaker Really Only Listening When You Ask?",
-   "pattern": "direct question hook + the object at home turned into suspect + curiosity gap (what does it really hear?)",
-   "inspired_by_pattern_of": "BarelySociable",
+   "title": "Is Your Smart Speaker Only Listening When You Ask?",
+   "pattern": "accusation hook, escalating reveals, biggest twist at beat six, protective fix, seamless loop",
+   "inspired_by_pattern_of": "locked Dr. Byte viral template, no specific creator or video",
    "beats": [
     {
-     "line": "Your speaker listens before you ask.",
-     "visual": "A round smart speaker with a single glowing ring of cold blue light on its top, sitting on a dark kitchen counter, black background",
+     "line": "—your speaker is already listening to you.",
+     "visual": "Extreme close-up of a smart speaker light ring snapping on, the cold blue ring as the only light source, pitch black around it, fine dust on the fabric mesh",
      "dr_byte": false,
+     "tag": "CAUGHT",
+     "head": "IT HEARS|YOU",
      "queries": [
-      "smart speaker",
-      "speaker bluetooth",
-      "home speaker"
+      "smart speaker light ring dark",
+      "glowing blue ring black background",
+      "speaker mesh macro moody"
      ]
     },
     {
-     "line": "A chip inside checks every sound.",
-     "visual": "An empty dark laboratory with a steel table and a single cold overhead light, no person in frame, deep shadows",
+     "line": "But a chip inside checks every nearby sound.",
+     "visual": "Empty dark laboratory, a single hard white lamp from the left over a bare steel table, deep black shadows",
      "dr_byte": true,
+     "tag": "SYMPTOM",
+     "head": "ALWAYS|CHECKING",
      "queries": [
-      "microchip",
-      "circuit board",
-      "sound waves"
+      "microchip macro dark light",
+      "circuit board glowing close",
+      "sound wave screen dark"
      ]
     },
     {
-     "line": "But only one word unlocks it.",
-     "visual": "A small green microchip inside an open plastic shell, lit from behind by a cold backlight, sharp edges, black surroundings",
+     "line": "Except one wake word sends your audio online.",
+     "visual": "One fiber optic cable end blazing with cyan light against solid black, the light coming from inside the fiber",
      "dr_byte": false,
+     "tag": "TRIGGER",
+     "head": "ONE WORD|SENDS IT",
      "queries": [
-      "padlock",
-      "keyhole",
-      "key lock"
+      "fiber optic light dark",
+      "server room blue lights",
+      "data cable glowing macro"
      ]
     },
     {
-     "line": "Once triggered, your audio goes online.",
-     "visual": "A thin glowing fiber-optic strand bent upward against black, a cold blue light running along its length",
-     "dr_byte": false,
-     "queries": [
-      "server room",
-      "fiber optic",
-      "internet cables"
-     ]
-    },
-    {
-     "line": "Worse: it can mishear that word.",
-     "visual": "A flat dark television screen reflecting faint light, its edges sharp against the black room, one warm lamp from the side",
-     "dr_byte": false,
-     "queries": [
-      "sound waves",
-      "static noise",
-      "radio static"
-     ]
-    },
-    {
-     "line": "A sitcom character can wake it.",
-     "visual": "An empty dark laboratory with a glass cabinet holding a single microphone, one cold light from above, no person in frame",
+     "line": "Worse: it can easily mishear that wake word.",
+     "visual": "Empty dark laboratory, a red warning lamp from above casting a sharp circle on the bare floor",
      "dr_byte": true,
+     "tag": "WORSE",
+     "head": "IT CAN|MISHEAR",
      "queries": [
-      "television set",
-      "tv remote",
-      "tv screen"
+      "distorted sound wave red",
+      "red warning light dark",
+      "audio waveform glitch screen"
      ]
     },
     {
-     "line": "But that mistake can be saved.",
-     "visual": "A stack of pale paper slips in a dark metal tray, a hard side light grazing their edges, high contrast",
+     "line": "Then ordinary chatter may get recorded and uploaded.",
+     "visual": "A lone studio microphone lit by one red side light, black background, strong rim contrast",
      "dr_byte": false,
+     "tag": "LEAK",
+     "head": "SMALL TALK|UPLOADED",
      "queries": [
-      "hard drive",
-      "cloud storage",
-      "data storage"
+      "microphone red light dark",
+      "recording indicator glowing dark",
+      "server lights blinking night"
      ]
     },
     {
-     "line": "Your history may still hold it.",
-     "visual": "A wooden drawer half open and empty inside, a single dim light from above, deep shadow around the edges",
-     "dr_byte": false,
-     "queries": [
-      "filing cabinet",
-      "archive shelves",
-      "hard drive"
-     ]
-    },
-    {
-     "line": "Except you can often deafen it.",
-     "visual": "An empty dark laboratory with a small steel switch mounted on a black panel, one cold side light, no person in frame, high contrast",
+     "line": "Even a voice on television can wake it.",
+     "visual": "Empty dark laboratory, only the flickering blue glow of an unseen screen washing across the steel table",
      "dr_byte": true,
+     "tag": "TWIST",
+     "head": "YOUR TV|WAKES IT",
      "queries": [
-      "mute button",
-      "volume knob",
-      "audio mixer"
+      "television glow dark room",
+      "tv screen flicker night",
+      "smart speaker beside television dark"
      ]
     },
     {
-     "line": "Hit mute. Then delete old recordings.",
-     "visual": "A clear glass bin with a single crumpled sheet inside, lit by a hard light from above, black background, sharp shadows",
+     "line": "And that clip may still sit in your history.",
+     "visual": "A single open metal archive drawer lit from inside by warm light, surrounded by darkness",
      "dr_byte": false,
+     "tag": "EVIDENCE",
+     "head": "STILL|SAVED",
      "queries": [
-      "recycle bin",
-      "trash bin",
-      "red button"
+      "archive drawer dark light",
+      "hard drive platter macro",
+      "data storage lights dark"
      ]
     },
     {
-     "line": "Worse: it can shop. Block that.",
-     "visual": "A closed brass padlock hanging from a black hook, a hard warm light from the left, deep shadow behind it",
-     "dr_byte": false,
-     "queries": [
-      "shopping cart",
-      "online shopping",
-      "credit card"
-     ]
-    },
-    {
-     "line": "So no. Mute it, because",
-     "visual": "An empty dark laboratory with a single red switch glowing in the dark on a steel wall, no person in frame, high contrast",
+     "line": "So open the app and delete old recordings.",
+     "visual": "Empty dark laboratory, one green desk lamp lighting a clean steel tray, high contrast",
      "dr_byte": true,
+     "tag": "TREATMENT",
+     "head": "DELETE|RECORDINGS",
      "queries": [
-      "stop sign",
-      "quiet room",
-      "closed door"
+      "phone screen glowing dark table",
+      "trash bin icon glowing screen",
+      "phone on desk lamp night"
+     ]
+    },
+    {
+     "line": "Then hit mute whenever you can, because—",
+     "visual": "Macro of a smart speaker mute button with its red ring lit, the red ring as the only light source, black background",
+     "dr_byte": false,
+     "tag": "MUTE",
+     "head": "HIT|MUTE",
+     "queries": [
+      "speaker mute button red light",
+      "red ring glowing device dark",
+      "button press macro dark"
      ]
     }
    ]
@@ -515,127 +467,115 @@
   {
    "slug": "red-badge-dot-pull",
    "title": "Why Can't You Ignore That Little Red Dot?",
-   "pattern": "odd hook that reframes a tiny icon + psychological trigger (unfinished business) + curiosity gap (who is it for?)",
-   "inspired_by_pattern_of": "Nexpo",
+   "pattern": "Accusation hook, escalating reversals, advert twist, one protective step, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "Everyday-tech 'your device is doing this on purpose' explainers, pattern only",
    "beats": [
     {
-     "line": "Your phone is nagging you deliberately.",
-     "visual": "A dark phone home screen with a single glowing red circle on one corner, a hard light from above, black background, sharp edges",
+     "line": "—your phone is nagging you on purpose.",
+     "visual": "Extreme close-up of one glowing red dot on the corner of a blank app tile, cracked glass surface, hard side light from the left, pitch black background",
      "dr_byte": false,
+     "tag": "NAGGING",
+     "head": "ON PURPOSE",
      "queries": [
-      "notification bell",
-      "smartphone notification",
-      "red notification"
+      "phone screen red glow macro",
+      "vibrating smartphone dark table",
+      "red warning light pulsing darkness"
      ]
     },
     {
-     "line": "That red dot explains almost nothing.",
-     "visual": "An empty dark laboratory with a glass table and a single cold overhead light, no person in frame, deep black corners",
+     "line": "But that red dot explains almost nothing.",
+     "visual": "Empty dark laboratory, a single red indicator lamp on a steel bench, cold overhead spotlight, deep black shadows",
      "dr_byte": true,
+     "tag": "VAGUE",
+     "head": "EXPLAINS|NOTHING",
      "queries": [
-      "red dot",
-      "red circle",
-      "blank screen"
+      "dark laboratory red lamp",
+      "single red light black room",
+      "empty lab bench spotlight"
      ]
     },
     {
-     "line": "But your brain reads it: emergency.",
-     "visual": "A stack of sealed white envelopes on a dark table, a hard side light from the left, sharp shadows between them",
+     "line": "Still, your brain reads it as an emergency.",
+     "visual": "One red emergency beacon spinning on a bare concrete floor, its own light slicing through black haze",
      "dr_byte": false,
+     "tag": "ALARM",
+     "head": "FALSE|EMERGENCY",
      "queries": [
-      "emergency light",
-      "warning siren",
-      "red alarm light"
+      "red emergency beacon spinning",
+      "alarm light flashing dark",
+      "siren lamp red smoke"
      ]
     },
     {
-     "line": "It only counts things left unopened.",
-     "visual": "A leather bag with its zipper half closed, a hard warm light from the left, deep shadow inside the opening",
-     "dr_byte": false,
-     "queries": [
-      "envelope pile",
-      "unopened mail",
-      "email envelope"
-     ]
-    },
-    {
-     "line": "Worse: unfinished business hijacks your attention.",
-     "visual": "A red push button on a black metal panel, a hard light from above, sharp reflections on the button's rim",
-     "dr_byte": false,
-     "queries": [
-      "puzzle pieces",
-      "tangled wires",
-      "unfinished puzzle"
-     ]
-    },
-    {
-     "line": "So you tap, purely for relief.",
-     "visual": "An empty dark laboratory with a single steel magnet on a bare table, one cold light from above, no person in frame, high contrast",
+     "line": "But it often just counts things left unopened.",
+     "visual": "Empty dark laboratory, one sealed blank envelope under a narrow white desk lamp on a metal table, faint red rim light",
      "dr_byte": true,
+     "tag": "UNOPENED",
+     "head": "JUST|UNOPENED",
      "queries": [
-      "smartphone screen",
-      "touchscreen",
-      "app icons"
+      "sealed envelope dark desk",
+      "unopened letters lamp light",
+      "closed box spotlight shadow"
      ]
     },
     {
-     "line": "Except relief drops you into feeds.",
-     "visual": "A long dark tunnel of smooth stacked glass panels receding into shadow, a single hard light at the far end, high contrast",
+     "line": "Worse: unfinished business keeps tugging at your attention.",
+     "visual": "A single taut red thread pulling at a black smartphone on slate, hard raking light from the right",
      "dr_byte": false,
+     "tag": "HOOKED",
+     "head": "UNFINISHED|BUSINESS",
      "queries": [
-      "social media",
-      "scrolling feed",
-      "phone feed"
+      "red thread tension macro",
+      "missing puzzle piece dark",
+      "fishing hook glinting black"
      ]
     },
     {
-     "line": "There, scrolling has no natural ending.",
-     "visual": "A pocket watch lying open on a dark table, a hard warm light from the left, sharp focus on the hands",
-     "dr_byte": false,
-     "queries": [
-      "endless road",
-      "infinity loop",
-      "endless staircase"
-     ]
-    },
-    {
-     "line": "Twist: some dots are just adverts.",
-     "visual": "An empty dark laboratory with a wall-mounted glass panel showing only blackness, a single cold light from above, no person in frame",
+     "line": "Except some dots aren't messages, they're just adverts.",
+     "visual": "Empty dark laboratory, one open gift box with nothing inside but a small red bulb lighting its walls from within",
      "dr_byte": true,
+     "tag": "ADVERT",
+     "head": "IT'S JUST|AN ADVERT",
      "queries": [
-      "billboard",
-      "advertising sign",
-      "neon sign"
+      "empty gift box dark",
+      "shopping bag red spotlight",
+      "mousetrap dramatic red light"
      ]
     },
     {
-     "line": "Apps can badge you for promotions.",
-     "visual": "A dark phone screen showing a plain settings slider switched off, a hard side light, black background, sharp edges",
+     "line": "Then one tap drops you into endless feeds.",
+     "visual": "A lone smartphone at the top of a tunnel of blank glowing screens receding into blackness, cold blue light from the screens",
      "dr_byte": false,
+     "tag": "ENDLESS",
+     "head": "NO NATURAL|ENDING",
      "queries": [
-      "sale tag",
-      "price tag",
-      "shopping bags"
+      "infinite light tunnel dark",
+      "phone scrolling glow night",
+      "endless spiral staircase shadow"
      ]
     },
     {
-     "line": "But you hold the off switch.",
-     "visual": "A row of plain steel toggle switches on a black panel, one hard light from the left, the switches all in the off position",
-     "dr_byte": false,
-     "queries": [
-      "power button",
-      "toggle switch",
-      "light switch"
-     ]
-    },
-    {
-     "line": "Open notification settings, disable useless badges.",
-     "visual": "An empty dark laboratory with a single cold lamp switched off on a steel bench, no person in frame, black surroundings, high contrast",
+     "line": "But notification settings can switch those badges off.",
+     "visual": "Empty dark laboratory, one large metal toggle switch on a black panel, a warm lamp from above catching the lever",
      "dr_byte": true,
+     "tag": "SETTINGS",
+     "head": "THE OFF|SWITCH",
      "queries": [
-      "settings gear",
-      "control panel",
-      "toggle switch"
+      "metal toggle switch macro",
+      "hand free switch panel dark",
+      "control lever spotlight black"
+     ]
+    },
+    {
+     "line": "So disable the useless ones, or accept that—",
+     "visual": "A small red bulb going dark on a black reflective surface, one thin white rim light from behind",
+     "dr_byte": false,
+     "tag": "DISABLE",
+     "head": "BADGES|OFF",
+     "queries": [
+      "light bulb switching off",
+      "red light fading black",
+      "phone screen turning off dark"
      ]
     }
    ]

@@ -277,8 +277,10 @@ def main() -> None:
                   "[vo][d]amix=inputs=2:normalize=0:duration=first,loudnorm=I=-16:TP=-1.5[a]")
         except Exception as exc:
             print(f"music bed skipped: {exc}", flush=True)
-    size = "FontSize=13,MarginV=40" if short else "FontSize=22,MarginV=60"
-    style = f"FontName=DejaVu Sans,{size},Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=3,Alignment=2"
+    # locked Viral Template: Shorts captions are white bold with a black shadow, centred at Y = 68 % (libass PlayResY 288: baseline 84 up)
+    size = "FontSize=13,MarginV=84" if short else "FontSize=22,MarginV=60"
+    style = (f"FontName=DejaVu Sans,{size},Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=1,Shadow=2,Alignment=2"
+             if short else f"FontName=DejaVu Sans,{size},Bold=1,PrimaryColour=&H00FFFFFF,OutlineColour=&H00000000,BorderStyle=1,Outline=3,Alignment=2")
     lw = 200 if short else 240
     vf = (f"[0:v]subtitles={srt}:force_style='{style}'[s];[2:v]scale={lw}:-1,format=rgba,colorchannelmixer=aa=0.85[lg];"
           f"[s][lg]overlay=W-w-36:H-h-30[v]")

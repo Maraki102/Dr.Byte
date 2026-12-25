@@ -45,6 +45,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from assemble_video import dur, ensure_logo, look, motion  # noqa: E402
 from cine_sfx import ensure_sfx  # noqa: E402
 import dr_alive  # noqa: E402
+import viral_template as vt  # noqa: E402  (the locked Viral Template, Maria 25.12.2026)
 
 W, H, FPS = 1080, 1920, 30
 VOICE, RATE = "en-US-AndrewMultilingualNeural", "+6%"
@@ -52,9 +53,7 @@ REF = ROOT / "shorts" / "ref" / "dr-byte-reference.jpg"
 DR_W = 400  # Dr. Byte is small and perfectly still (Maria, 25.12.2026: no moving mouth), parked in the top-right corner
 DR_PAD = int(DR_W * 0.08)  # margin around the animated Dr. Byte clip (sparks, lean)  # Dr. Byte's width on the 1080 px frame
 UA = "dr-byte-studio/1.0 (open-source video pipeline)"
-CINE = ("Shot on ARRI Alexa Mini LF, Cooke Anamorphic lens, shallow depth of field f/1.4, moody chiaroscuro lighting, "
-        "volumetric fog, desaturated teal and amber color palette, 35mm Kodak Vision3 film grain, hyper-realistic, "
-        "dark thriller atmosphere")  # the API takes the frame size separately, so no "--ar 9:16" in the text
+CINE = vt.CINE_TEMPLATE.replace(" --ar 9:16", "")  # fixed cinema template on EVERY shot; the API takes the 9:16 size separately
 GUARD = ("no text, no letters, no logos, no readable numbers, no people, no human figures, no mannequins, no faces, "
          "no hands, no watermark")
 # lens rotation for the 12 shots (shot 1 = macro hook; 2, 6, 9, 12 carry Dr. Byte, so those frames are empty scenes for him to stand in)
@@ -72,8 +71,8 @@ SHOTS = [
     "wide silhouette shot against a bright rectangle of light, deep shadows",
     "medium shot in the dark laboratory, empty centre, a cold teal key light from the left",
 ]
-DR_SHOTS = {2, 6, 9, 12}   # 1-based shots whose scene stays empty for Dr. Byte (he glides in at shot 2 and stays to the end)
-TWIST_SHOT = 9            # plot twist: sub drop
+DR_SHOTS = vt.DR_BEATS    # 1-based shots where Dr. Byte stands (first at 3.0 s, alternating with proof shots): their scene stays empty for him
+TWIST_SHOT = vt.TWIST_BEAT  # biggest reveal: sub drop (the hook gets one too)
 CUTOUT = ROOT / "shorts" / "ref" / "dr-byte-cutout.png"
 
 GLOW_ID = "glow.png"
@@ -253,12 +252,12 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
     head = ("[Script Info]\nScriptType: v4.00+\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 0\n\n[V4+ Styles]\n"
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
             "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
-            "Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1\n"
+            "Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC0000000,-1,0,0,0,100,100,0,0,1,3,4,2,90,90,330,1\n"
             "Style: Hook,DejaVu Sans,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,-1,0,0,0,100,100,0,0,1,5,4,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     if card:   # Anton, mid-lower third, thick black outline (like the headline cards)
-        head = head.replace("Style: Cap,DejaVu Sans,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,-1,0,0,0,100,100,0,0,1,1,2,2,90,90,330,1",
-                            "Style: Cap,Anton,176,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,9,4,2,50,50,770,1")
+        head = head.replace("Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC0000000,-1,0,0,0,100,100,0,0,1,3,4,2,90,90,330,1",
+                            "Style: Cap,Anton,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,9,4,2,50,50,770,1")
     lines = []
     if hook_text and hook_end > 0.3 and not card:   # big hook title over the very first frame, in sync with the first spoken line
         lines.append(f"Dialogue: 1,{ass_time(0.0)},{ass_time(hook_end)},Hook,,0,0,0,,{{\\an5\\pos(540,760)}}{hook_text.upper().replace(' ', chr(92) + 'N', 0)}")
@@ -268,9 +267,9 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
         for i, x in enumerate(ck):   # the spoken word turns yellow and pops a little, the rest stays white
             ws = x["t"]
             we = ck[i + 1]["t"] if i + 1 < len(ck) else max(end, ws + 0.1)
-            text = " ".join((f"{{\\c&H00E5FF&\\fscx110\\fscy110}}{y['w'].upper()}{{\\c&HFFFFFF&\\fscx100\\fscy100}}" if j == i
+            text = " ".join((f"{{\\c&H00E5FF&\\fscx110\\fscy110}}{y['w'].upper()}{{\\c&HFFFFFF&\\fscx100\\fscy100}}" if (vt.CAPTION_HILITE and j == i)
                              else y["w"].upper()) for j, y in enumerate(ck))
-            fade = "{\\fad(60,0)}" if i == 0 else ""
+            fade = f"{{\\an5\\pos(540,{int(H * vt.CAPTION_Y)})}}" + ("{\\fad(60,0)}" if i == 0 else "")   # Y = 68 % of the frame: Shorts safe zone
             lines.append(f"Dialogue: 0,{ass_time(ws)},{ass_time(max(we, ws + 0.08))},Cap,,0,0,0,,{fade}{text}")
     out.write_text(head + "\n".join(lines) + "\n", encoding="utf-8")
 
@@ -357,7 +356,7 @@ def punch(src: Path, dst: Path) -> Path:
 # ------------------------------------------------------------------ card style (Anton, yellow headline on a navy card)
 ANTON = ROOT / "my-video" / "public" / "fonts" / "Anton-Regular.ttf"
 PALETTES = [((12, 30, 122), (3, 6, 40)), ((46, 14, 108), (8, 3, 32)), ((6, 74, 104), (2, 12, 36)), ((104, 14, 46), (28, 3, 14))]
-TWIST_BEATS = {3, 5, 7, 9, 11}   # 1-based beats that turn the story: they get the red palette
+TWIST_BEATS = vt.TWIST_BEATS   # 1-based beats that turn the story: they get the red palette
 
 
 def make_card(dest: Path, tag: str, head: str, k: int, n: int) -> Path:
@@ -435,7 +434,8 @@ def render_shot(job: dict) -> Path:
 
 
 def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shade: Path, ass: Path,
-                 enter_t: float, total: float, raw: Path, card: bool = False, dr_xy: tuple | None = None) -> None:
+                 enter_t: float, total: float, raw: Path, card: bool = False, dr_xy: tuple | None = None,
+                 dr_windows: list | None = None) -> None:
     """Concat of the scene shots + a small STILL Dr. Byte in the top-right corner (fades in ONCE at enter_t, never moves)
     + dark lower third + the cinema grade + captions, in one encode."""
     e = f"{enter_t:.2f}"
@@ -443,12 +443,14 @@ def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shad
     glow_a = f"alpha(X,Y)*(0.30+0.45*abs(sin(2*PI*1.15*T)))*clip((T-{e})/0.6,0,1)"
     ins = ["-f", "concat", "-safe", "0", "-i", str(parts_txt), "-i", str(voice),
            "-framerate", str(FPS), "-loop", "1", "-i", str(glow), "-framerate", str(FPS), "-loop", "1", "-i", str(shade)]
+    # Dr. Byte alternates with the proof shots: visible only inside his beats (first one at 3.0 s)
+    en = (":enable='" + "+".join(f"between(t,{s0:.2f},{s1:.2f})" for s0, s1 in dr_windows) + "'") if dr_windows else ""
     parts = ["[0:v]format=yuv420p[b]"]
     last = "b"
     if dr is not None:
         ins += ["-framerate", str(FPS), "-loop", "1", "-i", str(dr)]            # input 4: the still, graded cut-out
         parts += [f"[4:v]format=rgba,fade=t=in:st={e}:d=0.35:alpha=1[c]",
-                  f"[{last}][c]overlay=x={(dr_xy or (W - DR_W - 24, 170))[0]}:y={(dr_xy or (W - DR_W - 24, 170))[1]}:shortest=1[o2]"]
+                  f"[{last}][c]overlay=x={(dr_xy or (W - DR_W - 24, 170))[0]}:y={(dr_xy or (W - DR_W - 24, 170))[1]}:shortest=1{en}[o2]"]
         last = "o2"
     if card:
         parts += [f"[{last}]eq=contrast=1.04:saturation=1.06,vignette=PI/5,noise=alls=4:allf=t+u,ass={ass}:fontsdir={ANTON.parent}[v]"]
@@ -622,7 +624,7 @@ def main() -> None:
                 p = None
                 if k == 0 and sh["length"] > 1.8 and len(sh["queries"]) >= 2:
                     # the hook is TWO fast shots (the first 3 seconds must already move twice)
-                    half = sh["length"] / 2
+                    half = min(vt.HOOK_SHOT_S, sh["length"] - 0.8)
                     parts2 = []
                     for q2, ln, tag in ((sh["queries"][:1] + sh["queries"][2:], half, "a"), (sh["queries"][1:2] + sh["queries"][2:], sh["length"] - half, "b")):
                         pp = stock_shot({"out": d / f"shot_00{tag}.mp4", "length": ln, "queries": q2, "used": used, "cache": cache})
@@ -653,15 +655,17 @@ def main() -> None:
         raw = d / "raw.mp4"
         if a.cards:
             make_ass(words, total, d / "cap.ass", card=True)
-            enter_t = starts[-1]                      # Dr. Byte only appears in the last beat
+            enter_t = starts[1] if len(starts) > 1 else 3.0
+            dr_win = [(starts[k - 1], ends[k - 1]) for k in sorted(DR_SHOTS) if k <= len(beats)]
             from PIL import Image as _I
             drh = _I.open(dr_png).height if dr_png else 0
             compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw, card=True,
-                         dr_xy=(W - DR_W - 40, 1240))
+                         dr_xy=(W - DR_W - 30, 60), dr_windows=dr_win)
         else:
             make_ass(words, total, d / "cap.ass", beats[0]["line"].strip(), starts[1] if len(starts) > 1 else 0.0)
-            enter_t = starts[1] if len(starts) > 1 else 1.0
-            compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw)
+            enter_t = starts[1] if len(starts) > 1 else 3.0
+            dr_win = [(starts[k - 1], ends[k - 1]) for k in sorted(DR_SHOTS) if k <= len(beats)]
+            compose_film(d / "parts.txt", voice, dr_png, glow, shade, d / "cap.ass", enter_t, total, raw, dr_windows=dr_win)
         final = out / f"short_{n:02d}.mp4"
         cuts = starts[1:]
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
@@ -678,6 +682,10 @@ def main() -> None:
             problems.append("a shot is longer than 4 s")
         if len(words) < 40:
             problems.append("too few voice timings")
+        problems += [f"template: {e}" for e in vt.check_concept(c)]   # locked Viral Template: any breach keeps the Short out of the upload
+        off = [f"{k + 1}:{ends[k] - starts[k]:.1f}s" for k in range(len(beats)) if not 1.8 <= ends[k] - starts[k] <= 4.2]
+        if off:
+            problems.append(f"3-second blocks off ({', '.join(off)})")
         meta = concept_meta(c)
         meta.update({"file": final.name, "slug": c["slug"], "duration": round(length, 1), "real_images": n_real,
                      "status": "ok" if not problems else "needs_review", "problems": problems})
