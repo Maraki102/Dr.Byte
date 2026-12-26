@@ -1,0 +1,122 @@
+{
+ "concepts": [
+  {
+   "slug": "group-chat-friend-types",
+   "title": "Which Friend Are You in the Group Chat?",
+   "pattern": "named archetypes + diagnosis (pattern only)",
+   "inspired_by_pattern_of": "relatable friend-types Shorts",
+   "beats": [
+    {
+     "line": "—every group chat has exactly one of these.",
+     "visual": "Extreme macro of a smartphone glowing cold blue on a dark table, abstract unreadable chat bubbles scrolling, a thumb hovering then pulling away",
+     "dr_byte": false,
+     "tag": "TYPES",
+     "head": "EVERY CHAT|HAS ONE",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "The Reader. Sees everything, answers nothing.",
+     "visual": "Dark laboratory, deadpan figure in white coat with red cybernetic eye beside a phone glowing cold blue",
+     "dr_byte": true,
+     "tag": "READER",
+     "head": "THE READER",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: alive, but only in theory.",
+     "visual": "Close-up of the same phone, three blurred read-receipt dots lighting up one after another, nothing answered",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ALIVE|IN THEORY",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "The Voice Note. Two minutes long, zero context.",
+     "visual": "Dr. Byte holding a phone to his ear, a long glowing waveform ribbon unrolling across the room",
+     "dr_byte": true,
+     "tag": "VOICE NOTE",
+     "head": "THE VOICE|NOTE",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: a podcast nobody asked for.",
+     "visual": "Macro of a vintage voice recorder, red record light glowing, reels spinning",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A PODCAST|NOBODY ASKED",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "The Planner. Suggests dinner monthly, books nothing.",
+     "visual": "Empty restaurant table set for four in the dark, warm amber pendant light, no guests",
+     "dr_byte": true,
+     "tag": "PLANNER",
+     "head": "THE PLANNER",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: chronic optimism, no reservations.",
+     "visual": "A paper calendar with blank pages flipping, a pen hovering, amber desk lamp",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "NO|RESERVATIONS",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "Cannot spot yours? It is the one typing.",
+     "visual": "Dr. Byte facing a monitor, three typing dots pulsing and vanishing, deadpan",
+     "dr_byte": true,
+     "tag": "CULPRIT",
+     "head": "THE ONE|TYPING",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Back to the glowing phone on the dark table, one typing dot pulsing",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "phone screen glowing dark",
+      "chat bubbles",
+      "dark table"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual",
+ "source": "maria-pick-1"
+}
