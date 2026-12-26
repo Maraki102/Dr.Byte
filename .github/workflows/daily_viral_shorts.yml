@@ -17,6 +17,10 @@ on:
         description: "Upload to YouTube (private + scheduled publishAt)"
         type: boolean
         default: true
+      instagram:
+        description: "Also prepare Instagram Reels (turn off when you only repeat the YouTube upload, to avoid duplicate Reels)"
+        type: boolean
+        default: true
       only:
         description: "Test: make only these Shorts, e.g. 1 or 1,2 (empty = all 5)"
         type: string
@@ -74,7 +78,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python3 dr-byte-studio/youtube_uploader.py
       - name: 3b. Instagram Reels (prepare containers for the same time slots)
-        if: ${{ always() && (github.event_name == 'schedule' || inputs.upload) }}
+        if: ${{ always() && (github.event_name == 'schedule' || (inputs.upload && inputs.instagram)) }}
         env:
           COMPOSIO_USER_API_KEY: ${{ secrets.COMPOSIO_USER_API_KEY }}
         run: |

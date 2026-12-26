@@ -346,6 +346,35 @@ def stock_shot(job: dict) -> Path | None:
     return None
 
 
+def flow_parts(folder: Path, d: Path, starts: list, ends: list, total: float) -> list:
+    """Own clips (Google Flow etc.): normalise each to 1080x1920 / 30 fps, join them in file-name order into one reel, then give every
+    beat the part of the reel at the same relative position (so the footage follows the script), with a punch-in at each cut."""
+    clips = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".mp4", ".mov", ".webm", ".m4v"))
+    if not clips:
+        raise SystemExit(f"no video clips in {folder}")
+    norm = []
+    for i, c in enumerate(clips):
+        o = d / f"flow_{i:02d}.mp4"
+        ffmpeg("-i", str(c), "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS},format=yuv420p",
+               "-an", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", str(o))
+        norm.append(o)
+    (d / "reel.txt").write_text("".join(f"file '{p}'\n" for p in norm), encoding="utf-8")
+    reel = d / "reel.mp4"
+    ffmpeg("-f", "concat", "-safe", "0", "-i", str(d / "reel.txt"), "-c", "copy", str(reel))
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(reel)],
+                               capture_output=True, text=True).stdout.strip())
+    print(f"  flow reel: {len(clips)} clips, {dur:.1f}s for a {total:.1f}s Short", flush=True)
+    parts = []
+    for k in range(len(starts)):
+        ln = max(0.5, ends[k] - starts[k])
+        off = min(starts[k] * dur / total, max(0.0, dur - ln))
+        cut = d / f"flowcut_{k:02d}.mp4"
+        ffmpeg("-stream_loop", "-1", "-ss", f"{off:.3f}", "-i", str(reel), "-t", f"{ln:.3f}", "-an", "-r", str(FPS),
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(cut))
+        parts.append(punch(cut, d / f"shot_{k:02d}.mp4"))
+    return parts
+
+
 def punch(src: Path, dst: Path) -> Path:
     """A quick punch-in at every cut (zoom 108 % -> 100 % in 0.22 s): the picture hits the viewer on every new beat."""
     ffmpeg("-i", str(src), "-vf",
@@ -521,6 +550,7 @@ def main() -> None:
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--stock", action="store_true", help="real Pixabay footage per beat (beat field \"query\") instead of AI images")
     ap.add_argument("--cards", action="store_true", help="typographic card style: Anton headline cards (beat fields tag + head), Dr. Byte only at the end")
+    ap.add_argument("--flow", help="folder with own video clips (e.g. made in Google Flow, any number, any order by file name): they are joined into one reel and cut to the beats in script order")
     ap.add_argument("--offline", action="store_true", help="placeholder frames instead of AI images (tests only, never uploaded)")
     a = ap.parse_args()
     t_start = time.time()
@@ -556,7 +586,7 @@ def main() -> None:
     deadline = time.time() + a.image_budget_min * 60
     jobs = []
     for n, c in items:
-        for k, b in enumerate(c["beats"][: a.images_per_short] if not (a.stock or a.cards) else []):
+        for k, b in enumerate(c["beats"][: a.images_per_short] if not (a.stock or a.cards or a.flow) else []):
             jobs.append((n, k, shot_prompt(k, b["visual"]), work / f"{n:02d}" / f"img_{k:02d}.jpg"))
     real = {n: 0 for n, _ in items}
 
@@ -606,7 +636,9 @@ def main() -> None:
             shots.append({"image": src, "length": max(0.5, ends[k] - starts[k]), "variant": (k + n) % 6,
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
                           "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
-        if a.cards and not a.stock:
+        if a.flow:
+            parts = flow_parts(Path(a.flow), d, starts, ends, total)
+        elif a.cards and not a.stock:
             parts = []
             for k, b in enumerate(beats):
                 if b.get("gfx"):   # own graphics for this beat (chat screen, bars, ratings) instead of a headline card
@@ -679,7 +711,7 @@ def main() -> None:
         twist_t = starts[TWIST_SHOT - 1] if len(starts) >= TWIST_SHOT else None
         mix_cine(raw, final, total, cuts, twist_t)
         length = dur(final)
-        n_real = real[n] if not (a.stock or a.cards) else len(beats)  # stock mode: every shot is a real clip or reuse, checked above
+        n_real = real[n] if not (a.stock or a.cards or a.flow) else len(beats)  # stock mode: every shot is a real clip or reuse, checked above
         if not a.offline and n_real < 9:
             problems.append(f"only {n_real}/{len(beats)} real AI images (needs 9)")
         if a.offline:
