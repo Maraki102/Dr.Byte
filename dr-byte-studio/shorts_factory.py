@@ -499,15 +499,15 @@ def mix_cine(raw: Path, final: Path, total: float, cuts: list[float], twist_t: f
     n = len(whoosh_at)
     drops = [0.0] + ([twist_t] if twist_t else [])
     f = ["[0:a]aresample=48000,asplit=2[v][vs]",
-         f"[1:a]aresample=48000,volume=-22dB,atrim=0:{total:.2f}[dr]",
+         f"[1:a]aresample=48000,volume=-28dB,atrim=0:{total:.2f}[dr]",
          "[dr][vs]sidechaincompress=threshold=0.04:ratio=7:attack=15:release=450[dd]"]
     mix = ["[v]", "[dd]"]
-    f.append(f"[2:a]aresample=48000,volume=-7dB,asplit={len(drops)}" + "".join(f"[s{i}]" for i in range(len(drops))))
+    f.append(f"[2:a]aresample=48000,volume=-13dB,asplit={len(drops)}" + "".join(f"[s{i}]" for i in range(len(drops))))
     for i, t in enumerate(drops):
         f.append(f"[s{i}]adelay={int(t * 1000)}|{int(t * 1000)}[sd{i}]")
         mix.append(f"[sd{i}]")
     if n:
-        f.append(f"[3:a]aresample=48000,volume=-14dB,asplit={n}" + "".join(f"[w{i}]" for i in range(n)))
+        f.append(f"[3:a]aresample=48000,volume=-20dB,asplit={n}" + "".join(f"[w{i}]" for i in range(n)))
         for i, t in enumerate(whoosh_at):
             f.append(f"[w{i}]adelay={int(max(t - 0.12, 0) * 1000)}|{int(max(t - 0.12, 0) * 1000)}[wd{i}]")
             mix.append(f"[wd{i}]")
