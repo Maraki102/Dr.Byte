@@ -348,7 +348,7 @@ def stock_shot(job: dict) -> Path | None:
     return None
 
 
-def flow_parts(folder: Path, d: Path, starts: list, ends: list, total: float) -> list:
+def flow_parts(folder: Path, d: Path, starts: list, ends: list, total: float, beats: list | None = None, n: int = 1, cards: bool = False) -> list:
     """Own clips (Google Flow etc.): normalise each to 1080x1920 / 30 fps, join them in file-name order into one reel, then give every
     beat the part of the reel at the same relative position (so the footage follows the script), with a punch-in at each cut."""
     clips = sorted(p for p in folder.iterdir() if p.suffix.lower() in (".mp4", ".mov", ".webm", ".m4v"))
@@ -374,7 +374,11 @@ def flow_parts(folder: Path, d: Path, starts: list, ends: list, total: float) ->
         ffmpeg("-stream_loop", "-1", "-ss", f"{off:.3f}", "-i", str(reel), "-t", f"{ln:.3f}", "-an", "-r", str(FPS),
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(cut))
         p = punch(cut, d / f"shot_{k:02d}.mp4")
-        if k == 0:   # the opening frame must read instantly: brighter and punchier
+        if cards and beats and (k + 1) in TWIST_BEATS:   # mixed style: the diagnosis beats become red headline cards between the cinematic shots
+            b = beats[k]
+            png = make_card(d / f"card_{k:02d}.png", b.get("tag") or "DR BYTE", b.get("head") or b["line"].upper(), k, n)
+            p = card_clip(png, d / f"shot_{k:02d}.mp4", ln)
+        elif k == 0:   # the opening frame must read instantly: brighter and punchier
             b = d / "shot_00_b.mp4"
             ffmpeg("-i", str(p), "-vf", "eq=brightness=0.10:contrast=1.2:gamma=1.25:saturation=1.1", "-an", "-c:v", "libx264",
                    "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(b))
@@ -645,7 +649,7 @@ def main() -> None:
                           "dr_byte": (k + 1) in DR_SHOTS and dr_png is not None, "hook": k == 0,
                           "out": d / f"shot_{k:02d}.mp4", "glow": glow, "dr": dr_png, "shade": shade})
         if a.flow:
-            parts = flow_parts(Path(a.flow), d, starts, ends, total)
+            parts = flow_parts(Path(a.flow), d, starts, ends, total, beats, n, a.cards)
         elif a.cards and not a.stock:
             parts = []
             for k, b in enumerate(beats):
