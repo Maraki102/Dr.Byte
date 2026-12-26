@@ -237,6 +237,8 @@ def ass_time(t: float) -> str:
 def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", hook_end: float = 0.0, card: bool = False) -> None:
     """Clean white DejaVu Sans Bold cards of 2-3 words, Outline 1 + Shadow 2, low but above the Shorts UI
     (bottom edge 330 px from the bottom), centred under Dr. Byte, never over his face."""
+    hook_text = hook_text.replace("—", "").replace("–", "").strip()
+    words = [dict(w, w=w["w"].replace("—", "").replace("–", "")) for w in words]
     if hook_text and hook_end > 0.3:
         words = [w for w in words if w["t"] >= hook_end - 0.02]   # the hook line is shown once, big, instead of small cards
     chunks, cur = [], []
@@ -254,14 +256,14 @@ def make_ass(words: list[dict], total: float, out: Path, hook_text: str = "", ho
             "Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,"
             "ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding\n"
             "Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC0000000,-1,0,0,0,100,100,0,0,1,3,4,2,90,90,330,1\n"
-            "Style: Hook,DejaVu Sans,112,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,-1,0,0,0,100,100,0,0,1,5,4,5,70,70,0,1\n\n"
+            "Style: Hook,Anton,190,&H00FFFFFF,&H00FFFFFF,&H00000000,&HB0000000,0,0,0,0,100,100,2,0,1,9,5,5,70,70,0,1\n\n"
             "[Events]\nFormat: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text\n")
     if card:   # Anton, mid-lower third, thick black outline (like the headline cards)
         head = head.replace("Style: Cap,DejaVu Sans,78,&H00FFFFFF,&H00FFFFFF,&H00000000,&HC0000000,-1,0,0,0,100,100,0,0,1,3,4,2,90,90,330,1",
                             "Style: Cap,Anton,150,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,2,0,1,9,4,2,50,50,770,1")
     lines = []
     if hook_text and hook_end > 0.3 and not card:   # big hook title over the very first frame, in sync with the first spoken line
-        lines.append(f"Dialogue: 1,{ass_time(0.0)},{ass_time(hook_end)},Hook,,0,0,0,,{{\\an5\\pos(540,760)}}{hook_text.upper().replace(' ', chr(92) + 'N', 0)}")
+        lines.append(f"Dialogue: 1,{ass_time(0.0)},{ass_time(hook_end)},Hook,,0,0,0,,{{\\an5\\pos(540,620)\\fad(0,150)}}{hook_text.upper().replace(' ', chr(92) + 'N', 0)}")
     for n, ck in enumerate(chunks):
         start = ck[0]["t"]
         end = chunks[n + 1][0]["t"] if n + 1 < len(chunks) else min(ck[-1]["t"] + ck[-1]["d"] + 0.15, total)
@@ -371,7 +373,13 @@ def flow_parts(folder: Path, d: Path, starts: list, ends: list, total: float) ->
         cut = d / f"flowcut_{k:02d}.mp4"
         ffmpeg("-stream_loop", "-1", "-ss", f"{off:.3f}", "-i", str(reel), "-t", f"{ln:.3f}", "-an", "-r", str(FPS),
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(cut))
-        parts.append(punch(cut, d / f"shot_{k:02d}.mp4"))
+        p = punch(cut, d / f"shot_{k:02d}.mp4")
+        if k == 0:   # the opening frame must read instantly: brighter and punchier
+            b = d / "shot_00_b.mp4"
+            ffmpeg("-i", str(p), "-vf", "eq=brightness=0.10:contrast=1.2:gamma=1.25:saturation=1.1", "-an", "-c:v", "libx264",
+                   "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(b))
+            b.replace(p)
+        parts.append(p)
     return parts
 
 
@@ -485,7 +493,7 @@ def compose_film(parts_txt: Path, voice: Path, dr: Path | None, glow: Path, shad
     if card:
         parts += [f"[{last}]eq=contrast=1.04:saturation=1.06,vignette=PI/5,noise=alls=4:allf=t+u,ass={ass}:fontsdir={ANTON.parent}[v]"]
     else:
-        parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}[v]"]
+        parts += [f"[{last}][3:v]overlay=0:0,{look(7)},ass={ass}:fontsdir={ANTON.parent}[v]"]
     ffmpeg(*ins, "-filter_complex", ";".join(parts), "-map", "[v]", "-map", "1:a", "-af", "aresample=48000,apad",
            "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", "8M", "-bufsize", "16M",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", str(raw))
