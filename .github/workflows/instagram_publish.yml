@@ -1,10 +1,12 @@
 name: Instagram Reels publisher
 
 # Publishes the prepared Reels (dr-byte-studio/ig_queue.json) at the slot times 10:00, 12:00, 14:00, 17:00, 19:00 Zurich.
-# Cron is UTC: these lines are for winter time (UTC+1). In summer (UTC+2) change them to 08, 10, 12, 15, 17.
+# Runs every 30 minutes between 07:00 and 19:59 UTC (08:00-20:59 Zurich in winter): GitHub sometimes skips scheduled runs, so
+# a skipped one is caught by the next. The publisher only posts Reels whose slot time has passed and marks them, so no Reel goes out twice.
+# Cron is UTC. In summer (UTC+2) change the hours to 6-18.
 on:
   schedule:
-    - cron: "2 9,11,13,16,18 * * *"
+    - cron: "7,37 7-19 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
