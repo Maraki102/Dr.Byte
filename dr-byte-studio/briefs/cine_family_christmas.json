@@ -1,0 +1,122 @@
+{
+ "concepts": [
+  {
+   "slug": "family-types-christmas",
+   "title": "Which Family Member Are You at Christmas Dinner?",
+   "pattern": "named archetypes + diagnosis (pattern only)",
+   "inspired_by_pattern_of": "relatable family-types Shorts",
+   "beats": [
+    {
+     "line": "—every family has exactly one Interrogator.",
+     "visual": "Extreme macro of a fork tapping a crystal glass at a candlelit Christmas dinner table, candle flame reflections",
+     "dr_byte": false,
+     "tag": "FAMILY",
+     "head": "EVERY FAMILY|HAS ONE",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "The Interrogator. So, when are you getting married?",
+     "visual": "Dr. Byte at the head of a long dark Christmas table, tilting his head toward an unseen guest, deadpan",
+     "dr_byte": true,
+     "tag": "INTERROGATOR",
+     "head": "THE|INTERROGATOR",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "Diagnosis: a polite interview nobody applied for.",
+     "visual": "Candles guttering on a long empty Christmas table, warm amber glow",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A POLITE|INTERVIEW",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "The Historian. Remember what you did in nineteen ninety-eight?",
+     "visual": "Hands flipping the pages of an old family photo album under a warm lamp",
+     "dr_byte": true,
+     "tag": "HISTORIAN",
+     "head": "THE|HISTORIAN",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "Diagnosis: a museum with no exit.",
+     "visual": "Dust floating in a warm beam of light over an old clock",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A MUSEUM|NO EXIT",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "The Corrector. Actually, that is not how it happened.",
+     "visual": "A raised finger over a steaming roast on a dark table, hard side light",
+     "dr_byte": true,
+     "tag": "CORRECTOR",
+     "head": "THE|CORRECTOR",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "Diagnosis: fact-checking the gravy, in public.",
+     "visual": "Macro of gravy pouring from a boat onto a plate, steam rising",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FACT-CHECKING|THE GRAVY",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "Cannot find yours? It is whoever is quietly eating.",
+     "visual": "Hands quietly cutting food at the table, nothing else moving",
+     "dr_byte": true,
+     "tag": "OBSERVER",
+     "head": "THE QUIET|EATER",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then you are the observer, because—",
+     "visual": "Dr. Byte turns slowly to the camera, then back to the fork tapping the glass",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "christmas dinner table",
+      "candlelit table",
+      "family dinner"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual",
+ "source": "maria-pick"
+}
