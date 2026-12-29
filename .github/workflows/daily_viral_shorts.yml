@@ -1,6 +1,6 @@
 name: Daily viral Shorts (spy -> 5 Shorts -> scheduled upload)
 
-# Runs every day at 18:40 UTC and by hand (Actions -> this workflow -> Run workflow). Cost: 0 EUR.
+# Runs every day at 08:20 UTC and by hand (Actions -> this workflow -> Run workflow). Cost: 0 EUR.
 # Needs these repository secrets (Settings -> Secrets and variables -> Actions):
 #   CLAUDE_CODE_OAUTH_TOKEN  (from `claude setup-token`; Claude haiku writes the 5 concepts)
 #   COMPOSIO_USER_API_KEY    (the ck_... key from dashboard.composio.dev -> uploads to the Dr. Byte channel; no Google Cloud needed)
@@ -10,7 +10,7 @@ name: Daily viral Shorts (spy -> 5 Shorts -> scheduled upload)
 
 on:
   schedule:
-    - cron: "40 18 * * *"   # 19:40 Zurich: makes the Shorts for TOMORROW (publish 10:00, 12:00, 14:00, 17:00, 19:00 Zurich)
+    - cron: "20 8 * * *"   # 09:20 Zurich (winter; in summer time use "20 7 * * *"): the YouTube upload quota resets at 08:00 UTC, so the morning run can upload. Makes the Shorts for TODAY (next free slots of 10:00, 12:00, 14:00, 17:00, 19:00 Zurich, then tomorrow 10:00)
   workflow_dispatch:
     inputs:
       upload:
