@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "coworker-types-meeting",
+   "title": "Which Coworker Are You in the Meeting?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every meeting has exactly one of these.",
+     "visual": "Extreme close-up of a laptop grid of blank video tiles, cold blue screen light as the only light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY MEETING|HAS EXACTLY",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "The Echo. Repeats what was just said, louder.",
+     "visual": "Low-angle macro of an empty swivel chair at a glass table, one amber spotlight from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "ECHO",
+     "head": "ECHO",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "Diagnosis: agreement with extra steps.",
+     "visual": "Slow top-down shot of a laptop grid of blank video tiles, cold blue screen light as the only light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "AGREEMENT WITH|EXTRA STEPS",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "The Quick Question. Twenty minutes, zero questions answered.",
+     "visual": "Side view of an empty swivel chair at a glass table, one amber spotlight from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "QUICK QUESTION",
+     "head": "QUICK|QUESTION",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "Diagnosis: a meeting hiding inside a meeting.",
+     "visual": "Dramatic close-up of a laptop grid of blank video tiles, cold blue screen light as the only light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A MEETING|HIDING INSIDE",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "The Mute. Camera off, opinions pending forever.",
+     "visual": "Extreme close-up of an empty swivel chair at a glass table, one amber spotlight from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MUTE",
+     "head": "MUTE",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "Diagnosis: present in calendar, absent in spirit.",
+     "visual": "Low-angle macro of a laptop grid of blank video tiles, cold blue screen light as the only light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "PRESENT IN|CALENDAR ABSENT",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "Cannot find yours? It is whoever is quietly judging.",
+     "visual": "Slow top-down shot of an empty swivel chair at a glass table, one amber spotlight from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT FIND",
+     "head": "CANNOT|FIND",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then you are the notetaker, because—",
+     "visual": "Side view of a laptop grid of blank video tiles, cold blue screen light as the only light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "laptop video call dark room",
+      "empty office chair spotlight",
+      "microphone muted red light"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "we-need-to-talk-meaning",
+   "title": "What Does \"We Need to Talk\" Really Mean?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—four words can ruin a whole evening.",
+     "visual": "Extreme close-up of a phone lighting a dark table with a blank unread message, blue glow only, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "FOUR WORDS|CAN RUIN",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "From a partner it means: brace yourself.",
+     "visual": "Low-angle macro of two empty chairs facing each other under one bare bulb, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FROM A",
+     "head": "FROM|A",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "Diagnosis: panic, served before the actual problem.",
+     "visual": "Slow top-down shot of a phone lighting a dark table with a blank unread message, blue glow only, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "PANIC SERVED|BEFORE THE",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "From a boss it means: something is moving.",
+     "visual": "Side view of two empty chairs facing each other under one bare bulb, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FROM A",
+     "head": "FROM|A",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "Diagnosis: a calendar invite with no context.",
+     "visual": "Dramatic close-up of a phone lighting a dark table with a blank unread message, blue glow only, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A CALENDAR|INVITE WITH",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "From a friend it means: I have been thinking.",
+     "visual": "Extreme close-up of two empty chairs facing each other under one bare bulb, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FROM A",
+     "head": "FROM|A",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "Diagnosis: usually smaller than the fear it caused.",
+     "visual": "Low-angle macro of a phone lighting a dark table with a blank unread message, blue glow only, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "USUALLY SMALLER|THAN THE",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "Still scared? The talk is rarely the disaster.",
+     "visual": "Slow top-down shot of two empty chairs facing each other under one bare bulb, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "STILL SCARED",
+     "head": "STILL|SCARED",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    },
+    {
+     "line": "The wait is always worse than the talk, because—",
+     "visual": "Side view of a phone lighting a dark table with a blank unread message, blue glow only, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "THE WAIT|IS WORSE",
+     "queries": [
+      "phone message glowing dark",
+      "two empty chairs bare bulb",
+      "clock ticking dark room"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "ghost-friends-we-like",
+   "title": "Why Do We Ghost the Friends We Like?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—a late reply beats a perfect silence.",
+     "visual": "Extreme close-up of an unread chat bubble on a phone screen floating in darkness, blue glow, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "A LATE|REPLY BEATS",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "A message arrives. You think: I will answer properly.",
+     "visual": "Low-angle macro of a calendar page turning with a pen hovering, one warm desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "A MESSAGE",
+     "head": "A|MESSAGE",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "Diagnosis: good intentions, scheduled for never.",
+     "visual": "Slow top-down shot of an unread chat bubble on a phone screen floating in darkness, blue glow, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "GOOD INTENTIONS|SCHEDULED FOR",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "Days pass. The reply now feels too important.",
+     "visual": "Side view of a calendar page turning with a pen hovering, one warm desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "DAYS PASS",
+     "head": "DAYS|PASS",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "Diagnosis: guilt, compounding like interest.",
+     "visual": "Dramatic close-up of an unread chat bubble on a phone screen floating in darkness, blue glow, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "GUILT COMPOUNDING|LIKE INTEREST",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "So you wait longer, and the silence grows.",
+     "visual": "Extreme close-up of a calendar page turning with a pen hovering, one warm desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SO YOU",
+     "head": "SO|YOU",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "Diagnosis: a tiny delay, wearing a huge costume.",
+     "visual": "Low-angle macro of an unread chat bubble on a phone screen floating in darkness, blue glow, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A TINY|DELAY WEARING",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "The fix is boring: sorry I am late, miss you.",
+     "visual": "Slow top-down shot of a calendar page turning with a pen hovering, one warm desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FIX IS",
+     "head": "FIX|IS",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    },
+    {
+     "line": "Send the messy one today, because—",
+     "visual": "Side view of an unread chat bubble on a phone screen floating in darkness, blue glow, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SEND IT|MESSY",
+     "queries": [
+      "phone unread notification dark",
+      "calendar pages flipping lamp",
+      "empty chat screen glowing"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "k-text-aggressive",
+   "title": "Is \"K.\" the Most Aggressive Text Ever?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—one letter, one full stop, total war.",
+     "visual": "Extreme close-up of a single letter on a phone screen with a sharp period, hard blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "ONE LETTER|ONE FULL",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "The K. means: I am done, goodnight.",
+     "visual": "Low-angle macro of a kitchen knife lying beside a phone, red side light, black table, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "K",
+     "head": "K",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "Diagnosis: shortest sentence, longest grudge.",
+     "visual": "Slow top-down shot of a single letter on a phone screen with a sharp period, hard blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SHORTEST SENTENCE|LONGEST GRUDGE",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "The Fine. means: it is absolutely not fine.",
+     "visual": "Side view of a kitchen knife lying beside a phone, red side light, black table, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FINE",
+     "head": "FINE",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a full stop wearing a knife.",
+     "visual": "Dramatic close-up of a single letter on a phone screen with a sharp period, hard blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A FULL|STOP WEARING",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "The lol ok. means: this conversation is dead.",
+     "visual": "Extreme close-up of a kitchen knife lying beside a phone, red side light, black table, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "LOL OK",
+     "head": "LOL|OK",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "Diagnosis: laughter used as a locked door.",
+     "visual": "Low-angle macro of a single letter on a phone screen with a sharp period, hard blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "LAUGHTER USED|AS A",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "Safer reply? Add one warm word, any word.",
+     "visual": "Slow top-down shot of a kitchen knife lying beside a phone, red side light, black table, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAFER REPLY",
+     "head": "SAFER|REPLY",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    },
+    {
+     "line": "Never trust a text without feelings, because—",
+     "visual": "Side view of a single letter on a phone screen with a sharp period, hard blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "ADD ONE|WARM WORD",
+     "queries": [
+      "phone typing dark closeup",
+      "knife on dark table red light",
+      "text bubble glowing night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "apology-styles",
+   "title": "What Does Your Apology Style Say About You?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—that was not an apology, patient.",
+     "visual": "Extreme close-up of a bouquet of wilting flowers on a dark doorstep, one porch light from above, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THAT WAS|NOT AN",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "The Over-Apologizer. Sorry for existing, sorry for sorry.",
+     "visual": "Low-angle macro of a handwritten note with one crossed-out word, a lamp raking light across the paper, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "OVERAPOLOGIZER",
+     "head": "OVERAPOLOGIZER",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "Diagnosis: guilt on a loyalty card.",
+     "visual": "Slow top-down shot of a bouquet of wilting flowers on a dark doorstep, one porch light from above, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "GUILT ON|A LOYALTY",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "The Sorry-But. Everything before the but is decoration.",
+     "visual": "Side view of a handwritten note with one crossed-out word, a lamp raking light across the paper, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SORRYBUT",
+     "head": "SORRYBUT",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "Diagnosis: an apology that ends in a defense.",
+     "visual": "Dramatic close-up of a bouquet of wilting flowers on a dark doorstep, one porch light from above, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "AN APOLOGY|THAT ENDS",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "The Gift Giver. Flowers arrive, words never do.",
+     "visual": "Extreme close-up of a handwritten note with one crossed-out word, a lamp raking light across the paper, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "GIFT GIVER",
+     "head": "GIFT|GIVER",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "Diagnosis: emotional delivery with no signature required.",
+     "visual": "Low-angle macro of a bouquet of wilting flowers on a dark doorstep, one porch light from above, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "EMOTIONAL DELIVERY|WITH NO",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "A real one is short: I was wrong, sorry.",
+     "visual": "Slow top-down shot of a handwritten note with one crossed-out word, a lamp raking light across the paper, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "A REAL",
+     "head": "A|REAL",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    },
+    {
+     "line": "Hear what you say after sorry, because—",
+     "visual": "Side view of a bouquet of wilting flowers on a dark doorstep, one porch light from above, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "LISTEN|AFTER SORRY",
+     "queries": [
+      "flowers dark doorstep light",
+      "handwritten note lamp",
+      "closed door night porch light"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

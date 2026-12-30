@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "old-friends-drift-apart",
+   "title": "Why Do Old Friends Drift Apart?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—nobody ends a friendship, it just fades.",
+     "visual": "Extreme close-up of an old polaroid photo of two blurred silhouettes fading, a desk lamp from the left, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "NOBODY ENDS|A FRIENDSHIP",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "First the calls shrink into short messages.",
+     "visual": "Low-angle macro of two coffee cups on opposite ends of a long dark table, steam rising in a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FIRST CALLS",
+     "head": "FIRST|CALLS",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: closeness, slowly buffering to zero.",
+     "visual": "Slow top-down shot of an old polaroid photo of two blurred silhouettes fading, a desk lamp from the left, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "CLOSENESS SLOWLY|BUFFERING TO",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Then the messages shrink into reactions.",
+     "visual": "Side view of two coffee cups on opposite ends of a long dark table, steam rising in a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN MESSAGES",
+     "head": "THEN|MESSAGES",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a friendship reduced to emojis.",
+     "visual": "Dramatic close-up of an old polaroid photo of two blurred silhouettes fading, a desk lamp from the left, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A FRIENDSHIP|REDUCED TO",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Nobody is angry. Everybody is just busy.",
+     "visual": "Extreme close-up of two coffee cups on opposite ends of a long dark table, steam rising in a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NOBODY IS",
+     "head": "NOBODY|IS",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: love without any scheduled maintenance.",
+     "visual": "Low-angle macro of an old polaroid photo of two blurred silhouettes fading, a desk lamp from the left, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "LOVE WITHOUT|ANY SCHEDULED",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Fix it with one message: remember that time?",
+     "visual": "Slow top-down shot of two coffee cups on opposite ends of a long dark table, steam rising in a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FIX IT",
+     "head": "FIX|IT",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    },
+    {
+     "line": "Friendships need small repairs, not big speeches, because—",
+     "visual": "Side view of an old polaroid photo of two blurred silhouettes fading, a desk lamp from the left, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SMALL|REPAIRS",
+     "queries": [
+      "old photograph dark lamp",
+      "two cups long table",
+      "faded polaroid dark"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "catch-up-soon-meaning",
+   "title": "What Does \"Let's Catch Up Soon\" Really Mean?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—soon is the longest unit of time.",
+     "visual": "Extreme close-up of a calendar with no dates circled, a single pen under a warm lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "SOON IS|THE LONGEST",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Said in a hallway, it means: goodbye.",
+     "visual": "Low-angle macro of two phones side by side face down on a dark table, rim light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID IN",
+     "head": "SAID|IN",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Diagnosis: a polite promise with no address.",
+     "visual": "Slow top-down shot of a calendar with no dates circled, a single pen under a warm lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A POLITE|PROMISE WITH",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Said at a party, it means: save me.",
+     "visual": "Side view of two phones side by side face down on a dark table, rim light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID AT",
+     "head": "SAID|AT",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Diagnosis: friendship, filed under maybe someday.",
+     "visual": "Dramatic close-up of a calendar with no dates circled, a single pen under a warm lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FRIENDSHIP FILED|UNDER MAYBE",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Said online, it means: we both know.",
+     "visual": "Extreme close-up of two phones side by side face down on a dark table, rim light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID ONLINE",
+     "head": "SAID|ONLINE",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "Diagnosis: two people lying very kindly together.",
+     "visual": "Low-angle macro of a calendar with no dates circled, a single pen under a warm lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "TWO PEOPLE|LYING VERY",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "If you mean it, name a day.",
+     "visual": "Slow top-down shot of two phones side by side face down on a dark table, rim light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "IF YOU",
+     "head": "IF|YOU",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    },
+    {
+     "line": "A date turns soon into real, because—",
+     "visual": "Side view of a calendar with no dates circled, a single pen under a warm lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "NAME|A DAY",
+     "queries": [
+      "blank calendar pen lamp",
+      "two phones table dark",
+      "sand clock dark light"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "voice-notes-dread",
+   "title": "Why Do We Dread Voice Notes?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—a voice note is a podcast nobody ordered.",
+     "visual": "Extreme close-up of a long glowing audio waveform on a phone screen in pitch black, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "A VOICE|NOTE IS",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "It arrives. It is three minutes long.",
+     "visual": "Low-angle macro of a vintage tape recorder with spinning reels, red record light on black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "IT ARRIVES",
+     "head": "IT|ARRIVES",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: a message that demands your whole evening.",
+     "visual": "Slow top-down shot of a long glowing audio waveform on a phone screen in pitch black, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A MESSAGE|THAT DEMANDS",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "You listen at double speed in the elevator.",
+     "visual": "Side view of a vintage tape recorder with spinning reels, red record light on black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU LISTEN",
+     "head": "YOU|LISTEN",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: friendship, now with chipmunk effects.",
+     "visual": "Dramatic close-up of a long glowing audio waveform on a phone screen in pitch black, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FRIENDSHIP NOW|WITH CHIPMUNK",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Then you reply with a text. Cowardly, efficient.",
+     "visual": "Extreme close-up of a vintage tape recorder with spinning reels, red record light on black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN YOU",
+     "head": "THEN|YOU",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Diagnosis: asynchronous love, delivered in the wrong format.",
+     "visual": "Low-angle macro of a long glowing audio waveform on a phone screen in pitch black, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ASYNCHRONOUS LOVE|DELIVERED IN",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Keep yours short, or just write it.",
+     "visual": "Slow top-down shot of a vintage tape recorder with spinning reels, red record light on black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "KEEP YOURS",
+     "head": "KEEP|YOURS",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    },
+    {
+     "line": "Respect people's time, even in audio, because—",
+     "visual": "Side view of a long glowing audio waveform on a phone screen in pitch black, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "KEEP IT|SHORT",
+     "queries": [
+      "audio waveform phone dark",
+      "tape recorder red light",
+      "headphones dark table"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "friend-types-brunch",
+   "title": "Which Friend Are You at Brunch?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—brunch is where friendships are quietly judged.",
+     "visual": "Extreme close-up of a stack of pancakes under one hard window light, steam rising, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "BRUNCH IS|WHERE FRIENDSHIPS",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "The Menu Reader. Studies everything, orders the pancakes.",
+     "visual": "Low-angle macro of a smartphone held over a plate of food, a ring light glow from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MENU READER",
+     "head": "MENU|READER",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: twenty minutes of research, one predictable choice.",
+     "visual": "Slow top-down shot of a stack of pancakes under one hard window light, steam rising, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "TWENTY MINUTES|OF RESEARCH",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "The Splitter. Calculates each person's avocado to the cent.",
+     "visual": "Side view of a smartphone held over a plate of food, a ring light glow from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SPLITTER",
+     "head": "SPLITTER",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: accounting wearing a friendly smile.",
+     "visual": "Dramatic close-up of a stack of pancakes under one hard window light, steam rising, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ACCOUNTING WEARING|A FRIENDLY",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "The Photographer. Nobody eats until the light is right.",
+     "visual": "Extreme close-up of a smartphone held over a plate of food, a ring light glow from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "PHOTOGRAPHER",
+     "head": "PHOTOGRAPHER",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: cold coffee, perfect lighting.",
+     "visual": "Low-angle macro of a stack of pancakes under one hard window light, steam rising, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "COLD COFFEE|PERFECT LIGHTING",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "Cannot find yours? It is whoever is late.",
+     "visual": "Slow top-down shot of a smartphone held over a plate of food, a ring light glow from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT FIND",
+     "head": "CANNOT|FIND",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Side view of a stack of pancakes under one hard window light, steam rising, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "pancakes dark moody light",
+      "brunch table coffee dark",
+      "phone photographing food dark"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "never-texts-first",
+   "title": "Who Never Texts First in Your Friend Group?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—there is always one person who never starts.",
+     "visual": "Extreme close-up of a phone with one outgoing message and the typing dots, blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THERE IS|ALWAYS ONE",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "You text first. They reply in five minutes.",
+     "visual": "Low-angle macro of a single lit window in a dark apartment building at night, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU TEXT",
+     "head": "YOU|TEXT",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Diagnosis: friendship, powered entirely by one battery.",
+     "visual": "Slow top-down shot of a phone with one outgoing message and the typing dots, blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FRIENDSHIP POWERED|ENTIRELY BY",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "You plan the dinner. They bring enthusiasm only.",
+     "visual": "Side view of a single lit window in a dark apartment building at night, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU PLAN",
+     "head": "YOU|PLAN",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Diagnosis: a passenger who thinks they are driving.",
+     "visual": "Dramatic close-up of a phone with one outgoing message and the typing dots, blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A PASSENGER|WHO THINKS",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Maybe they are shy. Maybe they are waiting.",
+     "visual": "Extreme close-up of a single lit window in a dark apartment building at night, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MAYBE THEY",
+     "head": "MAYBE|THEY",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Diagnosis: two people waiting for each other forever.",
+     "visual": "Low-angle macro of a phone with one outgoing message and the typing dots, blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "TWO PEOPLE|WAITING FOR",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Break the pattern. Text first, then see.",
+     "visual": "Slow top-down shot of a single lit window in a dark apartment building at night, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "BREAK PATTERN",
+     "head": "BREAK|PATTERN",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    },
+    {
+     "line": "Someone has to start, so why not you, because—",
+     "visual": "Side view of a phone with one outgoing message and the typing dots, blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "TEXT|FIRST",
+     "queries": [
+      "phone typing dots dark",
+      "lit window dark building night",
+      "empty chat glowing screen"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

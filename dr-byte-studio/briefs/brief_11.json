@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "per-my-last-email",
+   "title": "What Does \"Per My Last Email\" Really Mean?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—per my last email is a polite weapon.",
+     "visual": "Extreme close-up of a laptop showing a long unread email chain, cold monitor light in a dark office, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "PER MY|LAST EMAIL",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Translation: I already told you, kindly. Twice.",
+     "visual": "Low-angle macro of a silver letter opener lying across an envelope, one hard desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "TRANSLATION",
+     "head": "TRANSLATION",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Diagnosis: aggression with perfect grammar.",
+     "visual": "Slow top-down shot of a laptop showing a long unread email chain, cold monitor light in a dark office, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "AGGRESSION WITH|PERFECT GRAMMAR",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "The word kindly adds fifty percent more threat.",
+     "visual": "Side view of a silver letter opener lying across an envelope, one hard desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "WORD KINDLY",
+     "head": "WORD|KINDLY",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Diagnosis: sunshine on the surface, thunder underneath.",
+     "visual": "Dramatic close-up of a laptop showing a long unread email chain, cold monitor light in a dark office, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SUNSHINE ON|THE SURFACE",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Reply-all adds an audience for the drama.",
+     "visual": "Extreme close-up of a silver letter opener lying across an envelope, one hard desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "REPLYALL ADDS",
+     "head": "REPLYALL|ADDS",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a public hearing, scheduled by accident.",
+     "visual": "Low-angle macro of a laptop showing a long unread email chain, cold monitor light in a dark office, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A PUBLIC|HEARING SCHEDULED",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Calmer move: summarize in two lines, then call.",
+     "visual": "Slow top-down shot of a silver letter opener lying across an envelope, one hard desk lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CALMER MOVE",
+     "head": "CALMER|MOVE",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    },
+    {
+     "line": "Tone travels badly in writing, because—",
+     "visual": "Side view of a laptop showing a long unread email chain, cold monitor light in a dark office, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "TONE|TRAVELS BADLY",
+     "queries": [
+      "laptop email dark office",
+      "letter opener envelope lamp",
+      "keyboard typing dark night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "quick-call-panic",
+   "title": "Why Does \"Quick Call?\" Cause Instant Panic?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—quick call is two words, zero comfort.",
+     "visual": "Extreme close-up of a ringing phone lit red on a dark desk, one cold monitor glow behind, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "QUICK CALL|IS TWO",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "The message arrives at five minutes before five.",
+     "visual": "Low-angle macro of a wall clock at five minutes before five, harsh office light from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MESSAGE ARRIVES",
+     "head": "MESSAGE|ARRIVES",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a thriller with no spoiler warning.",
+     "visual": "Slow top-down shot of a ringing phone lit red on a dark desk, one cold monitor glow behind, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A THRILLER|WITH NO",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Your brain writes seven terrible endings immediately.",
+     "visual": "Side view of a wall clock at five minutes before five, harsh office light from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR BRAIN",
+     "head": "YOUR|BRAIN",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: imagination, working unpaid overtime.",
+     "visual": "Dramatic close-up of a ringing phone lit red on a dark desk, one cold monitor glow behind, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "IMAGINATION WORKING|UNPAID OVERTIME",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "The call begins. It is about a spreadsheet.",
+     "visual": "Extreme close-up of a wall clock at five minutes before five, harsh office light from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CALL BEGINS",
+     "head": "CALL|BEGINS",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a storm that was only a breeze.",
+     "visual": "Low-angle macro of a ringing phone lit red on a dark desk, one cold monitor glow behind, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A STORM|THAT WAS",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Ask for context: what is the call about?",
+     "visual": "Slow top-down shot of a wall clock at five minutes before five, harsh office light from above, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "ASK FOR",
+     "head": "ASK|FOR",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    },
+    {
+     "line": "Panic loves an empty calendar invite, because—",
+     "visual": "Side view of a ringing phone lit red on a dark desk, one cold monitor glow behind, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "ASK FOR|CONTEXT",
+     "queries": [
+      "ringing phone dark desk",
+      "wall clock office tension",
+      "laptop call incoming dark"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "boss-types",
+   "title": "Which Kind of Boss Do You Have?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every office has exactly one of these bosses.",
+     "visual": "Extreme close-up of a magnifying glass over a keyboard, a cold desk lamp from the side, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY OFFICE|HAS EXACTLY",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "The Micromanager. Checks your work while you work.",
+     "visual": "Low-angle macro of an empty executive chair in a dark glass office, city lights behind, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MICROMANAGER",
+     "head": "MICROMANAGER",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "Diagnosis: trust issues, formatted as a status meeting.",
+     "visual": "Slow top-down shot of a magnifying glass over a keyboard, a cold desk lamp from the side, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "TRUST ISSUES|FORMATTED AS",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "The Ghost. Appears only to say: any update?",
+     "visual": "Side view of an empty executive chair in a dark glass office, city lights behind, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "GHOST",
+     "head": "GHOST",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "Diagnosis: seen by many, found by nobody.",
+     "visual": "Dramatic close-up of a magnifying glass over a keyboard, a cold desk lamp from the side, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SEEN BY|MANY FOUND",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "The Friend. Loves everyone, approves no budgets.",
+     "visual": "Extreme close-up of an empty executive chair in a dark glass office, city lights behind, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FRIEND",
+     "head": "FRIEND",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "Diagnosis: warmth with absolutely no authority.",
+     "visual": "Low-angle macro of a magnifying glass over a keyboard, a cold desk lamp from the side, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "WARMTH WITH|ABSOLUTELY NO",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "Cannot place yours? Look who just scheduled meetings.",
+     "visual": "Slow top-down shot of an empty executive chair in a dark glass office, city lights behind, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT PLACE",
+     "head": "CANNOT|PLACE",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then you are the boss, because—",
+     "visual": "Side view of a magnifying glass over a keyboard, a cold desk lamp from the side, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "magnifying glass keyboard dark",
+      "empty executive chair night office",
+      "glass office night lights"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "monday-small-talk",
+   "title": "Why Is Monday Small Talk So Awkward?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—how was your weekend is a trap.",
+     "visual": "Extreme close-up of a coffee machine dripping into a mug, one cold fluorescent light, dark office kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "HOW WAS|YOUR WEEKEND",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "You answer: good. They answer: nice.",
+     "visual": "Low-angle macro of a lone mug on an empty breakroom table, amber vending machine glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU ANSWER",
+     "head": "YOU|ANSWER",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a conversation with the volume muted.",
+     "visual": "Slow top-down shot of a coffee machine dripping into a mug, one cold fluorescent light, dark office kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A CONVERSATION|WITH THE",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Then you both stare at the coffee machine.",
+     "visual": "Side view of a lone mug on an empty breakroom table, amber vending machine glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN YOU",
+     "head": "THEN|YOU",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: scientific proof that silence has weight.",
+     "visual": "Dramatic close-up of a coffee machine dripping into a mug, one cold fluorescent light, dark office kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SCIENTIFIC PROOF|THAT SILENCE",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Someone mentions the weather. Relief floods everyone.",
+     "visual": "Extreme close-up of a lone mug on an empty breakroom table, amber vending machine glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SOMEONE MENTIONS",
+     "head": "SOMEONE|MENTIONS",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: the universal emergency exit.",
+     "visual": "Low-angle macro of a coffee machine dripping into a mug, one cold fluorescent light, dark office kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "THE UNIVERSAL|EMERGENCY EXIT",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Try one real question: seen anything good lately?",
+     "visual": "Slow top-down shot of a lone mug on an empty breakroom table, amber vending machine glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "TRY ONE",
+     "head": "TRY|ONE",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    },
+    {
+     "line": "Small talk is a bridge, not a destination, because—",
+     "visual": "Side view of a coffee machine dripping into a mug, one cold fluorescent light, dark office kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "ASK A REAL|QUESTION",
+     "queries": [
+      "coffee machine dark office",
+      "empty breakroom vending light",
+      "mug steam office morning dark"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "circle-back-meaning",
+   "title": "What Does \"Let's Circle Back\" Really Mean?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—circle back is how ideas politely die.",
+     "visual": "Extreme close-up of a wooden boomerang resting on a dark table, one hard overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "CIRCLE BACK|IS HOW",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "It means: I heard you, and I fled.",
+     "visual": "Low-angle macro of a whiteboard with one faded circle and no arrow, cold projector glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "IT MEANS",
+     "head": "IT|MEANS",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a boomerang that never comes back.",
+     "visual": "Slow top-down shot of a wooden boomerang resting on a dark table, one hard overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A BOOMERANG|THAT NEVER",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "It means: ask me when I have courage.",
+     "visual": "Side view of a whiteboard with one faded circle and no arrow, cold projector glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "IT MEANS",
+     "head": "IT|MEANS",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a decision, frozen in a meeting.",
+     "visual": "Dramatic close-up of a wooden boomerang resting on a dark table, one hard overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A DECISION|FROZEN IN",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Weeks pass. Nobody circles anywhere.",
+     "visual": "Extreme close-up of a whiteboard with one faded circle and no arrow, cold projector glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "WEEKS PASS",
+     "head": "WEEKS|PASS",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a very long circle, a very short memory.",
+     "visual": "Low-angle macro of a wooden boomerang resting on a dark table, one hard overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A VERY|LONG CIRCLE",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Fair reply: great, what day shall we circle?",
+     "visual": "Slow top-down shot of a whiteboard with one faded circle and no arrow, cold projector glow, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FAIR REPLY",
+     "head": "FAIR|REPLY",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    },
+    {
+     "line": "Vague plans produce vague results, because—",
+     "visual": "Side view of a wooden boomerang resting on a dark table, one hard overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "NAME|THE DAY",
+     "queries": [
+      "boomerang dark table",
+      "whiteboard dark meeting room",
+      "empty meeting room night"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

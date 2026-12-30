@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "whatever-you-want",
+   "title": "What Does \"Whatever You Want\" Really Mean?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—whatever you want is never a gift.",
+     "visual": "Extreme close-up of a gift box wrapped in black ribbon with an empty inside, one cold overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "WHATEVER YOU|WANT IS",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Said calmly, it means: I disagree strongly.",
+     "visual": "Low-angle macro of two restaurant menus facing each other on a dark table, candlelight only, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID CALMLY",
+     "head": "SAID|CALMLY",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Diagnosis: consent with the batteries removed.",
+     "visual": "Slow top-down shot of a gift box wrapped in black ribbon with an empty inside, one cold overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "CONSENT WITH|THE BATTERIES",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Said sharply, it means: you will regret this.",
+     "visual": "Side view of two restaurant menus facing each other on a dark table, candlelight only, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID SHARPLY",
+     "head": "SAID|SHARPLY",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Diagnosis: a trap disguised as flexibility.",
+     "visual": "Dramatic close-up of a gift box wrapped in black ribbon with an empty inside, one cold overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A TRAP|DISGUISED AS",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Said softly, it means: ask me what I want.",
+     "visual": "Extreme close-up of two restaurant menus facing each other on a dark table, candlelight only, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID SOFTLY",
+     "head": "SAID|SOFTLY",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Diagnosis: a wish whispered through a megaphone.",
+     "visual": "Low-angle macro of a gift box wrapped in black ribbon with an empty inside, one cold overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A WISH|WHISPERED THROUGH",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Next time, answer with an actual opinion, please.",
+     "visual": "Slow top-down shot of two restaurant menus facing each other on a dark table, candlelight only, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NEXT TIME",
+     "head": "NEXT|TIME",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    },
+    {
+     "line": "Decisions are easier when both people speak, because—",
+     "visual": "Side view of a gift box wrapped in black ribbon with an empty inside, one cold overhead lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "BOTH|SPEAK",
+     "queries": [
+      "gift box dark ribbon",
+      "two menus candle table",
+      "empty restaurant candlelight"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "texter-types-couple",
+   "title": "Which Texter Are You in a Relationship?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every couple has one texter and one lurker.",
+     "visual": "Extreme close-up of a phone with a very long scrolling message, cold blue screen glow in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY COUPLE|HAS ONE",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "The Novelist. Fourteen paragraphs about lunch.",
+     "visual": "Low-angle macro of a typewriter with a single line of paper, desk lamp raking light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NOVELIST",
+     "head": "NOVELIST",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a diary with a send button.",
+     "visual": "Slow top-down shot of a phone with a very long scrolling message, cold blue screen glow in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A DIARY|WITH A",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "The Minimalist. Ok. Yes. Fine. Done. Bye.",
+     "visual": "Side view of a typewriter with a single line of paper, desk lamp raking light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MINIMALIST",
+     "head": "MINIMALIST",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "Diagnosis: efficient, emotionally on airplane mode.",
+     "visual": "Dramatic close-up of a phone with a very long scrolling message, cold blue screen glow in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "EFFICIENT EMOTIONALLY|ON AIRPLANE",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "The Photo Dumper. Zero context, nine blurry sunsets.",
+     "visual": "Extreme close-up of a typewriter with a single line of paper, desk lamp raking light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "PHOTO DUMPER",
+     "head": "PHOTO|DUMPER",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "Diagnosis: storytelling replaced by pure chaos.",
+     "visual": "Low-angle macro of a phone with a very long scrolling message, cold blue screen glow in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "STORYTELLING REPLACED|BY PURE",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "Cannot spot yours? It is the one reading.",
+     "visual": "Slow top-down shot of a typewriter with a single line of paper, desk lamp raking light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT SPOT",
+     "head": "CANNOT|SPOT",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Side view of a phone with a very long scrolling message, cold blue screen glow in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "phone long message dark",
+      "typewriter paper lamp",
+      "phone camera roll night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "stalk-ex-at-night",
+   "title": "Why Do We Stalk Our Ex at Night?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—two in the morning, one very bad idea.",
+     "visual": "Extreme close-up of a thumb hovering over a glowing phone in a pitch black bedroom, blue light on the face of the screen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "TWO IN|THE MORNING",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "The thumb moves before the brain agrees.",
+     "visual": "Low-angle macro of a glass of water on a nightstand beside a dark phone, moonlight from the window, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THUMB MOVES",
+     "head": "THUMB|MOVES",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Diagnosis: curiosity dressed as closure.",
+     "visual": "Slow top-down shot of a thumb hovering over a glowing phone in a pitch black bedroom, blue light on the face of the screen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "CURIOSITY DRESSED|AS CLOSURE",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "You find a smile. You decide it means something.",
+     "visual": "Side view of a glass of water on a nightstand beside a dark phone, moonlight from the window, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU FIND",
+     "head": "YOU|FIND",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Diagnosis: one photo, forty invented storylines.",
+     "visual": "Dramatic close-up of a thumb hovering over a glowing phone in a pitch black bedroom, blue light on the face of the screen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ONE PHOTO|FORTY INVENTED",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Now the night is ruined and the phone is warm.",
+     "visual": "Extreme close-up of a glass of water on a nightstand beside a dark phone, moonlight from the window, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NOW NIGHT",
+     "head": "NOW|NIGHT",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Diagnosis: self-inflicted drama, free of charge.",
+     "visual": "Low-angle macro of a thumb hovering over a glowing phone in a pitch black bedroom, blue light on the face of the screen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SELFINFLICTED DRAMA|FREE OF",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Better habit: mute them, then go drink water.",
+     "visual": "Slow top-down shot of a glass of water on a nightstand beside a dark phone, moonlight from the window, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "BETTER HABIT",
+     "head": "BETTER|HABIT",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    },
+    {
+     "line": "Closure never lives on a profile page, because—",
+     "visual": "Side view of a thumb hovering over a glowing phone in a pitch black bedroom, blue light on the face of the screen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "CLOSURE|IS NOT ONLINE",
+     "queries": [
+      "phone in bed dark night",
+      "thumb scrolling phone dark",
+      "glass of water nightstand moon"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "shower-arguments",
+   "title": "Do You Rehearse Arguments in the Shower?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—you are winning an argument nobody started.",
+     "visual": "Extreme close-up of a fogged bathroom mirror with a single clear handprint, warm lamp behind the steam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "YOU ARE|WINNING AN",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Hot water. Perfect comebacks. Flawless delivery.",
+     "visual": "Low-angle macro of a shower head spraying in a dark tiled room, one sideways amber light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "HOT WATER",
+     "head": "HOT|WATER",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a courtroom with only one lawyer.",
+     "visual": "Slow top-down shot of a fogged bathroom mirror with a single clear handprint, warm lamp behind the steam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A COURTROOM|WITH ONLY",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Your imaginary opponent loses every single time.",
+     "visual": "Side view of a shower head spraying in a dark tiled room, one sideways amber light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR IMAGINARY",
+     "head": "YOUR|IMAGINARY",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: victory is easy against a puppet.",
+     "visual": "Dramatic close-up of a fogged bathroom mirror with a single clear handprint, warm lamp behind the steam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "VICTORY IS|EASY AGAINST",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "In real life you say: uh, okay, sure.",
+     "visual": "Extreme close-up of a shower head spraying in a dark tiled room, one sideways amber light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "IN REAL",
+     "head": "IN|REAL",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: courage dissolves when the water turns off.",
+     "visual": "Low-angle macro of a fogged bathroom mirror with a single clear handprint, warm lamp behind the steam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "COURAGE DISSOLVES|WHEN THE",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Write the line down. Say it calmly. Once.",
+     "visual": "Slow top-down shot of a shower head spraying in a dark tiled room, one sideways amber light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "WRITE LINE",
+     "head": "WRITE|LINE",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    },
+    {
+     "line": "Practice is useful only when spoken aloud, because—",
+     "visual": "Side view of a fogged bathroom mirror with a single clear handprint, warm lamp behind the steam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SAY IT|ALOUD",
+     "queries": [
+      "shower steam dark bathroom",
+      "foggy mirror handprint",
+      "water droplets tiles dark"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "friend-cancels-last-minute",
+   "title": "Which Friend Cancels at the Last Minute?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every plan has one person who vanishes.",
+     "visual": "Extreme close-up of an empty restaurant table set for four with one overturned chair, one pendant lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY PLAN|HAS ONE",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "The Flake. Sorry, so tired, rain check?",
+     "visual": "Low-angle macro of a phone with a cancelled plan notification, cold glow in a dark hallway, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FLAKE",
+     "head": "FLAKE",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "Diagnosis: commitment with a built-in escape hatch.",
+     "visual": "Slow top-down shot of an empty restaurant table set for four with one overturned chair, one pendant lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "COMMITMENT WITH|A BUILTIN",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "The Optimist. Says yes to everything, attends nothing.",
+     "visual": "Side view of a phone with a cancelled plan notification, cold glow in a dark hallway, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "OPTIMIST",
+     "head": "OPTIMIST",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "Diagnosis: a calendar full of beautiful lies.",
+     "visual": "Dramatic close-up of an empty restaurant table set for four with one overturned chair, one pendant lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A CALENDAR|FULL OF",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "The Reliable One. Arrives early, resents everyone slightly.",
+     "visual": "Extreme close-up of a phone with a cancelled plan notification, cold glow in a dark hallway, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "RELIABLE ONE",
+     "head": "RELIABLE|ONE",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "Diagnosis: holding the whole group chat together.",
+     "visual": "Low-angle macro of an empty restaurant table set for four with one overturned chair, one pendant lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "HOLDING THE|WHOLE GROUP",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "Cannot find the flake? Check who is typing.",
+     "visual": "Slow top-down shot of a phone with a cancelled plan notification, cold glow in a dark hallway, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT FIND",
+     "head": "CANNOT|FIND",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Side view of an empty restaurant table set for four with one overturned chair, one pendant lamp, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "empty restaurant table dark",
+      "phone notification dark hallway",
+      "set table candle empty"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

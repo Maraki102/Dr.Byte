@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "dishwasher-couples-fight",
+   "title": "Why Do Couples Argue About the Dishwasher?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—it was never really about the dishwasher.",
+     "visual": "Extreme close-up of an open dishwasher with one fork stuck upright, cold fridge light spilling in the dark kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "IT WAS|NEVER REALLY",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "A fork sits wrong. A sigh fills the kitchen.",
+     "visual": "Low-angle macro of a single plate on a counter with one reproachful desk lamp beam, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "A FORK",
+     "head": "A|FORK",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Diagnosis: a tiny rule carrying a giant feeling.",
+     "visual": "Slow top-down shot of an open dishwasher with one fork stuck upright, cold fridge light spilling in the dark kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A TINY|RULE CARRYING",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Then comes the line: you never help, ever.",
+     "visual": "Side view of a single plate on a counter with one reproachful desk lamp beam, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN COMES",
+     "head": "THEN|COMES",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Diagnosis: one plate, eleven old complaints.",
+     "visual": "Dramatic close-up of an open dishwasher with one fork stuck upright, cold fridge light spilling in the dark kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ONE PLATE|ELEVEN OLD",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Underneath sits the real wish: notice my effort.",
+     "visual": "Extreme close-up of a single plate on a counter with one reproachful desk lamp beam, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "UNDERNEATH SITS",
+     "head": "UNDERNEATH|SITS",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Diagnosis: a request wearing an angry costume.",
+     "visual": "Low-angle macro of an open dishwasher with one fork stuck upright, cold fridge light spilling in the dark kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A REQUEST|WEARING AN",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Try this instead: I feel tired, can we share?",
+     "visual": "Slow top-down shot of a single plate on a counter with one reproachful desk lamp beam, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "TRY THIS",
+     "head": "TRY|THIS",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    },
+    {
+     "line": "Fights hide softer needs behind loud objects, because—",
+     "visual": "Side view of an open dishwasher with one fork stuck upright, cold fridge light spilling in the dark kitchen, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SOFT NEEDS|LOUD OBJECTS",
+     "queries": [
+      "dishwasher dark kitchen light",
+      "dirty plate under lamp",
+      "kitchen night fridge glow"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "im-fine-lie",
+   "title": "Do You Say \"I'm Fine\" When You're Not?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—fine is the biggest lie in love.",
+     "visual": "Extreme close-up of a smiling paper mask hanging in a dark hallway, one hard side light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "FINE IS|THE BIGGEST",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Your partner asks. You answer: I am fine.",
+     "visual": "Low-angle macro of a closed door with light leaking under it, otherwise pitch black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR PARTNER",
+     "head": "YOUR|PARTNER",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Diagnosis: a closed door with a smile painted.",
+     "visual": "Slow top-down shot of a smiling paper mask hanging in a dark hallway, one hard side light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A CLOSED|DOOR WITH",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "They hear it and believe you, sadly.",
+     "visual": "Side view of a closed door with light leaking under it, otherwise pitch black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY HEAR",
+     "head": "THEY|HEAR",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Diagnosis: honesty skipped to avoid one awkward minute.",
+     "visual": "Dramatic close-up of a smiling paper mask hanging in a dark hallway, one hard side light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "HONESTY SKIPPED|TO AVOID",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Hours later you are angry about nothing visible.",
+     "visual": "Extreme close-up of a closed door with light leaking under it, otherwise pitch black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "HOURS LATER",
+     "head": "HOURS|LATER",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Diagnosis: unsaid feelings, compounding with interest.",
+     "visual": "Low-angle macro of a smiling paper mask hanging in a dark hallway, one hard side light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "UNSAID FEELINGS|COMPOUNDING WITH",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Better line: not fine yet, give me ten minutes.",
+     "visual": "Slow top-down shot of a closed door with light leaking under it, otherwise pitch black, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "BETTER LINE",
+     "head": "BETTER|LINE",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    },
+    {
+     "line": "Say it small and early, because—",
+     "visual": "Side view of a smiling paper mask hanging in a dark hallway, one hard side light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SAY IT|EARLY",
+     "queries": [
+      "paper mask dark hallway",
+      "closed door light under dark",
+      "couple couch night silhouette"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "road-trip-partner-types",
+   "title": "Which Partner Are You on a Road Trip?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every car holds exactly one navigator.",
+     "visual": "Extreme close-up of a paper road map glowing under a car dome light at night, one yellow beam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY CAR|HOLDS EXACTLY",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "The Navigator. Turn left. No, your other left.",
+     "visual": "Low-angle macro of a steering wheel and a bag of chips on a dashboard, headlight glow from outside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NAVIGATOR",
+     "head": "NAVIGATOR",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a map with opinions and no mercy.",
+     "visual": "Slow top-down shot of a paper road map glowing under a car dome light at night, one yellow beam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A MAP|WITH OPINIONS",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "The Driver. I know a shortcut. It is not.",
+     "visual": "Side view of a steering wheel and a bag of chips on a dashboard, headlight glow from outside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "DRIVER",
+     "head": "DRIVER",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "Diagnosis: confidence, powered by zero evidence.",
+     "visual": "Dramatic close-up of a paper road map glowing under a car dome light at night, one yellow beam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "CONFIDENCE POWERED|BY ZERO",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "The Snack Manager. Controls morale, hides the good chips.",
+     "visual": "Extreme close-up of a steering wheel and a bag of chips on a dashboard, headlight glow from outside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SNACK MANAGER",
+     "head": "SNACK|MANAGER",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "Diagnosis: quiet dictator of the back seat.",
+     "visual": "Low-angle macro of a paper road map glowing under a car dome light at night, one yellow beam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "QUIET DICTATOR|OF THE",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "Cannot find yours? It is the one asleep.",
+     "visual": "Slow top-down shot of a steering wheel and a bag of chips on a dashboard, headlight glow from outside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT FIND",
+     "head": "CANNOT|FIND",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then you are the playlist, because—",
+     "visual": "Side view of a paper road map glowing under a car dome light at night, one yellow beam, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|THE PLAYLIST",
+     "queries": [
+      "car dashboard night road",
+      "road map dome light",
+      "bag of chips car night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "silence-after-fight",
+   "title": "Why Does Silence After a Fight Feel So Loud?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—the quiet is doing all the shouting.",
+     "visual": "Extreme close-up of a ticking wall clock in a dark living room, one cold window light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THE QUIET|IS DOING",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "The fight ends. The room does not.",
+     "visual": "Low-angle macro of two untouched mugs on a table, steam gone, a single lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FIGHT ENDS",
+     "head": "FIGHT|ENDS",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Diagnosis: sound removed, tension fully intact.",
+     "visual": "Slow top-down shot of a ticking wall clock in a dark living room, one cold window light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SOUND REMOVED|TENSION FULLY",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Each of you rehearses the perfect comeback.",
+     "visual": "Side view of two untouched mugs on a table, steam gone, a single lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "EACH OF",
+     "head": "EACH|OF",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Diagnosis: winning arguments nobody is having anymore.",
+     "visual": "Dramatic close-up of a ticking wall clock in a dark living room, one cold window light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "WINNING ARGUMENTS|NOBODY IS",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Waiting for the other to speak first.",
+     "visual": "Extreme close-up of two untouched mugs on a table, steam gone, a single lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "WAITING FOR",
+     "head": "WAITING|FOR",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Diagnosis: pride, standing guard at the door.",
+     "visual": "Low-angle macro of a ticking wall clock in a dark living room, one cold window light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "PRIDE STANDING|GUARD AT",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "Break it with one small sentence: I miss us.",
+     "visual": "Slow top-down shot of two untouched mugs on a table, steam gone, a single lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "BREAK IT",
+     "head": "BREAK|IT",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    },
+    {
+     "line": "The first word costs less than silence, because—",
+     "visual": "Side view of a ticking wall clock in a dark living room, one cold window light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SPEAK|FIRST",
+     "queries": [
+      "wall clock dark living room",
+      "two cold mugs table lamp",
+      "couple back to back night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "partner-really-listening",
+   "title": "Is Your Partner Really Listening?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—they nodded, but did anything go in?",
+     "visual": "Extreme close-up of a phone glowing face-up on a dinner table between two untouched plates, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THEY NODDED|BUT DID",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "The Nodder. Eyes on you, mind on dinner.",
+     "visual": "Low-angle macro of an ear in extreme close-up lit by a thin warm rim light, black background, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "NODDER",
+     "head": "NODDER",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "Diagnosis: hearing without the listening part.",
+     "visual": "Slow top-down shot of a phone glowing face-up on a dinner table between two untouched plates, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "HEARING WITHOUT|THE LISTENING",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "The Phone Peeker. Mm-hmm, sure, one second, wait.",
+     "visual": "Side view of an ear in extreme close-up lit by a thin warm rim light, black background, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "PHONE PEEKER",
+     "head": "PHONE|PEEKER",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "Diagnosis: attention rented out to a screen.",
+     "visual": "Dramatic close-up of a phone glowing face-up on a dinner table between two untouched plates, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ATTENTION RENTED|OUT TO",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "The Fixer. You wanted comfort, received a spreadsheet.",
+     "visual": "Extreme close-up of an ear in extreme close-up lit by a thin warm rim light, black background, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "FIXER",
+     "head": "FIXER",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "Diagnosis: helpful in all the wrong departments.",
+     "visual": "Low-angle macro of a phone glowing face-up on a dinner table between two untouched plates, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "HELPFUL IN|ALL THE",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "Tell them what you need: ear or advice.",
+     "visual": "Slow top-down shot of an ear in extreme close-up lit by a thin warm rim light, black background, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "TELL THEM",
+     "head": "TELL|THEM",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    },
+    {
+     "line": "Listening is a skill, not a mood, because—",
+     "visual": "Side view of a phone glowing face-up on a dinner table between two untouched plates, blue light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "LISTENING|IS A SKILL",
+     "queries": [
+      "phone on dinner table dark",
+      "ear closeup rim light",
+      "dinner table two plates night"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

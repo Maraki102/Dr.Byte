@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "im-busy-excuse",
+   "title": "Why Do We Say \"I'm Busy\" and Not Mean It?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—busy usually means: not tonight, sorry.",
+     "visual": "Extreme close-up of a phone invitation glowing beside a blanket on a sofa, only screen light in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "BUSY USUALLY|MEANS NOT",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Your phone lights up with an invitation.",
+     "visual": "Low-angle macro of a half-packed bag on a bed under a single dim lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR PHONE",
+     "head": "YOUR|PHONE",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Diagnosis: social energy, currently at zero percent.",
+     "visual": "Slow top-down shot of a phone invitation glowing beside a blanket on a sofa, only screen light in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SOCIAL ENERGY|CURRENTLY AT",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "You type: so busy this week, sorry!",
+     "visual": "Side view of a half-packed bag on a bed under a single dim lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU TYPE",
+     "head": "YOU|TYPE",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a small lie wearing a big calendar.",
+     "visual": "Dramatic close-up of a phone invitation glowing beside a blanket on a sofa, only screen light in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A SMALL|LIE WEARING",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "You are busy. Busy lying on the sofa.",
+     "visual": "Extreme close-up of a half-packed bag on a bed under a single dim lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU ARE",
+     "head": "YOU|ARE",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Diagnosis: honesty, postponed for an indefinite period.",
+     "visual": "Low-angle macro of a phone invitation glowing beside a blanket on a sofa, only screen light in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "HONESTY POSTPONED|FOR AN",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Kinder truth: I need a quiet night.",
+     "visual": "Slow top-down shot of a half-packed bag on a bed under a single dim lamp, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "KINDER TRUTH",
+     "head": "KINDER|TRUTH",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    },
+    {
+     "line": "Honest limits protect friendships, because—",
+     "visual": "Side view of a phone invitation glowing beside a blanket on a sofa, only screen light in a dark room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "HONEST|LIMITS",
+     "queries": [
+      "sofa blanket dark phone glow",
+      "phone invitation dark night",
+      "cozy couch lamp night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "overthink-seen-message",
+   "title": "Do You Overthink Every Seen Message?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—seen at nine ten, no reply. Panic.",
+     "visual": "Extreme close-up of a phone showing a seen tick under a thin cold blue light, black room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "SEEN AT|NINE TEN",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "They read it. They did not answer.",
+     "visual": "Low-angle macro of a steaming pot of pasta on a stove, warm orange flame glow in the dark, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY READ",
+     "head": "THEY|READ",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "Diagnosis: a blue tick, interpreted like scripture.",
+     "visual": "Slow top-down shot of a phone showing a seen tick under a thin cold blue light, black room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A BLUE|TICK INTERPRETED",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "You analyze the punctuation of their last text.",
+     "visual": "Side view of a steaming pot of pasta on a stove, warm orange flame glow in the dark, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU ANALYZE",
+     "head": "YOU|ANALYZE",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "Diagnosis: forensic science, applied to emojis.",
+     "visual": "Dramatic close-up of a phone showing a seen tick under a thin cold blue light, black room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FORENSIC SCIENCE|APPLIED TO",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "They were simply cooking. Dinner. Pasta. Peace.",
+     "visual": "Extreme close-up of a steaming pot of pasta on a stove, warm orange flame glow in the dark, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY WERE",
+     "head": "THEY|WERE",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "Diagnosis: ninety percent drama, ten percent pasta.",
+     "visual": "Low-angle macro of a phone showing a seen tick under a thin cold blue light, black room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "NINETY PERCENT|DRAMA TEN",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "Rule: no reply is not a verdict.",
+     "visual": "Slow top-down shot of a steaming pot of pasta on a stove, warm orange flame glow in the dark, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "RULE",
+     "head": "RULE",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    },
+    {
+     "line": "Wait an hour before writing a novel, because—",
+     "visual": "Side view of a phone showing a seen tick under a thin cold blue light, black room, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "WAIT|AN HOUR",
+     "queries": [
+      "phone read receipt dark",
+      "pasta pot steam dark kitchen",
+      "phone screen night bed"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "compliments-awkward",
+   "title": "Why Are Compliments So Awkward to Receive?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—someone says nice shirt and you panic.",
+     "visual": "Extreme close-up of a wrapped gift box being pushed away across a black table, one spotlight, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "SOMEONE SAYS|NICE SHIRT",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Your reflex answer: oh, this old thing.",
+     "visual": "Low-angle macro of a folded price tag on a shirt collar, cold hard light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR REFLEX",
+     "head": "YOUR|REFLEX",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a gift returned unopened.",
+     "visual": "Slow top-down shot of a wrapped gift box being pushed away across a black table, one spotlight, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A GIFT|RETURNED UNOPENED",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Then you compliment them back, instantly, desperately.",
+     "visual": "Side view of a folded price tag on a shirt collar, cold hard light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN YOU",
+     "head": "THEN|YOU",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Diagnosis: social tennis, nobody serving sincerely.",
+     "visual": "Dramatic close-up of a wrapped gift box being pushed away across a black table, one spotlight, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "SOCIAL TENNIS|NOBODY SERVING",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Or you explain the price. Why.",
+     "visual": "Extreme close-up of a folded price tag on a shirt collar, cold hard light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "OR YOU",
+     "head": "OR|YOU",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a gift receipt nobody asked for.",
+     "visual": "Low-angle macro of a wrapped gift box being pushed away across a black table, one spotlight, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A GIFT|RECEIPT NOBODY",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Just say: thank you. Then breathe.",
+     "visual": "Slow top-down shot of a folded price tag on a shirt collar, cold hard light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "JUST SAY",
+     "head": "JUST|SAY",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    },
+    {
+     "line": "Accepting kindness is a skill, because—",
+     "visual": "Side view of a wrapped gift box being pushed away across a black table, one spotlight, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "SAY|THANK YOU",
+     "queries": [
+      "wrapped gift black table",
+      "shirt price tag dark",
+      "tennis ball dark court night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "awkward-bill-types",
+   "title": "Who Pays the Bill When It Gets Awkward?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—the bill arrives and everyone discovers their phones.",
+     "visual": "Extreme close-up of a restaurant bill folded on a small tray with one candle, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THE BILL|ARRIVES AND",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "The Generous One. Says: I got it, quickly.",
+     "visual": "Low-angle macro of a calculator glowing green on a dark table, one hard overhead light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "GENEROUS ONE",
+     "head": "GENEROUS|ONE",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "Diagnosis: kindness with a secret ledger.",
+     "visual": "Slow top-down shot of a restaurant bill folded on a small tray with one candle, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "KINDNESS WITH|A SECRET",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "The Calculator. Splits the single breadbasket evenly.",
+     "visual": "Side view of a calculator glowing green on a dark table, one hard overhead light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CALCULATOR",
+     "head": "CALCULATOR",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "Diagnosis: friendship, itemized by the cent.",
+     "visual": "Dramatic close-up of a restaurant bill folded on a small tray with one candle, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FRIENDSHIP ITEMIZED|BY THE",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "The Vanisher. Needs the bathroom exactly now.",
+     "visual": "Extreme close-up of a calculator glowing green on a dark table, one hard overhead light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "VANISHER",
+     "head": "VANISHER",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a magician, famous for disappearing acts.",
+     "visual": "Low-angle macro of a restaurant bill folded on a small tray with one candle, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A MAGICIAN|FAMOUS FOR",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "Cannot spot yours? It is the one smiling.",
+     "visual": "Slow top-down shot of a calculator glowing green on a dark table, one hard overhead light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT SPOT",
+     "head": "CANNOT|SPOT",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Side view of a restaurant bill folded on a small tray with one candle, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "restaurant bill tray candle",
+      "calculator glowing dark table",
+      "empty restaurant table night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "saying-no-hard",
+   "title": "Why Is Saying No So Hard?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—yes comes out before your brain agrees.",
+     "visual": "Extreme close-up of a heavy wooden door closing slowly with a thin line of warm light, dark hallway, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "YES COMES|OUT BEFORE",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Someone asks for a favor. You say sure.",
+     "visual": "Low-angle macro of a stop hand sign shadow on a wall, one hard spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SOMEONE ASKS",
+     "head": "SOMEONE|ASKS",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: a reflex, not a decision.",
+     "visual": "Slow top-down shot of a heavy wooden door closing slowly with a thin line of warm light, dark hallway, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A REFLEX|NOT A",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Then you remember your whole schedule is full.",
+     "visual": "Side view of a stop hand sign shadow on a wall, one hard spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN YOU",
+     "head": "THEN|YOU",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: promising time that does not exist.",
+     "visual": "Dramatic close-up of a heavy wooden door closing slowly with a thin line of warm light, dark hallway, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "PROMISING TIME|THAT DOES",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Saying no feels like being a bad person.",
+     "visual": "Extreme close-up of a stop hand sign shadow on a wall, one hard spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAYING NO",
+     "head": "SAYING|NO",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: guilt, wrongly convicted of a crime.",
+     "visual": "Low-angle macro of a heavy wooden door closing slowly with a thin line of warm light, dark hallway, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "GUILT WRONGLY|CONVICTED OF",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "Try: I cannot, but good luck with it.",
+     "visual": "Slow top-down shot of a stop hand sign shadow on a wall, one hard spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "TRY",
+     "head": "TRY",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    },
+    {
+     "line": "A kind no beats a resentful yes, because—",
+     "visual": "Side view of a heavy wooden door closing slowly with a thin line of warm light, dark hallway, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "A KIND NO|IS KIND",
+     "queries": [
+      "door closing dark hallway",
+      "hand stop shadow wall",
+      "calendar full dark lamp"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}

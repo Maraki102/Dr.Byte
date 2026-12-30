@@ -1,0 +1,586 @@
+{
+ "concepts": [
+  {
+   "slug": "parents-treat-you-like-kid",
+   "title": "Why Do Parents Still Treat You Like a Kid?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—you are grown, but wear a jacket.",
+     "visual": "Extreme close-up of a small child coat hanging beside an adult jacket on a hook, warm hallway bulb, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "YOU ARE|GROWN BUT",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "You arrive home. Instantly you are fourteen again.",
+     "visual": "Low-angle macro of a covered dish with steam rising on a dark kitchen counter, warm side light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOU ARRIVE",
+     "head": "YOU|ARRIVE",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: instant age regression, no passport needed.",
+     "visual": "Slow top-down shot of a small child coat hanging beside an adult jacket on a hook, warm hallway bulb, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "INSTANT AGE|REGRESSION NO",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "They ask if you ate. You did.",
+     "visual": "Side view of a covered dish with steam rising on a dark kitchen counter, warm side light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY ASK",
+     "head": "THEY|ASK",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: love, expressed through food interrogation.",
+     "visual": "Dramatic close-up of a small child coat hanging beside an adult jacket on a hook, warm hallway bulb, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "LOVE EXPRESSED|THROUGH FOOD",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "They correct how you load the dishwasher.",
+     "visual": "Extreme close-up of a covered dish with steam rising on a dark kitchen counter, warm side light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY CORRECT",
+     "head": "THEY|CORRECT",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "Diagnosis: a promotion that never reached the kitchen.",
+     "visual": "Low-angle macro of a small child coat hanging beside an adult jacket on a hook, warm hallway bulb, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A PROMOTION|THAT NEVER",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "Answer with calm: I know, thank you, I am fine.",
+     "visual": "Slow top-down shot of a covered dish with steam rising on a dark kitchen counter, warm side light, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "ANSWER WITH",
+     "head": "ANSWER|WITH",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    },
+    {
+     "line": "Worry is their language of love, because—",
+     "visual": "Side view of a small child coat hanging beside an adult jacket on a hook, warm hallway bulb, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "WORRY IS|LOVE",
+     "queries": [
+      "coat hook hallway warm",
+      "steaming dish dark kitchen",
+      "family kitchen night lamp"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "sibling-types-dinner",
+   "title": "Which Sibling Are You at Family Dinner?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—every family table seats exactly three types.",
+     "visual": "Extreme close-up of a golden trophy on a dinner table with candlelight reflecting off it, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "EVERY FAMILY|TABLE SEATS",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "The Golden Child. Mentioned seventeen times before dessert.",
+     "visual": "Low-angle macro of a bowl of potatoes passed between two hands, one candle, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "GOLDEN CHILD",
+     "head": "GOLDEN|CHILD",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "Diagnosis: a very small trophy, heavily polished.",
+     "visual": "Slow top-down shot of a golden trophy on a dinner table with candlelight reflecting off it, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A VERY|SMALL TROPHY",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "The Rebel. Questions every tradition, eats every dumpling.",
+     "visual": "Side view of a bowl of potatoes passed between two hands, one candle, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "REBEL",
+     "head": "REBEL",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "Diagnosis: loud opinions, quiet second helpings.",
+     "visual": "Dramatic close-up of a golden trophy on a dinner table with candlelight reflecting off it, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "LOUD OPINIONS|QUIET SECOND",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "The Peacemaker. Interrupts every fight with: more potatoes?",
+     "visual": "Extreme close-up of a bowl of potatoes passed between two hands, one candle, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "PEACEMAKER",
+     "head": "PEACEMAKER",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "Diagnosis: diplomatic immunity, never appointed.",
+     "visual": "Low-angle macro of a golden trophy on a dinner table with candlelight reflecting off it, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "DIPLOMATIC IMMUNITY|NEVER APPOINTED",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "Cannot spot yours? It is the one smiling.",
+     "visual": "Slow top-down shot of a bowl of potatoes passed between two hands, one candle, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "CANNOT SPOT",
+     "head": "CANNOT|SPOT",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    },
+    {
+     "line": "Nobody comes to mind? Then it is you, because—",
+     "visual": "Side view of a golden trophy on a dinner table with candlelight reflecting off it, black background, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "IT IS|YOU",
+     "queries": [
+      "golden trophy dark candle",
+      "family dinner table candles",
+      "bowl of potatoes candle"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "family-group-chat-never-quiet",
+   "title": "Why Is the Family Group Chat Never Quiet?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—the family chat never sleeps, never stops.",
+     "visual": "Extreme close-up of a phone screen overflowing with notification badges, cold blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "THE FAMILY|CHAT NEVER",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Morning arrives with a blurry sunrise photo.",
+     "visual": "Low-angle macro of a single banana on a dark table under a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MORNING ARRIVES",
+     "head": "MORNING|ARRIVES",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Diagnosis: good morning, delivered by obligation.",
+     "visual": "Slow top-down shot of a phone screen overflowing with notification badges, cold blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "GOOD MORNING|DELIVERED BY",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Then a forwarded chain letter, urgent and wrong.",
+     "visual": "Side view of a single banana on a dark table under a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN A",
+     "head": "THEN|A",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Diagnosis: misinformation, now with heart emojis.",
+     "visual": "Dramatic close-up of a phone screen overflowing with notification badges, cold blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "MISINFORMATION NOW|WITH HEART",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Then thirty thumbs up for one banana.",
+     "visual": "Extreme close-up of a single banana on a dark table under a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEN THIRTY",
+     "head": "THEN|THIRTY",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Diagnosis: engagement rates any company would envy.",
+     "visual": "Low-angle macro of a phone screen overflowing with notification badges, cold blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "ENGAGEMENT RATES|ANY COMPANY",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Mute it, but never leave it.",
+     "visual": "Slow top-down shot of a single banana on a dark table under a spotlight, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "MUTE IT",
+     "head": "MUTE|IT",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    },
+    {
+     "line": "Somebody will ask where you went, because—",
+     "visual": "Side view of a phone screen overflowing with notification badges, cold blue glow in the dark, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "NEVER|LEAVE IT",
+     "queries": [
+      "phone notifications overflow dark",
+      "banana spotlight dark",
+      "family chat phone night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "mom-do-what-you-want",
+   "title": "What Does \"Do What You Want\" Mean From Mom?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—do what you want is never permission.",
+     "visual": "Extreme close-up of a wooden spoon resting on a pot rim, steam rising, one hard kitchen light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "DO WHAT|YOU WANT",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Said slowly, it means: think very carefully.",
+     "visual": "Low-angle macro of a folded dish towel on a dark counter, window light from the side, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID SLOWLY",
+     "head": "SAID|SLOWLY",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Diagnosis: freedom with a hidden bill attached.",
+     "visual": "Slow top-down shot of a wooden spoon resting on a pot rim, steam rising, one hard kitchen light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "FREEDOM WITH|A HIDDEN",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Said with a sigh, it means: I disagree.",
+     "visual": "Side view of a folded dish towel on a dark counter, window light from the side, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID WITH",
+     "head": "SAID|WITH",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Diagnosis: a verdict delivered in a whisper.",
+     "visual": "Dramatic close-up of a wooden spoon resting on a pot rim, steam rising, one hard kitchen light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A VERDICT|DELIVERED IN",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Said while cooking, it means: eat first.",
+     "visual": "Extreme close-up of a folded dish towel on a dark counter, window light from the side, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAID WHILE",
+     "head": "SAID|WHILE",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Diagnosis: negotiation, held entirely in tone.",
+     "visual": "Low-angle macro of a wooden spoon resting on a pot rim, steam rising, one hard kitchen light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "NEGOTIATION HELD|ENTIRELY IN",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "The safe reply: tell me what worries you.",
+     "visual": "Slow top-down shot of a folded dish towel on a dark counter, window light from the side, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAFE REPLY",
+     "head": "SAFE|REPLY",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    },
+    {
+     "line": "Listen for the worry underneath, because—",
+     "visual": "Side view of a wooden spoon resting on a pot rim, steam rising, one hard kitchen light, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "LISTEN FOR|THE WORRY",
+     "queries": [
+      "wooden spoon steam dark",
+      "kitchen pot steam moody",
+      "dish towel kitchen night"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "regress-at-parents-house",
+   "title": "Why Do We Regress at Our Parents' House?",
+   "pattern": "relatable relationship moment, named types or phrase translation, deadpan diagnosis, mid-sentence seamless loop",
+   "inspired_by_pattern_of": "relatable friend/couple/work types Shorts; pattern only, nothing copied",
+   "beats": [
+    {
+     "line": "—you walk in and your brain resets.",
+     "visual": "Extreme close-up of an open refrigerator light spilling into a dark kitchen, one jar in focus, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "CASE FILE",
+     "head": "YOU WALK|IN AND",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Suddenly you cannot find anything in the fridge.",
+     "visual": "Low-angle macro of a childhood bedroom door slightly ajar, warm bedside lamp glowing inside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SUDDENLY YOU",
+     "head": "SUDDENLY|YOU",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a competent adult, temporarily uninstalled.",
+     "visual": "Slow top-down shot of an open refrigerator light spilling into a dark kitchen, one jar in focus, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A COMPETENT|ADULT TEMPORARILY",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Your old bedroom whispers: sleep until noon.",
+     "visual": "Side view of a childhood bedroom door slightly ajar, warm bedside lamp glowing inside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "YOUR OLD",
+     "head": "YOUR|OLD",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: nostalgia, with a very soft mattress.",
+     "visual": "Dramatic close-up of an open refrigerator light spilling into a dark kitchen, one jar in focus, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "NOSTALGIA WITH|A VERY",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "They call your name. You answer: what?",
+     "visual": "Extreme close-up of a childhood bedroom door slightly ajar, warm bedside lamp glowing inside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "THEY CALL",
+     "head": "THEY|CALL",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Diagnosis: a teenager, unpacked from storage.",
+     "visual": "Low-angle macro of an open refrigerator light spilling into a dark kitchen, one jar in focus, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "DIAGNOSIS",
+     "head": "A TEENAGER|UNPACKED FROM",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Say it out loud: I am an adult.",
+     "visual": "Slow top-down shot of a childhood bedroom door slightly ajar, warm bedside lamp glowing inside, pitch black background, high contrast",
+     "dr_byte": true,
+     "tag": "SAY IT",
+     "head": "SAY|IT",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    },
+    {
+     "line": "Old roles return fast, but you choose, because—",
+     "visual": "Side view of an open refrigerator light spilling into a dark kitchen, one jar in focus, pitch black background, high contrast",
+     "dr_byte": false,
+     "tag": "YOU?",
+     "head": "YOU CHOOSE|THE ROLE",
+     "queries": [
+      "open fridge light night",
+      "childhood bedroom door lamp",
+      "old teddy bear shelf dark"
+     ]
+    }
+   ]
+  }
+ ],
+ "generated": "manual-2026-12-30",
+ "source": "maria-relationships-batch"
+}
