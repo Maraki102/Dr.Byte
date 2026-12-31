@@ -186,6 +186,44 @@ def call_claude(prompt: str, model: str = "haiku") -> str:
     return r.stdout
 
 
+# Free/cheap OpenAI-compatible fallbacks, tried in this order when Claude is unavailable (keys only in GitHub secrets / env).
+# CLOD: base URL as listed publicly (https://api.clod.io/v1) - NOT verified by us; its model id must be set in CLOD_MODEL (no guess).
+FALLBACKS = [
+    ("clod", "CLOD_API_KEY", os.environ.get("CLOD_BASE_URL") or "https://api.clod.io/v1", os.environ.get("CLOD_MODEL") or ""),
+    ("gemini", "GEMINI_API_KEY", "https://generativelanguage.googleapis.com/v1beta/openai", os.environ.get("GEMINI_MODEL") or "gemini-2.5-flash"),
+    ("groq", "GROQ_API_KEY", "https://api.groq.com/openai/v1", os.environ.get("GROQ_MODEL") or "llama-3.3-70b-versatile"),
+]
+
+
+def call_openai_compatible(prompt: str, base: str, key: str, model: str) -> str:
+    import requests
+    r = requests.post(base.rstrip("/") + "/chat/completions", timeout=180,
+                      headers={"Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "dr-byte-studio/1.0"},
+                      json={"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.9})
+    r.raise_for_status()
+    return r.json()["choices"][0]["message"]["content"]
+
+
+def call_llm(prompt: str) -> str:
+    """Claude first; if it is unavailable, the next free provider that has a key (and a model) set."""
+    errors = []
+    try:
+        return call_claude(prompt)
+    except Exception as exc:
+        errors.append(f"claude: {str(exc)[:80]}")
+    for name, env, base, model in FALLBACKS:
+        key = os.environ.get(env, "").strip()
+        if not key or not model:
+            continue
+        try:
+            out = call_openai_compatible(prompt, base, key, model)
+            print(f"  (answered by {name}, model {model})", flush=True)
+            return out
+        except Exception as exc:
+            errors.append(f"{name}: {str(exc)[:80]}")
+    raise RuntimeError("no LLM available: " + " | ".join(errors))
+
+
 def parse_json(text: str) -> dict:
     a, b = text.find("{"), text.rfind("}")
     if a < 0 or b < 0:
@@ -215,7 +253,7 @@ def make_brief(top: list[dict]) -> dict:
     for attempt in (1, 2, 3):
         extra = "" if attempt == 1 else f"\n\nYour previous answer failed these checks, fix all of them:\n{last}"
         try:
-            data = parse_json(call_claude(prompt + extra))
+            data = parse_json(call_llm(prompt + extra))
         except Exception as exc:
             last = str(exc)
             print(f"  attempt {attempt}: {last[:160]}", flush=True)
