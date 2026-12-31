@@ -184,3 +184,4 @@ Shorts have no catchphrase ("Case closed." stays in the long films). A Short tha
 - **`watch` skill (checked with SkillSpector, 31.12.2026):** never used with the Gemini engine (it uploads local videos to Google) and no `GEMINI_API_KEY`
   is ever set for it; only local engines (e.g. WhisperX). `youtube` skill: checked, no real problem (the credential findings are its normal API-key lookup).
 - **Remotion skills (installed 31.12.2026 from remotion-dev/skills, checked with SkillSpector):** `.claude/skills/remotion-*` (13 skills, `remotion-maps` left out: not needed). Findings were only Mapbox-token docs and incomplete-coverage notes, no real problem. Use them for `my-video/` (Remotion Shorts template).
+- **`frontend-design` skill (installed 31.12.2026, checked with SkillSpector):** `.claude/skills/frontend-design` (Anthropic's design guidance for UI). One HIGH finding (anti-refusal) is a false alarm: it is the line about writing clear error messages.
