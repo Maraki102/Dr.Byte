@@ -12,6 +12,6 @@ fi
 rc=0
 for t in "${targets[@]}"; do
   echo "=== skillspector scan $t"
-  skillspector scan "$t" || rc=1
+  skillspector scan "$t" --no-llm --fail-on-findings || rc=1
 done
 exit $rc
