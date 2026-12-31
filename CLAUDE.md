@@ -175,3 +175,9 @@ Full text in `dr-byte-studio/dr_byte_canon.md`, numbers and checks in `dr-byte-s
 (3) seamless loop: last line no full stop, ends on a dash, first line continues it; never subscribe/follow/thanks; (4) title = curiosity question, "?" and max 52 characters
 (hard check in `youtube_uploader.py`); (5) fixed ARRI/Cooke/teal-amber/35mm/chiaroscuro `--ar 9:16` prompt suffix, captions 2-3 words white bold black shadow at Y = 68 %.
 Shorts have no catchphrase ("Case closed." stays in the long films). A Short that breaks a rule gets status `needs_review` and is not uploaded.
+
+## Security check with NVIDIA SkillSpector (Maria, 31.12.2026)
+- Every NEW or changed skill, agent, command, plugin or downloaded script/tool is scanned with SkillSpector BEFORE it is used or committed:
+  `scripts/skillcheck.sh <path>` (no path = all skills, agents and commands of this repo). Install: `pip install skillspector`
+  (NVIDIA/skillspector, Apache-2.0; static checks need no API key). A High/Critical finding blocks use until Maria decides.
+- Note: SkillSpector misses non-English text and hidden image content, so it complements, not replaces, reading the code.
