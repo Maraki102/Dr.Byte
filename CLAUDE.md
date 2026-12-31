@@ -181,3 +181,5 @@ Shorts have no catchphrase ("Case closed." stays in the long films). A Short tha
   `scripts/skillcheck.sh <path>` (no path = all skills, agents and commands of this repo). Install: `pip install skillspector`
   (NVIDIA/skillspector, Apache-2.0; static checks need no API key). A High/Critical finding blocks use until Maria decides.
 - Note: SkillSpector misses non-English text and hidden image content, so it complements, not replaces, reading the code.
+- **`watch` skill (checked with SkillSpector, 31.12.2026):** never used with the Gemini engine (it uploads local videos to Google) and no `GEMINI_API_KEY`
+  is ever set for it; only local engines (e.g. WhisperX). `youtube` skill: checked, no real problem (the credential findings are its normal API-key lookup).
