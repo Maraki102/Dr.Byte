@@ -122,6 +122,38 @@ Free production pipeline; folders: `trends/`, `scripts/` (tools), `videos/<slug>
   limit for this workflow only; it also overlaps with the 13:43 daily task, so keep only one of them active.
 - Tests: `python -m unittest scripts/test_autopilot.py scripts/test_voice.py scripts/test_yt_upload.py`.
 
+## Web Studio (`web-studio/`)
+Websites and web apps for clients, free tools only. Details: `web-studio/README.md`.
+- **Stack:** every site or app uses Next.js (App Router, TypeScript), Tailwind CSS and shadcn/ui.
+  New projects start from `web-studio/scripts/new-site.sh <slug> [locale]` (copy of `web-studio/template/`).
+  UI parts come from the `shadcn` MCP / CLI; no other UI kit without asking.
+- **Mobile-first:** design for iPhone first (375-430 px, safe areas, tap targets >= 44 px, no horizontal
+  scroll), then scale up with `sm:`/`lg:`. Fast: static where possible, `next/image`, `next/font`, no heavy libraries.
+- **SEO in every page:** title, meta description, canonical, Open Graph, one `<h1>`, `sitemap.ts`, `robots.ts`,
+  JSON-LD where it fits, correct `<html lang>`.
+- **Switzerland:** for Swiss clients `lang="de-CH"` (or fr-CH / it-CH), Swiss German spelling (ss, never ß),
+  quotes «...», numbers 1'234.50, prices `CHF` (`src/lib/swiss.ts`).
+- **QA before delivery (mandatory):** build, start, run `web-studio/scripts/visual-check.mjs` (iPhone 15,
+  iPhone SE, desktop) or the `playwright` MCP, look at every screenshot myself, fix all errors, and only then
+  show Maria the site with the screenshots. Never deliver a site that has not passed this check.
+- **Hosting:** live demos on the free tiers of Vercel or Cloudflare Pages, only when Maria asks; tokens only
+  as environment network secrets. Client content, logos and photos only from the client or free licences.
+
+## Swiss agency business tools
+- `agency-site/`: our own portfolio site (de-CH, Swiss design, packages in CHF, nDSG privacy policy, Impressum,
+  Cal.com slot). Content only in `agency-site/src/lib/content.ts`; never invent case studies, clients or reviews.
+- `/offer [client] [CHF]` (`.claude/commands/offer.md`): Offerte + Auftragsbestätigung in de-CH / fr-CH / it-CH,
+  Markdown + PDF via `scripts/swiss_docs.py`.
+- `/followup [days]` (`.claude/commands/followup.md`): due leads from `clients/swiss-leads.csv`
+  (`scripts/followup.py`), polite drafts only, max 2 reminders, no fake urgency.
+- `/anschreiben [job ad]` (`.claude/commands/anschreiben.md`): job cover letter in the ad's language (Swiss German: ss),
+  only real facts from `bewerbungen/profil.json`, always passed through the `humanizer` skill, Markdown + PDF
+  (`scripts/anschreiben_pdf.py`). `bewerbungen/` is gitignored; nothing is sent, Maria sends it herself.
+- `scripts/swiss_invoice.py`: invoice PDF with Swiss QR-bill (qrbill + reportlab), MWST/UID, 5-Rappen rounding.
+- `clients/` holds client data and is **gitignored** (public repo): only `*.example.*` and README are committed.
+  Sender data in `clients/agency.json`. Nothing is ever sent to a client without Maria's explicit OK.
+- Tests: `python -m unittest scripts/test_swiss.py`.
+
 ## Rules for Shorts: scripts and visual prompts (Maria, 21.12.2026)
 - **Script:** strictly 18-25 seconds of finished voice. It starts IMMEDIATELY with a shocking or odd hook (0-2 s), no
   greeting, no intro. It gives value fast with no filler words, opens its one loop in the first 3 s, closes it at the
