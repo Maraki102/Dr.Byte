@@ -1,0 +1,18 @@
+{
+  "name": "Vorname Nachname",
+  "street": "Musterstrasse",
+  "house_num": "1",
+  "pcode": "8000",
+  "city": "Zürich",
+  "email": "name@example.ch",
+  "phone": "+41 79 000 00 00",
+  "website": "",
+  "languages": ["Deutsch (C1)", "Griechisch (Muttersprache)", "Englisch (C1)", "Italienisch (B2)"],
+  "experience": [
+    {"from": "2024", "to": "heute", "role": "Beispielrolle", "where": "Beispiel AG, Zürich", "facts": ["nur echte, prüfbare Aufgaben und Ergebnisse"]}
+  ],
+  "education": [{"year": "2020", "what": "Beispielabschluss", "where": "Beispielschule"}],
+  "skills": ["Beispiel"],
+  "work_permit": "Bewilligung B / C / Schweizer Bürgerin",
+  "notes_for_claude": "Was Maria hervorheben oder weglassen will."
+}
