@@ -110,6 +110,9 @@ Websites and web apps for clients, free tools only. Details: `web-studio/README.
   Markdown + PDF via `scripts/swiss_docs.py`.
 - `/followup [days]` (`.claude/commands/followup.md`): due leads from `clients/swiss-leads.csv`
   (`scripts/followup.py`), polite drafts only, max 2 reminders, no fake urgency.
+- `/anschreiben [job ad]` (`.claude/commands/anschreiben.md`): job cover letter in the ad's language (Swiss German: ss),
+  only real facts from `bewerbungen/profil.json`, always passed through the `humanizer` skill, Markdown + PDF
+  (`scripts/anschreiben_pdf.py`). `bewerbungen/` is gitignored; nothing is sent, Maria sends it herself.
 - `scripts/swiss_invoice.py`: invoice PDF with Swiss QR-bill (qrbill + reportlab), MWST/UID, 5-Rappen rounding.
 - `clients/` holds client data and is **gitignored** (public repo): only `*.example.*` and README are committed.
   Sender data in `clients/agency.json`. Nothing is ever sent to a client without Maria's explicit OK.

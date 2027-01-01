@@ -30,3 +30,8 @@ web-studio/sites/*/.next/
 clients/*
 !clients/README.md
 !clients/*.example.*
+
+# job applications: personal data (public repo), only the README and the example profile are committed
+bewerbungen/*
+!bewerbungen/README.md
+!bewerbungen/profil.example.json
