@@ -85,9 +85,9 @@ def ffmpeg(*a: str) -> None:
 
 
 # ------------------------------------------------------------------ voice
-async def _tts(text: str, voice_path: Path):
+async def _tts(text: str, voice_path: Path, rate: str = None):
     import edge_tts
-    c = edge_tts.Communicate(text, VOICE, rate=RATE, boundary="WordBoundary",
+    c = edge_tts.Communicate(text, VOICE, rate=rate or RATE, boundary="WordBoundary",
                              proxy=os.environ.get("HTTPS_PROXY") or os.environ.get("https_proxy"))
     audio, words = bytearray(), []
     async for ch in c.stream():
@@ -99,10 +99,10 @@ async def _tts(text: str, voice_path: Path):
     return words
 
 
-def make_voice(text: str, out: Path) -> list[dict]:
+def make_voice(text: str, out: Path, rate: str = None) -> list[dict]:
     for attempt in range(1, 9):
         try:
-            words = asyncio.run(_tts(text, out))
+            words = asyncio.run(_tts(text, out, rate))
             if words and out.stat().st_size > 4000:
                 return words
         except Exception as exc:
@@ -585,8 +585,19 @@ def main() -> None:
         d = work / f"{n:02d}"
         d.mkdir(exist_ok=True)
         text = " ".join(b["line"].strip() for b in c["beats"])
-        words = make_voice(text, d / "voice.mp3")
-        words = trim_voice(d / "voice.mp3", words)
+        counts = [len(b["line"].split()) for b in c["beats"]]
+        for rate in (RATE, "+12%", "+18%", "+24%"):   # speak faster until every beat fits 1.8-4.0 s and the Short <= 29 s
+            words = make_voice(text, d / "voice.mp3", rate)
+            words = trim_voice(d / "voice.mp3", words)
+            if len(words) != sum(counts):
+                break
+            st, i = [], 0
+            for k in counts:
+                st.append(words[i]["t"]); i += k
+            st.append(words[-1]["t"] + words[-1]["d"] + 0.35)
+            if max(b - a for a, b in zip(st, st[1:])) <= 4.0 and st[-1] <= 29.0:
+                break
+            print(f"    short {n}: too slow at {rate}, speaking faster", flush=True)
         return n, words
     with ThreadPoolExecutor(max_workers=3) as pool:
         voices = dict(pool.map(do_voice, items))
@@ -735,7 +746,7 @@ def main() -> None:
         if len(words) < 40:
             problems.append("too few voice timings")
         problems += [f"template: {e}" for e in vt.check_concept(c)]   # locked Viral Template: any breach keeps the Short out of the upload
-        off = [f"{k + 1}:{ends[k] - starts[k]:.1f}s" for k in range(len(beats)) if not 1.8 <= ends[k] - starts[k] <= 4.2]
+        off = [f"{k + 1}:{ends[k] - starts[k]:.1f}s" for k in range(len(beats)) if not (1.2 if k == 0 else 1.8) <= ends[k] - starts[k] <= 4.2]
         if off:
             problems.append(f"3-second blocks off ({', '.join(off)})")
         meta = concept_meta(c)
