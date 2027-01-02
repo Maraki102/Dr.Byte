@@ -263,15 +263,6 @@ def make_brief(top: list[dict]) -> dict:
             return data
         last = "\n".join(errs)
         print(f"  attempt {attempt}: {len(errs)} problems: {errs[:3]}", flush=True)
-    saved = HERE / "viral_brief.json"
-    if saved.exists() and os.environ.get("ALLOW_SAVED_BRIEF") == "true":   # manual runs only: a daily cron must never repeat topics
-        try:
-            old = json.loads(saved.read_text(encoding="utf-8"))
-            if not validate(old):
-                print("Claude unavailable (is CLAUDE_CODE_OAUTH_TOKEN set?) - using the saved, validated viral_brief.json", flush=True)
-                return old
-        except Exception:
-            pass
     # scheduled runs without a Claude token: one prepared brief per day (briefs/brief_01.json = 2026-12-25, _02 = 12-26, ...), never repeated
     queue = sorted((HERE / "briefs").glob("brief_*.json"))
     idx = (datetime.now(timezone.utc).date() - date(2026, 12, 25)).days  # evening run of 12-25 -> brief_01
@@ -281,6 +272,15 @@ def make_brief(top: list[dict]) -> dict:
             if not validate(data):
                 print(f"Claude unavailable - using the prepared brief for today: {queue[idx].name}", flush=True)
                 return data
+        except Exception:
+            pass
+    saved = HERE / "viral_brief.json"
+    if saved.exists() and os.environ.get("ALLOW_SAVED_BRIEF") == "true":   # manual runs only: a daily cron must never repeat topics
+        try:
+            old = json.loads(saved.read_text(encoding="utf-8"))
+            if not validate(old):
+                print("Claude unavailable (is CLAUDE_CODE_OAUTH_TOKEN set?) - using the saved, validated viral_brief.json", flush=True)
+                return old
         except Exception:
             pass
     sys.exit("Claude did not return 5 valid concepts and no prepared brief is left for today. Add CLAUDE_CODE_OAUTH_TOKEN or ask for a new batch of briefs.")
