@@ -121,8 +121,12 @@ def cmd_publish(a) -> int:
             continue
         st = json.dumps(call("INSTAGRAM_GET_POST_STATUS", {"creation_id": e["container_id"]}))
         if "FINISHED" not in st:
-            print(f"{e['file']}: not ready ({find(st, 'status_code') or st[:200]})")
-            rc = 3
+            code = find(st, 'status_code') or st[:200]
+            print(f"{e['file']}: not ready ({code})")
+            if code in ("ERROR", "EXPIRED"):   # Instagram will never finish this container: stop retrying it, do not fail the job
+                e["status"] = "error"
+            else:
+                rc = 3
             continue
         if a.dry_run:
             print(f"DRY RUN: would publish {e['file']}")
