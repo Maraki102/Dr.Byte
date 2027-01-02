@@ -6,8 +6,13 @@ on:
   workflow_dispatch:
     inputs:
       run_id:
-        description: "Run id of the Daily viral Shorts run (artifact shorts-<id>)"
-        required: true
+        description: "Run id of the Daily viral Shorts run (artifact shorts-<id>); leave empty to use the folder below"
+        required: false
+        default: ""
+      folder:
+        description: "Folder with manifest.json + mp4 files when no run id is given (e.g. dr-byte-studio/ready)"
+        required: false
+        default: "dr-byte-studio/ready"
       times:
         description: "Comma list of UTC times, one per Short, e.g. 2026-12-25T11:00:00.000Z,2026-12-25T13:00:00.000Z"
         required: true
@@ -28,6 +33,7 @@ jobs:
           python-version: "3.12"
       - run: pip install requests
       - uses: actions/download-artifact@v4
+        if: inputs.run_id != ''
         with:
           name: shorts-${{ inputs.run_id }}
           path: dr-byte-studio
@@ -37,9 +43,10 @@ jobs:
         env:
           COMPOSIO_USER_API_KEY: ${{ secrets.COMPOSIO_USER_API_KEY }}
         run: |
-          ls dr-byte-studio/output
-          python3 dr-byte-studio/instagram_publisher.py prepare --times "${{ inputs.times }}" || true
+          DIR="dr-byte-studio/output"; [ -z "${{ inputs.run_id }}" ] && DIR="${{ inputs.folder }}"
+          ls "$DIR"
+          python3 dr-byte-studio/instagram_publisher.py prepare --dir "$DIR" --times "${{ inputs.times }}" || true
           git config user.name "dr-byte-bot"; git config user.email "bot@users.noreply.github.com"
           git add dr-byte-studio/ig_queue.json
-          git commit -m "Instagram queue: backfill from run ${{ inputs.run_id }}" || true
+          git commit -m "Instagram queue: backfill ${{ inputs.run_id }}${{ inputs.folder }}" || true
           for i in 1 2 3; do git pull --rebase --autostash origin main && git push origin HEAD:main && break || sleep 5; done
